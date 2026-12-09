@@ -4,10 +4,10 @@
 import { readFileSync } from 'node:fs'
 import postgres from 'postgres'
 
-const [sourceUrlFile, mapFile, ...flags] = process.argv.slice(2)
-if (!process.env.DATABASE_URL || !sourceUrlFile || !mapFile) {
+const [sourceUrlFile, projectId, mapFile, ...flags] = process.argv.slice(2)
+if (!process.env.DATABASE_URL || !sourceUrlFile || !projectId || !mapFile) {
   process.stderr.write(
-    'Usage: DATABASE_URL=... node scripts/import-shopee-stock.mjs <source-url-file> <sku-map.csv> [--dry-run]\n'
+    'Usage: DATABASE_URL=... node scripts/import-shopee-stock.mjs <source-url-file> <project-id> <sku-map.csv> [--dry-run]\n'
   )
   process.exit(1)
 }
@@ -28,10 +28,13 @@ const source = postgres(readFileSync(sourceUrlFile, 'utf8').trim(), { prepare: f
 const target = postgres(process.env.DATABASE_URL, { prepare: false, max: 1 })
 
 try {
-  await source`set default_transaction_read_only = on`
-  const rows = await source`
-    select id, platform_stock from product_variants
-    where id = any(${[...skuByVariant.keys()]}) and platform_stock is not null`
+  // Pebisnice scopes rows to a project through row-level security on app.current_project_id.
+  const rows = await source.begin('read only', async (tx) => {
+    await tx`select set_config('app.current_project_id', ${projectId}, true)`
+    return tx`
+      select id, platform_stock from product_variants
+      where id = any(${[...skuByVariant.keys()]}) and platform_stock is not null`
+  })
 
   const summary = await target
     .begin(async (tx) => {

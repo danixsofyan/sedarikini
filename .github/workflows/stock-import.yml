@@ -1,0 +1,45 @@
+name: Shopee stock import
+
+# One-off, run by hand: copies each variant's Shopee stock from Pebisnice into the web catalog
+# through inventory movements (scripts/import-shopee-stock.mjs). Start with a dry run.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Roll back after reporting what would change
+        type: boolean
+        default: true
+
+concurrency:
+  group: stock-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    name: Import Shopee stock from Pebisnice
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PEBISNICE_PROJECT_ID: 2d59d03c-37f2-490f-abbd-718860b5edc5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile --prod
+
+      - name: Import stock
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          PEBISNICE_DATABASE_URL: ${{ secrets.PEBISNICE_DATABASE_URL }}
+          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: |
+          umask 077
+          printf '%s' "$PEBISNICE_DATABASE_URL" > "$RUNNER_TEMP/pebisnice-url"
+          node scripts/import-shopee-stock.mjs "$RUNNER_TEMP/pebisnice-url" "$PEBISNICE_PROJECT_ID" \
+            scripts/data/pebisnice-sku-map.csv $DRY_RUN
