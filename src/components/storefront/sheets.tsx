@@ -90,18 +90,20 @@ function Stepper({
   max,
   onChange,
   label,
+  min = 1,
 }: {
   value: number
   max: number
   onChange: (value: number) => void
   label: string
+  min?: number
 }) {
   return (
     <div className="flex items-center gap-2">
       <button
         type="button"
         onClick={() => onChange(value - 1)}
-        disabled={value <= 1}
+        disabled={value <= min}
         aria-label={`Kurangi ${label}`}
         className="flex size-8 items-center justify-center rounded-full border border-neutral-300 text-neutral-700 disabled:opacity-30"
       >
@@ -275,6 +277,7 @@ export function CartSheet({
                         <Stepper
                           value={line.qty}
                           max={max}
+                          min={0}
                           label={line.productName}
                           onChange={(value) => cart.setQty(line.variantId, Math.min(max, value))}
                         />
