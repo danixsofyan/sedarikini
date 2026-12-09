@@ -10,8 +10,10 @@ RUN pnpm install --frozen-lockfile
 
 FROM base AS build
 ENV NEXT_TELEMETRY_DISABLED=1
-# postgres-js connects lazily; the real DATABASE_URL is injected at runtime.
-ENV DATABASE_URL="postgres://build:build@127.0.0.1:5432/build"
+# Prerendering reads the catalog, so the build needs a migrated database. The release workflow
+# passes one on the host network; the real DATABASE_URL is injected at runtime.
+ARG BUILD_DATABASE_URL="postgres://build:build@127.0.0.1:5432/build"
+ENV DATABASE_URL=$BUILD_DATABASE_URL
 ENV BUILD_STANDALONE=1
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
