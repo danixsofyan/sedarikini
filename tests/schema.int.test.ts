@@ -47,6 +47,24 @@ describe.skipIf(!sql)('database integrity', () => {
       ).rejects.toThrow(/append-only/)
     }))
 
+  it('names every foreign key fk_{table}_{column}', async () => {
+    const rows = await sql!`
+      select conname from pg_constraint
+      where contype = 'f' and connamespace::regnamespace::text in ('core', 'blog', 'store')
+        and conname not like 'fk\\_%'`
+    expect(rows.map((row) => row.conname)).toEqual([])
+  })
+
+  it('rejects an order fee type outside the list', () =>
+    rollback(async (tx) => {
+      const [order] = await tx`
+        insert into store.orders (code, customer_name, subtotal, total)
+        values ('SDK-FEE', 'Ani', 45000, 45000) returning id`
+      await expect(tx`
+        insert into store.order_fees (order_id, fee_type, label, amount)
+        values (${order!.id}, 'tax', 'Pajak', 1000)`).rejects.toThrow(/chk_order_fees_fee_type/)
+    }))
+
   it('rejects an order whose total does not add up', () =>
     rollback(async (tx) => {
       await expect(tx`

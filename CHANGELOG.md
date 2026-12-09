@@ -12,3 +12,22 @@ All notable changes to this project are documented here. The format follows [Kee
 - Database integrity tests.
 - Security headers (HSTS, nosniff, frame denial, referrer and permissions policies).
 - CI applies migrations to a Postgres service, runs the integration tests, and builds the app.
+- Storefront: home, product list and detail, local cart, checkout with Midtrans Snap, and an order status page. Stock is reserved at checkout and released when payment fails or expires.
+- GEO: JSON-LD (Organization, Product, BlogPosting, FAQPage, BreadcrumbList), `llms.txt`, `llms-full.txt`, Markdown copies of articles at `/blog/{slug}.md`, sitemap, and robots rules that block indexing outside production.
+- Product chatbot on Claude grounded in catalog tools, with handoff to the admin inbox (ADR 0006).
+- Admin panel with the Pebisnice layout (collapsible sidebar, header, mobile bottom navigation, light and dark themes): overview, chat inbox, orders, products with variants, images and stock history, articles, Shopee channel, settings, users, and password change.
+- First-party session auth with roles and permissions (ADR 0004).
+- Shopee integration: connect, SKU listing import, stock push, order push and daily reconciliation (ADR 0005).
+- Meta Pixel and TikTok Pixel in the browser, plus server-side Purchase events through Meta Conversions API and TikTok Events API, deduplicated by order code.
+- Vercel Web Analytics and Speed Insights.
+- Images stored in S3-compatible object storage and served from `/media/{key}`; homepage hero and partner logos come from the `home` setting (ADR 0009).
+- `scripts/bootstrap.mjs` creates the first owner.
+- Content-Security-Policy (ADR 0007).
+- Lighthouse budget (performance ≥ 90, accessibility, best practices and SEO = 100, LCP < 2.5 s, CLS < 0.1) for mobile and desktop, enforced in CI and audited daily against production.
+- Foreign keys named `fk_{table}_{column}`.
+- Admin panel in Indonesian and English with an ID/EN switch, like Pebisnice.
+- `store.order_fees`, `order_items.unit_cost`, `product_variants.unit_cost`, and `orders.marketplace_payload`; new order items copy the variant's cost.
+- `scripts/import-pebisnice-orders.mjs` imports Shopee orders from Pebisnice every two hours (ADR 0008), and `scripts/import-pebisnice-catalog.mjs` imports the catalog with cleaned, unique SKUs (`scripts/data/pebisnice-sku-map.csv`).
+- Homepage section with brands that placed custom orders.
+- Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
+- Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.

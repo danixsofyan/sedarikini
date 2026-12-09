@@ -15,6 +15,48 @@
       "when": 1796783500393,
       "tag": "0001_triggers",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796785768376,
+      "tag": "0002_drop_unused_auth_columns",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796785918853,
+      "tag": "0003_add_password_sessions_rate_limits_media_data",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796786013555,
+      "tag": "0004_add_order_idempotency_key",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796788990469,
+      "tag": "0005_add_order_fees_and_name_foreign_keys",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796789060758,
+      "tag": "0006_add_variant_unit_cost",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796791212920,
+      "tag": "0007_make_media_data_nullable",
+      "breakpoints": true
     }
   ]
 }

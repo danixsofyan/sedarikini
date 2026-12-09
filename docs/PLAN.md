@@ -1,6 +1,6 @@
-# Rencana sedarikini.id
+# Rencana sedarikini.my.id
 
-Dokumen ini menjelaskan arsitektur dan urutan pembangunan situs sedarikini.id. Aturan teknis yang mengikat ada di `AGENTS.md` dan `docs/engineering-standard.md`.
+Dokumen ini menjelaskan arsitektur dan urutan pembangunan situs sedarikini.my.id. Aturan teknis yang mengikat ada di `AGENTS.md` dan `docs/engineering-standard.md`.
 
 ## Tujuan
 

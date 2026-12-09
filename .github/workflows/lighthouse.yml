@@ -1,0 +1,47 @@
+name: Lighthouse
+
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: Site to audit
+        default: https://sedarikini.my.id
+
+jobs:
+  audit:
+    name: Performance budget (${{ matrix.form }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - form: mobile
+            config: ./lighthouserc.json
+          - form: desktop
+            config: ./lighthouserc.desktop.json
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Choose URLs
+        id: urls
+        env:
+          INPUT_URL: ${{ inputs.base_url }}
+        run: |
+          base="${INPUT_URL:-https://sedarikini.my.id}"
+          base="${base%/}"
+          {
+            echo "urls<<EOF"
+            echo "$base/"
+            echo "$base/products"
+            echo "$base/blog"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - uses: treosh/lighthouse-ci-action@v12
+        with:
+          urls: ${{ steps.urls.outputs.urls }}
+          configPath: ${{ matrix.config }}
+          uploadArtifacts: true
+          artifactName: lighthouse-${{ matrix.form }}

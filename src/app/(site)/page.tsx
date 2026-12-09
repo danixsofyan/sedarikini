@@ -1,0 +1,142 @@
+import Image from 'next/image'
+import Link from 'next/link'
+import { PartnerLogos } from '@/components/site/partner-logos'
+import { ProductCard } from '@/components/site/product-card'
+import { JsonLd } from '@/components/json-ld'
+import { env } from '@/lib/env'
+import { formatDate } from '@/lib/format'
+import { listPublicProducts } from '@/server/services/catalog.service'
+import { listPublicPosts } from '@/server/services/post.service'
+import { getPublicHome, getPublicSettings } from '@/server/services/settings.service'
+
+export default async function HomePage() {
+  const [products, posts, settings, home] = await Promise.all([
+    listPublicProducts(),
+    listPublicPosts(),
+    getPublicSettings(),
+    getPublicHome(),
+  ])
+  return (
+    <>
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': 'Organization',
+              '@id': `${env.APP_URL}/#organization`,
+              name: settings.storeName,
+              url: env.APP_URL,
+              logo: `${env.APP_URL}/icon.png`,
+              description: settings.tagline,
+            },
+            { '@type': 'WebSite', name: settings.storeName, url: env.APP_URL, inLanguage: 'id-ID' },
+          ],
+        }}
+      />
+      <section className="relative overflow-hidden bg-brand text-white">
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_85%_30%,rgba(189,229,19,0.22),transparent_45%),radial-gradient(circle_at_10%_90%,rgba(189,229,19,0.12),transparent_40%)]"
+        />
+        <div
+          className={`relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:py-20${home.hero ? 'lg:grid-cols-[1.1fr_0.9fr]' : ''}`}
+        >
+          <div>
+            <p className="inline-flex rounded-full bg-lime/15 px-3 py-1 text-xs font-semibold tracking-wide text-lime uppercase ring-1 ring-lime/30">
+              Reusable · Handmade di Bandung Barat
+            </p>
+            <h1 className="mt-5 max-w-2xl text-4xl leading-tight font-bold sm:text-5xl">
+              Sekali beli, dipakai bertahun-tahun.{' '}
+              <span className="text-lime">Hemat untuk dompet, ringan untuk bumi.</span>
+            </h1>
+            <p className="mt-4 max-w-xl text-white/80">{settings.tagline}</p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link
+                href="/products"
+                className="rounded-full bg-lime px-6 py-3 font-semibold text-brand"
+              >
+                Lihat produk
+              </Link>
+              <Link
+                href="/blog"
+                className="rounded-full px-6 py-3 font-semibold ring-1 ring-white/40"
+              >
+                Baca panduan
+              </Link>
+            </div>
+            <dl className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-white/15 pt-6">
+              <div>
+                <dt className="text-xs text-white/80">Pesanan selesai</dt>
+                <dd className="mt-1 text-2xl font-bold text-lime">1.500+</dd>
+              </div>
+              <div>
+                <dt className="text-xs text-white/80">Dijahit tangan</dt>
+                <dd className="mt-1 text-2xl font-bold text-lime">100%</dd>
+              </div>
+              <div>
+                <dt className="text-xs text-white/80">Brand custom order</dt>
+                <dd className="mt-1 text-2xl font-bold text-lime">10</dd>
+              </div>
+            </dl>
+          </div>
+          {home.hero && (
+            <div className="relative mx-auto w-full max-w-md">
+              <div aria-hidden className="absolute -inset-3 rotate-3 rounded-[2.5rem] bg-lime/90" />
+              <div className="relative rounded-[2.5rem] bg-cream p-6 shadow-2xl">
+                <Image
+                  src={`/media/${home.hero.key}`}
+                  alt="Pembalut kain reusable Sedarikini dalam enam warna"
+                  width={home.hero.width}
+                  height={home.hero.height}
+                  priority
+                  sizes="(min-width: 1024px) 400px, 80vw"
+                  className="h-auto w-full"
+                />
+                <p className="absolute right-6 bottom-6 rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white shadow-lg">
+                  Bisa dicuci &amp; dipakai ulang
+                </p>
+              </div>
+            </div>
+          )}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 py-14">
+        <h2 className="text-2xl font-bold">Produk pilihan</h2>
+        {products.length === 0 ? (
+          <p className="mt-4 text-ink/70">Katalog sedang disiapkan.</p>
+        ) : (
+          <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
+            {products.slice(0, 8).map((product) => (
+              <ProductCard key={product.slug} product={product} />
+            ))}
+          </div>
+        )}
+      </section>
+
+      <PartnerLogos partners={home.partners} />
+
+      {posts.length > 0 && (
+        <section className="mx-auto max-w-6xl px-4 py-16">
+          <h2 className="text-2xl font-bold">Dari blog</h2>
+          <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+            {posts.slice(0, 3).map((post) => (
+              <li key={post.slug} className="rounded-2xl bg-white p-5 ring-1 ring-black/5">
+                <Link href={`/blog/${post.slug}`} className="font-semibold hover:underline">
+                  {post.title}
+                </Link>
+                {post.publishedAt && (
+                  <p className="mt-1 text-xs text-ink/70">{formatDate(post.publishedAt)}</p>
+                )}
+                {post.excerpt && (
+                  <p className="mt-2 line-clamp-3 text-sm text-ink/70">{post.excerpt}</p>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </>
+  )
+}

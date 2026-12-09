@@ -1,0 +1,1 @@
+ALTER TABLE "core"."media" ALTER COLUMN "data" DROP NOT NULL;

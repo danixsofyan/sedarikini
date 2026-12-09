@@ -1,0 +1,291 @@
+{
+  "common": {
+    "save": "Save",
+    "processing": "Processing…",
+    "invalidForm": "Please check the form fields.",
+    "email": "Email",
+    "status": "Status",
+    "active": "Active",
+    "delete": "Delete",
+    "slug": "URL slug",
+    "category": "Category",
+    "metaTitle": "SEO title (max. 60)",
+    "metaDescription": "SEO description (max. 160)",
+    "draft": "Draft"
+  },
+  "nav": {
+    "heading": "Store menu",
+    "overview": "Overview",
+    "inbox": "Inbox",
+    "orders": "Orders",
+    "products": "Products & stock",
+    "posts": "Articles",
+    "channels": "Marketplace channels",
+    "settings": "Settings",
+    "users": "Users"
+  },
+  "header": {
+    "viewStore": "View store",
+    "toggleTheme": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "myAccount": "My account",
+    "logout": "Log out"
+  },
+  "roles": {
+    "owner": "Owner",
+    "admin": "Admin",
+    "editor": "Editor",
+    "agent": "Agent"
+  },
+  "login": {
+    "title": "Admin sign-in",
+    "description": "Manage the store, orders, and customer chats.",
+    "submit": "Sign in",
+    "password": "Password"
+  },
+  "dashboard": {
+    "greeting": "Hello, {name}",
+    "subtitle": "Sedarikini web and marketplace sales overview.",
+    "accessDenied": "Your role does not have access to that page.",
+    "revenueWeek": "Revenue, 7 days",
+    "revenueMonth": "Revenue, 30 days",
+    "paidOrders": "{count, plural, one {# paid order} other {# paid orders}}",
+    "toPack": "To pack",
+    "unreadChats": "Unread chats"
+  },
+  "inbox": {
+    "title": "Chat inbox",
+    "filters": {
+      "open": "Open",
+      "pending": "Needs admin",
+      "closed": "Closed",
+      "all": "All"
+    },
+    "empty": "No conversations yet.",
+    "visitor": "Visitor {id}",
+    "adminBadge": "admin",
+    "back": "Back to inbox",
+    "botOff": "Turn off bot (take over)",
+    "botOn": "Turn bot back on",
+    "markAs": {
+      "open": "Mark as open",
+      "pending": "Mark as needs admin",
+      "closed": "Mark as closed"
+    },
+    "sender": {
+      "customer": "Customer",
+      "bot": "Bot",
+      "agent": "Admin",
+      "system": "System"
+    },
+    "sendReply": "Send reply",
+    "reply": "Reply",
+    "replyHint": "Sending a reply automatically turns off the bot in this conversation.",
+    "replyElsewhere": "Reply to {channel} conversations from the marketplace app.",
+    "replySent": "Reply sent."
+  },
+  "orderStatus": {
+    "pending_payment": "Awaiting payment",
+    "paid": "Paid",
+    "processing": "Packing",
+    "shipped": "Shipped",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "expired": "Expired"
+  },
+  "orders": {
+    "title": "Orders",
+    "all": "All",
+    "columns": {
+      "code": "Code",
+      "channel": "Channel",
+      "customer": "Customer",
+      "items": "Items",
+      "total": "Total",
+      "status": "Status",
+      "time": "Time"
+    },
+    "empty": "No orders yet.",
+    "back": "Back to orders",
+    "shipping": "Shipping",
+    "note": "Note: {note}",
+    "tracking": "{courier} tracking number:",
+    "items": "Items",
+    "shippingCost": "Shipping cost",
+    "payment": "{provider} payment: {status}",
+    "paymentVia": "via {method}",
+    "changeStatus": "Change status",
+    "updateStatus": "Update status",
+    "newStatus": "New status",
+    "courier": "Courier (when shipped)",
+    "trackingNumber": "Tracking number",
+    "cancelHint": "Cancelling an order restores its stock automatically.",
+    "marketplaceHint": "Marketplace order status follows the data from {channel}.",
+    "statusUpdated": "Order status updated."
+  },
+  "products": {
+    "title": "Products & stock",
+    "new": "New product",
+    "columns": {
+      "product": "Product",
+      "status": "Status",
+      "fromPrice": "Starting price",
+      "totalStock": "Total stock"
+    },
+    "status": {
+      "draft": "Draft",
+      "active": "Active",
+      "archived": "Archived"
+    },
+    "empty": "No products yet.",
+    "back": "Back to products",
+    "viewInStore": "View in store",
+    "images": "Images",
+    "uploadImage": "Upload image",
+    "file": "File (JPG, PNG, or WebP, max. 5 MB)",
+    "alt": "Alt text (image description)",
+    "stock": "Stock",
+    "stockHint": "Stock changes are sent automatically to connected Shopee listings with the same SKU.",
+    "saveStock": "Save stock",
+    "stockMode": "How to change stock",
+    "modeAdd": "Add/subtract",
+    "modeSet": "Set to",
+    "quantity": "Quantity",
+    "note": "Note",
+    "history": "Stock history",
+    "reason": {
+      "order": "Order",
+      "cancel": "Cancellation",
+      "restock": "Restock",
+      "adjustment": "Adjustment",
+      "marketplace": "Marketplace",
+      "return": "Return"
+    },
+    "deleteProduct": "Delete this product",
+    "form": {
+      "name": "Product name",
+      "statusActive": "Active (shown in store)",
+      "statusArchived": "Archived",
+      "summary": "Summary (shown on the product card, max. 300 characters)",
+      "description": "Description (Markdown)",
+      "specs": "Specifications (one item per line, format \"Bahan: katun\")",
+      "faq": "FAQ (blocks separated by a blank line; first line \"T: question\", next \"J: answer\")",
+      "save": "Save product",
+      "create": "Create product"
+    },
+    "variants": {
+      "legend": "Variants (stock is managed in the Stock section after saving)",
+      "name": "Variant name",
+      "sku": "SKU",
+      "price": "Price (Rp)",
+      "compareAtPrice": "Compare-at price",
+      "unitCost": "Unit cost (Rp)",
+      "weight": "Weight (grams)",
+      "remove": "Remove variant",
+      "add": "Add variant"
+    },
+    "saved": "Product saved.",
+    "imageRequired": "Choose an image file.",
+    "imageAdded": "Image added.",
+    "stockNow": "Stock is now {qty}.",
+    "stockUnchanged": "Stock unchanged."
+  },
+  "posts": {
+    "title": "Articles",
+    "new": "New article",
+    "status": {
+      "draft": "Draft",
+      "scheduled": "Scheduled",
+      "published": "Published"
+    },
+    "updated": "updated {date}",
+    "empty": "No articles yet.",
+    "back": "Back to articles",
+    "deletePost": "Delete this article",
+    "form": {
+      "title": "Title",
+      "publishedAt": "Publish date (WIB)",
+      "excerpt": "Summary (a short 1–2 sentence answer; used by AI engines and Google)",
+      "content": "Body (Markdown)",
+      "faq": "FAQ (blocks separated by a blank line; \"T: question\" then \"J: answer\")",
+      "tags": "Tags (comma-separated)",
+      "relatedProducts": "Related products",
+      "save": "Save article",
+      "create": "Create article"
+    },
+    "saved": "Article saved."
+  },
+  "channels": {
+    "title": "Marketplace channels",
+    "connected": "Shopee store connected successfully.",
+    "failed": "Could not connect Shopee. Please try again.",
+    "connect": "Connect Shopee store",
+    "reconnect": "Reconnect",
+    "notReady": "Set SHOPEE_PARTNER_ID and SHOPEE_PARTNER_KEY in the server environment variables, then reload this page.",
+    "noteStock": "Stock: every stock change here is sent to the Shopee listing with the same SKU.",
+    "noteOrders": "Orders: Shopee orders arrive automatically via push and are reconciled daily.",
+    "noteChat": "Shopee chat needs special permission (whitelist) from Shopee, so for now replies are sent from Seller Centre.",
+    "tiktokPending": "Not active yet. The integration needs an approved TikTok Shop partner app; this module will follow once an App Key is available.",
+    "accountStatus": "Status {status}",
+    "lastSynced": "last synced {date}",
+    "disconnect": "Disconnect",
+    "import": "Import and match listings",
+    "importHint": "Listings are matched by variant SKU (case-insensitive).",
+    "columns": {
+      "product": "Product",
+      "sku": "SKU",
+      "webStock": "Web stock",
+      "lastPushed": "Last sent"
+    },
+    "pushFailed": "Failed",
+    "importResult": "{matched} of {total} listings matched by SKU.",
+    "unmatched": "Not matched: {list}."
+  },
+  "settings": {
+    "title": "Settings",
+    "store": "Store",
+    "storeName": "Store name",
+    "tagline": "Tagline",
+    "whatsapp": "WhatsApp number (format 62…)",
+    "flatRate": "Flat shipping rate (Rp)",
+    "freeShippingMinimum": "Free shipping from order total (Rp, 0 = none)",
+    "ads": "Ads (pixels)",
+    "adsHint": "Pixels load in the browser. The Purchase event is also sent from the server (Meta Conversions API and TikTok Events API) when access tokens are set in the server environment variables.",
+    "metaPixelId": "Meta Pixel ID",
+    "tiktokPixelId": "TikTok Pixel ID",
+    "chatbot": "Chatbot",
+    "chatbotMissingKey": "ANTHROPIC_API_KEY is not set. The chat widget still shows, but every message is answered by an admin.",
+    "chatbotEnabled": "Show the chat widget and enable the bot",
+    "chatbotInstructions": "Extra instructions for the bot (current promotions, opening hours, tone of voice)",
+    "saved": "Settings saved."
+  },
+  "users": {
+    "title": "Users",
+    "lastLogin": "Last login {date}",
+    "neverLoggedIn": "Never logged in",
+    "update": "Update",
+    "role": "Role",
+    "roleOption": {
+      "owner": "Owner (full access)",
+      "admin": "Admin (everything except users)",
+      "editor": "Editor (articles and products)",
+      "agent": "Agent (chat and view orders)"
+    },
+    "add": "Add user",
+    "create": "Create user",
+    "name": "Name",
+    "initialPassword": "Initial password (min. 12 characters)",
+    "created": "User {email} created.",
+    "updated": "User updated."
+  },
+  "account": {
+    "title": "My account",
+    "changePassword": "Change password",
+    "current": "Current password",
+    "next": "New password (min. 12 characters)",
+    "confirm": "Repeat new password",
+    "hint": "After the change, all sessions are signed out and you need to sign in again."
+  }
+}

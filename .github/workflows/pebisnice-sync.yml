@@ -1,0 +1,42 @@
+name: Pebisnice order sync
+
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: pebisnice-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Import Shopee orders from Pebisnice
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PEBISNICE_PROJECT_ID: 2d59d03c-37f2-490f-abbd-718860b5edc5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile --prod
+
+      - name: Import orders
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          PEBISNICE_DATABASE_URL: ${{ secrets.PEBISNICE_DATABASE_URL }}
+        run: |
+          if [ -z "$DATABASE_URL" ] || [ -z "$PEBISNICE_DATABASE_URL" ]; then
+            echo "::notice::Secrets DATABASE_URL and PEBISNICE_DATABASE_URL are not set; skipping."
+            exit 0
+          fi
+          umask 077
+          printf '%s' "$PEBISNICE_DATABASE_URL" > "$RUNNER_TEMP/pebisnice-url"
+          node scripts/import-pebisnice-orders.mjs "$RUNNER_TEMP/pebisnice-url" "$PEBISNICE_PROJECT_ID"

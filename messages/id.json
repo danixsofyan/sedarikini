@@ -1,0 +1,291 @@
+{
+  "common": {
+    "save": "Simpan",
+    "processing": "Memproses…",
+    "invalidForm": "Periksa kembali isian formulir.",
+    "email": "Email",
+    "status": "Status",
+    "active": "Aktif",
+    "delete": "Hapus",
+    "slug": "Slug URL",
+    "category": "Kategori",
+    "metaTitle": "Judul SEO (maksimal 60)",
+    "metaDescription": "Deskripsi SEO (maksimal 160)",
+    "draft": "Draf"
+  },
+  "nav": {
+    "heading": "Menu toko",
+    "overview": "Ringkasan",
+    "inbox": "Inbox chat",
+    "orders": "Pesanan",
+    "products": "Produk & stok",
+    "posts": "Artikel",
+    "channels": "Kanal marketplace",
+    "settings": "Pengaturan",
+    "users": "Pengguna"
+  },
+  "header": {
+    "viewStore": "Lihat toko",
+    "toggleTheme": "Ganti tema",
+    "light": "Terang",
+    "dark": "Gelap",
+    "system": "Sistem",
+    "myAccount": "Akun saya",
+    "logout": "Keluar"
+  },
+  "roles": {
+    "owner": "Pemilik",
+    "admin": "Admin",
+    "editor": "Editor",
+    "agent": "Agen"
+  },
+  "login": {
+    "title": "Masuk admin",
+    "description": "Kelola toko, pesanan, dan chat pelanggan.",
+    "submit": "Masuk",
+    "password": "Kata sandi"
+  },
+  "dashboard": {
+    "greeting": "Halo, {name}",
+    "subtitle": "Ringkasan penjualan web dan marketplace Sedarikini.",
+    "accessDenied": "Peran Anda tidak punya akses ke halaman tersebut.",
+    "revenueWeek": "Omzet 7 hari",
+    "revenueMonth": "Omzet 30 hari",
+    "paidOrders": "{count} pesanan dibayar",
+    "toPack": "Perlu dikemas",
+    "unreadChats": "Chat belum dibaca"
+  },
+  "inbox": {
+    "title": "Inbox chat",
+    "filters": {
+      "open": "Terbuka",
+      "pending": "Perlu admin",
+      "closed": "Selesai",
+      "all": "Semua"
+    },
+    "empty": "Belum ada percakapan.",
+    "visitor": "Pengunjung {id}",
+    "adminBadge": "admin",
+    "back": "Kembali ke inbox",
+    "botOff": "Matikan bot (ambil alih)",
+    "botOn": "Aktifkan bot lagi",
+    "markAs": {
+      "open": "Tandai terbuka",
+      "pending": "Tandai perlu admin",
+      "closed": "Tandai selesai"
+    },
+    "sender": {
+      "customer": "Pelanggan",
+      "bot": "Bot",
+      "agent": "Admin",
+      "system": "Sistem"
+    },
+    "sendReply": "Kirim balasan",
+    "reply": "Balasan",
+    "replyHint": "Mengirim balasan otomatis mematikan bot di percakapan ini.",
+    "replyElsewhere": "Balas percakapan {channel} dari aplikasi marketplace.",
+    "replySent": "Balasan terkirim."
+  },
+  "orderStatus": {
+    "pending_payment": "Menunggu bayar",
+    "paid": "Dibayar",
+    "processing": "Dikemas",
+    "shipped": "Dikirim",
+    "completed": "Selesai",
+    "cancelled": "Batal",
+    "expired": "Kedaluwarsa"
+  },
+  "orders": {
+    "title": "Pesanan",
+    "all": "Semua",
+    "columns": {
+      "code": "Kode",
+      "channel": "Kanal",
+      "customer": "Pelanggan",
+      "items": "Item",
+      "total": "Total",
+      "status": "Status",
+      "time": "Waktu"
+    },
+    "empty": "Belum ada pesanan.",
+    "back": "Kembali ke pesanan",
+    "shipping": "Pengiriman",
+    "note": "Catatan: {note}",
+    "tracking": "Resi {courier}:",
+    "items": "Item",
+    "shippingCost": "Ongkos kirim",
+    "payment": "Pembayaran {provider}: {status}",
+    "paymentVia": "via {method}",
+    "changeStatus": "Ubah status",
+    "updateStatus": "Perbarui status",
+    "newStatus": "Status baru",
+    "courier": "Kurir (saat dikirim)",
+    "trackingNumber": "Nomor resi",
+    "cancelHint": "Membatalkan pesanan mengembalikan stok secara otomatis.",
+    "marketplaceHint": "Status pesanan marketplace mengikuti data dari {channel}.",
+    "statusUpdated": "Status pesanan diperbarui."
+  },
+  "products": {
+    "title": "Produk & stok",
+    "new": "Produk baru",
+    "columns": {
+      "product": "Produk",
+      "status": "Status",
+      "fromPrice": "Harga mulai",
+      "totalStock": "Total stok"
+    },
+    "status": {
+      "draft": "Draf",
+      "active": "Aktif",
+      "archived": "Arsip"
+    },
+    "empty": "Belum ada produk.",
+    "back": "Kembali ke produk",
+    "viewInStore": "Lihat di toko",
+    "images": "Gambar",
+    "uploadImage": "Unggah gambar",
+    "file": "Berkas (JPG, PNG, atau WebP, maksimal 5 MB)",
+    "alt": "Teks alternatif (deskripsi gambar)",
+    "stock": "Stok",
+    "stockHint": "Perubahan stok otomatis dikirim ke listing Shopee yang terhubung dengan SKU yang sama.",
+    "saveStock": "Simpan stok",
+    "stockMode": "Cara ubah stok",
+    "modeAdd": "Tambah/kurangi",
+    "modeSet": "Setel jadi",
+    "quantity": "Jumlah",
+    "note": "Catatan",
+    "history": "Riwayat stok",
+    "reason": {
+      "order": "Pesanan",
+      "cancel": "Batal",
+      "restock": "Tambah stok",
+      "adjustment": "Penyesuaian",
+      "marketplace": "Marketplace",
+      "return": "Retur"
+    },
+    "deleteProduct": "Hapus produk ini",
+    "form": {
+      "name": "Nama produk",
+      "statusActive": "Aktif (tampil di toko)",
+      "statusArchived": "Arsip",
+      "summary": "Ringkasan (tampil di kartu produk, maksimal 300 karakter)",
+      "description": "Deskripsi (Markdown)",
+      "specs": "Spesifikasi (satu baris per item, format \"Bahan: katun\")",
+      "faq": "FAQ (blok dipisah baris kosong; baris pertama \"T: pertanyaan\", berikutnya \"J: jawaban\")",
+      "save": "Simpan produk",
+      "create": "Buat produk"
+    },
+    "variants": {
+      "legend": "Varian (stok diatur di bagian Stok setelah disimpan)",
+      "name": "Nama varian",
+      "sku": "SKU",
+      "price": "Harga (Rp)",
+      "compareAtPrice": "Harga coret",
+      "unitCost": "HPP (Rp)",
+      "weight": "Berat (gram)",
+      "remove": "Hapus varian",
+      "add": "Tambah varian"
+    },
+    "saved": "Produk tersimpan.",
+    "imageRequired": "Pilih berkas gambar.",
+    "imageAdded": "Gambar ditambahkan.",
+    "stockNow": "Stok sekarang {qty}.",
+    "stockUnchanged": "Stok tidak berubah."
+  },
+  "posts": {
+    "title": "Artikel",
+    "new": "Artikel baru",
+    "status": {
+      "draft": "Draf",
+      "scheduled": "Terjadwal",
+      "published": "Terbit"
+    },
+    "updated": "diperbarui {date}",
+    "empty": "Belum ada artikel.",
+    "back": "Kembali ke artikel",
+    "deletePost": "Hapus artikel ini",
+    "form": {
+      "title": "Judul",
+      "publishedAt": "Tanggal terbit (WIB)",
+      "excerpt": "Ringkasan (jawaban singkat 1–2 kalimat; dipakai mesin AI dan Google)",
+      "content": "Isi (Markdown)",
+      "faq": "FAQ (blok dipisah baris kosong; \"T: pertanyaan\" lalu \"J: jawaban\")",
+      "tags": "Tag (pisahkan dengan koma)",
+      "relatedProducts": "Produk terkait",
+      "save": "Simpan artikel",
+      "create": "Buat artikel"
+    },
+    "saved": "Artikel tersimpan."
+  },
+  "channels": {
+    "title": "Kanal marketplace",
+    "connected": "Toko Shopee berhasil terhubung.",
+    "failed": "Gagal menghubungkan Shopee. Coba lagi.",
+    "connect": "Hubungkan toko Shopee",
+    "reconnect": "Hubungkan ulang",
+    "notReady": "Isi SHOPEE_PARTNER_ID dan SHOPEE_PARTNER_KEY di variabel lingkungan server, lalu muat ulang halaman ini.",
+    "noteStock": "Stok: setiap perubahan stok di sini dikirim ke listing Shopee dengan SKU yang sama.",
+    "noteOrders": "Pesanan: pesanan Shopee masuk otomatis lewat push dan dicocokkan ulang setiap hari.",
+    "noteChat": "Chat Shopee butuh izin khusus (whitelist) dari Shopee, jadi untuk sementara dibalas di Seller Centre.",
+    "tiktokPending": "Belum aktif. Integrasi butuh aplikasi partner TikTok Shop yang disetujui; setelah ada App Key, modul ini menyusul.",
+    "accountStatus": "Status {status}",
+    "lastSynced": "sinkron terakhir {date}",
+    "disconnect": "Putuskan",
+    "import": "Impor dan cocokkan listing",
+    "importHint": "Listing dicocokkan lewat SKU varian (huruf besar/kecil diabaikan).",
+    "columns": {
+      "product": "Produk",
+      "sku": "SKU",
+      "webStock": "Stok web",
+      "lastPushed": "Terakhir dikirim"
+    },
+    "pushFailed": "Gagal",
+    "importResult": "{matched} dari {total} listing cocok dengan SKU.",
+    "unmatched": "Belum cocok: {list}."
+  },
+  "settings": {
+    "title": "Pengaturan",
+    "store": "Toko",
+    "storeName": "Nama toko",
+    "tagline": "Tagline",
+    "whatsapp": "Nomor WhatsApp (format 62…)",
+    "flatRate": "Ongkos kirim flat (Rp)",
+    "freeShippingMinimum": "Gratis ongkir mulai belanja (Rp, 0 = tidak ada)",
+    "ads": "Iklan (pixel)",
+    "adsHint": "Pixel dimuat di peramban. Event Purchase juga dikirim dari server (Meta Conversions API dan TikTok Events API) bila token akses diisi di variabel lingkungan server.",
+    "metaPixelId": "Meta Pixel ID",
+    "tiktokPixelId": "TikTok Pixel ID",
+    "chatbot": "Chatbot",
+    "chatbotMissingKey": "ANTHROPIC_API_KEY belum diisi. Widget chat tetap tampil, tetapi semua pesan dijawab admin.",
+    "chatbotEnabled": "Tampilkan widget chat dan aktifkan bot",
+    "chatbotInstructions": "Instruksi tambahan untuk bot (promo yang berlaku, jam operasional, gaya bahasa)",
+    "saved": "Pengaturan tersimpan."
+  },
+  "users": {
+    "title": "Pengguna",
+    "lastLogin": "Login terakhir {date}",
+    "neverLoggedIn": "Belum pernah login",
+    "update": "Perbarui",
+    "role": "Peran",
+    "roleOption": {
+      "owner": "Pemilik (semua akses)",
+      "admin": "Admin (semua kecuali pengguna)",
+      "editor": "Editor (artikel dan produk)",
+      "agent": "Agen (chat dan lihat pesanan)"
+    },
+    "add": "Tambah pengguna",
+    "create": "Buat pengguna",
+    "name": "Nama",
+    "initialPassword": "Kata sandi awal (minimal 12 karakter)",
+    "created": "Pengguna {email} dibuat.",
+    "updated": "Pengguna diperbarui."
+  },
+  "account": {
+    "title": "Akun saya",
+    "changePassword": "Ganti kata sandi",
+    "current": "Kata sandi saat ini",
+    "next": "Kata sandi baru (minimal 12 karakter)",
+    "confirm": "Ulangi kata sandi baru",
+    "hint": "Setelah diganti, semua sesi keluar dan Anda perlu masuk lagi."
+  }
+}

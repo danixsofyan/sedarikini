@@ -51,6 +51,49 @@ jobs:
       - name: Build
         run: pnpm build
 
+      - name: Start app
+        env:
+          APP_URL: http://localhost:3000
+          # Placeholders: CI has no media rows, so storage is never called.
+          STORAGE_ENDPOINT: http://localhost:9000
+          STORAGE_REGION: us-east-1
+          STORAGE_BUCKET: ci
+          STORAGE_ACCESS_KEY_ID: ci
+          STORAGE_SECRET_ACCESS_KEY: ci
+        run: |
+          ENCRYPTION_KEY="$(openssl rand -hex 32)" CRON_SECRET="$(openssl rand -hex 32)" pnpm start > /tmp/next.log 2>&1 &
+          for _ in $(seq 1 30); do
+            if curl -fsS http://localhost:3000/api/health; then
+              # Warm the server so Lighthouse measures steady state, as production serves it.
+              for path in / /products /blog; do curl -fsS -o /dev/null "http://localhost:3000$path"; done
+              exit 0
+            fi
+            sleep 2
+          done
+          cat /tmp/next.log
+          exit 1
+
+      - name: Lighthouse (mobile)
+        uses: treosh/lighthouse-ci-action@v12
+        with:
+          urls: |
+            http://localhost:3000/
+            http://localhost:3000/products
+            http://localhost:3000/blog
+          configPath: ./lighthouserc.json
+          uploadArtifacts: true
+
+      - name: Lighthouse (desktop)
+        uses: treosh/lighthouse-ci-action@v12
+        with:
+          urls: |
+            http://localhost:3000/
+            http://localhost:3000/products
+            http://localhost:3000/blog
+          configPath: ./lighthouserc.desktop.json
+          uploadArtifacts: true
+          artifactName: lighthouse-results-desktop
+
   security:
     name: Secret scan & dependency audit
     runs-on: ubuntu-latest

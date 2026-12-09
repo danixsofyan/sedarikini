@@ -1,0 +1,2 @@
+ALTER TABLE "store"."product_variants" ADD COLUMN "unit_cost" bigint;--> statement-breakpoint
+ALTER TABLE "store"."product_variants" ADD CONSTRAINT "chk_product_variants_unit_cost" CHECK ("store"."product_variants"."unit_cost" is null or "store"."product_variants"."unit_cost" >= 0);

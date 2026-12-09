@@ -2,6 +2,7 @@ import { sql } from 'drizzle-orm'
 import {
   boolean,
   check,
+  foreignKey,
   index,
   integer,
   jsonb,
@@ -29,6 +30,7 @@ export const ORDER_STATUSES = [
   'cancelled',
   'expired',
 ] as const
+export const ORDER_FEE_TYPES = ['commission', 'service_fee', 'ams', 'voucher', 'other'] as const
 export const PAYMENT_STATUSES = [
   'pending',
   'settlement',
@@ -64,11 +66,21 @@ export const products = storeSchema.table(
     status: text('status', { enum: PRODUCT_STATUSES }).notNull().default('draft'),
     metaTitle: text('meta_title'),
     metaDescription: text('meta_description'),
-    createdBy: text('created_by').references(() => users.id, { onDelete: 'set null' }),
-    updatedBy: text('updated_by').references(() => users.id, { onDelete: 'set null' }),
+    createdBy: text('created_by'),
+    updatedBy: text('updated_by'),
     ...lifecycle,
   },
   (t) => [
+    foreignKey({
+      name: 'fk_products_created_by',
+      columns: [t.createdBy],
+      foreignColumns: [users.id],
+    }).onDelete('set null'),
+    foreignKey({
+      name: 'fk_products_updated_by',
+      columns: [t.updatedBy],
+      foreignColumns: [users.id],
+    }).onDelete('set null'),
     uniqueIndex('uix_products_slug')
       .on(t.slug)
       .where(sql`${t.deletedAt} is null`),
@@ -87,13 +99,12 @@ export const productVariants = storeSchema.table(
   'product_variants',
   {
     ...id,
-    productId: uuid('product_id')
-      .notNull()
-      .references(() => products.id, { onDelete: 'cascade' }),
+    productId: uuid('product_id').notNull(),
     sku: text('sku').notNull(),
     name: text('name').notNull(),
     price: rupiah('price').notNull(),
     compareAtPrice: rupiah('compare_at_price'),
+    unitCost: rupiah('unit_cost'),
     stockQty: integer('stock_qty').notNull().default(0),
     weightGrams: integer('weight_grams').notNull(),
     sortOrder: integer('sort_order').notNull().default(0),
@@ -101,6 +112,11 @@ export const productVariants = storeSchema.table(
     ...lifecycle,
   },
   (t) => [
+    foreignKey({
+      name: 'fk_product_variants_product_id',
+      columns: [t.productId],
+      foreignColumns: [products.id],
+    }).onDelete('cascade'),
     uniqueIndex('uix_product_variants_sku')
       .on(t.sku)
       .where(sql`${t.deletedAt} is null`),
@@ -108,6 +124,7 @@ export const productVariants = storeSchema.table(
     check('chk_product_variants_price', sql`${t.price} >= 0`),
     check('chk_product_variants_compare_at_price', sql`${t.compareAtPrice} > ${t.price}`),
     check('chk_product_variants_stock_qty', sql`${t.stockQty} >= 0`),
+    check('chk_product_variants_unit_cost', sql`${t.unitCost} is null or ${t.unitCost} >= 0`),
     check('chk_product_variants_weight_grams', sql`${t.weightGrams} > 0`),
   ]
 )
@@ -116,17 +133,23 @@ export const productImages = storeSchema.table(
   'product_images',
   {
     ...id,
-    productId: uuid('product_id')
-      .notNull()
-      .references(() => products.id, { onDelete: 'cascade' }),
-    mediaId: uuid('media_id')
-      .notNull()
-      .references(() => media.id, { onDelete: 'restrict' }),
+    productId: uuid('product_id').notNull(),
+    mediaId: uuid('media_id').notNull(),
     alt: text('alt').notNull(),
     sortOrder: integer('sort_order').notNull().default(0),
     createdAt: tz('created_at').notNull().defaultNow(),
   },
   (t) => [
+    foreignKey({
+      name: 'fk_product_images_product_id',
+      columns: [t.productId],
+      foreignColumns: [products.id],
+    }).onDelete('cascade'),
+    foreignKey({
+      name: 'fk_product_images_media_id',
+      columns: [t.mediaId],
+      foreignColumns: [media.id],
+    }).onDelete('restrict'),
     index('idx_product_images_product_id').on(t.productId, t.sortOrder),
     index('idx_product_images_media_id').on(t.mediaId),
   ]
@@ -136,19 +159,27 @@ export const inventoryMovements = storeSchema.table(
   'inventory_movements',
   {
     ...id,
-    variantId: uuid('variant_id')
-      .notNull()
-      .references(() => productVariants.id, { onDelete: 'restrict' }),
+    variantId: uuid('variant_id').notNull(),
     qtyChange: integer('qty_change').notNull(),
     qtyAfter: integer('qty_after').notNull(),
     reason: text('reason', { enum: MOVEMENT_REASONS }).notNull(),
     channel: text('channel', { enum: SALES_CHANNELS }),
     reference: text('reference'),
     note: text('note'),
-    createdBy: text('created_by').references(() => users.id, { onDelete: 'set null' }),
+    createdBy: text('created_by'),
     createdAt: tz('created_at').notNull().defaultNow(),
   },
   (t) => [
+    foreignKey({
+      name: 'fk_inventory_movements_variant_id',
+      columns: [t.variantId],
+      foreignColumns: [productVariants.id],
+    }).onDelete('restrict'),
+    foreignKey({
+      name: 'fk_inventory_movements_created_by',
+      columns: [t.createdBy],
+      foreignColumns: [users.id],
+    }).onDelete('set null'),
     index('idx_inventory_movements_variant_id').on(t.variantId, t.createdAt.desc()),
     index('idx_inventory_movements_created_by').on(t.createdBy),
     statusCheck('chk_inventory_movements_reason', 'reason', MOVEMENT_REASONS),
@@ -186,12 +217,8 @@ export const channelListings = storeSchema.table(
   'channel_listings',
   {
     ...id,
-    channelAccountId: uuid('channel_account_id')
-      .notNull()
-      .references(() => channelAccounts.id, { onDelete: 'cascade' }),
-    variantId: uuid('variant_id')
-      .notNull()
-      .references(() => productVariants.id, { onDelete: 'cascade' }),
+    channelAccountId: uuid('channel_account_id').notNull(),
+    variantId: uuid('variant_id').notNull(),
     externalItemId: text('external_item_id').notNull(),
     externalModelId: text('external_model_id').notNull().default(''),
     lastPushedStock: integer('last_pushed_stock'),
@@ -200,6 +227,16 @@ export const channelListings = storeSchema.table(
     ...timestamps,
   },
   (t) => [
+    foreignKey({
+      name: 'fk_channel_listings_channel_account_id',
+      columns: [t.channelAccountId],
+      foreignColumns: [channelAccounts.id],
+    }).onDelete('cascade'),
+    foreignKey({
+      name: 'fk_channel_listings_variant_id',
+      columns: [t.variantId],
+      foreignColumns: [productVariants.id],
+    }).onDelete('cascade'),
     uniqueIndex('uix_channel_listings_external').on(
       t.channelAccountId,
       t.externalItemId,
@@ -237,9 +274,7 @@ export const orders = storeSchema.table(
     ...id,
     code: text('code').notNull(),
     channel: text('channel', { enum: SALES_CHANNELS }).notNull().default('web'),
-    channelAccountId: uuid('channel_account_id').references(() => channelAccounts.id, {
-      onDelete: 'restrict',
-    }),
+    channelAccountId: uuid('channel_account_id'),
     externalOrderId: text('external_order_id'),
     status: text('status', { enum: ORDER_STATUSES }).notNull().default('pending_payment'),
     customerName: text('customer_name').notNull(),
@@ -256,14 +291,24 @@ export const orders = storeSchema.table(
     discount: rupiah('discount').notNull().default(0),
     total: rupiah('total').notNull(),
     note: text('note'),
+    marketplacePayload: jsonb('marketplace_payload'),
     visitorId: text('visitor_id'),
+    idempotencyKey: uuid('idempotency_key'),
     paidAt: tz('paid_at'),
     shippedAt: tz('shipped_at'),
     cancelledAt: tz('cancelled_at'),
     ...lifecycle,
   },
   (t) => [
+    foreignKey({
+      name: 'fk_orders_channel_account_id',
+      columns: [t.channelAccountId],
+      foreignColumns: [channelAccounts.id],
+    }).onDelete('restrict'),
     uniqueIndex('uix_orders_code').on(t.code),
+    uniqueIndex('uix_orders_idempotency_key')
+      .on(t.idempotencyKey)
+      .where(sql`${t.idempotencyKey} is not null`),
     uniqueIndex('uix_orders_channel_external')
       .on(t.channel, t.externalOrderId)
       .where(sql`${t.externalOrderId} is not null`),
@@ -289,22 +334,53 @@ export const orderItems = storeSchema.table(
   'order_items',
   {
     ...id,
-    orderId: uuid('order_id')
-      .notNull()
-      .references(() => orders.id, { onDelete: 'cascade' }),
-    variantId: uuid('variant_id').references(() => productVariants.id, { onDelete: 'set null' }),
+    orderId: uuid('order_id').notNull(),
+    variantId: uuid('variant_id'),
     productName: text('product_name').notNull(),
     variantName: text('variant_name').notNull(),
     sku: text('sku').notNull(),
     unitPrice: rupiah('unit_price').notNull(),
+    unitCost: rupiah('unit_cost'),
     qty: integer('qty').notNull(),
     createdAt: tz('created_at').notNull().defaultNow(),
   },
   (t) => [
+    foreignKey({
+      name: 'fk_order_items_order_id',
+      columns: [t.orderId],
+      foreignColumns: [orders.id],
+    }).onDelete('cascade'),
+    foreignKey({
+      name: 'fk_order_items_variant_id',
+      columns: [t.variantId],
+      foreignColumns: [productVariants.id],
+    }).onDelete('set null'),
     index('idx_order_items_order_id').on(t.orderId),
     index('idx_order_items_variant_id').on(t.variantId),
     check('chk_order_items_qty', sql`${t.qty} > 0`),
     check('chk_order_items_unit_price', sql`${t.unitPrice} >= 0`),
+    check('chk_order_items_unit_cost', sql`${t.unitCost} is null or ${t.unitCost} >= 0`),
+  ]
+)
+
+export const orderFees = storeSchema.table(
+  'order_fees',
+  {
+    ...id,
+    orderId: uuid('order_id').notNull(),
+    feeType: text('fee_type', { enum: ORDER_FEE_TYPES }).notNull(),
+    label: text('label').notNull(),
+    amount: rupiah('amount').notNull(),
+    createdAt: tz('created_at').notNull().defaultNow(),
+  },
+  (t) => [
+    foreignKey({
+      name: 'fk_order_fees_order_id',
+      columns: [t.orderId],
+      foreignColumns: [orders.id],
+    }).onDelete('cascade'),
+    index('idx_order_fees_order_id').on(t.orderId),
+    statusCheck('chk_order_fees_fee_type', 'fee_type', ORDER_FEE_TYPES),
   ]
 )
 
@@ -312,9 +388,7 @@ export const payments = storeSchema.table(
   'payments',
   {
     ...id,
-    orderId: uuid('order_id')
-      .notNull()
-      .references(() => orders.id, { onDelete: 'restrict' }),
+    orderId: uuid('order_id').notNull(),
     provider: text('provider').notNull().default('midtrans'),
     providerTransactionId: text('provider_transaction_id'),
     status: text('status', { enum: PAYMENT_STATUSES }).notNull().default('pending'),
@@ -325,6 +399,11 @@ export const payments = storeSchema.table(
     ...timestamps,
   },
   (t) => [
+    foreignKey({
+      name: 'fk_payments_order_id',
+      columns: [t.orderId],
+      foreignColumns: [orders.id],
+    }).onDelete('restrict'),
     uniqueIndex('uix_payments_order_provider').on(t.orderId, t.provider),
     uniqueIndex('uix_payments_provider_transaction')
       .on(t.provider, t.providerTransactionId)
@@ -339,21 +418,34 @@ export const conversations = storeSchema.table(
   {
     ...id,
     channel: text('channel', { enum: CHAT_CHANNELS }).notNull(),
-    channelAccountId: uuid('channel_account_id').references(() => channelAccounts.id, {
-      onDelete: 'set null',
-    }),
+    channelAccountId: uuid('channel_account_id'),
     externalConversationId: text('external_conversation_id'),
     visitorId: text('visitor_id'),
     customerName: text('customer_name'),
-    orderId: uuid('order_id').references(() => orders.id, { onDelete: 'set null' }),
+    orderId: uuid('order_id'),
     status: text('status', { enum: CONVERSATION_STATUSES }).notNull().default('open'),
     isBotActive: boolean('is_bot_active').notNull().default(true),
-    assignedTo: text('assigned_to').references(() => users.id, { onDelete: 'set null' }),
+    assignedTo: text('assigned_to'),
     unreadCount: integer('unread_count').notNull().default(0),
     lastMessageAt: tz('last_message_at').notNull().defaultNow(),
     ...timestamps,
   },
   (t) => [
+    foreignKey({
+      name: 'fk_conversations_channel_account_id',
+      columns: [t.channelAccountId],
+      foreignColumns: [channelAccounts.id],
+    }).onDelete('set null'),
+    foreignKey({
+      name: 'fk_conversations_order_id',
+      columns: [t.orderId],
+      foreignColumns: [orders.id],
+    }).onDelete('set null'),
+    foreignKey({
+      name: 'fk_conversations_assigned_to',
+      columns: [t.assignedTo],
+      foreignColumns: [users.id],
+    }).onDelete('set null'),
     uniqueIndex('uix_conversations_channel_external')
       .on(t.channel, t.externalConversationId)
       .where(sql`${t.externalConversationId} is not null`),
@@ -376,11 +468,9 @@ export const messages = storeSchema.table(
   'messages',
   {
     ...id,
-    conversationId: uuid('conversation_id')
-      .notNull()
-      .references(() => conversations.id, { onDelete: 'cascade' }),
+    conversationId: uuid('conversation_id').notNull(),
     sender: text('sender', { enum: MESSAGE_SENDERS }).notNull(),
-    authorId: text('author_id').references(() => users.id, { onDelete: 'set null' }),
+    authorId: text('author_id'),
     body: text('body').notNull(),
     attachments: jsonb('attachments').$type<{ url: string; mimeType: string }[]>(),
     externalMessageId: text('external_message_id'),
@@ -388,6 +478,16 @@ export const messages = storeSchema.table(
     createdAt: tz('created_at').notNull().defaultNow(),
   },
   (t) => [
+    foreignKey({
+      name: 'fk_messages_conversation_id',
+      columns: [t.conversationId],
+      foreignColumns: [conversations.id],
+    }).onDelete('cascade'),
+    foreignKey({
+      name: 'fk_messages_author_id',
+      columns: [t.authorId],
+      foreignColumns: [users.id],
+    }).onDelete('set null'),
     index('idx_messages_conversation_id').on(t.conversationId, t.createdAt),
     index('idx_messages_author_id').on(t.authorId),
     uniqueIndex('uix_messages_conversation_external')

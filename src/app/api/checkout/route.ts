@@ -1,0 +1,18 @@
+import { NextResponse, type NextRequest } from 'next/server'
+import { checkoutSchema } from '@/core/validators/checkout'
+import { LIMITS, enforce } from '@/lib/rate-limit'
+import { clientIp } from '@/lib/request'
+import { handleRouteError } from '@/server/http/respond'
+import { visitorId } from '@/server/http/visitor'
+import { checkout } from '@/server/services/order.service'
+
+export async function POST(request: NextRequest) {
+  try {
+    await enforce(`checkout:${clientIp(request.headers)}`, LIMITS.write)
+    const input = checkoutSchema.parse(await request.json())
+    const data = await checkout(input, await visitorId())
+    return NextResponse.json({ data }, { status: 201, headers: { 'Cache-Control': 'no-store' } })
+  } catch (error) {
+    return handleRouteError(error, 'checkout')
+  }
+}

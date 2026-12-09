@@ -1,0 +1,50 @@
+import { z } from 'zod'
+
+const optionalText = (max: number) =>
+  z
+    .string()
+    .trim()
+    .max(max)
+    .transform((value) => value || null)
+    .nullable()
+
+export const settingsSchema = z.object({
+  storeName: z.string().trim().min(1).max(80),
+  tagline: z.string().trim().max(160),
+  whatsappNumber: optionalText(20).refine((value) => !value || /^62\d{8,13}$/.test(value), {
+    message: 'Nomor WhatsApp harus diawali 62, contoh 6281234567890.',
+  }),
+  shippingFlatRate: z.coerce.number().int().min(0).max(1_000_000),
+  freeShippingMinimum: z.coerce.number().int().min(0).max(100_000_000),
+  metaPixelId: optionalText(32).refine((value) => !value || /^\d{6,20}$/.test(value), {
+    message: 'ID Meta Pixel hanya berisi angka.',
+  }),
+  tiktokPixelId: optionalText(32).refine((value) => !value || /^[A-Z0-9]{10,32}$/.test(value), {
+    message: 'ID TikTok Pixel berisi huruf kapital dan angka.',
+  }),
+  isChatbotEnabled: z.coerce.boolean(),
+  chatbotInstructions: z.string().trim().max(4000),
+})
+
+export type StoreSettings = z.infer<typeof settingsSchema>
+
+export const DEFAULT_SETTINGS: StoreSettings = {
+  storeName: 'Sedarikini',
+  tagline: 'Produk rumah tangga reusable, handmade di Bandung Barat.',
+  whatsappNumber: null,
+  shippingFlatRate: 15000,
+  freeShippingMinimum: 0,
+  metaPixelId: null,
+  tiktokPixelId: null,
+  isChatbotEnabled: true,
+  chatbotInstructions: '',
+}
+
+export const homeSettingsSchema = z.object({
+  heroMediaKey: z.string().min(1).nullable(),
+  partners: z.array(z.object({ name: z.string().trim().min(1), mediaKey: z.string().min(1) })),
+})
+
+export type HomeSettings = z.infer<typeof homeSettingsSchema>
+
+export const DEFAULT_HOME_SETTINGS: HomeSettings = { heroMediaKey: null, partners: [] }

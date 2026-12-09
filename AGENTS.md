@@ -31,10 +31,10 @@ Update it after each milestone, before long-running commands, and before you sto
 
 ## Project
 
-- **What it is:** sedarikini.id, the Sedarikini shop: a GEO blog, a storefront with Midtrans checkout, a product chatbot with a chat inbox, and omnichannel stock and chat sync with Shopee and TikTok Shop (Tokopedia).
+- **What it is:** sedarikini.my.id, the Sedarikini shop: a GEO blog, a storefront with Midtrans checkout, a product chatbot with a chat inbox, and omnichannel stock and chat sync with Shopee and TikTok Shop (Tokopedia).
 - **Stack:** Next.js 16 (App Router), TypeScript strict, Tailwind v4, Drizzle ORM on PostgreSQL (Supabase), zod 4, Vitest.
 - **Owner:** Personal project.
-- **Production:** https://sedarikini.id (not live yet)
+- **Production:** https://sedarikini.my.id (not live yet)
 - **Deploys from:** `main` via Vercel (Git integration)
 
 ## Commands

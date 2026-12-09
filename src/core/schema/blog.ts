@@ -1,6 +1,7 @@
 import { sql } from 'drizzle-orm'
 import {
   check,
+  foreignKey,
   index,
   jsonb,
   pgSchema,
@@ -30,16 +31,31 @@ export const posts = blogSchema.table(
     contentMarkdown: text('content_markdown').notNull().default(''),
     contentHtml: text('content_html').notNull().default(''),
     faq: jsonb('faq').$type<FaqItem[]>().notNull().default([]),
-    coverMediaId: uuid('cover_media_id').references(() => media.id, { onDelete: 'set null' }),
+    coverMediaId: uuid('cover_media_id'),
     status: text('status', { enum: POST_STATUSES }).notNull().default('draft'),
     publishedAt: tz('published_at'),
     metaTitle: text('meta_title'),
     metaDescription: text('meta_description'),
-    authorId: text('author_id').references(() => users.id, { onDelete: 'set null' }),
-    updatedBy: text('updated_by').references(() => users.id, { onDelete: 'set null' }),
+    authorId: text('author_id'),
+    updatedBy: text('updated_by'),
     ...lifecycle,
   },
   (t) => [
+    foreignKey({
+      name: 'fk_posts_cover_media_id',
+      columns: [t.coverMediaId],
+      foreignColumns: [media.id],
+    }).onDelete('set null'),
+    foreignKey({
+      name: 'fk_posts_author_id',
+      columns: [t.authorId],
+      foreignColumns: [users.id],
+    }).onDelete('set null'),
+    foreignKey({
+      name: 'fk_posts_updated_by',
+      columns: [t.updatedBy],
+      foreignColumns: [users.id],
+    }).onDelete('set null'),
     uniqueIndex('uix_posts_slug')
       .on(t.slug)
       .where(sql`${t.deletedAt} is null`),
@@ -75,14 +91,20 @@ export const taxonomies = blogSchema.table(
 export const postTaxonomies = blogSchema.table(
   'post_taxonomies',
   {
-    postId: uuid('post_id')
-      .notNull()
-      .references(() => posts.id, { onDelete: 'cascade' }),
-    taxonomyId: uuid('taxonomy_id')
-      .notNull()
-      .references(() => taxonomies.id, { onDelete: 'cascade' }),
+    postId: uuid('post_id').notNull(),
+    taxonomyId: uuid('taxonomy_id').notNull(),
   },
   (t) => [
+    foreignKey({
+      name: 'fk_post_taxonomies_post_id',
+      columns: [t.postId],
+      foreignColumns: [posts.id],
+    }).onDelete('cascade'),
+    foreignKey({
+      name: 'fk_post_taxonomies_taxonomy_id',
+      columns: [t.taxonomyId],
+      foreignColumns: [taxonomies.id],
+    }).onDelete('cascade'),
     primaryKey({ name: 'pk_post_taxonomies', columns: [t.postId, t.taxonomyId] }),
     index('idx_post_taxonomies_taxonomy_id').on(t.taxonomyId),
   ]
@@ -91,14 +113,20 @@ export const postTaxonomies = blogSchema.table(
 export const postProducts = blogSchema.table(
   'post_products',
   {
-    postId: uuid('post_id')
-      .notNull()
-      .references(() => posts.id, { onDelete: 'cascade' }),
-    productId: uuid('product_id')
-      .notNull()
-      .references(() => products.id, { onDelete: 'cascade' }),
+    postId: uuid('post_id').notNull(),
+    productId: uuid('product_id').notNull(),
   },
   (t) => [
+    foreignKey({
+      name: 'fk_post_products_post_id',
+      columns: [t.postId],
+      foreignColumns: [posts.id],
+    }).onDelete('cascade'),
+    foreignKey({
+      name: 'fk_post_products_product_id',
+      columns: [t.productId],
+      foreignColumns: [products.id],
+    }).onDelete('cascade'),
     primaryKey({ name: 'pk_post_products', columns: [t.postId, t.productId] }),
     index('idx_post_products_product_id').on(t.productId),
   ]

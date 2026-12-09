@@ -1,0 +1,144 @@
+'use client'
+
+import Link from 'next/link'
+import {
+  ChevronDown,
+  ExternalLink,
+  LogOut,
+  Moon,
+  Settings as SettingsIcon,
+  Sun,
+  UserRound,
+} from 'lucide-react'
+import { useTranslations } from 'next-intl'
+import { useTheme } from 'next-themes'
+import { logoutAction } from '@/app/admin/auth-actions'
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuLabel,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from '@/components/ui/dropdown-menu'
+import { Separator } from '@/components/ui/separator'
+import { SidebarTrigger } from '@/components/ui/sidebar'
+import type { USER_ROLES } from '@/core/schema/core'
+import { useMounted } from '@/hooks/use-mounted'
+import { LocaleSwitcher } from './locale-switcher'
+
+export function AdminHeader({
+  user,
+}: {
+  user: { name: string; email: string; role: (typeof USER_ROLES)[number] }
+}) {
+  const t = useTranslations('header')
+  const tr = useTranslations('roles')
+  const { setTheme } = useTheme()
+  const mounted = useMounted()
+
+  return (
+    <header className="sticky top-0 z-30 flex h-16 shrink-0 items-center justify-between border-b border-border bg-background/80 px-4 backdrop-blur-md md:px-8">
+      <div className="flex min-w-0 items-center gap-2 md:gap-4">
+        <div className="hidden items-center gap-2 md:flex">
+          <SidebarTrigger />
+          <Separator orientation="vertical" className="h-4" />
+        </div>
+        <div className="flex items-center gap-2 md:hidden">
+          <span className="text-sm font-bold tracking-tight">Sedarikini</span>
+          <span className="rounded-md bg-primary/10 px-1.5 py-0.5 text-[10px] font-bold text-primary uppercase">
+            Admin
+          </span>
+        </div>
+      </div>
+
+      <div className="flex flex-shrink-0 items-center gap-2 md:gap-4">
+        <Link
+          href="/"
+          target="_blank"
+          className="hidden items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground sm:inline-flex"
+        >
+          <ExternalLink className="size-3.5" />
+          {t('viewStore')}
+        </Link>
+        <LocaleSwitcher className="hidden sm:inline-flex" />
+        {mounted ? (
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <button className="flex size-9 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800">
+                <div className="relative flex size-5 items-center justify-center">
+                  <Sun className="h-full w-full scale-100 rotate-0 transition-all dark:scale-0 dark:-rotate-90" />
+                  <Moon className="absolute h-full w-full scale-0 rotate-90 transition-all dark:scale-100 dark:rotate-0" />
+                </div>
+                <span className="sr-only">{t('toggleTheme')}</span>
+              </button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="end" className="w-32">
+              <DropdownMenuItem onClick={() => setTheme('light')} className="cursor-pointer">
+                <Sun className="mr-2 h-4 w-4" />
+                <span>{t('light')}</span>
+              </DropdownMenuItem>
+              <DropdownMenuItem onClick={() => setTheme('dark')} className="cursor-pointer">
+                <Moon className="mr-2 h-4 w-4" />
+                <span>{t('dark')}</span>
+              </DropdownMenuItem>
+              <DropdownMenuItem onClick={() => setTheme('system')} className="cursor-pointer">
+                <SettingsIcon className="mr-2 h-4 w-4" />
+                <span>{t('system')}</span>
+              </DropdownMenuItem>
+            </DropdownMenuContent>
+          </DropdownMenu>
+        ) : (
+          <div className="size-9" />
+        )}
+
+        {mounted ? (
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <button className="flex items-center gap-2 rounded-lg p-0.5 transition-all hover:bg-slate-100 dark:hover:bg-slate-800">
+                <div className="flex size-8 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-primary/10">
+                  <div className="text-xs font-bold text-primary uppercase">
+                    {user.name[0] ?? 'A'}
+                  </div>
+                </div>
+                <div className="hidden flex-col items-start px-1 md:flex">
+                  <span className="text-xs leading-none font-bold">{user.name}</span>
+                  <span className="mt-1 text-[10px] leading-none text-slate-500 dark:text-slate-400">
+                    {tr(user.role)}
+                  </span>
+                </div>
+                <ChevronDown className="hidden size-3.5 text-slate-400 md:block" />
+              </button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="end" className="w-56" sideOffset={8}>
+              <DropdownMenuLabel className="font-normal">
+                <div className="flex flex-col space-y-1 py-1">
+                  <p className="text-sm leading-none font-semibold">{user.name}</p>
+                  <p className="text-xs leading-none text-slate-500 dark:text-slate-400">
+                    {user.email}
+                  </p>
+                </div>
+              </DropdownMenuLabel>
+              <DropdownMenuSeparator />
+              <DropdownMenuItem asChild className="cursor-pointer">
+                <Link href="/admin/account">
+                  <UserRound className="mr-2 h-4 w-4" />
+                  <span>{t('myAccount')}</span>
+                </Link>
+              </DropdownMenuItem>
+              <DropdownMenuItem
+                className="cursor-pointer text-red-600 focus:bg-red-50 focus:text-red-700 dark:text-red-400 dark:focus:bg-red-950/50"
+                onClick={() => void logoutAction()}
+              >
+                <LogOut className="mr-2 h-4 w-4" />
+                <span>{t('logout')}</span>
+              </DropdownMenuItem>
+            </DropdownMenuContent>
+          </DropdownMenu>
+        ) : (
+          <div className="size-8 w-24 animate-pulse rounded-lg bg-muted" />
+        )}
+      </div>
+    </header>
+  )
+}

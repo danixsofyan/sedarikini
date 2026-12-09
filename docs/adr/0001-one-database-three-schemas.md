@@ -5,7 +5,7 @@
 
 ## Context
 
-sedarikini.id combines a content site (derived from NextPress) and a shop (derived from Pebisnice). Both need the same users, media, settings, and audit log, and blog posts link to products. Supabase exposes the `public` schema through its REST API to anyone holding the anon key.
+sedarikini.my.id combines a content site (derived from NextPress) and a shop (derived from Pebisnice). Both need the same users, media, settings, and audit log, and blog posts link to products. Supabase exposes the `public` schema through its REST API to anyone holding the anon key.
 
 ## Decision
 

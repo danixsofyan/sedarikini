@@ -1,0 +1,2 @@
+ALTER TABLE "store"."orders" ADD COLUMN "idempotency_key" uuid;--> statement-breakpoint
+CREATE UNIQUE INDEX "uix_orders_idempotency_key" ON "store"."orders" USING btree ("idempotency_key") WHERE "store"."orders"."idempotency_key" is not null;
