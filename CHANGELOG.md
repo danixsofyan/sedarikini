@@ -13,6 +13,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Changed
 
+- The product page (/products/<slug>) now uses the storefront shell, photos and buy flow; its JSON-LD, description and FAQ stay server-rendered.
+
 - `/cart` redirects to the cart sheet on `/products`.
 - The homepage lists only products with stock; sold-out products come last on the catalog.
 - Smaller navbar logo, a Beranda menu item, and no llms.txt link in the footer.

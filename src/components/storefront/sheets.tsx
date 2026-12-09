@@ -25,7 +25,7 @@ import {
 } from './catalog'
 import { addToCart } from './add-to-cart'
 
-const CTA =
+export const CTA =
   'flex h-12 items-center justify-center gap-2 rounded-xl bg-[var(--sf-primary)] px-5 text-sm font-semibold text-[var(--sf-fg)] shadow-sm transition active:scale-[0.98] disabled:opacity-40'
 
 /** Product photo, or a tile with the initial when the product has none. */
@@ -358,7 +358,7 @@ export function BottomBar({ lines, onOpenCart }: { lines: CartLine[]; onOpenCart
   )
 }
 
-function PhotoCarousel({ product }: { product: ProductGroup }) {
+export function PhotoCarousel({ product }: { product: ProductGroup }) {
   const ref = useRef<HTMLDivElement | null>(null)
   const [index, setIndex] = useState(0)
   const keys = product.imageKeys
