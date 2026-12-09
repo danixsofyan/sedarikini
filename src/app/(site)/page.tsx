@@ -5,6 +5,7 @@ import { ProductCard } from '@/components/site/product-card'
 import { JsonLd } from '@/components/json-ld'
 import { env } from '@/lib/env'
 import { formatDate } from '@/lib/format'
+import { cn } from '@/lib/utils'
 import { listPublicProducts } from '@/server/services/catalog.service'
 import { listPublicPosts } from '@/server/services/post.service'
 import { getPublicHome, getPublicSettings } from '@/server/services/settings.service'
@@ -40,7 +41,10 @@ export default async function HomePage() {
           className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_85%_30%,rgba(189,229,19,0.22),transparent_45%),radial-gradient(circle_at_10%_90%,rgba(189,229,19,0.12),transparent_40%)]"
         />
         <div
-          className={`relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:py-20${home.hero ? 'lg:grid-cols-[1.1fr_0.9fr]' : ''}`}
+          className={cn(
+            'relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:py-20',
+            home.hero && 'lg:grid-cols-[1.1fr_0.9fr]'
+          )}
         >
           <div>
             <p className="inline-flex rounded-full bg-lime/15 px-3 py-1 text-xs font-semibold tracking-wide text-lime uppercase ring-1 ring-lime/30">
