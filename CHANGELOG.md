@@ -4,6 +4,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-09
+
 ### Added
 
 - Next.js 16 app with the engineering standard v1.2.
@@ -31,3 +33,6 @@ All notable changes to this project are documented here. The format follows [Kee
 - Homepage section with brands that placed custom orders.
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
+
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/danixsofyan/sedarikini/releases/tag/v0.1.0
