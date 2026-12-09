@@ -17,6 +17,7 @@ export default async function HomePage() {
     getPublicSettings(),
     getPublicHome(),
   ])
+  const inStock = products.filter((product) => product.totalStock > 0)
   return (
     <>
       <JsonLd
@@ -108,11 +109,11 @@ export default async function HomePage() {
 
       <section className="mx-auto max-w-6xl px-4 py-14">
         <h2 className="text-2xl font-bold">Produk pilihan</h2>
-        {products.length === 0 ? (
+        {inStock.length === 0 ? (
           <p className="mt-4 text-ink/70">Katalog sedang disiapkan.</p>
         ) : (
           <div className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-4">
-            {products.slice(0, 8).map((product) => (
+            {inStock.slice(0, 8).map((product) => (
               <ProductCard key={product.slug} product={product} />
             ))}
           </div>

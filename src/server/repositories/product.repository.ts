@@ -84,11 +84,14 @@ async function syncVariants(tx: Executor, productId: string, variants: ProductIn
 
 export const productRepository = {
   listPublic() {
-    return db
-      .select(summaryColumns)
-      .from(products)
-      .where(and(isNull(products.deletedAt), eq(products.status, 'active')))
-      .orderBy(desc(products.createdAt))
+    return (
+      db
+        .select(summaryColumns)
+        .from(products)
+        .where(and(isNull(products.deletedAt), eq(products.status, 'active')))
+        // Products that can be bought come first; sold-out ones stay listed for search, at the end.
+        .orderBy(desc(sql`${summaryColumns.totalStock} > 0`), desc(products.createdAt))
+    )
   },
 
   findPublicBySlug(slug: string) {
