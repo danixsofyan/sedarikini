@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-09
+
+### Fixed
+
+- The release workflow builds the Docker image against a migrated Postgres, so prerendering no longer fails and the image is published to GHCR.
+
 ## [0.1.0] - 2026-12-09
 
 ### Added
@@ -34,5 +40,6 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/danixsofyan/sedarikini/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/danixsofyan/sedarikini/releases/tag/v0.1.0
