@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'ci/**']
   pull_request:
     branches: [main]
 
@@ -10,6 +10,17 @@ jobs:
   lint-typecheck:
     name: Lint, Typecheck & Test
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/postgres
+      TEST_DATABASE_URL: postgresql://postgres:postgres@localhost:5432/postgres
     steps:
       - uses: actions/checkout@v4
 
@@ -31,27 +42,40 @@ jobs:
       - name: Typecheck
         run: pnpm typecheck
 
+      - name: Apply migrations
+        run: pnpm db:migrate
+
       - name: Test
         run: pnpm test
+
+      - name: Build
+        run: pnpm build
 
   security:
     name: Secret scan & dependency audit
     runs-on: ubuntu-latest
+    env:
+      GITLEAKS_VERSION: 8.30.0
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - uses: gitleaks/gitleaks-action@v2
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Install gitleaks
+        run: |
+          curl -fsSL --retry 5 --retry-delay 5 --connect-timeout 20 \
+            "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz" \
+            | tar -xz -C /usr/local/bin gitleaks
+
+      - name: Secret scan (full history)
+        run: gitleaks git . --redact --no-banner
 
       - uses: pnpm/action-setup@v4
 
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-          cache: pnpm
+          package-manager-cache: false
 
       - name: Dependency audit (fails on high or critical)
         run: pnpm audit --audit-level high

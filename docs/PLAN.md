@@ -81,7 +81,7 @@ Uang disimpan sebagai rupiah bulat (`bigint`, ADR 0002). Nomor telepon dan alama
 ## Yang perlu disiapkan Dani
 
 1. Proyek Supabase baru (region Singapura) dan `DATABASE_URL`-nya.
-2. Proyek Vercel yang terhubung ke repo `danixsofyan/sedarikini`, serta domain sedarikini.id.
+2. Proyek Vercel (paket Hobby, khusus _development_) yang terhubung ke repo `sedarikini/webstore`. Produksi nanti dipindah ke Sumopod, jadi aplikasi harus tetap bisa berjalan di luar Vercel (`output: 'standalone'`/Docker, tanpa fitur khusus Vercel seperti Vercel Blob atau Vercel Cron).
 3. Kunci Midtrans (_sandbox_ dulu, lalu produksi).
 4. ID Meta Pixel + token Conversions API, ID TikTok Pixel + token Events API.
 5. Pengajuan API chat Shopee dan pendaftaran aplikasi TikTok Shop Partner.
