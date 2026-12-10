@@ -7,6 +7,7 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Added
 
 - Homepage article slider with nine latest articles, a "Lihat semua artikel" button, and "Selengkapnya" on every article card.
+- WhatsApp is now the single contact button, bottom-right; the "Tanya kami" chat widget is removed from the storefront.
 - Pebisnice-style, mobile-first storefront on `/products`: tabs, sorting, quick add, variant sheet, product view, cart sheet, and a sticky checkout bar (ADR 0010).
 - Step-by-step checkout (Alamat, Ringkasan, Bayar) and the order status page in the storefront layout.
 - Featured images for articles, with a related product photo as the fallback.
