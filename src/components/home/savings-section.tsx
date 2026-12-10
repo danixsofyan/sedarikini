@@ -1,18 +1,26 @@
 import Link from 'next/link'
-import { Leaf, ReuseLoop } from '@/components/site/ornaments'
+import { LottieOrnament } from '@/components/site/lottie-ornament'
+import { ReuseLoop } from '@/components/site/ornaments'
 import { SAVINGS } from './home-content'
 
 export function SavingsSection() {
   return (
     <section id="savings" className="relative scroll-mt-24 overflow-hidden bg-white">
       <ReuseLoop className="absolute -right-12 -bottom-12 size-48 text-lime/20" />
-      <Leaf className="absolute top-8 right-10 hidden size-10 text-lime/60 sm:block" />
       <div className="relative mx-auto max-w-6xl px-4 py-14">
-        <h2 className="text-2xl font-bold">Hitung hematnya</h2>
-        <p className="mt-2 max-w-2xl text-ink/70">
-          Harga awalnya memang lebih tinggi, tetapi produk ini dibeli sekali dan dipakai
-          bertahun-tahun.
-        </p>
+        <div className="flex items-center justify-between gap-6">
+          <div>
+            <h2 className="text-2xl font-bold">Hitung hematnya</h2>
+            <p className="mt-2 max-w-2xl text-ink/70">
+              Harga awalnya memang lebih tinggi, tetapi produk ini dibeli sekali dan dipakai
+              bertahun-tahun.
+            </p>
+          </div>
+          <LottieOrnament
+            name="saving-and-financial-growth"
+            className="size-28 shrink-0 sm:size-44"
+          />
+        </div>
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           {SAVINGS.map((item) => (
             <article key={item.title} className="rounded-2xl bg-cream p-6 ring-1 ring-black/5">

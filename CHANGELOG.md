@@ -6,6 +6,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Added
 
+- Lottie animations on the homepage: a growing seedling in the hero and a piggy bank in "Hitung hematnya", loaded when visible and still for reduced motion (ADR 0012).
 - Homepage "Video singkat" row with eight YouTube Shorts; the player loads only after a click (youtube-nocookie).
 - The WhatsApp button shows a dismissible "Butuh bantuan?" tip after three seconds, once per session.
 - CI rejects commit messages that break the commit rules (Conventional Commits, subject of at most 72 characters, no AI attribution); `scripts/check-commit-msg.mjs` also works as a local commit-msg hook.

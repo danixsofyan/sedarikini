@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { LottieOrnament } from '@/components/site/lottie-ornament'
 import { Leaf, ReuseLoop, Sparkle } from '@/components/site/ornaments'
 import { cn } from '@/lib/utils'
 
@@ -69,6 +70,10 @@ function HeroPhoto({ hero }: { hero: HeroImage }) {
           Bisa dicuci dan dipakai ulang
         </p>
       </div>
+      <LottieOrnament
+        name="seedling"
+        className="absolute -bottom-10 -left-10 size-32 overflow-hidden rounded-full bg-cream shadow-xl ring-4 ring-lime sm:size-40 [&>svg]:origin-bottom [&>svg]:scale-[1.35]"
+      />
     </div>
   )
 }
