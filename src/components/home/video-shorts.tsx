@@ -3,6 +3,7 @@
 import { Play } from 'lucide-react'
 import Image from 'next/image'
 import { useState } from 'react'
+import { Slider } from '@/components/site/slider'
 
 type Short = { id: string; title: string }
 
@@ -47,7 +48,7 @@ function ShortCard({ video }: { video: Short }) {
 
 export function VideoShorts({ videos }: { videos: Short[] }) {
   return (
-    <ul className="-mx-4 flex snap-x scroll-px-4 gap-4 overflow-x-auto px-4 pb-2">
+    <Slider item="Video">
       {videos.map((video) => (
         <li
           key={video.id}
@@ -56,6 +57,6 @@ export function VideoShorts({ videos }: { videos: Short[] }) {
           <ShortCard video={video} />
         </li>
       ))}
-    </ul>
+    </Slider>
   )
 }

@@ -19,6 +19,7 @@ All notable changes to this project are documented here. The format follows [Kee
 - The homepage FAQ sits below the latest articles.
 - Mobile layout: hero buttons sit side by side, product names wrap to three lines, sliders keep their side padding, and article tables scroll sideways instead of widening the page.
 - The footer "Belanja" column shows three categories and "Semua produk", matching the article column.
+- The homepage video section matches the latest articles: previous and next arrows, and a "Lihat semua video" button below.
 - The admin login page follows the Pebisnice login layout with the Sedarikini brand colours, a show-password toggle, and a "Lupa kata sandi?" link.
 - Products whose name starts with "[REJECT]" (Shopee-only QC seconds) are no longer listed, linked, or sold on the website.
 
