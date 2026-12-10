@@ -48,11 +48,6 @@ export default async function SiteLayout({ children }: LayoutProps<'/'>) {
                 Blog dan panduan
               </Link>
             </li>
-            <li>
-              <Link href="/llms.txt" className="hover:text-lime">
-                llms.txt
-              </Link>
-            </li>
           </ul>
           {settings.whatsappNumber && (
             <p>
