@@ -4,6 +4,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-10
+
 ### Changed
 
 - CI runs Lighthouse in its own parallel jobs (mobile and desktop) with three runs per page instead of five, and a newer push to a `ci/**` branch cancels the older run. The budgets are unchanged.
@@ -143,7 +145,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/danixsofyan/sedarikini/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/danixsofyan/sedarikini/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/danixsofyan/sedarikini/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/danixsofyan/sedarikini/compare/v0.1.0...v0.1.1
