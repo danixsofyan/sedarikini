@@ -101,9 +101,17 @@ export function SiteFooter({ storeName, tagline, whatsappNumber, posts, categori
           </FooterColumn>
           <ContactColumn whatsappNumber={whatsappNumber} />
         </div>
-        <p className="border-t border-white/10 py-6 text-xs text-white/60">
-          © {storeName}. Produk rumah tangga reusable.
-        </p>
+        <div className="flex flex-wrap justify-between gap-3 border-t border-white/10 py-6 text-xs text-white/60">
+          <p>© {storeName}. Produk rumah tangga reusable.</p>
+          <p className="flex gap-4">
+            <Link href="/privacy" className="hover:text-lime">
+              Kebijakan Privasi
+            </Link>
+            <Link href="/terms" className="hover:text-lime">
+              Syarat dan Ketentuan
+            </Link>
+          </p>
+        </div>
       </div>
     </footer>
   )
