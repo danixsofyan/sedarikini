@@ -44,7 +44,7 @@ Clodi Sedarikini terdiri atas dua bagian:
 
 _Insert_ juga dijual terpisah, jadi kamu bisa menambah stok penyerap tanpa membeli lapisan luar baru.
 
-## Model dan ukuran mana yang sebaiknya dipilih?
+## Model dan ukuran clodi mana yang sebaiknya dipilih?
 
 Semua harga berikut berasal dari halaman [clodi popok kain Sedarikini](/products/clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis):
 
@@ -89,7 +89,7 @@ Stoknya perlu lebih banyak daripada kebutuhan satu hari karena clodi yang dicuci
 
 Setelah sekitar enam bulan sampai satu tahun pemakaian, perhatikan apakah clodi mulai terasa kaku. Itu tanda residu sudah menumpuk di kain. Lakukan _stripping_, yaitu pencucian khusus untuk membuang residu tersebut, supaya daya serapnya kembali.
 
-## Berapa hematnya dibandingkan dengan popok sekali pakai?
+## Berapa hemat clodi dibandingkan dengan popok sekali pakai?
 
 Asumsi kami: popok sekali pakai harganya **sekitar Rp2.000 per lembar** (harga berbeda menurut merek dan ukuran), dan clodi hanya dipakai **pada siang hari dengan empat kali ganti per hari**.
 
@@ -102,7 +102,7 @@ Asumsi kami: popok sekali pakai harganya **sekitar Rp2.000 per lembar** (harga b
 
 Setelah bulan pertama, pengeluaran untuk popok siang hari hampir nol, selain air dan sedikit deterjen. Kalau bayi naik ke ukuran berikutnya, kamu perlu membeli set baru. Jadi, rencanakan pembelian sesuai dengan pertambahan berat badannya.
 
-## Apa langkah berikutnya setelah clodi?
+## Apa langkah berikutnya setelah memakai clodi?
 
 Saat anak mulai belajar ke toilet, [_training pants_ Sedarikini](/products/training-pants-celana-toilet-training-celana-pipis-potty-training-pants) bisa membantu. Celana ini terdiri atas empat lapisan (kaus katun, _microfleece_, lapisan antiair, dan katun bermotif), dapat menampung sekitar satu kali pipis, dan tersedia dalam satu ukuran untuk berat 10–15 kg (sekitar usia 2–4 tahun) seharga Rp29.500.
 
@@ -110,7 +110,7 @@ Saat anak mulai belajar ke toilet, [_training pants_ Sedarikini](/products/train
 
 Ada. [Popok dewasa cuci ulang](/products/popok-dewasa-lansia-cuci-ulang-clodi-dewasa-reusable-sedarikini) untuk lansia atau perawatan di rumah punya lingkar pinggang 60–120 cm yang bisa diatur dengan perekat, kancing tekan untuk mengatur lingkar paha, serta _insert_ berukuran sekitar 17 × 50 cm dengan daya tampung 2–3 kali pipis. Harganya Rp79.000 untuk satu popok dan dua lapisan, atau Rp23.000 untuk dua lapisan tambahan. Cara mencuci dan waktu menggantinya sama dengan clodi bayi.
 
-## Catatan penting
+## Hal penting sebelum mulai memakai clodi
 
 Setiap kulit berbeda. Kalau kulit bayi tampak kemerahan atau bayi terlihat tidak nyaman, konsultasikan dengan dokter atau bidan. Untuk membawa clodi kotor saat bepergian, baca [panduan _wet bag_](/blog/wet-bag-fungsi-ukuran-dan-cara-merawat).
 

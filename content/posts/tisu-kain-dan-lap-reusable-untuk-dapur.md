@@ -68,11 +68,11 @@ Sabun batang seperti [sabun lerak](/blog/sabun-lerak-cara-pakai-pembersih-alami)
 
 [Penutup mangkuk kain](/products/reusable-wrapping-reusable-bowl-cover-tutup-mangkok) dilengkapi karet elastis sehingga bisa menyesuaikan dengan bentuk wadah. Ukurannya ada tiga: S (diameter 13 cm), M (diameter 18 cm), dan L (diameter 22 cm). Pilih bahan katun (Rp29.000) untuk menutup buah atau makanan kering, dan bahan antiair (Rp35.000) untuk makanan berkuah atau makanan yang disimpan di kulkas. Ukur dulu diameter bibir wadahmu sebelum memilih.
 
-## Berapa lembar yang dibutuhkan untuk satu rumah?
+## Berapa lembar lap kain yang dibutuhkan untuk satu rumah?
 
 Hitung dari berapa kali kamu biasanya menyobek tisu dapur dalam sehari. Kalau tiga sampai empat kali, enam lembar _kitchen towel_ cukup untuk satu sampai dua hari sehingga kamu perlu mencuci setiap hari. Paket isi 12 memberi kelonggaran untuk mencuci dua sampai tiga hari sekali. Untuk lap _microfiber_, tiga lembar biasanya cukup: satu untuk meja, satu untuk kompor, dan satu untuk kaca.
 
-## Berapa hematnya dibandingkan dengan tisu dapur sekali pakai?
+## Berapa hemat lap kain dibandingkan dengan tisu dapur sekali pakai?
 
 Asumsi kami: tisu dapur gulung harganya **sekitar Rp12.000 per gulung**, dan satu rumah tangga memakai **dua gulung per bulan**. Harga dan pemakaian di tiap rumah bisa berbeda.
 
@@ -84,7 +84,7 @@ Asumsi kami: tisu dapur gulung harganya **sekitar Rp12.000 per gulung**, dan sat
 
 Hitungannya: Rp110.000 ÷ Rp24.000 ≈ 4,6 bulan. Setelah itu, pengeluaran untuk tisu dapur hampir nol. Kalau kamu hanya memakai satu gulung per bulan, pilih paket isi 6 seharga Rp60.000; modalnya juga kembali sekitar bulan kelima.
 
-## Bagaimana dengan tisu untuk wajah dan tangan?
+## Apakah ada tisu kain untuk wajah dan tangan?
 
 [Tisu kain Sedarikini](/products/reusable-facial-tissue-tisu-wajah-guna-ulang-tisu-kain-sapu-tangan) berukuran 25 × 25 cm, terbuat dari 100% katun, dan dilengkapi _pouch_ kanvas berukuran 15 × 11 cm. Tisu ini bisa dipakai sebagai sapu tangan, serbet makan, atau pengganti tisu wajah. Bila sudah tidak layak pakai, tisu katun ini bisa dipotong kecil-kecil lalu dijadikan kompos.
 

@@ -49,7 +49,7 @@ Untuk riasan ringan, basahi kapas dengan _micellar water_ atau pembersih favorit
 
 Kalau kamu sering memakai riasan tahan air, ada pilihan khusus, yaitu [Reusable Makeup Remover (RMR)](/products/reusable-makeup-remover-remover-cotton-pads-eco-pads) berbahan _microfiber_. Menurut keterangan produknya, RMR cukup dibasahi air, ditahan di wajah sekitar tiga detik, lalu diusap perlahan. Ukurannya 8,5 cm (Rp15.000) atau 10 cm (Rp18.500) dan diperkirakan bisa dipakai sekitar 250 kali.
 
-## Apa bedanya dengan kapas kain dua sisi?
+## Apa beda kapas kain biasa dengan kapas kain dua sisi?
 
 [_Reusable exfoliating pads_](/products/reusable-exfoliating-pads-reusable-cotton-pads-2-side-kapas-kain-guna-ulang) punya dua sisi: satu sisi _cotton terry_ yang bertekstur dan satu sisi _micro fleece_ yang halus. Diameternya 10 cm dan harganya Rp8.500. Pakai sisi _terry_ dengan gerakan ringan dan sisi _fleece_ untuk mengusap toner atau membersihkan sisa pembersih.
 
@@ -72,7 +72,7 @@ Langkah berikut sesuai dengan petunjuk perawatan di halaman produk Sedarikini:
 
 Sebaiknya hindari pemutih dan pelembut pakaian karena keduanya bisa membuat serat kain lebih cepat rusak dan kurang menyerap.
 
-## Cuci tangan atau mesin cuci, mana yang lebih baik?
+## Kapas kain lebih baik dicuci dengan tangan atau mesin cuci?
 
 | Aspek        | Cuci tangan                       | Mesin cuci                               |
 | ------------ | --------------------------------- | ---------------------------------------- |
@@ -83,15 +83,15 @@ Sebaiknya hindari pemutih dan pelembut pakaian karena keduanya bisa membuat sera
 
 Kalau memakai mesin cuci, gunakan [_laundry net_ Sedarikini](/products/loundry-net-kantong-pencuci-kapas) berukuran 14 × 16 cm dengan tali serut seharga Rp7.000. Kantong ini dibuat untuk barang kecil seperti kapas kain, _makeup remover_, dan _breast pad_, bukan untuk pakaian atau barang berdiameter lebih dari 10 cm.
 
-## Bagaimana cara menyimpan kapas kotor sebelum dicuci?
+## Bagaimana cara menyimpan kapas kain kotor sebelum dicuci?
 
 Simpan kapas yang sudah dibilas di wadah terbuka atau berventilasi. Cara praktisnya, langsung masukkan kapas ke _laundry net_, lalu gantung kantongnya di kamar mandi. Saat hari mencuci tiba, kantong itu tinggal dimasukkan ke mesin cuci. Hindari menumpuk kapas basah di wadah tertutup selama berhari-hari karena bisa menimbulkan bau.
 
-## Bagaimana cara menghilangkan noda riasan?
+## Bagaimana cara menghilangkan noda riasan di kapas kain?
 
 Noda lipstik cair dan maskara tahan air paling mudah hilang bila kapas langsung dicuci dengan sabun setelah dipakai, sebelum nodanya mengering. Sabun batang seperti [sabun lerak](/blog/sabun-lerak-cara-pakai-pembersih-alami) bisa digosokkan langsung ke area noda, lalu dikucek. Noda samar yang masih tersisa itu wajar; kapasnya tetap bersih dan berfungsi seperti biasa.
 
-## Berapa banyak kapas yang sebaiknya dimiliki?
+## Berapa banyak kapas kain yang sebaiknya dimiliki?
 
 | Pemakaian per hari  | Mencuci setiap… | Jumlah yang disarankan         |
 | ------------------- | --------------- | ------------------------------ |

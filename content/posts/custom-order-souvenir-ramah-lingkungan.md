@@ -37,11 +37,11 @@ Suvenir yang bagus adalah suvenir yang benar-benar dipakai. Produk _reusable_ ma
 
 Selain itu, produk Sedarikini dikemas tanpa plastik sehingga cocok untuk merek atau acara yang ingin konsisten dengan pesan ramah lingkungan.
 
-## Merek apa saja yang pernah memesan?
+## Merek apa saja yang pernah memesan suvenir di Sedarikini?
 
 Di halaman utama situs ini, kami menampilkan merek yang pernah memesan produk khusus dari Sedarikini, antara lain Astra, ERHA, Histoire Naturelle, Kinli, L'Oréal Paris, Numa Skin, Sociolla, Sukin, dan Wardah. Sebagian besar adalah merek kecantikan dan perawatan kulit. Produk mereka sejalan dengan kapas wajah kain dan _makeup remover_ kain.
 
-## Produk apa yang cocok untuk tiap kebutuhan?
+## Produk apa yang cocok untuk suvenir, _merchandise_, dan _hampers_?
 
 Harga di bawah ini adalah harga eceran di halaman produk dan bisa menjadi acuan anggaran. Harga untuk pesanan khusus dalam jumlah besar dibahas saat konsultasi.
 
@@ -63,7 +63,7 @@ Harga di bawah ini adalah harga eceran di halaman produk dan bisa menjadi acuan 
 
 Untuk hari raya dan ulang tahun, ada [Eco Hampers](/products/eco-hampers-hampers-ramah-lingkungan-gift-lebaran-gift-ulang-tahun) dengan empat pilihan: Quba (Rp59.000), Aqsa (Rp74.000), Nabawi (Rp105.000), dan Al Haram (Rp135.000). Isi tiap paket bisa ditanyakan sebelum memesan. Kartu ucapan dapat diminta untuk semua _hampers_.
 
-## Apa saja yang perlu disiapkan sebelum menghubungi kami?
+## Apa saja yang perlu disiapkan sebelum memesan suvenir?
 
 Supaya konsultasi berjalan cepat, siapkan informasi berikut:
 
@@ -76,7 +76,7 @@ Supaya konsultasi berjalan cepat, siapkan informasi berikut:
 
 Hubungi kami lewat tombol WhatsApp di kanan bawah layar. Jumlah pesanan minimal dan lama produksi bergantung pada produk dan jumlahnya, jadi kami akan memberi jawaban pasti setelah kebutuhanmu jelas. Untuk acara dengan tenggat tertentu, hubungi kami jauh-jauh hari agar waktu produksinya cukup.
 
-## Bagaimana alur pemesanannya?
+## Bagaimana alur pemesanan suvenir khusus?
 
 1. **Konsultasi.** Kirim kebutuhanmu lewat WhatsApp: produk, jumlah, tenggat, dan anggaran.
 2. **Rekomendasi.** Kami menyarankan kombinasi produk dan pilihan penyesuaian yang sesuai dengan anggaranmu.

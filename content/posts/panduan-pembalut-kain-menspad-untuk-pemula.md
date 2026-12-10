@@ -38,7 +38,7 @@ Pembalut kain (_menspad_) adalah pembalut yang bisa dicuci dan dipakai lagi sela
 
 Pembalut kain Sedarikini terdiri atas dua lapisan utama. Lapisan dalamnya terbuat dari _microfleece_ yang lembut dan bersifat _stay dry_ sehingga permukaan yang menyentuh kulit terasa lebih kering. Lapisan luarnya terbuat dari kain antiair supaya cairan tidak tembus ke pakaian dalam.
 
-## Ukuran mana yang sebaiknya dipilih?
+## Ukuran pembalut kain mana yang sebaiknya dipilih?
 
 | Ukuran       | Panjang | Harga satuan | Cocok untuk                                 |
 | ------------ | ------: | -----------: | ------------------------------------------- |
@@ -60,7 +60,7 @@ Hitunglah berdasarkan pola haidmu sendiri. Berikut contoh untuk siklus lima hari
 
 Pembalut yang dicuci hari ini baru kering besok. Karena itu, kamu butuh stok untuk sekitar satu setengah hari pada hari-hari terberat. Itu sebabnya lima sampai tujuh pembalut biasanya sudah cukup leluasa. Kalau kamu ingin mencuci dua hari sekali, siapkan delapan sampai sepuluh pembalut.
 
-## Paket mana yang cocok untuk pemula?
+## Paket pembalut kain mana yang cocok untuk pemula?
 
 [Paket hemat pembalut kain](/products/paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini) tersedia dalam dua pilihan:
 
@@ -79,11 +79,11 @@ Pada hari ketika darah haid banyak, tambahkan [_insert_ pembalut kain](/products
 
 Hindari pelembut pakaian karena bisa mengurangi daya serap _microfleece_. Setelah dibilas bersih, pembalut boleh dicuci di mesin cuci bersama cucian lain.
 
-## Bagaimana kalau harus mengganti pembalut di luar rumah?
+## Bagaimana mengganti pembalut kain di luar rumah?
 
 Bawa pembalut bersih dan [_wet bag_](/products/tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini). Di toilet, lepas pembalut, lipat dengan sisi kotor di bagian dalam, lalu masukkan ke sekat _wet bag_. Pasang pembalut bersih seperti biasa. Setibanya di rumah, bilas dan cuci pembalut itu sesuai langkah di atas. Panduan memilih dan merawat _wet bag_ ada di artikel [_wet bag_: fungsi, ukuran, dan cara merawatnya](/blog/wet-bag-fungsi-ukuran-dan-cara-merawat).
 
-## Berapa hematnya dibandingkan dengan pembalut sekali pakai?
+## Berapa hemat pembalut kain dibandingkan dengan pembalut sekali pakai?
 
 Kami berasumsi bahwa pembalut sekali pakai menghabiskan **sekitar Rp25.000 per siklus** (misalnya satu bungkus pembalut siang dan beberapa pembalut malam). Harganya bisa lebih rendah atau lebih tinggi, bergantung pada merek. Dengan satu siklus per bulan, biayanya sekitar Rp300.000 per tahun.
 
@@ -95,7 +95,7 @@ Kami berasumsi bahwa pembalut sekali pakai menghabiskan **sekitar Rp25.000 per s
 
 Biaya air dan sabun untuk mencuci tidak kami masukkan karena jumlahnya kecil dan bergantung pada kebiasaan setiap rumah. Hitungan dengan pola yang sama untuk kapas wajah ada di artikel [hitungan hemat kapas wajah kain](/blog/hitungan-hemat-kapas-wajah-kain-reusable).
 
-## Apa yang perlu diperhatikan saat baru mulai?
+## Apa yang perlu diperhatikan saat baru mulai memakai pembalut kain?
 
 - Cobalah dulu di rumah selama satu atau dua hari sebelum memakainya seharian di luar.
 - Siapkan cadangan pembalut sekali pakai pada bulan pertama sampai kamu tahu pola kebutuhanmu.

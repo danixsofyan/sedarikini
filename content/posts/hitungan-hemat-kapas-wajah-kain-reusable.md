@@ -55,7 +55,7 @@ Kapas berdiameter 7 cm ini terbuat dari _poly terry_ (80% katun, 20% _poly terry
 
 Untuk pemakaian tiga lembar per hari, paket 12 pcs memberi stok untuk empat hari. Jadi, kamu cukup mencuci dua sampai tiga hari sekali tanpa kehabisan kapas bersih.
 
-## Bagaimana perbandingannya dalam dua tahun?
+## Bagaimana perbandingan biaya kapas kain dan kapas sekali pakai dalam dua tahun?
 
 | Komponen               | Kapas sekali pakai |                Kapas kain (paket 12) |
 | ---------------------- | -----------------: | -----------------------------------: |
@@ -78,7 +78,7 @@ Rumusnya sederhana: **harga paket ÷ biaya kapas sekali pakai per bulan**.
 
 Setelah itu, setiap bulan pemakaian menjadi penghematan bersih.
 
-## Apakah ada biaya tersembunyi?
+## Apakah kapas kain punya biaya tersembunyi?
 
 Ada, tetapi jumlahnya kecil:
 
@@ -87,14 +87,14 @@ Ada, tetapi jumlahnya kecil:
 - **Waktu.** Membilas kapas setelah dipakai butuh sekitar satu menit. Cara lengkapnya ada di [panduan cara pakai dan mencuci kapas wajah kain](/blog/cara-pakai-dan-mencuci-kapas-wajah-kain).
 - **Noda riasan.** Kapas putih bisa berubah warna setelah sering dipakai menghapus riasan. Perubahan warna ini wajar dan tidak mengurangi fungsinya. Kalau kamu sering memakai riasan tebal, pilih kapas berwarna gelap.
 
-## Mau mencoba dengan modal lebih kecil?
+## Bagaimana mencoba kapas kain dengan modal lebih kecil?
 
 Kalau masih ragu, ada dua cara untuk mulai dengan biaya murah:
 
 1. Beli beberapa [kapas satuan](/products/kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini) seharga Rp5.500 per lembar untuk mencoba teksturnya.
 2. Pilih [kapas _reject_](/products/reject-reusable-cotton-pads) seharga Rp2.250 per lembar. Kapas ini tidak lolos pemeriksaan kerapian benang, tetapi masih layak dipakai. Periksa ketentuan jumlah minimal pembelian di halaman produknya.
 
-## Bagaimana cara menghitung versimu sendiri?
+## Bagaimana cara menghitung hemat kapas kain versimu sendiri?
 
 Pakai rumus ini:
 

@@ -70,7 +70,7 @@ Resep ini mengikuti petunjuk di halaman [buah lerak tanpa biji](/products/buah-l
 
 Buatlah dalam jumlah kecil yang habis dalam beberapa minggu. Buang cairan bila baunya berubah asam atau muncul jamur. Ampas buah lerak yang sudah dipakai bisa dijadikan kompos.
 
-## Bentuk lerak mana yang cocok untukmu?
+## Lerak batang, cair, atau buah: mana yang cocok untukmu?
 
 | Bentuk                                                                                      | Harga                               | Kelebihan                         | Cocok untuk                             |
 | ------------------------------------------------------------------------------------------- | ----------------------------------- | --------------------------------- | --------------------------------------- |
@@ -78,11 +78,11 @@ Buatlah dalam jumlah kecil yang habis dalam beberapa minggu. Buang cairan bila b
 | [Lerak cair](/products/sabun-lerak-cair-and-eco-enzyme)                                     | Rp12.500                            | Siap pakai, mudah ditakar         | Mencoba lerak untuk pertama kali        |
 | [Buah lerak tanpa biji](/products/buah-lerak-tanpa-biji-sabun-cuci-alami-ramah-llingkungan) | Rp17.500 (250 g) / Rp35.000 (500 g) | Bisa diracik sendiri              | Yang senang membuat sendiri di rumah    |
 
-## Mengapa busanya lebih sedikit?
+## Mengapa busa sabun lerak lebih sedikit?
 
 Kita terbiasa menganggap busa yang melimpah berarti cucian bersih. Padahal, busa bukan ukuran kebersihan. Sabun lerak biasanya menghasilkan busa yang lebih sedikit, jadi jangan menambah sabun hanya karena busanya tidak banyak. Takaran yang berlebih justru membuat bilasan lebih lama.
 
-## Bagaimana menyimpan sabun batang agar awet?
+## Bagaimana menyimpan sabun batang lerak agar awet?
 
 Sabun batang cepat lembek dan habis bila terus terkena air. Simpan sabun di [kantong sabun Sedarikini](/products/soap-saver-foaming-net-kantong-sabun) yang berukuran 8 × 12 cm dan bisa melar, lalu gantung supaya sisa air menetes dan sabun tetap kering. Kantong ini dibuat dari benang katun daur ulang dan bisa dijadikan kompos, termasuk labelnya. Kantong yang sama juga bisa dipakai sebagai wadah parutan sabun di mesin cuci.
 
@@ -90,7 +90,7 @@ Sabun batang cepat lembek dan habis bila terus terkena air. Simpan sabun di [kan
 
 Kapas wajah kain, pembalut kain, clodi, dan lap dapur dicuci lebih sering daripada pakaian biasa, jadi sabunnya sebaiknya praktis dan cukup dipakai sedikit. Sabun batang lerak cocok untuk keperluan ini: gosokkan langsung ke noda, kucek, lalu bilas. Khusus clodi, tetap ikuti anjuran di [panduan clodi](/blog/clodi-popok-kain-panduan-pemula), yaitu deterjen sedikit dan tanpa pelembut.
 
-## Apa yang perlu diperhatikan?
+## Apa yang perlu diperhatikan saat memakai sabun lerak?
 
 - Uji dulu pada sebagian kecil kain berwarna sebelum mencuci banyak pakaian sekaligus.
 - Untuk noda berat, rendam lebih lama dan gosok langsung dengan sabun batang.

@@ -40,11 +40,11 @@ _Wet bag_ menggantikan kantong plastik sekali pakai untuk membawa barang basah. 
 - **Baju renang dan handuk:** sepulang berenang, keduanya bisa langsung dimasukkan ke tas tanpa membasahi barang lain.
 - **Barang kering:** _wet bag_ juga bisa dipakai sebagai _pouch_ untuk alat rias, pengisi daya, atau perlengkapan bayi.
 
-## Bagaimana cara memakai dua sekatnya?
+## Bagaimana cara memakai dua sekat _wet bag_?
 
 Gunakan satu sekat untuk barang bersih (misalnya pembalut atau clodi cadangan) dan sekat lainnya untuk barang yang sudah dipakai. Dengan begitu, kamu cukup membawa satu tas untuk keduanya. Biasakan memakai sekat yang sama untuk barang kotor, misalnya selalu sekat bagian depan, supaya tidak tertukar.
 
-## Ukuran mana yang sebaiknya dipilih?
+## Ukuran _wet bag_ mana yang sebaiknya dipilih?
 
 | Pilihan                                                                                                         | Ukuran     |    Harga | Cocok untuk                                                |
 | --------------------------------------------------------------------------------------------------------------- | ---------- | -------: | ---------------------------------------------------------- |
@@ -86,7 +86,7 @@ _Wet bag_ Sedarikini memakai bahan antiair, tetapi dirancang untuk **barang lemb
 
 Untuk pembalut kain, satu _wet bag_ ukuran _small_ biasanya cukup karena isinya dicuci setiap hari. Kalau kamu sering bepergian lebih dari sehari, tambah satu lagi supaya ada cadangan saat yang lain sedang dijemur. Untuk clodi, siapkan dua _wet bag_ ukuran _large_: satu dibawa keluar rumah, satu lagi dipakai di rumah sambil menunggu waktu mencuci. Keluarga yang rutin berenang bisa menyimpan satu _wet bag_ ukuran _large_ khusus di tas renang sehingga tidak perlu memindahkannya setiap kali berangkat.
 
-## Bagaimana dengan cucian kotor yang lebih besar?
+## Tas apa untuk cucian kotor yang lebih besar dari _wet bag_?
 
 Untuk cucian kotor sehari-hari di rumah, _wet bag_ terlalu kecil. Pakai [_laundry bag_ Sedarikini](/products/laundry-bag-kantong-cucian-kotor) berukuran 72 × 47 cm seharga Rp29.000. Kantong ini cocok untuk menampung pakaian kotor, seprai, atau cucian saat menginap di luar kota. Pakai _wet bag_ untuk barang yang lembap dan _laundry bag_ untuk barang yang kering tetapi kotor.
 
