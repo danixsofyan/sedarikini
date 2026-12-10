@@ -1,5 +1,6 @@
 import 'server-only'
 import { and, desc, eq, inArray, isNull, lt, sql } from 'drizzle-orm'
+import { PAID_STATUSES } from '@/core/order-status'
 import { orderItems, orders, payments } from '@/core/schema'
 import { db } from '@/lib/db'
 import type { Executor } from './inventory.repository'
@@ -145,7 +146,7 @@ export const orderRepository = {
       .where(
         and(
           isNull(orders.deletedAt),
-          inArray(orders.status, ['paid', 'processing', 'shipped', 'completed']),
+          inArray(orders.status, [...PAID_STATUSES]),
           sql`${orders.createdAt} >= now() - make_interval(days => ${days})`
         )
       )

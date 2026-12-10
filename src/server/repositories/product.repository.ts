@@ -1,5 +1,6 @@
 import 'server-only'
 import { and, asc, desc, eq, ilike, inArray, isNull, notInArray, or, sql } from 'drizzle-orm'
+import { PAID_STATUSES } from '@/core/order-status'
 import { productImages, products, productVariants } from '@/core/schema'
 import type { ProductInput } from '@/core/validators/product'
 import { db } from '@/lib/db'
@@ -10,7 +11,10 @@ const soldCount = sql<number>`coalesce((select sum(oi.qty) from store.order_item
   join store.product_variants pv on pv.id = oi.variant_id
   join store.orders o on o.id = oi.order_id
   where pv.product_id = products.id
-    and o.status in ('paid', 'processing', 'shipped', 'completed')), 0)`.mapWith(Number)
+    and o.status in (${sql.join(
+      PAID_STATUSES.map((status) => sql`${status}`),
+      sql`, `
+    )})), 0)`.mapWith(Number)
 
 const summaryColumns = {
   id: products.id,
