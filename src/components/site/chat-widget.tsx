@@ -1,5 +1,6 @@
 'use client'
 
+import { X } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 
 type ChatMessage = {
@@ -16,7 +17,13 @@ function merge(current: ChatMessage[], incoming: ChatMessage[]) {
   return [...current, ...incoming.filter((message) => !seen.has(message.id))]
 }
 
-export function ChatWidget({ storeName }: { storeName: string }) {
+export function ChatWidget({
+  storeName,
+  whatsappNumber,
+}: {
+  storeName: string
+  whatsappNumber: string | null
+}) {
   const [open, setOpen] = useState(false)
   const [messages, setMessages] = useState<ChatMessage[]>([])
   const [draft, setDraft] = useState('')
@@ -67,7 +74,20 @@ export function ChatWidget({ storeName }: { storeName: string }) {
       if (!response.ok || !json.data)
         throw new Error(json.error?.message ?? 'Pesan gagal terkirim.')
       setDraft('')
-      setMessages((current) => merge(current, json.data!.messages))
+      const incoming = json.data.messages
+      // No bot reply means the assistant is off or handed over: say who answers instead of
+      // leaving the customer looking at silence.
+      if (!incoming.some((message) => message.sender !== 'customer')) {
+        incoming.push({
+          id: `notice-${Date.now()}`,
+          sender: 'system',
+          body: whatsappNumber
+            ? 'Pesan kamu sudah kami terima. Admin akan membalas di sini pada jam kerja, atau chat langsung lewat WhatsApp.'
+            : 'Pesan kamu sudah kami terima. Admin akan membalas di sini pada jam kerja.',
+          createdAt: new Date().toISOString(),
+        })
+      }
+      setMessages((current) => merge(current, incoming))
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : 'Pesan gagal terkirim.')
     } finally {
@@ -82,11 +102,21 @@ export function ChatWidget({ storeName }: { storeName: string }) {
           aria-label="Chat"
           className="flex h-[28rem] w-[min(22rem,calc(100vw-2rem))] flex-col overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-black/10"
         >
-          <header className="bg-brand px-4 py-3 text-white">
-            <p className="font-semibold">Tanya {storeName}</p>
-            <p className="text-xs text-white/70">
-              Asisten menjawab seputar produk. Admin membalas di jam kerja.
-            </p>
+          <header className="flex items-start gap-3 bg-brand px-4 py-3 text-white">
+            <div className="flex-1">
+              <p className="font-semibold">Tanya {storeName}</p>
+              <p className="text-xs text-white/70">
+                Asisten menjawab seputar produk. Admin membalas di jam kerja.
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => setOpen(false)}
+              aria-label="Tutup chat"
+              className="-mr-1 flex size-8 shrink-0 items-center justify-center rounded-full hover:bg-white/10"
+            >
+              <X className="size-5" aria-hidden />
+            </button>
           </header>
           <div
             ref={listRef}
@@ -114,6 +144,16 @@ export function ChatWidget({ storeName }: { storeName: string }) {
             {sending && <p className="text-ink/70">Sedang mengetik…</p>}
           </div>
           {error && <p className="px-3 text-xs text-red-700">{error}</p>}
+          {whatsappNumber && (
+            <a
+              href={`https://wa.me/${whatsappNumber}`}
+              target="_blank"
+              rel="noopener"
+              className="border-t border-black/10 px-3 py-2 text-center text-xs font-semibold text-brand underline"
+            >
+              Lebih cepat? Chat lewat WhatsApp
+            </a>
+          )}
           <form onSubmit={send} className="flex gap-2 border-t border-black/10 p-3">
             <label className="sr-only" htmlFor="chat-input">
               Pesan

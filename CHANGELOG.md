@@ -13,6 +13,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Changed
 
+- Branded share image (Open Graph) for pages without their own photo; floating WhatsApp button when a number is set; chat widget gets a close button and tells the visitor who will answer when the assistant does not.
+
 - Articles page: three cards per row with a sidebar (latest articles, featured products, socials); "Blog" is now "Artikel" in the menus.
 - Fuller site footer: call to action, shop, article and contact columns. /products links back to the homepage.
 

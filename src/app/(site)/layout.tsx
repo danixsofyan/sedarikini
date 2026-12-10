@@ -100,7 +100,9 @@ export default async function SiteLayout({ children }: LayoutProps<'/'>) {
       </footer>
       <Pixels metaPixelId={settings.metaPixelId} tiktokPixelId={settings.tiktokPixelId} />
       {settings.whatsappNumber && <WhatsAppButton number={settings.whatsappNumber} />}
-      {settings.isChatbotEnabled && <ChatWidget storeName={settings.storeName} />}
+      {settings.isChatbotEnabled && (
+        <ChatWidget storeName={settings.storeName} whatsappNumber={settings.whatsappNumber} />
+      )}
     </div>
   )
 }
