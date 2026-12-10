@@ -1,33 +1,51 @@
 'use client'
 
 import { PackageOpen } from 'lucide-react'
-import { useState } from 'react'
+import type { KeyboardEvent } from 'react'
 import { BottomBar } from './bottom-bar'
 import type { StorefrontVariant } from './catalog'
 import { CartSheet, ProductDetailView, VariantSheet } from './lazy-sheets'
 import { StoreProductCard } from './product-card'
 import { CategoryList, SortBar } from './sort-bar'
-import { useStorefront } from './use-storefront'
+import { useStorefront, type Tab } from './use-storefront'
 
-type Tab = 'products' | 'categories'
 type StorefrontState = ReturnType<typeof useStorefront>
 
+const TABS: [Tab, string][] = [
+  ['products', 'Produk'],
+  ['categories', 'Kategori'],
+]
+
 function TabBar({ tab, onChange }: { tab: Tab; onChange: (tab: Tab) => void }) {
+  function onKeyDown(event: KeyboardEvent<HTMLDivElement>) {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key]
+    if (!step) return
+    event.preventDefault()
+    const index = TABS.findIndex(([key]) => key === tab)
+    const [next] = TABS[(index + step + TABS.length) % TABS.length]!
+    onChange(next)
+    document.getElementById(`tab-${next}`)?.focus()
+  }
   return (
     <div
       role="tablist"
+      aria-label="Tampilan toko"
+      onKeyDown={onKeyDown}
       className="sticky top-0 z-10 -mx-4 flex border-b border-neutral-100 bg-neutral-50/95 px-4 backdrop-blur"
     >
-      {(['products', 'categories'] as const).map((key) => (
+      {TABS.map(([key, label]) => (
         <button
           key={key}
+          id={`tab-${key}`}
           type="button"
           role="tab"
           aria-selected={tab === key}
+          aria-controls={`panel-${key}`}
+          tabIndex={tab === key ? 0 : -1}
           onClick={() => onChange(key)}
           className={`-mb-px border-b-2 px-4 py-2.5 text-sm font-semibold transition ${tab === key ? 'border-[var(--sf-primary)] text-[var(--sf-primary)]' : 'border-transparent text-neutral-500'}`}
         >
-          {key === 'products' ? 'Produk' : 'Kategori'}
+          {label}
         </button>
       ))}
     </div>
@@ -72,6 +90,18 @@ function ProductGrid({ state }: { state: StorefrontState }) {
   )
 }
 
+function ProductsPanel({ state }: { state: StorefrontState }) {
+  return (
+    <>
+      <SortBar sortBy={state.sortBy} priceAsc={state.priceAsc} onSort={state.sort} />
+      {state.activeCategory && (
+        <ActiveCategory name={state.activeCategory} onClear={() => state.setActiveCategory(null)} />
+      )}
+      <ProductGrid state={state} />
+    </>
+  )
+}
+
 function Overlays({ state }: { state: StorefrontState }) {
   const product = state.detail.detail
   return (
@@ -103,30 +133,21 @@ function Overlays({ state }: { state: StorefrontState }) {
 
 export function Storefront({ rows }: { rows: StorefrontVariant[] }) {
   const state = useStorefront(rows)
-  const [tab, setTab] = useState<Tab>('products')
   return (
     <div className="space-y-4 px-4 pt-0 pb-4">
-      <TabBar tab={tab} onChange={setTab} />
-      {tab === 'categories' ? (
-        <CategoryList
-          categories={state.categories}
-          onPick={(category) => {
-            state.setActiveCategory(category)
-            setTab('products')
-          }}
-        />
-      ) : (
-        <>
-          <SortBar sortBy={state.sortBy} priceAsc={state.priceAsc} onSort={state.sort} />
-          {state.activeCategory && (
-            <ActiveCategory
-              name={state.activeCategory}
-              onClear={() => state.setActiveCategory(null)}
-            />
-          )}
-          <ProductGrid state={state} />
-        </>
-      )}
+      <TabBar tab={state.tab} onChange={state.setTab} />
+      <div
+        role="tabpanel"
+        id={`panel-${state.tab}`}
+        aria-labelledby={`tab-${state.tab}`}
+        className="space-y-4"
+      >
+        {state.tab === 'categories' ? (
+          <CategoryList categories={state.categories} onPick={state.setActiveCategory} />
+        ) : (
+          <ProductsPanel state={state} />
+        )}
+      </div>
       <BottomBar lines={state.lines} onOpenCart={() => state.setCartOpen(true)} />
       <Overlays state={state} />
     </div>

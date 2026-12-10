@@ -13,38 +13,36 @@ import {
   type SortBy,
   type StorefrontVariant,
 } from './catalog'
+import { setSearch, useSearch } from './search-params'
 
-function useDetailParam(bySlug: Map<string, ProductGroup>) {
-  const [detailSlug, setDetailSlug] = useState<string | null>(null)
-  useEffect(() => {
-    const read = () => {
-      const slug = new URLSearchParams(window.location.search).get('product')
-      setDetailSlug(slug && bySlug.has(slug) ? slug : null)
-    }
-    read()
-    window.addEventListener('popstate', read)
-    return () => window.removeEventListener('popstate', read)
-  }, [bySlug])
+function useDetailParam(params: URLSearchParams, bySlug: Map<string, ProductGroup>) {
+  const slug = params.get('product')
+  return {
+    detail: slug ? (bySlug.get(slug) ?? null) : null,
+    open: (next: string) => setSearch({ product: next }, 'push'),
+    close: () => setSearch({ product: null }, 'replace'),
+  }
+}
 
-  function open(slug: string) {
-    window.history.pushState(null, '', `${window.location.pathname}?product=${slug}`)
-    setDetailSlug(slug)
+export type Tab = 'products' | 'categories'
+
+function useTabParams(params: URLSearchParams, categories: [string, ProductGroup[]][]) {
+  const tab: Tab = params.get('tab') === 'categories' ? 'categories' : 'products'
+  const requested = params.get('category')?.toLowerCase()
+  const activeCategory = categories.find(([name]) => name.toLowerCase() === requested)?.[0] ?? null
+  return {
+    tab,
+    setTab: (next: Tab) => setSearch({ tab: next === 'products' ? null : next }, 'replace'),
+    activeCategory,
+    setActiveCategory: (name: string | null) => setSearch({ category: name, tab: null }, 'replace'),
   }
-  function close() {
-    window.history.replaceState(null, '', window.location.pathname)
-    setDetailSlug(null)
-  }
-  return { detail: detailSlug ? (bySlug.get(detailSlug) ?? null) : null, open, close }
 }
 
 function useCartParam(open: () => void) {
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search)
-    if (params.get('cart') !== '1') return
+    if (new URLSearchParams(window.location.search).get('cart') !== '1') return
     queueMicrotask(open)
-    params.delete('cart')
-    const query = params.toString()
-    window.history.replaceState(null, '', window.location.pathname + (query ? `?${query}` : ''))
+    setSearch({ cart: null }, 'replace')
   }, [open])
 }
 
@@ -73,16 +71,18 @@ function useQtyByProduct(lines: CartLine[], byVariant: Map<string, StorefrontVar
 
 export function useStorefront(rows: StorefrontVariant[]) {
   const { products, bySlug, byVariant, categories } = useCatalog(rows)
-  const [activeCategory, setActiveCategory] = useState<string | null>(null)
   const [sortBy, setSortBy] = useState<SortBy>('popular')
   const [priceAsc, setPriceAsc] = useState(true)
   const [sheet, setSheet] = useState<ProductGroup | null>(null)
   const [cartOpen, setCartOpen] = useState(false)
-  const detail = useDetailParam(bySlug)
+  const params = useSearch()
+  const tabs = useTabParams(params, categories)
+  const detail = useDetailParam(params, bySlug)
   const lines = useCart()
   useCartParam(useCallback(() => setCartOpen(true), []))
   const qtyByProduct = useQtyByProduct(lines, byVariant)
 
+  const { activeCategory } = tabs
   const visible = useMemo(() => {
     const list = activeCategory
       ? (categories.find(([category]) => category === activeCategory)?.[1] ?? [])
@@ -109,8 +109,7 @@ export function useStorefront(rows: StorefrontVariant[]) {
     qtyByProduct,
     visible,
     detail,
-    activeCategory,
-    setActiveCategory,
+    ...tabs,
     sortBy,
     priceAsc,
     sort,
