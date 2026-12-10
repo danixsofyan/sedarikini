@@ -40,14 +40,12 @@ const MAPS_URL = 'https://maps.app.goo.gl/5sgwx8CpBfyQ3k8D7'
 function ShopColumn({ categories }: { categories: string[] }) {
   return (
     <FooterColumn title="Belanja">
-      {categories.map((name) => (
+      {categories.slice(0, 3).map((name) => (
         <FooterLink key={name} href={`/products?${new URLSearchParams({ category: name })}`}>
           {name}
         </FooterLink>
       ))}
       <FooterLink href="/products">Semua produk</FooterLink>
-      <FooterLink href="/blog/custom-order-souvenir-ramah-lingkungan">Pesanan khusus</FooterLink>
-      <FooterLink href="/products?cart=1">Keranjang</FooterLink>
     </FooterColumn>
   )
 }
