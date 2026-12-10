@@ -1,22 +1,25 @@
 import Link from 'next/link'
+import { CountUp } from '@/components/home/count-up'
 import { HeroSlides, type HeroSlide } from '@/components/home/hero-slides'
 import { LottieOrnament } from '@/components/site/lottie-ornament'
 import { DotRing, Leaf, ReuseLoop, Sparkle } from '@/components/site/ornaments'
 import { cn } from '@/lib/utils'
 
 const STATS = [
-  ['Pesanan terkirim', '1.500+'],
-  ['Rating Shopee', '4,9'],
-  ['Merek pesan custom', '10'],
+  { label: 'Pesanan terkirim', value: 1500, suffix: '+' },
+  { label: 'Rating Shopee', value: 4.9, decimals: 1 },
+  { label: 'Kapas terjual', value: 10000, suffix: '+' },
 ] as const
 
 function HeroStats() {
   return (
     <dl className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-white/15 pt-6">
-      {STATS.map(([label, value]) => (
+      {STATS.map(({ label, ...count }) => (
         <div key={label}>
           <dt className="text-xs whitespace-nowrap text-white/80">{label}</dt>
-          <dd className="mt-1 text-2xl font-bold text-lime">{value}</dd>
+          <dd className="mt-1 text-2xl font-bold text-lime">
+            <CountUp {...count} />
+          </dd>
         </div>
       ))}
     </dl>
