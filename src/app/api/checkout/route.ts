@@ -10,7 +10,8 @@ export async function POST(request: NextRequest) {
   try {
     await enforce(`checkout:${clientIp(request.headers)}`, LIMITS.write)
     const body = await readJson(request, 'checkout')
-    const input = checkoutSchema.parse(body)
+    const idempotencyKey = request.headers.get('idempotency-key') ?? body.idempotencyKey
+    const input = checkoutSchema.parse({ ...body, idempotencyKey })
     const data = await checkout(input, await visitorId())
     return NextResponse.json({ data }, { status: 201, headers: { 'Cache-Control': 'no-store' } })
   } catch (error) {
