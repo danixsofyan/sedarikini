@@ -4,7 +4,7 @@ slug: 'membersihkan-perhiasan-dengan-lerak'
 excerpt: 'Perhiasan perak dan emas padat bisa dibersihkan dengan air rendaman lerak. Rendam sebentar, sikat lembut, bilas, lalu keringkan dengan kain halus. Hindari untuk mutiara dan batu berpori.'
 meta_title: 'Membersihkan Perhiasan Perak dan Emas dengan Lerak'
 meta_description: 'Cara membersihkan perhiasan dengan lerak: alasan lerak dipakai untuk perak, membuat larutan, lama merendam, mengeringkan, dan perhiasan yang tak boleh direndam.'
-published_at: '2027-02-11T08:00:00+07:00'
+published_at: '2026-12-11T02:51:00+07:00'
 products:
   - 'buah-lerak-tanpa-biji-sabun-cuci-alami-ramah-llingkungan'
 faq:

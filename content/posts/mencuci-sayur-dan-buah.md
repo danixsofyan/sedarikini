@@ -4,7 +4,7 @@ slug: 'mencuci-sayur-dan-buah'
 excerpt: 'Mencuci sayur dan buah umumnya cukup dengan air bersih mengalir sambil digosok, tanpa sabun cuci piring. Cuci sesaat sebelum dimasak atau dimakan, bukan sebelum disimpan.'
 meta_title: 'Mencuci Sayur dan Buah: Perlu Sabun atau Cukup Air?'
 meta_description: 'Cara mencuci sayur dan buah dengan benar: perlu sabun atau tidak, langkah untuk sayur daun dan buah berkulit, waktu mencuci, dan cara menghemat air.'
-published_at: '2027-02-14T08:00:00+07:00'
+published_at: '2026-12-11T03:39:00+07:00'
 products:
   - 'reusable-cotton-mesh-product-tas-jaring-kantong-ramah-lingkungan-pengganti-sekal'
 faq:

@@ -4,7 +4,7 @@ slug: 'budidaya-azolla'
 excerpt: 'Budidaya azolla cukup dengan bak berisi air dangkal, sedikit tanah atau kotoran ternak sebagai pupuk, dan tempat yang tidak terkena terik penuh. Panen sebagian secara rutin untuk pakan bebek dan ayam.'
 meta_title: 'Budidaya Azolla di Bak: Pakan Bebek dan Ayam yang Murah'
 meta_description: 'Cara budidaya azolla di bak untuk pakan bebek dan ayam: mengenal azolla, wadah yang dibutuhkan, perawatan agar cepat tumbuh, cara panen, dan pemberiannya.'
-published_at: '2027-02-19T08:00:00+07:00'
+published_at: '2026-12-11T05:15:00+07:00'
 faq:
   - question: 'Apa itu azolla?'
     answer: 'Azolla adalah paku air kecil yang mengapung di permukaan air dan berkembang biak dengan cepat. Azolla sering dipelihara sebagai pakan tambahan bebek, ayam, dan ikan, serta sebagai pupuk hijau.'

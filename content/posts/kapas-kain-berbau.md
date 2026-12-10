@@ -4,7 +4,7 @@ slug: 'kapas-kain-berbau'
 excerpt: 'Kapas kain berbau apak biasanya karena terlalu lama lembap sebelum dicuci atau dijemur. Atasi dengan merendam, mencuci ulang, membilas sampai bersih, dan menjemur sampai benar-benar kering.'
 meta_title: 'Kapas Kain Berbau Apak: Penyebab dan Cara Mengatasinya'
 meta_description: 'Penyebab kapas kain berbau apak, apakah bau berarti kotor, cara menghilangkan bau dengan rendaman dan jemur, cara mencegahnya, dan kapan kapas perlu diganti.'
-published_at: '2027-02-17T08:00:00+07:00'
+published_at: '2026-12-11T04:27:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'loundry-net-kantong-pencuci-kapas'

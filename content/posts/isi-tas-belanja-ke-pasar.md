@@ -4,7 +4,7 @@ slug: 'isi-tas-belanja-ke-pasar'
 excerpt: 'Isi tas belanja ke pasar yang minim sampah: satu totebag besar, beberapa kantong jaring untuk sayur dan buah, produce bag kain untuk bahan kering, dan wadah bertutup untuk lauk basah serta jajanan.'
 meta_title: 'Isi Tas Belanja ke Pasar: Daftar Bawaan Minim Sampah'
 meta_description: 'Daftar isi tas belanja ke pasar yang minim sampah: tas untuk belanja mingguan, jumlah kantong jaring, wadah lauk basah, wadah jajanan, dan cara merapikannya.'
-published_at: '2027-02-12T08:00:00+07:00'
+published_at: '2026-12-11T03:09:00+07:00'
 products:
   - 'produce-bag'
   - 'reusable-cotton-mesh-product-tas-jaring-kantong-ramah-lingkungan-pengganti-sekal'

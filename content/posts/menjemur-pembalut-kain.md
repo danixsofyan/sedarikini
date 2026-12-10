@@ -4,7 +4,7 @@ slug: 'menjemur-pembalut-kain'
 excerpt: 'Pembalut kain paling baik dijemur di bawah sinar matahari agar cepat kering dan noda memudar. Bila ingin tidak mencolok, jemur di antara pakaian lain atau di dalam rumah dekat jendela yang berangin.'
 meta_title: 'Menjemur Pembalut Kain: Di Luar atau di Dalam Rumah?'
 meta_description: 'Cara menjemur pembalut kain: manfaat sinar matahari, menjemur dengan rapi dan tidak mencolok, sisi yang dijemur, lama kering, dan tips bagi penghuni apartemen.'
-published_at: '2027-02-07T08:00:00+07:00'
+published_at: '2026-12-11T01:27:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

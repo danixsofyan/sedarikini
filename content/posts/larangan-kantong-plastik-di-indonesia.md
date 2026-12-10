@@ -4,7 +4,7 @@ slug: 'larangan-kantong-plastik-di-indonesia'
 excerpt: 'Larangan kantong plastik di Indonesia diatur per daerah. Beberapa kota dan provinsi sudah melarang kantong plastik sekali pakai di toko modern, pasar, atau keduanya. Cek aturan daerahmu.'
 meta_title: 'Larangan Kantong Plastik di Indonesia: Aturan dan Dampaknya'
 meta_description: 'Larangan kantong plastik di Indonesia: kapan aturan muncul, contoh daerah yang melarang, toko yang terkena, penerapan di pasar, dan dampaknya bagi pembeli.'
-published_at: '2027-02-20T08:00:00+07:00'
+published_at: '2026-12-11T05:27:00+07:00'
 products:
   - 'upcycle-totebag-totebag-tas-kain'
   - 'produce-bag'

@@ -4,7 +4,7 @@ slug: 'pembalut-kain-untuk-haid-banyak'
 excerpt: 'Untuk haid banyak, pilih pembalut kain ukuran night use 35 cm atau day use 27 cm dengan insert tambahan, ganti lebih sering pada hari deras, dan siapkan stok lebih banyak.'
 meta_title: 'Pembalut Kain untuk Haid Banyak: Ukuran dan Insert Tambahan'
 meta_description: 'Panduan pembalut kain untuk haid banyak: ukuran yang cocok, fungsi insert tambahan, seberapa sering mengganti, pemakaian malam hari, dan jumlah stoknya.'
-published_at: '2027-02-10T08:00:00+07:00'
+published_at: '2026-12-11T02:33:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'lapisan-tambahan-pembalut-kain-insert-menspad-kain-penyerap-sedarikini'

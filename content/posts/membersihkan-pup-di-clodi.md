@@ -4,7 +4,7 @@ slug: 'membersihkan-pup-di-clodi'
 excerpt: 'Cara membersihkan pup di clodi bergantung pada usia bayi. Pup bayi ASI eksklusif umumnya cukup dibilas, sedangkan pup bayi MPASI perlu dibuang ke kloset dulu, lalu clodi dibilas sebelum disimpan.'
 meta_title: 'Membersihkan Kotoran Bayi dari Clodi sebelum Dicuci'
 meta_description: 'Cara membersihkan pup di clodi: pup bayi ASI dan MPASI, alat yang membantu, mencegah noda menetap, dan menjaga kebersihan tangan setelah menangani clodi kotor.'
-published_at: '2027-02-11T08:00:00+07:00'
+published_at: '2026-12-11T02:39:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
 faq:

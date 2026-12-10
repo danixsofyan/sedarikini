@@ -4,7 +4,7 @@ slug: 'noda-foundation-di-kapas-kain'
 excerpt: 'Noda foundation di kapas kain paling mudah dibersihkan bila segera dibilas. Gosok noda dengan sabun batang, diamkan sebentar, kucek, lalu bilas. Noda samar yang tersisa tidak memengaruhi fungsi kapas.'
 meta_title: 'Noda Foundation di Kapas Kain: Cara Membersihkannya'
 meta_description: 'Cara membersihkan noda foundation di kapas kain: penyebab noda, kapan dibersihkan, bahan yang efektif, langkah mencuci, dan soal noda samar yang tersisa.'
-published_at: '2027-02-21T08:00:00+07:00'
+published_at: '2026-12-11T05:39:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'sabun-batang-lerak-sabun-cuci-alami'

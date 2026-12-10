@@ -4,7 +4,7 @@ slug: 'hampers-lebaran-ramah-lingkungan'
 excerpt: 'Hampers Lebaran ramah lingkungan berisi barang yang benar-benar dipakai penerima, dikemas dalam wadah yang bisa dipakai lagi, dan dipesan lebih awal supaya tidak terburu-buru menjelang hari raya.'
 meta_title: 'Hampers Lebaran Ramah Lingkungan: Isi yang Berguna'
 meta_description: 'Panduan hampers Lebaran ramah lingkungan: sumber sampah hampers, isi yang berguna, kemasan pakai ulang, anggaran, waktu memesan, dan cara mengirimnya.'
-published_at: '2027-02-08T08:00:00+07:00'
+published_at: '2026-12-11T01:51:00+07:00'
 products:
   - 'eco-hampers-hampers-ramah-lingkungan-gift-lebaran-gift-ulang-tahun'
   - 'eco-hampers-hampers-ramah-lingkungan-kado-souvenir'

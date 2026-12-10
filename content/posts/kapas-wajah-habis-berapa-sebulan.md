@@ -4,7 +4,7 @@ slug: 'kapas-wajah-habis-berapa-sebulan'
 excerpt: 'Dengan tiga lembar per hari, kapas wajah habis sekitar 90 lembar sebulan atau kira-kira satu bungkus isi 100. Hitung pemakaianmu sendiri dari jumlah lembar per hari dikali 30.'
 meta_title: 'Kapas Wajah Habis Berapa Sebulan? Hitung Pemakaianmu'
 meta_description: 'Kapas wajah habis berapa sebulan? Cara menghitung lembar per hari dan per bulan, biaya tiap kebiasaan, kebutuhan serumah, dan setaranya dalam kapas kain.'
-published_at: '2027-02-10T08:00:00+07:00'
+published_at: '2026-12-11T02:21:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'

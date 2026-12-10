@@ -4,7 +4,7 @@ slug: 'lerak-untuk-keramas'
 excerpt: 'Lerak bisa dipakai untuk keramas karena buahnya menghasilkan busa saat direndam air. Rebus atau rendam beberapa buah lerak, saring airnya, pakai untuk keramas, lalu jaga agar tidak masuk ke mata.'
 meta_title: 'Lerak untuk Keramas: Bisa? Cara dan Catatannya | Sedarikini'
 meta_description: 'Cara memakai lerak untuk keramas: kebiasaan orang dulu, menyiapkan air lerak, menjaga mata, rasa rambut setelahnya, dan pentingnya mencoba sedikit dulu.'
-published_at: '2027-02-06T08:00:00+07:00'
+published_at: '2026-12-11T01:15:00+07:00'
 products:
   - 'buah-lerak-tanpa-biji-sabun-cuci-alami-ramah-llingkungan'
 faq:

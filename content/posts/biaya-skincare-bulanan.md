@@ -4,7 +4,7 @@ slug: 'biaya-skincare-bulanan'
 excerpt: 'Biaya skincare bulanan dihitung dari harga produk dibagi lama habisnya. Pos yang paling mudah dipangkas adalah barang habis pakai seperti kapas dan tisu, serta produk yang tidak terpakai.'
 meta_title: 'Biaya Skincare Bulanan: Pos Mana yang Bisa Dipangkas?'
 meta_description: 'Cara menghitung biaya skincare bulanan, produk yang cepat habis, pos yang bisa diganti versi pakai ulang, menyusun anggaran, dan menghindari belanja mubazir.'
-published_at: '2027-02-08T08:00:00+07:00'
+published_at: '2026-12-11T01:45:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'reusable-makeup-remover-remover-cotton-pads-eco-pads'

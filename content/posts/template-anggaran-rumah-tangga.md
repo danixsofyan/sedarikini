@@ -4,7 +4,7 @@ slug: 'template-anggaran-rumah-tangga'
 excerpt: 'Template anggaran rumah tangga berisi pemasukan, pos, batas, realisasi, dan selisih. Isi pemasukan dulu, tetapkan batas per pos, catat realisasi tiap minggu, lalu sesuaikan setiap bulan.'
 meta_title: 'Template Anggaran Rumah Tangga: Cara Mengisinya | Sedarikini'
 meta_description: 'Cara mengisi template anggaran rumah tangga: isi kolomnya, mencatat pemasukan, menetapkan batas tiap pos, mencatat realisasi, dan menyesuaikannya.'
-published_at: '2027-02-05T08:00:00+07:00'
+published_at: '2026-12-11T01:03:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

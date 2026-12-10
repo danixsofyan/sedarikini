@@ -4,7 +4,7 @@ slug: 'harga-kapas-kain-reusable'
 excerpt: 'Kapas kain reusable Sedarikini: Rp5.500 per lembar, Rp35.000 isi 6, dan Rp60.000 isi 12. Bila kamu memakai tiga kapas sekali pakai per hari, modalnya kembali dalam tiga sampai empat bulan.'
 meta_title: 'Harga Kapas Kain Reusable dan Berapa Lama Balik Modal'
 meta_description: 'Harga kapas kain reusable Sedarikini, faktor yang membuat harga berbeda, biaya per kali pakai, kapan balik modal, dan paket yang paling efisien untukmu.'
-published_at: '2027-02-05T08:00:00+07:00'
+published_at: '2026-12-11T00:51:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'

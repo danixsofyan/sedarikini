@@ -4,7 +4,7 @@ slug: 'menabung-biaya-sekolah-anak'
 excerpt: 'Menabung biaya sekolah anak dimulai dari mencatat biaya sekolah saat ini, memperkirakan kenaikannya, lalu membagi target dengan jumlah bulan yang tersisa. Makin awal mulai, makin ringan setorannya.'
 meta_title: 'Menabung Biaya Sekolah Anak sejak Dini | Sedarikini'
 meta_description: 'Cara menabung biaya sekolah anak: memperkirakan biaya masa depan, menghitung setoran bulanan, memilih tempat menyimpan, dan menyesuaikan saat gaji berubah.'
-published_at: '2027-02-20T08:00:00+07:00'
+published_at: '2026-12-11T05:33:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

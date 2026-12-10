@@ -4,7 +4,7 @@ slug: 'insert-pembalut-kain'
 excerpt: 'Insert pembalut kain adalah kain penyerap tambahan yang dimasukkan ke kantong pembalut saat haid sedang banyak. Masukkan lurus sampai ujung, cuci terpisah dari kantongnya, dan jemur sampai kering.'
 meta_title: 'Insert Pembalut Kain: Fungsi dan Cara Memasangnya'
 meta_description: 'Insert pembalut kain: apa fungsinya, cara memasukkan ke kantong pembalut, kapan perlu dipakai, cara mencuci, dan berapa insert yang perlu kamu miliki.'
-published_at: '2027-02-15T08:00:00+07:00'
+published_at: '2026-12-11T03:57:00+07:00'
 products:
   - 'lapisan-tambahan-pembalut-kain-insert-menspad-kain-penyerap-sedarikini'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

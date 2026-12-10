@@ -4,7 +4,7 @@ slug: 'menjemur-clodi'
 excerpt: 'Saat menjemur clodi, insert boleh dijemur langsung di bawah matahari, sedangkan lapisan luar yang antiair dan karet elastisnya sebaiknya dijemur di tempat teduh berangin agar awet.'
 meta_title: 'Menjemur Clodi: Bagian Mana yang Boleh Kena Matahari?'
 meta_description: 'Cara menjemur clodi dengan benar: manfaat sinar matahari, bagian yang boleh dijemur langsung, menjemur lapisan antiair, lama kering, dan tips musim hujan.'
-published_at: '2027-02-15T08:00:00+07:00'
+published_at: '2026-12-11T04:03:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
 faq:

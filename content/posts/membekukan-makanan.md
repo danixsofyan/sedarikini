@@ -4,7 +4,7 @@ slug: 'membekukan-makanan'
 excerpt: 'Membekukan makanan dengan benar berarti memilih bahan yang cocok, memakai wadah rapat yang tahan dingin, memberi label tanggal, dan mencairkannya di kulkas, bukan di suhu ruang.'
 meta_title: 'Membekukan Makanan: Wadah, Label, dan Batas Waktunya'
 meta_description: 'Cara membekukan makanan di rumah: bahan yang cocok dibekukan, wadah aman untuk freezer, cara memberi label, batas waktu simpan, dan cara mencairkan yang benar.'
-published_at: '2027-02-16T08:00:00+07:00'
+published_at: '2026-12-11T04:15:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

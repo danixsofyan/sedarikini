@@ -4,7 +4,7 @@ slug: 'darurat-sampah-di-tps'
 excerpt: 'Darurat sampah di TPS terjadi saat sampah yang masuk lebih banyak daripada yang bisa diangkut dan diolah. Rumah tangga bisa membantu dengan memilah, mengompos, dan mengurangi sampah sejak belanja.'
 meta_title: 'Darurat Sampah di TPS: Penyebab dan Peran Rumah Tangga'
 meta_description: 'Apa itu darurat sampah di TPS, mengapa TPS bisa penuh, dampaknya bagi warga, dan langkah rumah tangga untuk mengurangi sampah yang keluar dari rumah.'
-published_at: '2027-02-14T08:00:00+07:00'
+published_at: '2026-12-11T03:45:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'

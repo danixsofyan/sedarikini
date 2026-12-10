@@ -4,7 +4,7 @@ slug: 'menyemai-benih-sayur'
 excerpt: 'Menyemai benih sayur butuh media yang gembur, wadah berlubang, kelembapan yang stabil, dan cahaya cukup. Pindahkan bibit setelah punya tiga sampai empat daun sejati, sebaiknya sore hari.'
 meta_title: 'Menyemai Benih Sayur: Media, Wadah, dan Waktu Pindah Tanam'
 meta_description: 'Cara menyemai benih sayur di rumah: media semai, wadah bekas yang bisa dipakai ulang, menjaga kelembapan, tanda bibit siap dipindah, dan cara pindah tanam.'
-published_at: '2027-02-13T08:00:00+07:00'
+published_at: '2026-12-11T03:27:00+07:00'
 faq:
   - question: 'Media apa yang cocok untuk menyemai benih sayur?'
     answer: 'Media yang gembur dan cepat meresapkan air, misalnya campuran tanah, kompos matang, dan sekam bakar. Media yang terlalu padat membuat akar kecambah sulit tumbuh.'

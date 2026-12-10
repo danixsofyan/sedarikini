@@ -4,7 +4,7 @@ slug: 'menyimpan-cabai-dan-daun-bawang'
 excerpt: 'Cabai dan daun bawang awet lebih lama bila disimpan kering. Buang cabai yang busuk dan tangkainya, simpan dalam wadah beralas kain di kulkas, dan bungkus daun bawang dengan kain lembap.'
 meta_title: 'Menyimpan Cabai dan Daun Bawang agar Tidak Cepat Busuk'
 meta_description: 'Cara menyimpan cabai dan daun bawang agar awet: penyebab cabai cepat busuk, menyimpan di kulkas, membekukan cabai, dan mengolah cabai yang mulai layu.'
-published_at: '2027-02-11T08:00:00+07:00'
+published_at: '2026-12-11T02:45:00+07:00'
 products:
   - 'reusable-cotton-mesh-product-tas-jaring-kantong-ramah-lingkungan-pengganti-sekal'
   - 'mini-produce-bag'

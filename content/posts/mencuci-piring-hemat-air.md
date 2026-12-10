@@ -4,7 +4,7 @@ slug: 'mencuci-piring-hemat-air'
 excerpt: 'Mencuci piring hemat air dimulai dari membuang sisa makanan, lalu mencuci dengan dua baskom: air sabun dan air bilasan. Mulai dari gelas, lalu piring, terakhir panci.'
 meta_title: 'Mencuci Piring Hemat Air: Urutan yang Benar | Sedarikini'
 meta_description: 'Cara mencuci piring hemat air: urutan dari gelas sampai panci, membuang sisa makanan, teknik dua baskom, takaran sabun, dan memanfaatkan air bilasan.'
-published_at: '2027-02-05T08:00:00+07:00'
+published_at: '2026-12-11T00:57:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
   - 'coconut-brush'

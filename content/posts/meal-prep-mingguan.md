@@ -4,7 +4,7 @@ slug: 'meal-prep-mingguan'
 excerpt: 'Meal prep mingguan berarti merencanakan menu, belanja sekali, lalu menyiapkan bahan dan sebagian masakan di awal minggu. Cara ini menghemat belanja, waktu memasak, dan mengurangi bahan yang terbuang.'
 meta_title: 'Meal Prep Mingguan: Menghemat Belanja dan Mengurangi Sisa'
 meta_description: 'Panduan meal prep mingguan: pengertian, menyusun menu seminggu, bahan yang dimasak lebih dulu, wadah penyimpanan, dan berapa lama masakan aman disimpan.'
-published_at: '2027-02-08T08:00:00+07:00'
+published_at: '2026-12-11T01:57:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

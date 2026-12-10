@@ -4,7 +4,7 @@ slug: 'pantyliner-kain'
 excerpt: 'Pantyliner kain adalah pembalut kain tipis untuk flek, awal dan akhir haid, serta keputihan harian. Ganti setiap empat sampai enam jam, bilas dengan air dingin, lalu cuci dan jemur sampai kering.'
 meta_title: 'Pantyliner Kain: Kapan Dipakai dan Cara Merawatnya'
 meta_description: 'Panduan pantyliner kain: beda dengan pembalut kain, kapan dipakai, berapa jam sekali diganti, cara mencuci, dan berapa lembar yang perlu kamu miliki.'
-published_at: '2027-02-13T08:00:00+07:00'
+published_at: '2026-12-11T03:15:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

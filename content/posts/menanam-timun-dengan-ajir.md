@@ -4,7 +4,7 @@ slug: 'menanam-timun-dengan-ajir'
 excerpt: 'Menanam timun dengan ajir membuat buah menggantung sehingga lebih lurus, bersih, dan jarang busuk. Pasang ajir setinggi sekitar dua meter, arahkan sulur, siram rutin, dan petik saat buah masih muda.'
 meta_title: 'Menanam Timun dengan Ajir agar Buahnya Lurus | Sedarikini'
 meta_description: 'Cara menanam timun dengan ajir: alasan timun butuh rambatan, bahan ajir, mengarahkan sulur, menyiram dan memupuk, serta tanda timun siap dipetik.'
-published_at: '2027-02-06T08:00:00+07:00'
+published_at: '2026-12-11T01:21:00+07:00'
 faq:
   - question: 'Mengapa timun perlu ajir?'
     answer: 'Timun tanaman merambat. Dengan ajir, buah menggantung sehingga bentuknya lebih lurus, tidak menyentuh tanah yang lembap, dan daunnya mendapat cahaya serta udara lebih banyak.'

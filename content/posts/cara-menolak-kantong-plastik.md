@@ -4,7 +4,7 @@ slug: 'cara-menolak-kantong-plastik'
 excerpt: 'Cara menolak kantong plastik tanpa canggung: siapkan tas sendiri, katakan sebelum barang dibungkus, pakai kalimat singkat yang ramah, dan tetap tenang bila plastik terlanjur diberikan.'
 meta_title: 'Cara Menolak Kantong Plastik tanpa Canggung | Sedarikini'
 meta_description: 'Cara menolak kantong plastik dengan sopan: contoh kalimat, waktu yang tepat mengatakannya, menghadapi penjual yang tetap memberi plastik, dan membiasakan diri.'
-published_at: '2027-02-16T08:00:00+07:00'
+published_at: '2026-12-11T04:09:00+07:00'
 products:
   - 'upcycle-totebag-totebag-tas-kain'
   - 'supermini-totebag-upcycle-totebag-mini-totebag-tas-belanja-mini'

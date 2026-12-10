@@ -4,7 +4,7 @@ slug: 'sampah-residu'
 excerpt: 'Sampah residu adalah sampah yang tidak bisa dikompos dan sulit didaur ulang, misalnya popok sekali pakai, tisu kotor, dan kemasan berlapis. Kurangi dengan barang pakai ulang.'
 meta_title: 'Sampah Residu: Apa Itu dan Cara Menguranginya | Sedarikini'
 meta_description: 'Penjelasan sampah residu: pengertian, contoh di rumah, alasan sulit diolah, cara menguranginya dengan barang pakai ulang, dan cara membuangnya dengan benar.'
-published_at: '2027-02-09T08:00:00+07:00'
+published_at: '2026-12-11T02:15:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'

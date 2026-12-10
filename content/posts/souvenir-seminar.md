@@ -4,7 +4,7 @@ slug: 'souvenir-seminar'
 excerpt: 'Souvenir seminar yang berguna adalah barang kecil yang dipakai setelah acara, seperti kapas wajah kain, tisu kain, wet bag, atau totebag. Pilih sesuai anggaran per peserta dan pesan lebih awal.'
 meta_title: 'Souvenir Seminar dan Workshop: Ide Reusable per Anggaran'
 meta_description: 'Ide souvenir seminar dan workshop yang reusable: pilihan di bawah Rp25.000 dan di atas Rp50.000, cara menambahkan logo acara, serta menghitung jumlah dan waktu.'
-published_at: '2027-02-10T08:00:00+07:00'
+published_at: '2026-12-11T02:27:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'upcycle-totebag-totebag-tas-kain'

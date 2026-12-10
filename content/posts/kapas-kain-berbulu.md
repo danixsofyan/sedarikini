@@ -4,7 +4,7 @@ slug: 'kapas-kain-berbulu'
 excerpt: 'Kapas kain baru wajar sedikit berbulu karena serat lepas masih terbawa dari proses produksi. Bulu biasanya berkurang setelah beberapa kali dicuci. Cuci dengan lembut agar serat tidak cepat rusak.'
 meta_title: 'Kapas Kain Berbulu atau Rontok: Kenapa dan Bagaimana?'
 meta_description: 'Kapas kain berbulu atau rontok: apakah wajar pada kapas baru, penyebab serat rontok, cara mencuci agar awet, keamanan serat di wajah, dan kapan harus diganti.'
-published_at: '2027-02-19T08:00:00+07:00'
+published_at: '2026-12-11T05:03:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'loundry-net-kantong-pencuci-kapas'

@@ -4,7 +4,7 @@ slug: 'menghilangkan-noda-tinta-di-seragam'
 excerpt: 'Noda tinta di seragam paling mudah hilang saat masih baru. Tekan dengan kain kering dari belakang, olesi alkohol atau hand sanitizer, tepuk dari belakang, lalu cuci dengan sabun.'
 meta_title: 'Menghilangkan Noda Tinta Pulpen di Seragam Sekolah'
 meta_description: 'Cara menghilangkan noda tinta di seragam sekolah: jenis tinta yang sulit, langkah saat noda masih baru, bahan rumah yang membantu, mencuci, dan mencegahnya.'
-published_at: '2027-02-06T08:00:00+07:00'
+published_at: '2026-12-11T01:09:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
 faq:

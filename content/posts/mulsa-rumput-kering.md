@@ -4,7 +4,7 @@ slug: 'mulsa-rumput-kering'
 excerpt: 'Mulsa rumput kering adalah lapisan rumput atau jerami di atas bedeng yang menahan kelembapan, menekan gulma, dan menjaga suhu tanah. Pasang setebal beberapa sentimeter dan tambah saat menipis.'
 meta_title: 'Mulsa Rumput Kering: Menjaga Bedeng Tetap Lembap'
 meta_description: 'Panduan mulsa rumput kering untuk bedeng: fungsi mulsa, bahan yang bisa dipakai, ketebalan yang pas, kapan perlu ditambah, dan kekurangan mulsa organik.'
-published_at: '2027-02-16T08:00:00+07:00'
+published_at: '2026-12-11T04:21:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

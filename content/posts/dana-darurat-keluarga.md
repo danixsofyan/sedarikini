@@ -4,7 +4,7 @@ slug: 'dana-darurat-keluarga'
 excerpt: 'Dana darurat keluarga umumnya disarankan sebesar beberapa bulan pengeluaran wajib, lebih banyak bila tanggungan banyak atau penghasilan tidak tetap. Simpan di tempat aman yang mudah dicairkan.'
 meta_title: 'Dana Darurat Keluarga: Berapa dan Disimpan di Mana?'
 meta_description: 'Panduan dana darurat keluarga: berapa jumlah yang ideal, cara mulai mengumpulkannya, tempat menyimpan, kapan boleh dipakai, dan cara mengisinya kembali.'
-published_at: '2027-02-17T08:00:00+07:00'
+published_at: '2026-12-11T04:39:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

@@ -4,7 +4,7 @@ slug: 'pembalut-kain-untuk-remaja-di-sekolah'
 excerpt: 'Pembalut kain untuk remaja di sekolah butuh persiapan sederhana: pembalut cadangan sesuai jam sekolah, wet bag kecil untuk pembalut bekas, dan latihan mengganti di rumah lebih dulu.'
 meta_title: 'Pembalut Kain untuk Remaja di Sekolah: Persiapannya'
 meta_description: 'Panduan pembalut kain untuk remaja di sekolah: menyiapkan pembalut sehari, mengganti di toilet sekolah, membawa pembalut bekas pulang, mencuci, dan cadangan.'
-published_at: '2027-02-18T08:00:00+07:00'
+published_at: '2026-12-11T04:45:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

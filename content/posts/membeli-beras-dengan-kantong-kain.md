@@ -4,7 +4,7 @@ slug: 'membeli-beras-dengan-kantong-kain'
 excerpt: 'Membeli beras dengan kantong kain sendiri bisa dilakukan di toko beras, pasar, atau toko curah. Pilih kantong bertenun rapat, minta ditimbang kosong dulu, lalu simpan beras di wadah tertutup.'
 meta_title: 'Membeli Beras dengan Kantong Kain Sendiri | Sedarikini'
 meta_description: 'Cara membeli beras dengan kantong kain sendiri: kantong yang cocok, meminta penjual mengisinya, kapasitas kantong, menyimpan beras, dan mencuci kantongnya.'
-published_at: '2027-02-07T08:00:00+07:00'
+published_at: '2026-12-11T01:39:00+07:00'
 products:
   - 'produce-bag'
   - 'upcycle-totebag-totebag-tas-kain'

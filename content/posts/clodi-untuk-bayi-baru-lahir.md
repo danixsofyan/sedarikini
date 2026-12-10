@@ -4,7 +4,7 @@ slug: 'clodi-untuk-bayi-baru-lahir'
 excerpt: 'Clodi untuk bayi baru lahir bisa dipakai bila ukurannya pas di paha dan pinggang. Banyak orang tua menunggu beberapa minggu sampai tali pusat lepas dan ritme mengurus bayi lebih tenang.'
 meta_title: 'Clodi untuk Bayi Baru Lahir: Perlu atau Tunggu Dulu?'
 meta_description: 'Clodi untuk bayi baru lahir: apakah muat, hal penting di minggu pertama, kapan waktu pas mulai, berapa clodi yang disiapkan, dan alternatif sementara.'
-published_at: '2027-02-20T08:00:00+07:00'
+published_at: '2026-12-11T05:21:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
 faq:

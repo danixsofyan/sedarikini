@@ -4,7 +4,7 @@ slug: 'sinking-fund'
 excerpt: 'Sinking fund adalah tabungan khusus untuk pengeluaran besar yang sudah bisa diperkirakan, misalnya pajak kendaraan atau biaya sekolah. Bagi totalnya dengan jumlah bulan, lalu sisihkan setiap bulan.'
 meta_title: 'Sinking Fund: Menabung untuk Pengeluaran Tahunan'
 meta_description: 'Apa itu sinking fund, pengeluaran yang cocok disiapkan, cara menghitung setoran bulanan, tempat menyimpannya, dan bedanya dengan dana darurat keluarga.'
-published_at: '2027-02-13T08:00:00+07:00'
+published_at: '2026-12-11T03:21:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

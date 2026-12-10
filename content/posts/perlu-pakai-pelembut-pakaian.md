@@ -4,7 +4,7 @@ slug: 'perlu-pakai-pelembut-pakaian'
 excerpt: 'Pelembut pakaian membuat kain terasa halus, tetapi melapisi serat sehingga daya serap kain berkurang. Hindari pada kapas kain, pembalut kain, clodi, handuk, dan lap.'
 meta_title: 'Perlu Pakai Pelembut Pakaian? Efeknya pada Kain Penyerap'
 meta_description: 'Perlu pakai pelembut pakaian? Fungsinya, alasan daya serap kain berkurang, kain yang sebaiknya tanpa pelembut, alternatifnya, dan kapan boleh dipakai.'
-published_at: '2027-02-19T08:00:00+07:00'
+published_at: '2026-12-11T05:09:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

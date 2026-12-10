@@ -4,7 +4,7 @@ slug: 'wadah-kaca-vs-plastik'
 excerpt: 'Wadah kaca tidak menyerap bau dan noda serta cocok untuk memanaskan ulang, sedangkan wadah plastik ringan dan tidak mudah pecah. Pilih sesuai kebutuhan dan pakai wadah lama sampai benar-benar rusak.'
 meta_title: 'Wadah Kaca vs Plastik untuk Menyimpan Makanan | Sedarikini'
 meta_description: 'Perbandingan wadah kaca vs plastik untuk menyimpan makanan: kelebihan masing-masing, mana yang aman dipanaskan, mana yang lebih awet, dan memakai wadah lama.'
-published_at: '2027-02-18T08:00:00+07:00'
+published_at: '2026-12-11T04:51:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

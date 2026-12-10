@@ -4,7 +4,7 @@ slug: 'menyimpan-clodi-kotor-sebelum-dicuci'
 excerpt: 'Cara menyimpan clodi kotor yang paling umum adalah dry pail, yaitu ember berventilasi tanpa air, atau wet bag. Buang pup dan bilas dulu, simpan tanpa rendaman, lalu cuci tiap satu atau dua hari.'
 meta_title: 'Menyimpan Clodi Kotor sebelum Dicuci: Dry Pail atau Wet Bag?'
 meta_description: 'Cara menyimpan clodi kotor sebelum dicuci: dry pail, wet pail dan risikonya, kapan wet bag lebih praktis, batas waktu menunggu, dan mencegah bau di kamar.'
-published_at: '2027-02-07T08:00:00+07:00'
+published_at: '2026-12-11T01:33:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

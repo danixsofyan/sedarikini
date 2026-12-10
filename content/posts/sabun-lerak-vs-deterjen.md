@@ -4,7 +4,7 @@ slug: 'sabun-lerak-vs-deterjen'
 excerpt: 'Sabun lerak lembut untuk kain halus dan cucian harian, sedangkan deterjen lebih kuat untuk noda berat. Bandingkan cara kerja, harga per cucian, limbah bilasan, dan kapan memakai masing-masing.'
 meta_title: 'Sabun Lerak vs Deterjen: Bersih, Harga, dan Limbahnya'
 meta_description: 'Perbandingan sabun lerak vs deterjen: cara membersihkan kain, kekuatan pada noda berat, cara menghitung harga per cucian, limbah bilasan, dan kapan dipakai.'
-published_at: '2027-02-17T08:00:00+07:00'
+published_at: '2026-12-11T04:33:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
   - 'sabun-lerak-cair-and-eco-enzyme'

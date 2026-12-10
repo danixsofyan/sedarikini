@@ -4,7 +4,7 @@ slug: 'ecobrick'
 excerpt: 'Ecobrick adalah botol plastik yang dipadatkan dengan sampah plastik bersih dan kering. Cara membuatnya mudah, tetapi ecobrick bukan pengganti mengurangi plastik sejak awal.'
 meta_title: 'Ecobrick: Cara Membuat dan Batasannya | Sedarikini'
 meta_description: 'Apa itu ecobrick, plastik apa yang boleh dimasukkan, cara memadatkannya, kegunaan ecobrick, dan kritik yang perlu kamu tahu sebelum mulai membuatnya.'
-published_at: '2027-02-18T08:00:00+07:00'
+published_at: '2026-12-11T04:57:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

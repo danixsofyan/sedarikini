@@ -4,7 +4,7 @@ slug: 'menyimpan-stroberi-segar'
 excerpt: 'Menyimpan stroberi segar paling awet bila buah tidak dicuci sebelum disimpan, dipilah dari yang lembek, dialasi kain kering, dan disimpan di wadah yang tidak terlalu rapat di kulkas.'
 meta_title: 'Menyimpan Stroberi Segar agar Tahan Lebih Lama | Sedarikini'
 meta_description: 'Cara menyimpan stroberi segar: kapan dicuci, cara mengeringkan, wadah yang cocok di kulkas, cara membekukan, dan ide mengolah stroberi yang mulai lembek.'
-published_at: '2027-02-14T08:00:00+07:00'
+published_at: '2026-12-11T03:33:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
   - 'reusable-kitchen-towl-tisu-dapur-guna-ulang-kain-dapur'

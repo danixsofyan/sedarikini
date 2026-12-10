@@ -4,7 +4,7 @@ slug: 'jumlah-kapas-kain-yang-dibutuhkan'
 excerpt: 'Jumlah kapas kain yang dibutuhkan satu orang biasanya enam lembar untuk pemakaian ringan dan dua belas lembar untuk tiga kali pakai sehari. Tambahkan cadangan untuk kapas yang dijemur.'
 meta_title: 'Jumlah Kapas Kain yang Dibutuhkan untuk Satu Orang'
 meta_description: 'Hitung jumlah kapas kain yang dibutuhkan: pemakaian per hari, jadwal mencuci, cadangan, kebutuhan dua orang serumah, dan tanda kapan perlu menambah stok.'
-published_at: '2027-02-12T08:00:00+07:00'
+published_at: '2026-12-11T02:57:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'

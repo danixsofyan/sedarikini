@@ -4,7 +4,7 @@ slug: 'perlengkapan-skincare-minim-sampah'
 excerpt: 'Perlengkapan skincare minim sampah tidak harus dibeli sekaligus. Mulailah dari kapas wajah kain, laundry net, dan kantong sabun, lalu ganti barang lain saat stok lamamu habis.'
 meta_title: 'Perlengkapan Skincare Minim Sampah | Sedarikini'
 meta_description: 'Daftar perlengkapan skincare minim sampah untuk pemula: barang yang diganti lebih dulu, yang bisa ditunda, cara menyimpan di kamar mandi kecil, dan modal awal.'
-published_at: '2027-02-15T08:00:00+07:00'
+published_at: '2026-12-11T03:51:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'reusable-makeup-remover-remover-cotton-pads-eco-pads'

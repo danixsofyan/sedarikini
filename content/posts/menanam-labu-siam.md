@@ -4,7 +4,7 @@ slug: 'menanam-labu-siam'
 excerpt: 'Menanam labu siam cukup dari buah tua yang sudah bertunas. Tanaman ini merambat sangat lebat, jadi siapkan para-para atau pagar yang kokoh, misalnya kerangka bambu setinggi kepala orang dewasa.'
 meta_title: 'Menanam Labu Siam: Butuh Rambatan Seberapa Besar?'
 meta_description: 'Cara menanam labu siam dari buahnya, ukuran rambatan yang dibutuhkan, waktu sampai berbuah, perawatan agar lebat, dan cara memanen pucuk serta buahnya.'
-published_at: '2027-02-09T08:00:00+07:00'
+published_at: '2026-12-11T02:09:00+07:00'
 faq:
   - question: 'Bagaimana menanam labu siam dari buah?'
     answer: 'Pilih buah labu siam yang tua dan mulus, simpan di tempat teduh sampai tunasnya keluar dari ujung buah, lalu tanam miring dengan ujung bertunas menghadap ke atas dan sebagian buah tetap terlihat di atas tanah.'

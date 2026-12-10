@@ -4,7 +4,7 @@ slug: 'membuang-baterai-bekas'
 excerpt: 'Baterai bekas jangan dicampur dengan sampah biasa. Tutup kutubnya dengan selotip, simpan di wadah kering, lalu serahkan ke titik pengumpulan sampah elektronik atau baterai.'
 meta_title: 'Membuang Baterai Bekas dengan Aman'
 meta_description: 'Cara membuang baterai bekas dengan aman: alasan tidak dicampur sampah biasa, cara menyimpan sementara, mencari titik pengumpulan, dan baterai yang menggembung.'
-published_at: '2027-02-04T08:00:00+07:00'
+published_at: '2026-12-11T00:45:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:
