@@ -18,6 +18,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Changed
 
+- The homepage shows "Produk terlaris": products with stock ordered by units sold on every channel (Shopee included), with the sold count on each card.
 - Article text sits on a white card with more space between sections.
 - The navbar's primary button is "Belanja sekarang"; the cart is an icon with an item count.
 - Storefront URLs and internal values are in English: `?product=<slug>`, `?cart=1`, and `#savings`; the labels people see stay Indonesian.

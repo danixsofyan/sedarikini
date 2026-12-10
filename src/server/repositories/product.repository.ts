@@ -6,6 +6,12 @@ import { db } from '@/lib/db'
 
 const liveVariant = and(isNull(productVariants.deletedAt), eq(productVariants.isActive, true))
 
+const soldCount = sql<number>`coalesce((select sum(oi.qty) from store.order_items oi
+  join store.product_variants pv on pv.id = oi.variant_id
+  join store.orders o on o.id = oi.order_id
+  where pv.product_id = products.id
+    and o.status in ('paid', 'processing', 'shipped', 'completed')), 0)`.mapWith(Number)
+
 const summaryColumns = {
   id: products.id,
   slug: products.slug,
@@ -25,6 +31,7 @@ const summaryColumns = {
   imageKey: sql<string | null>`(select m.storage_key from store.product_images i
     join core.media m on m.id = i.media_id where i.product_id = products.id
     order by i.sort_order, i.created_at limit 1)`,
+  soldCount,
 }
 
 async function detail(where: ReturnType<typeof and>, onlyLiveVariants: boolean) {
@@ -88,7 +95,11 @@ export const productRepository = {
       .select(summaryColumns)
       .from(products)
       .where(and(isNull(products.deletedAt), eq(products.status, 'active')))
-      .orderBy(desc(sql`${summaryColumns.totalStock} > 0`), desc(products.createdAt))
+      .orderBy(
+        desc(sql`${summaryColumns.totalStock} > 0`),
+        desc(soldCount),
+        desc(products.createdAt)
+      )
   },
 
   listStorefront() {
@@ -111,11 +122,7 @@ export const productRepository = {
         >`coalesce((select array_agg(m.storage_key order by i.sort_order, i.created_at)
           from store.product_images i join core.media m on m.id = i.media_id
           where i.product_id = ${products.id}), '{}')`,
-        soldCount: sql<number>`coalesce((select sum(oi.qty) from store.order_items oi
-          join store.product_variants pv on pv.id = oi.variant_id
-          join store.orders o on o.id = oi.order_id
-          where pv.product_id = ${products.id}
-            and o.status in ('paid', 'processing', 'shipped', 'completed')), 0)`.mapWith(Number),
+        soldCount,
       })
       .from(productVariants)
       .innerJoin(products, eq(products.id, productVariants.productId))

@@ -42,7 +42,7 @@ function homeJsonLd(settings: Settings) {
 function FeaturedProducts({ products }: { products: Product[] }) {
   return (
     <section className="mx-auto max-w-6xl px-4 py-14">
-      <h2 className="text-2xl font-bold">Produk pilihan</h2>
+      <h2 className="text-2xl font-bold">Produk terlaris</h2>
       {products.length === 0 ? (
         <p className="mt-4 text-ink/70">Katalog sedang disiapkan.</p>
       ) : (

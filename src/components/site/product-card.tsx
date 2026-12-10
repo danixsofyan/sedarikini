@@ -10,6 +10,7 @@ export type ProductSummary = {
   maxCompareAtPrice: number | null
   totalStock: number
   imageKey: string | null
+  soldCount: number
 }
 
 export function ProductCard({ product }: { product: ProductSummary }) {
@@ -44,6 +45,9 @@ export function ProductCard({ product }: { product: ProductSummary }) {
             </span>
           ) : null}
         </p>
+        {product.soldCount > 0 && (
+          <p className="text-xs text-ink/70">{product.soldCount.toLocaleString('id-ID')} terjual</p>
+        )}
         {product.totalStock === 0 && <p className="text-xs text-red-700">Stok habis</p>}
       </div>
     </Link>
