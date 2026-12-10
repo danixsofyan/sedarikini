@@ -22,7 +22,7 @@ export default async function SiteLayout({ children }: LayoutProps<'/'>) {
           <Link href="/" aria-label={`${settings.storeName} — beranda`}>
             <Image src="/logo.png" alt={settings.storeName} width={90} height={32} priority />
           </Link>
-          <nav className="flex items-center gap-5 text-sm font-medium">
+          <nav className="flex items-center gap-3 text-sm font-medium whitespace-nowrap sm:gap-5">
             {NAV.map((item) => (
               <Link key={item.href} href={item.href} className="hover:text-lime">
                 {item.label}
