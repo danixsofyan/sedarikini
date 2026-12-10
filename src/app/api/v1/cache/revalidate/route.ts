@@ -15,8 +15,9 @@ export async function POST(request: Request) {
   if (!env.CRON_SECRET || !safeEqual(token, env.CRON_SECRET)) {
     return NextResponse.json(errorBody(ERROR_CODES.unauthorized, 'Unauthorized'), { status: 401 })
   }
-  // { expire: 0 }: the import happened outside Next.js, so stale pages must not be served.
-  for (const tag of TAGS) revalidateTag(tag, { expire: 0 })
+  // 'max' serves the old page once while it rebuilds in the background. Expiring at once made
+  // every visitor wait for the rebuild of all pages after an import, up to the 50-second limit.
+  for (const tag of TAGS) revalidateTag(tag, 'max')
   return NextResponse.json(
     { data: { revalidated: TAGS } },
     { headers: { 'Cache-Control': 'no-store' } }

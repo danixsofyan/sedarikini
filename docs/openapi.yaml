@@ -158,7 +158,9 @@ paths:
     post:
       summary: Expire the cached articles, products and settings after a database import
       operationId: revalidateCaches
-      description: Called by the Content sync workflow. Requires `Authorization Bearer <CRON_SECRET>`.
+      description: >-
+        Called by the Content sync workflow. Requires `Authorization Bearer <CRON_SECRET>`. Marks the
+        tags stale: the next visit gets the old page once while it rebuilds in the background.
       security: [{ cronSecret: [] }]
       responses:
         '200':
