@@ -1,7 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { CartCount } from '@/components/site/cart-count'
-import { ChatWidget } from '@/components/site/chat-widget'
 import { Pixels } from '@/components/site/pixels'
 import { WhatsAppButton } from '@/components/site/whatsapp-button'
 import { SocialLinks } from '@/components/site/social-links'
@@ -100,9 +99,6 @@ export default async function SiteLayout({ children }: LayoutProps<'/'>) {
       </footer>
       <Pixels metaPixelId={settings.metaPixelId} tiktokPixelId={settings.tiktokPixelId} />
       {settings.whatsappNumber && <WhatsAppButton number={settings.whatsappNumber} />}
-      {settings.isChatbotEnabled && (
-        <ChatWidget storeName={settings.storeName} whatsappNumber={settings.whatsappNumber} />
-      )}
     </div>
   )
 }
