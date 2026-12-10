@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server'
+import { isProduction } from '@/lib/env'
 
 const REQUEST_ID_HEADER = 'x-request-id'
 const VISITOR_COOKIE = 'sdk_visitor'
@@ -30,7 +31,7 @@ export function proxy(request: NextRequest) {
   if (!visitor) {
     response.cookies.set(VISITOR_COOKIE, request.cookies.get(VISITOR_COOKIE)!.value, {
       httpOnly: true,
-      secure: process.env.NODE_ENV === 'production',
+      secure: isProduction,
       sameSite: 'lax',
       path: '/',
       maxAge: 60 * 60 * 24 * 365,

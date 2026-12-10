@@ -9,7 +9,7 @@ const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] })
 const geistMono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin'], preload: false })
 
 export const metadata: Metadata = {
-  metadataBase: new URL(env.APP_URL || 'http://localhost:3000'),
+  metadataBase: new URL(env.APP_URL),
   title: { default: 'Sedarikini — Produk reusable untuk rumah', template: '%s · Sedarikini' },
   description:
     'Sedarikini membuat kapas wajah kain, menspad kain, dan wet bag reusable yang hemat, awet, dan mengurangi sampah sekali pakai.',

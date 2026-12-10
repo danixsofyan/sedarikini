@@ -4,6 +4,8 @@ import { z } from 'zod'
 const isProductionRuntime =
   process.env.NODE_ENV === 'production' && process.env.NEXT_PHASE !== 'phase-production-build'
 
+const DEVELOPMENT_APP_URL = 'http://localhost:3000'
+
 const optional = z
   .string()
   .optional()
@@ -29,7 +31,7 @@ const schema = z.object({
   LOG_LEVEL: z.enum(['fatal', 'error', 'warn', 'info', 'debug', 'silent']).default('info'),
 
   DATABASE_URL: required,
-  APP_URL: required.transform((value) => value.replace(/\/+$/, '')),
+  APP_URL: required.transform((value) => (value || DEVELOPMENT_APP_URL).replace(/\/+$/, '')),
   ENCRYPTION_KEY: required,
   CRON_SECRET: required,
 
@@ -52,3 +54,5 @@ const schema = z.object({
 })
 
 export const env = schema.parse(process.env)
+
+export const isProduction = env.NODE_ENV === 'production'
