@@ -126,7 +126,7 @@ export default async function HomePage() {
 
       {posts.length > 0 && (
         <section className="mx-auto max-w-6xl px-4 py-16">
-          <h2 className="text-2xl font-bold">Dari blog</h2>
+          <h2 className="text-2xl font-bold">Artikel terbaru</h2>
           <ul className="mt-6 grid gap-4 sm:grid-cols-3">
             {posts.slice(0, 3).map((post) => (
               <li

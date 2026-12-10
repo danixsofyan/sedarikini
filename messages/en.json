@@ -217,7 +217,7 @@
     },
     "saved": "Article saved.",
     "cover": "Featured image",
-    "coverHint": "Shown in the blog list, on the article page, and in link previews. Without one, a related product photo is used.",
+    "coverHint": "Shown in the article list, on the article page, and in link previews. Without one, a related product photo is used.",
     "coverRequired": "Choose an image file.",
     "coverSaved": "Featured image saved.",
     "removeCover": "Remove featured image"
