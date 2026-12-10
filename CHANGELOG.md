@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.3.9] - 2026-12-10
+
+### Added
+
+- The article list shows 12 articles per page with numbered page buttons and says how many articles there are in total. The page stays static; the buttons switch pages in the browser.
+
 ## [0.3.8] - 2026-12-10
 
 ### Changed
@@ -204,7 +210,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.8...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.9...HEAD
+[0.3.9]: https://github.com/danixsofyan/sedarikini/compare/v0.3.8...v0.3.9
 [0.3.8]: https://github.com/danixsofyan/sedarikini/compare/v0.3.7...v0.3.8
 [0.3.7]: https://github.com/danixsofyan/sedarikini/compare/v0.3.6...v0.3.7
 [0.3.6]: https://github.com/danixsofyan/sedarikini/compare/v0.3.5...v0.3.6
