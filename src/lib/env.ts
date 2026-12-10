@@ -38,6 +38,10 @@ const schema = z.object({
   MIDTRANS_SERVER_KEY: optional,
   MIDTRANS_IS_PRODUCTION: flag,
 
+  JNE_API_URL: optional,
+  JNE_USERNAME: optional,
+  JNE_API_KEY: optional,
+
   META_CAPI_ACCESS_TOKEN: optional,
   TIKTOK_EVENTS_ACCESS_TOKEN: optional,
 

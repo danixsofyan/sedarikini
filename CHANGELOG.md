@@ -6,7 +6,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Added
 
-- Free-shipping promo with a cap: admins set the minimum order and the most the store pays toward shipping in Pengaturan, and a lime promo strip shows on the homepage and the product page while the promo is on.
+- JNE shipping rates (ADR 0014): buyers type their village or district and pick it from JNE's list, then choose JNE OKE, REG or YES at the price JNE quotes for the cart's weight. `GET /api/v1/shipping/areas` and `POST /api/v1/shipping/rates` back the checkout; the "Import JNE areas" workflow loads JNE's origin and destination lists, and the origin is set in Pengaturan.
+- Free-shipping promo with a cap: from the minimum order in Pengaturan the store pays up to the set amount of the JNE fee (for example Rp15.000 from Rp50.000), shown as "Promo gratis ongkir" in checkout and on the order page, and as a lime strip on the homepage and the product page while the promo is on.
 - Articles 26–50 (budget, zero waste, pads, diapers, garden, gifts), 16 of them with uploaded covers.
 - Kebijakan Privasi (`/privacy`) and Syarat dan Ketentuan (`/terms`) pages, linked in the footer and the sitemap; the text lives in `content/legal/`.
 - Article covers from the photo archive: `scripts/upload-covers.mjs` converts each post's `cover_source` photo to WebP, uploads it to storage, and records the key in the frontmatter; the article import uses it before falling back to a product photo.
@@ -17,6 +18,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Changed
 
+- Checkout asks for the village from a search list instead of typing the city and postal code; the flat shipping rate now applies only while JNE is not configured.
 - The homepage FAQ sits below the latest articles.
 - Mobile layout: hero buttons sit side by side, product names wrap to three lines, sliders keep their side padding, and article tables scroll sideways instead of widening the page.
 - The footer "Belanja" column shows three categories and "Semua produk", matching the article column.

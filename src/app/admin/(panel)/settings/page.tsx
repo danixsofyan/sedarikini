@@ -2,6 +2,7 @@ import { getTranslations } from 'next-intl/server'
 import { ActionForm } from '@/components/admin/action-form'
 import { requireUser } from '@/server/auth/session'
 import { getSettings } from '@/server/services/settings.service'
+import { listOrigins } from '@/server/services/shipping.service'
 import { saveSettingsAction } from '../../settings-actions'
 
 type Settings = Awaited<ReturnType<typeof getSettings>>
@@ -13,23 +14,51 @@ const SHIPPING_LABELS = {
   freeShippingMaximum: 'freeShippingMaximum',
 } as const
 
+async function OriginField({ settings }: { settings: Settings }) {
+  const t = await getTranslations('settings')
+  const origins = await listOrigins()
+  return (
+    <label className="label">
+      {t('shippingOrigin')}
+      <select
+        name="shippingOriginCode"
+        defaultValue={settings.shippingOriginCode}
+        className="input"
+      >
+        {origins.length === 0 && (
+          <option value={settings.shippingOriginCode}>{settings.shippingOriginCode}</option>
+        )}
+        {origins.map((origin) => (
+          <option key={origin.code} value={origin.code}>
+            {origin.name} ({origin.code})
+          </option>
+        ))}
+      </select>
+    </label>
+  )
+}
+
 async function ShippingFields({ settings }: { settings: Settings }) {
   const t = await getTranslations('settings')
   return (
-    <div className="grid gap-4 sm:grid-cols-3">
-      {SHIPPING_FIELDS.map((name) => (
-        <label key={name} className="label">
-          {t(SHIPPING_LABELS[name])}
-          <input
-            name={name}
-            type="number"
-            min={0}
-            defaultValue={settings[name]}
-            className="input"
-          />
-        </label>
-      ))}
-    </div>
+    <>
+      <OriginField settings={settings} />
+      <p className="text-sm text-muted-foreground">{t('flatRateHint')}</p>
+      <div className="grid gap-4 sm:grid-cols-3">
+        {SHIPPING_FIELDS.map((name) => (
+          <label key={name} className="label">
+            {t(SHIPPING_LABELS[name])}
+            <input
+              name={name}
+              type="number"
+              min={0}
+              defaultValue={settings[name]}
+              className="input"
+            />
+          </label>
+        ))}
+      </div>
+    </>
   )
 }
 

@@ -17,6 +17,10 @@ export const settingsSchema = z.object({
   shippingFlatRate: z.coerce.number().int().min(0).max(1_000_000),
   freeShippingMinimum: z.coerce.number().int().min(0).max(100_000_000),
   freeShippingMaximum: z.coerce.number().int().min(0).max(1_000_000),
+  shippingOriginCode: z
+    .string()
+    .trim()
+    .regex(/^[A-Z]{3}\d{5}$/, 'Kode origin JNE tidak valid.'),
   metaPixelId: optionalText(32).refine((value) => !value || /^\d{6,20}$/.test(value), {
     message: 'ID Meta Pixel hanya berisi angka.',
   }),
@@ -27,10 +31,7 @@ export const settingsSchema = z.object({
 
 export type StoreSettings = z.infer<typeof settingsSchema>
 
-export type ShippingRules = Pick<
-  StoreSettings,
-  'shippingFlatRate' | 'freeShippingMinimum' | 'freeShippingMaximum'
->
+export type ShippingRules = Pick<StoreSettings, 'freeShippingMinimum' | 'freeShippingMaximum'>
 
 export const DEFAULT_SETTINGS: StoreSettings = {
   storeName: 'Sedarikini',
@@ -39,6 +40,7 @@ export const DEFAULT_SETTINGS: StoreSettings = {
   shippingFlatRate: 15000,
   freeShippingMinimum: 0,
   freeShippingMaximum: 0,
+  shippingOriginCode: 'BDO10000',
   metaPixelId: null,
   tiktokPixelId: null,
 }

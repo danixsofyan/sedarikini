@@ -27,6 +27,7 @@ export async function getOrderForCustomer(code: string) {
     city: order.shippingCity,
     subtotal: order.subtotal,
     shippingCost: order.shippingCost,
+    discount: order.discount,
     total: order.total,
     trackingNumber: order.trackingNumber,
     shippingCourier: order.shippingCourier,

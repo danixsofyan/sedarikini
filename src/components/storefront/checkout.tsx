@@ -3,8 +3,6 @@
 import { ArrowLeft, Loader2 } from 'lucide-react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { shippingCost } from '@/core/validators/checkout'
-import type { ShippingRules } from '@/core/validators/settings'
 import { formatRupiah } from '@/lib/format'
 import { AddressForm } from './checkout-address'
 import { isFormEmpty } from './checkout-fields'
@@ -79,7 +77,7 @@ function CheckoutBar({ state, total }: { state: CheckoutState; total: number }) 
           <button
             type="button"
             onClick={state.pay}
-            disabled={state.submitting}
+            disabled={state.submitting || !state.shipping.selected}
             className={`${CTA} flex-1`}
           >
             {state.submitting && <Loader2 className="size-4 animate-spin" aria-hidden />}
@@ -91,9 +89,10 @@ function CheckoutBar({ state, total }: { state: CheckoutState; total: number }) 
   )
 }
 
-export function Checkout({ storeName, rules }: { storeName: string; rules: ShippingRules }) {
+export function Checkout({ storeName }: { storeName: string }) {
   const state = useCheckout()
-  const shipping = shippingCost(state.subtotal, rules)
+  const selected = state.shipping.selected
+  const shipping = selected ? selected.price - selected.discount : 0
   return (
     <>
       <StoreHeader
@@ -131,7 +130,7 @@ function CheckoutBody({ state, shipping }: { state: CheckoutState; shipping: num
           form={state.form}
           lines={state.lines}
           subtotal={state.subtotal}
-          shipping={shipping}
+          shipping={state.shipping}
           error={state.error}
           onEditAddress={() => state.setStep('address')}
         />

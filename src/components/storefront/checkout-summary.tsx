@@ -1,8 +1,11 @@
-import { MapPin, ReceiptText, ShieldCheck } from 'lucide-react'
+import { Loader2, MapPin, ReceiptText, ShieldCheck, Truck } from 'lucide-react'
 import type { CartLine } from '@/components/site/cart-store'
 import { formatRupiah } from '@/lib/format'
 import type { Form } from './checkout-fields'
 import { Card } from './checkout-ui'
+import type { ShippingOption, useCheckout } from './use-checkout'
+
+type Shipping = ReturnType<typeof useCheckout>['shipping']
 
 function OrderLines({ lines }: { lines: CartLine[] }) {
   return (
@@ -22,22 +25,89 @@ function OrderLines({ lines }: { lines: CartLine[] }) {
   )
 }
 
-function Totals({ subtotal, shipping }: { subtotal: number; shipping: number }) {
+function Row({ label, value }: { label: string; value: string }) {
+  return (
+    <div className="flex justify-between">
+      <dt className="text-neutral-600">{label}</dt>
+      <dd>{value}</dd>
+    </div>
+  )
+}
+
+function Totals({ subtotal, option }: { subtotal: number; option: ShippingOption | null }) {
+  const shipping = option ? option.price - option.discount : 0
   return (
     <dl className="mt-3 space-y-1 border-t border-neutral-100 pt-3 text-sm">
-      <div className="flex justify-between">
-        <dt className="text-neutral-600">Subtotal</dt>
-        <dd>{formatRupiah(subtotal)}</dd>
-      </div>
-      <div className="flex justify-between">
-        <dt className="text-neutral-600">Ongkos kirim</dt>
-        <dd>{shipping === 0 ? 'Gratis' : formatRupiah(shipping)}</dd>
-      </div>
+      <Row label="Subtotal" value={formatRupiah(subtotal)} />
+      <Row
+        label={option ? `Ongkos kirim ${option.name}` : 'Ongkos kirim'}
+        value={option ? formatRupiah(option.price) : '–'}
+      />
+      {option && option.discount > 0 && (
+        <Row label="Promo gratis ongkir" value={`−${formatRupiah(option.discount)}`} />
+      )}
       <div className="flex justify-between text-base font-bold">
         <dt>Total</dt>
         <dd className="text-[var(--sf-primary)]">{formatRupiah(subtotal + shipping)}</dd>
       </div>
     </dl>
+  )
+}
+
+function OptionLabel({ option }: { option: ShippingOption }) {
+  const pay = option.price - option.discount
+  return (
+    <span className="flex flex-1 justify-between gap-3">
+      <span>
+        <span className="block font-medium text-neutral-900">{option.name}</span>
+        {option.etd && <span className="text-xs text-neutral-500">Estimasi {option.etd}</span>}
+      </span>
+      <span className="text-right">
+        {option.discount > 0 && (
+          <span className="block text-xs text-neutral-400 line-through">
+            {formatRupiah(option.price)}
+          </span>
+        )}
+        <span className="font-semibold">{pay === 0 ? 'Gratis' : formatRupiah(pay)}</span>
+      </span>
+    </span>
+  )
+}
+
+function ShippingOptions({ shipping }: { shipping: Shipping }) {
+  return (
+    <Card
+      icon={<Truck className="size-4 text-[var(--sf-primary)]" aria-hidden />}
+      title="Pengiriman"
+    >
+      {shipping.loading && (
+        <p className="flex items-center gap-2 text-sm text-neutral-600">
+          <Loader2 className="size-4 animate-spin" aria-hidden /> Mengecek ongkir JNE…
+        </p>
+      )}
+      {shipping.error && (
+        <p role="alert" className="text-sm text-red-700">
+          {shipping.error}
+        </p>
+      )}
+      <div role="radiogroup" aria-label="Layanan pengiriman" className="space-y-2">
+        {shipping.options.map((option) => (
+          <label
+            key={option.service}
+            className="flex cursor-pointer items-center gap-3 rounded-lg border border-neutral-200 p-3 text-sm has-[:checked]:border-[var(--sf-primary)]"
+          >
+            <input
+              type="radio"
+              name="service"
+              checked={shipping.selected?.service === option.service}
+              onChange={() => shipping.setService(option.service)}
+              className="accent-[var(--sf-primary)]"
+            />
+            <OptionLabel option={option} />
+          </label>
+        ))}
+      </div>
+    </Card>
   )
 }
 
@@ -51,7 +121,7 @@ function ShippingTo({ form, onEdit }: { form: Form; onEdit: () => void }) {
         {form.name} · {form.phone}
       </p>
       <p className="mt-1 text-sm text-neutral-600">
-        {form.address}, {form.city} {form.postalCode}
+        {form.address}, {form.areaLabel}
       </p>
       <button
         type="button"
@@ -75,19 +145,20 @@ export function CheckoutSummary({
   form: Form
   lines: CartLine[]
   subtotal: number
-  shipping: number
+  shipping: Shipping
   error: string | null
   onEditAddress: () => void
 }) {
   return (
     <>
       <ShippingTo form={form} onEdit={onEditAddress} />
+      <ShippingOptions shipping={shipping} />
       <Card
         icon={<ReceiptText className="size-4 text-[var(--sf-primary)]" aria-hidden />}
         title="Ringkasan pesanan"
       >
         <OrderLines lines={lines} />
-        <Totals subtotal={subtotal} shipping={shipping} />
+        <Totals subtotal={subtotal} option={shipping.selected} />
       </Card>
       <p className="flex items-start gap-2 px-1 text-xs text-neutral-600">
         <ShieldCheck className="size-4 shrink-0 text-[var(--sf-primary)]" aria-hidden />

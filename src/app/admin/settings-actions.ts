@@ -34,6 +34,7 @@ export async function saveSettingsAction(
       shippingFlatRate: text(formData, 'shippingFlatRate'),
       freeShippingMinimum: text(formData, 'freeShippingMinimum'),
       freeShippingMaximum: text(formData, 'freeShippingMaximum'),
+      shippingOriginCode: text(formData, 'shippingOriginCode'),
       metaPixelId: text(formData, 'metaPixelId'),
       tiktokPixelId: text(formData, 'tiktokPixelId'),
     })

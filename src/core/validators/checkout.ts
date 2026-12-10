@@ -2,12 +2,25 @@ import type { ShippingRules } from './settings'
 import { z } from 'zod'
 import { nullableText, uuid } from './common'
 
+const items = z
+  .array(z.object({ variantId: uuid, qty: z.coerce.number().int().min(1).max(99) }))
+  .min(1, 'Keranjang masih kosong.')
+  .max(30)
+
+const areaId = z.coerce
+  .number({ message: 'Pilih kecamatan atau desa tujuan.' })
+  .int()
+  .positive('Pilih kecamatan atau desa tujuan.')
+
+export const shippingRatesSchema = z.object({ items, areaId })
+
+export const areaSearchSchema = z.object({ q: z.string().trim().min(3).max(60) })
+
 export const checkoutSchema = z.object({
   idempotencyKey: uuid,
-  items: z
-    .array(z.object({ variantId: uuid, qty: z.coerce.number().int().min(1).max(99) }))
-    .min(1, 'Keranjang masih kosong.')
-    .max(30),
+  items,
+  areaId,
+  service: z.string().regex(/^[a-z]{1,20}$/, 'Pilih layanan pengiriman.'),
   name: z.string().trim().min(2, 'Nama wajib diisi.').max(80),
   email: z
     .email('Email tidak valid.')
@@ -23,11 +36,6 @@ export const checkoutSchema = z.object({
       z.string().regex(/^(\+62|62|0)8\d{7,12}$/, 'Nomor HP tidak valid. Contoh: 081234567890.')
     ),
   address: z.string().trim().min(10, 'Alamat lengkap wajib diisi.').max(500),
-  city: z.string().trim().min(2, 'Kota wajib diisi.').max(80),
-  postalCode: z
-    .string()
-    .trim()
-    .regex(/^\d{5}$/, 'Kode pos 5 angka.'),
   note: nullableText(300),
 })
 
@@ -56,12 +64,12 @@ export function canTransition(from: keyof typeof ORDER_TRANSITIONS, to: string):
 }
 
 /**
- * Flat-rate shipping minus the free-shipping promo. The promo applies from
+ * What the free-shipping promo takes off a shipping fee. The promo applies from
  * `freeShippingMinimum` (0 = no promo) and covers at most `freeShippingMaximum`
  * (0 = the whole fee).
  */
-export function shippingCost(subtotal: number, rules: ShippingRules): number {
-  const { shippingFlatRate, freeShippingMinimum, freeShippingMaximum } = rules
-  if (freeShippingMinimum <= 0 || subtotal < freeShippingMinimum) return shippingFlatRate
-  return freeShippingMaximum > 0 ? Math.max(0, shippingFlatRate - freeShippingMaximum) : 0
+export function shippingDiscount(subtotal: number, fee: number, rules: ShippingRules): number {
+  const { freeShippingMinimum, freeShippingMaximum } = rules
+  if (freeShippingMinimum <= 0 || subtotal < freeShippingMinimum) return 0
+  return freeShippingMaximum > 0 ? Math.min(fee, freeShippingMaximum) : fee
 }

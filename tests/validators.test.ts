@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { canTransition, checkoutSchema, shippingCost } from '@/core/validators/checkout'
+import { canTransition, checkoutSchema, shippingDiscount } from '@/core/validators/checkout'
 import { formatFaqLines, parseFaqLines } from '@/core/validators/common'
 import { parseSpecLines, productInputSchema } from '@/core/validators/product'
 
@@ -22,8 +22,8 @@ describe('checkout', () => {
     email: '',
     phone: '0812-3456-7890',
     address: 'Jl. Cihanjuang No. 10, Parongpong',
-    city: 'Bandung Barat',
-    postalCode: '40559',
+    areaId: 42,
+    service: 'reg',
     note: '',
   }
 
@@ -34,24 +34,26 @@ describe('checkout', () => {
     expect(parsed.note).toBeNull()
   })
 
-  it('rejects invalid phone, postal code and empty cart', () => {
+  it('rejects invalid phone, missing area or service, and empty cart', () => {
     expect(checkoutSchema.safeParse({ ...valid, phone: '12345' }).success).toBe(false)
-    expect(checkoutSchema.safeParse({ ...valid, postalCode: '4055' }).success).toBe(false)
+    expect(checkoutSchema.safeParse({ ...valid, areaId: '' }).success).toBe(false)
+    expect(checkoutSchema.safeParse({ ...valid, service: 'REG<1' }).success).toBe(false)
     expect(checkoutSchema.safeParse({ ...valid, items: [] }).success).toBe(false)
   })
 
   it('computes shipping with free threshold', () => {
     const rules = (freeShippingMinimum: number, freeShippingMaximum = 0) => ({
-      shippingFlatRate: 15000,
       freeShippingMinimum,
       freeShippingMaximum,
     })
-    expect(shippingCost(100000, rules(0))).toBe(15000)
-    expect(shippingCost(100000, rules(100000))).toBe(0)
-    expect(shippingCost(99999, rules(100000))).toBe(15000)
-    expect(shippingCost(50000, rules(50000, 15000))).toBe(0)
-    expect(shippingCost(50000, rules(50000, 10000))).toBe(5000)
-    expect(shippingCost(49999, rules(50000, 10000))).toBe(15000)
+    expect(shippingDiscount(100000, 15000, rules(0))).toBe(0)
+    expect(shippingDiscount(100000, 15000, rules(100000))).toBe(15000)
+    expect(shippingDiscount(99999, 15000, rules(100000))).toBe(0)
+    // Jakarta: fee Rp15.000, promo caps at Rp15.000, so the buyer pays nothing.
+    expect(shippingDiscount(50000, 15000, rules(50000, 15000))).toBe(15000)
+    // Sumatra: fee Rp30.000, the buyer still pays Rp15.000.
+    expect(shippingDiscount(50000, 30000, rules(50000, 15000))).toBe(15000)
+    expect(shippingDiscount(49999, 30000, rules(50000, 15000))).toBe(0)
   })
 
   it('only allows forward order transitions', () => {

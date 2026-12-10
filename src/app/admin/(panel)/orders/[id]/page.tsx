@@ -60,6 +60,12 @@ async function ItemsSection({ order }: { order: Order }) {
         <span>{t('shippingCost')}</span>
         <span>{formatRupiah(order.shippingCost)}</span>
       </p>
+      {order.discount > 0 && (
+        <p className="flex justify-between text-sm">
+          <span>{t('shippingDiscount')}</span>
+          <span>−{formatRupiah(order.discount)}</span>
+        </p>
+      )}
       <p className="flex justify-between font-bold">
         <span>{t('columns.total')}</span>
         <span>{formatRupiah(order.total)}</span>

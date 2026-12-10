@@ -1,24 +1,39 @@
 'use client'
 
 import { MapPin } from 'lucide-react'
+import { useState } from 'react'
+// INPUT is text-base (16px): smaller inputs make iOS Safari zoom the page on focus.
+import { AreaSearch, INPUT } from './area-search'
 import { FIELDS, type FieldError, type Form } from './checkout-fields'
 import { Card } from './checkout-ui'
 
-// text-base (16px): smaller inputs make iOS Safari zoom the page on focus.
-const INPUT =
-  'h-11 w-full rounded-lg border border-neutral-300 bg-white px-3 text-base focus:border-[var(--sf-primary)] focus:outline-none'
+const AREA_REQUIRED = 'Pilih kecamatan atau desa dari daftar.'
 
 type Field = (typeof FIELDS)[number]
 
 function FieldInput({
   field,
-  value,
+  form,
   onChange,
 }: {
   field: Field
-  value: string
-  onChange: (value: string) => void
+  form: Form
+  onChange: (form: Form) => void
 }) {
+  if (field.type === 'area') {
+    return (
+      <AreaSearch
+        id={field.name}
+        label={form.areaLabel}
+        placeholder={field.placeholder}
+        onSelect={(area) =>
+          onChange({ ...form, areaId: area ? String(area.id) : '', areaLabel: area?.label ?? '' })
+        }
+      />
+    )
+  }
+  const value = form[field.name]
+  const set = (next: string) => onChange({ ...form, [field.name]: next })
   const shared = {
     id: field.name,
     value,
@@ -31,7 +46,7 @@ function FieldInput({
       <textarea
         {...shared}
         rows={3}
-        onChange={(event) => onChange(event.target.value)}
+        onChange={(event) => set(event.target.value)}
         className={`${INPUT} mt-1 h-auto py-2`}
       />
     )
@@ -40,8 +55,7 @@ function FieldInput({
     <input
       {...shared}
       type={field.type}
-      inputMode={'inputMode' in field ? field.inputMode : undefined}
-      onChange={(event) => onChange(event.target.value)}
+      onChange={(event) => set(event.target.value)}
       className={`${INPUT} mt-1`}
     />
   )
@@ -58,11 +72,17 @@ export function AddressForm({
   onChange: (form: Form) => void
   onSubmit: () => void
 }) {
+  const [areaMissing, setAreaMissing] = useState(false)
+  const errors =
+    areaMissing && !form.areaId
+      ? [...fieldErrors, { field: 'areaId', message: AREA_REQUIRED }]
+      : fieldErrors
   return (
     <form
       id="address-form"
       onSubmit={(event) => {
         event.preventDefault()
+        if (!form.areaId) return setAreaMissing(true)
         onSubmit()
       }}
     >
@@ -72,17 +92,13 @@ export function AddressForm({
       >
         <div className="space-y-3">
           {FIELDS.map((field) => {
-            const message = fieldErrors.find((item) => item.field === field.name)?.message
+            const message = errors.find((item) => item.field === field.name)?.message
             return (
               <div key={field.name}>
                 <label htmlFor={field.name} className="block text-xs font-medium text-neutral-700">
                   {field.label}
                 </label>
-                <FieldInput
-                  field={field}
-                  value={form[field.name]}
-                  onChange={(value) => onChange({ ...form, [field.name]: value })}
-                />
+                <FieldInput field={field} form={form} onChange={onChange} />
                 {message && <p className="mt-1 text-xs text-red-700">{message}</p>}
               </div>
             )

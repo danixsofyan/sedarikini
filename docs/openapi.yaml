@@ -32,9 +32,9 @@ paths:
               name: Siti Aminah
               email: siti@example.com
               phone: '081234567890'
+              areaId: 10345
+              service: reg
               address: Jl. Merdeka No. 1, RT 01/RW 02
-              city: Bandung
-              postalCode: '40111'
               note: null
       responses:
         '201':
@@ -58,7 +58,9 @@ paths:
                         description: Midtrans Snap payment page
         '400': { $ref: '#/components/responses/Validation' }
         '409':
-          description: A variant is no longer available (SDK-4091) or out of stock (SDK-4092)
+          description: >-
+            A variant is no longer available or the chosen shipping service is gone (SDK-4091),
+            or out of stock (SDK-4092)
           content:
             application/json:
               schema: { $ref: '#/components/schemas/Error' }
@@ -70,6 +72,81 @@ paths:
           content:
             application/json:
               schema: { $ref: '#/components/schemas/Error' }
+
+  /api/v1/shipping/areas:
+    get:
+      summary: Search JNE destination villages for the checkout address
+      operationId: searchShippingAreas
+      parameters:
+        - name: q
+          in: query
+          required: true
+          description: Village, district, city, province or postal code words (all must match)
+          schema: { type: string, minLength: 3, maxLength: 60 }
+      responses:
+        '200':
+          description: Up to 20 matching villages
+          headers:
+            Cache-Control: { schema: { type: string, example: 'public, max-age=86400' } }
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: '#/components/schemas/ShippingArea' }
+              example:
+                data: [{ id: 10345, label: 'Babura, Medan Baru, Medan, Sumatera Utara 20154' }]
+        '400': { $ref: '#/components/responses/Validation' }
+        '429': { $ref: '#/components/responses/RateLimited' }
+        '500': { $ref: '#/components/responses/Internal' }
+
+  /api/v1/shipping/rates:
+    post:
+      summary: JNE shipping options for a cart going to a village, with the free-shipping promo
+      operationId: quoteShipping
+      description: >-
+        Prices come from the JNE tariff API (OKE, REG, YES). Without JNE credentials the store's
+        flat rate is returned as the single option `flat`. `discount` is what the promo covers.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [areaId, items]
+              properties:
+                areaId: { type: integer, minimum: 1 }
+                items: { $ref: '#/components/schemas/CheckoutRequest/properties/items' }
+      responses:
+        '200':
+          description: Shipping options, cheapest service family first
+          headers:
+            Cache-Control: { schema: { type: string, example: no-store } }
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: array
+                    items: { $ref: '#/components/schemas/ShippingOption' }
+              example:
+                data:
+                  - { service: oke, name: JNE OKE, etd: null, price: 34000, discount: 15000 }
+                  - { service: reg, name: JNE REG, etd: 1–2 hari, price: 37000, discount: 15000 }
+        '400': { $ref: '#/components/responses/Validation' }
+        '409':
+          description: A variant is gone or JNE does not serve the village (SDK-4091)
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+        '429': { $ref: '#/components/responses/RateLimited' }
+        '500': { $ref: '#/components/responses/Internal' }
+        '502': { $ref: '#/components/responses/Upstream' }
 
   /api/health:
     get:
@@ -243,7 +320,7 @@ components:
   schemas:
     CheckoutRequest:
       type: object
-      required: [items, name, phone, address, city, postalCode]
+      required: [items, name, phone, areaId, service, address]
       properties:
         idempotencyKey:
           type: string
@@ -262,10 +339,37 @@ components:
         name: { type: string, minLength: 2, maxLength: 80 }
         email: { type: [string, 'null'], format: email, maxLength: 120 }
         phone: { type: string, pattern: '^(\+62|62|0)8\d{7,12}$' }
-        address: { type: string, minLength: 10, maxLength: 500 }
-        city: { type: string, minLength: 2, maxLength: 80 }
-        postalCode: { type: string, pattern: '^\d{5}$' }
+        areaId:
+          type: integer
+          minimum: 1
+          description: Village id from GET /api/v1/shipping/areas
+        service:
+          type: string
+          pattern: '^[a-z]{1,20}$'
+          description: Shipping option from POST /api/v1/shipping/rates (oke, reg, yes or flat)
+        address:
+          type: string
+          minLength: 10
+          maxLength: 500
+          description: Street, house number, RT/RW; the village, district and city come from areaId
         note: { type: [string, 'null'], maxLength: 300 }
+
+    ShippingArea:
+      type: object
+      required: [id, label]
+      properties:
+        id: { type: integer }
+        label: { type: string, description: 'Village, district, city, province and postal code' }
+
+    ShippingOption:
+      type: object
+      required: [service, name, etd, price, discount]
+      properties:
+        service: { type: string, example: reg }
+        name: { type: string, example: JNE REG }
+        etd: { type: [string, 'null'], example: 1–2 hari }
+        price: { type: integer, description: Courier fee in rupiah }
+        discount: { type: integer, description: Free-shipping promo in rupiah, at most price }
 
     Error:
       type: object
@@ -310,7 +414,7 @@ components:
             error:
               code: SDK-4001
               message: Data tidak valid.
-              details: [{ field: postalCode, message: Kode pos 5 angka. }]
+              details: [{ field: areaId, message: Pilih kecamatan atau desa tujuan. }]
     Unauthorized:
       description: Missing or invalid signature or token (SDK-4011)
       content:

@@ -29,6 +29,12 @@ function OrderLines({ order }: { order: Order }) {
         <span>Ongkos kirim</span>
         <span>{formatRupiah(order.shippingCost)}</span>
       </li>
+      {order.discount > 0 && (
+        <li className="flex justify-between p-4 text-sm">
+          <span>Promo gratis ongkir</span>
+          <span>−{formatRupiah(order.discount)}</span>
+        </li>
+      )}
       <li className="flex justify-between p-4 font-bold">
         <span>Total</span>
         <span className="text-[var(--sf-primary)]">{formatRupiah(order.total)}</span>
