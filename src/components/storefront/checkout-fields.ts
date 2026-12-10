@@ -24,7 +24,7 @@ export const FIELDS = [
     type: 'tel',
     autoComplete: 'tel',
     required: true,
-    placeholder: '081234567890',
+    placeholder: '81234567890',
   },
   { name: 'email', label: 'Email (opsional)', type: 'email', autoComplete: 'email' },
   {

@@ -29,10 +29,17 @@ describe('checkout', () => {
 
   it('normalizes phone and empty optional fields', () => {
     const parsed = checkoutSchema.parse(valid)
-    expect(parsed.phone).toBe('081234567890')
+    expect(parsed.phone).toBe('6281234567890')
     expect(parsed.email).toBeNull()
     expect(parsed.note).toBeNull()
   })
+
+  it.each(['81234567890', '+62 812-3456-7890', '6281234567890'])(
+    'stores %s as 6281234567890',
+    (phone) => {
+      expect(checkoutSchema.parse({ ...valid, phone }).phone).toBe('6281234567890')
+    }
+  )
 
   it('rejects invalid phone, missing area or service, and empty cart', () => {
     expect(checkoutSchema.safeParse({ ...valid, phone: '12345' }).success).toBe(false)

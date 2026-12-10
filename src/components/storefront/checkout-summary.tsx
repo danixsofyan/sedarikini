@@ -118,7 +118,7 @@ function ShippingTo({ form, onEdit }: { form: Form; onEdit: () => void }) {
       title="Dikirim ke"
     >
       <p className="text-sm font-medium text-neutral-900">
-        {form.name} · {form.phone}
+        {form.name} · +62{form.phone}
       </p>
       <p className="mt-1 text-sm text-neutral-600">
         {form.address}, {form.areaLabel}

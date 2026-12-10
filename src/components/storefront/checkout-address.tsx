@@ -19,6 +19,29 @@ const withArea = (form: Form, area: Area | null): Form => ({
   ...Object.fromEntries(AREA_PARTS.map(([key]) => [key, area?.[key] ?? ''])),
 })
 
+/** WhatsApp number after a fixed +62; a typed or autofilled leading 0 or 62 is dropped. */
+function PhoneInput({
+  onChange,
+  ...props
+}: Omit<React.ComponentProps<'input'>, 'onChange'> & { onChange: (value: string) => void }) {
+  return (
+    <div className="mt-1 flex">
+      <span className="flex items-center rounded-l-lg border border-r-0 border-neutral-300 bg-neutral-50 px-3 text-base text-neutral-600">
+        +62
+      </span>
+      <input
+        {...props}
+        type="tel"
+        inputMode="numeric"
+        onChange={(event) =>
+          onChange(event.target.value.replace(/\D/g, '').replace(/^(0|62)+/, ''))
+        }
+        className={`${INPUT} rounded-l-none`}
+      />
+    </div>
+  )
+}
+
 function FieldInput({
   field,
   form,
@@ -47,6 +70,7 @@ function FieldInput({
     required: 'required' in field,
     placeholder: 'placeholder' in field ? field.placeholder : undefined,
   }
+  if (field.name === 'phone') return <PhoneInput {...shared} onChange={set} />
   if (field.type === 'textarea') {
     return (
       <textarea

@@ -16,6 +16,10 @@ export const shippingRatesSchema = z.object({ items, areaId })
 
 export const areaSearchSchema = z.object({ q: z.string().trim().min(3).max(60) })
 
+/** Indonesian mobile number as digits with the 62 country code, e.g. 6281234567890. */
+export const canonicalPhone = (value: string) =>
+  `62${value.replace(/\D/g, '').replace(/^(62|0)/, '')}`
+
 export const checkoutSchema = z.object({
   idempotencyKey: uuid,
   items,
@@ -33,7 +37,10 @@ export const checkoutSchema = z.object({
     .trim()
     .transform((value) => value.replace(/[\s-]/g, ''))
     .pipe(
-      z.string().regex(/^(\+62|62|0)8\d{7,12}$/, 'Nomor HP tidak valid. Contoh: 081234567890.')
+      z
+        .string()
+        .regex(/^(\+62|62|0)?8\d{7,12}$/, 'Nomor WhatsApp tidak valid. Contoh: 81234567890.')
+        .transform(canonicalPhone)
     ),
   address: z.string().trim().min(10, 'Alamat lengkap wajib diisi.').max(500),
   note: nullableText(300),
