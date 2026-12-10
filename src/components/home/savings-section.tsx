@@ -1,10 +1,13 @@
 import Link from 'next/link'
+import { Leaf, ReuseLoop } from '@/components/site/ornaments'
 import { SAVINGS } from './home-content'
 
 export function SavingsSection() {
   return (
-    <section id="savings" className="scroll-mt-24 bg-white">
-      <div className="mx-auto max-w-6xl px-4 py-14">
+    <section id="savings" className="relative scroll-mt-24 overflow-hidden bg-white">
+      <ReuseLoop className="absolute -right-12 -bottom-12 size-48 text-lime/20" />
+      <Leaf className="absolute top-8 right-10 hidden size-10 text-lime/60 sm:block" />
+      <div className="relative mx-auto max-w-6xl px-4 py-14">
         <h2 className="text-2xl font-bold">Hitung hematnya</h2>
         <p className="mt-2 max-w-2xl text-ink/70">
           Harga awalnya memang lebih tinggi, tetapi produk ini dibeli sekali dan dipakai

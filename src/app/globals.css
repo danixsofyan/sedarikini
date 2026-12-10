@@ -4,6 +4,9 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  --animate-spin-slow: spin 24s linear infinite;
+  --animate-sway: sway 6s ease-in-out infinite;
+  --animate-twinkle: twinkle 3s ease-in-out infinite;
   --color-brand: #012b26;
   --color-brand-soft: #0d3d36;
   --color-lime: #bde513;
@@ -109,6 +112,27 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-6deg);
+  }
+  50% {
+    transform: rotate(6deg);
+  }
+}
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
   }
 }
 
