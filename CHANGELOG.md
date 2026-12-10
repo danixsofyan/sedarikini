@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.8.1] - 2026-12-11
+
+### Fixed
+
+- Refreshing the caches after Content sync no longer stalls the site. The tags are now marked stale (`revalidateTag(tag, 'max')`) instead of expired, so visitors get the previous page once while it rebuilds; before, every page waited for its rebuild and some hit the 50-second limit, which also slowed admin sign-in.
+
 ## [0.8.0] - 2026-12-11
 
 ### Added
@@ -292,7 +298,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.8.0...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.8.1...HEAD
+[0.8.1]: https://github.com/danixsofyan/sedarikini/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/danixsofyan/sedarikini/compare/v0.7.0...v0.8.0
 [0.7.0]: https://github.com/danixsofyan/sedarikini/compare/v0.6.1...v0.7.0
 [0.6.1]: https://github.com/danixsofyan/sedarikini/compare/v0.6.0...v0.6.1
