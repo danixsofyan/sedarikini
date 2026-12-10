@@ -13,6 +13,31 @@ export const metadata: Metadata = {
   alternates: { canonical: '/products' },
 }
 
+function StoreIdentity({ storeName, productCount }: { storeName: string; productCount: number }) {
+  return (
+    <div className="absolute inset-x-0 bottom-0 flex items-center gap-3 p-4">
+      <Link
+        href="/"
+        aria-label={`${storeName} — beranda`}
+        className="flex size-14 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-white/90 bg-[var(--sf-primary)] shadow-md"
+      >
+        <Image src="/icon.png" alt="" width={40} height={40} />
+      </Link>
+      <div className="min-w-0 flex-1">
+        <h1 className="truncate text-lg leading-tight font-bold tracking-tight text-white drop-shadow-md">
+          {storeName}
+        </h1>
+        <div className="mt-0.5 flex items-center gap-2">
+          <span className="truncate text-sm text-white/85 drop-shadow">Bandung Barat</span>
+          <span className="shrink-0 rounded-full bg-white/25 px-2 py-0.5 text-[11px] font-medium text-white backdrop-blur-sm">
+            {productCount} produk
+          </span>
+        </div>
+      </div>
+    </div>
+  )
+}
+
 function StoreHeader({
   storeName,
   heroKey,
@@ -43,26 +68,7 @@ function StoreHeader({
           <ArrowLeft className="size-4" aria-hidden />
           Beranda
         </Link>
-        <div className="absolute inset-x-0 bottom-0 flex items-center gap-3 p-4">
-          <Link
-            href="/"
-            aria-label={`${storeName} — beranda`}
-            className="flex size-14 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-white/90 bg-[var(--sf-primary)] shadow-md"
-          >
-            <Image src="/icon.png" alt="" width={40} height={40} />
-          </Link>
-          <div className="min-w-0 flex-1">
-            <h1 className="truncate text-lg leading-tight font-bold tracking-tight text-white drop-shadow-md">
-              {storeName}
-            </h1>
-            <div className="mt-0.5 flex items-center gap-2">
-              <span className="truncate text-sm text-white/85 drop-shadow">Bandung Barat</span>
-              <span className="shrink-0 rounded-full bg-white/25 px-2 py-0.5 text-[11px] font-medium text-white backdrop-blur-sm">
-                {productCount} produk
-              </span>
-            </div>
-          </div>
-        </div>
+        <StoreIdentity storeName={storeName} productCount={productCount} />
       </div>
     </header>
   )

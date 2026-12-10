@@ -28,6 +28,31 @@ function FooterCta() {
   )
 }
 
+function ContactColumn({ whatsappNumber }: { whatsappNumber: string | null }) {
+  return (
+    <FooterColumn title="Hubungi kami">
+      {whatsappNumber && (
+        <li>
+          <a className="hover:text-lime" href={`https://wa.me/${whatsappNumber}`} rel="noopener">
+            WhatsApp +{whatsappNumber}
+          </a>
+        </li>
+      )}
+      <li>
+        <a
+          className="hover:text-lime"
+          href="https://www.instagram.com/sedarikini/"
+          target="_blank"
+          rel="noopener"
+        >
+          Instagram @sedarikini
+        </a>
+      </li>
+      <li>Bandung Barat, Jawa Barat</li>
+    </FooterColumn>
+  )
+}
+
 export function SiteFooter({ storeName, tagline, whatsappNumber, posts }: FooterProps) {
   return (
     <footer className="bg-brand text-sm text-white/75">
@@ -51,30 +76,7 @@ export function SiteFooter({ storeName, tagline, whatsappNumber, posts }: Footer
             ))}
             <FooterLink href="/blog">Semua artikel →</FooterLink>
           </FooterColumn>
-          <FooterColumn title="Hubungi kami">
-            {whatsappNumber && (
-              <li>
-                <a
-                  className="hover:text-lime"
-                  href={`https://wa.me/${whatsappNumber}`}
-                  rel="noopener"
-                >
-                  WhatsApp +{whatsappNumber}
-                </a>
-              </li>
-            )}
-            <li>
-              <a
-                className="hover:text-lime"
-                href="https://www.instagram.com/sedarikini/"
-                target="_blank"
-                rel="noopener"
-              >
-                Instagram @sedarikini
-              </a>
-            </li>
-            <li>Bandung Barat, Jawa Barat</li>
-          </FooterColumn>
+          <ContactColumn whatsappNumber={whatsappNumber} />
         </div>
         <p className="border-t border-white/10 py-6 text-xs text-white/60">
           © {storeName}. Produk rumah tangga reusable.
