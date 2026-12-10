@@ -94,7 +94,7 @@ export function ArticlesSidebar({
       {products.length > 0 && <ProductPicks products={products} />}
       <section className={BOX}>
         <h2 className="font-semibold">Ikuti Sedarikini</h2>
-        <SocialLinks className="mt-2 -ml-2 text-brand" />
+        <SocialLinks className="-mx-2 mt-2 justify-between text-brand" />
       </section>
     </aside>
   )

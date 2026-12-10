@@ -35,7 +35,7 @@ export type ShippingRules = Pick<StoreSettings, 'freeShippingMinimum' | 'freeShi
 
 export const DEFAULT_SETTINGS: StoreSettings = {
   storeName: 'Sedarikini',
-  tagline: 'Produk rumah tangga pakai ulang yang hemat, awet, dan bisa dicuci.',
+  tagline: 'Perlengkapan pakai ulang untuk diri, bayi, dan rumah: hemat, awet, dan bisa dicuci.',
   whatsappNumber: null,
   shippingFlatRate: 15000,
   freeShippingMinimum: 0,

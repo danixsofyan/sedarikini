@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { ImageResponse } from 'next/og'
 
-export const alt = 'Sedarikini — produk rumah tangga reusable yang hemat dan awet'
+export const alt = 'Sedarikini — perlengkapan pakai ulang yang hemat dan awet'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 

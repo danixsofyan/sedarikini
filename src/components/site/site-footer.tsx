@@ -55,16 +55,26 @@ function ContactColumn({ whatsappNumber }: { whatsappNumber: string | null }) {
     <FooterColumn title="Hubungi kami">
       {whatsappNumber && (
         <li>
-          <a className={CONTACT_LINK} href={`https://wa.me/${whatsappNumber}`} rel="noopener">
-            <BrandIcon path={WHATSAPP_PATH} className="size-4 shrink-0" />
-            WhatsApp +{whatsappNumber}
+          <a
+            className={CONTACT_LINK}
+            href={`https://wa.me/${whatsappNumber}`}
+            rel="noopener"
+            aria-label={`WhatsApp +${whatsappNumber}`}
+          >
+            <BrandIcon path={WHATSAPP_PATH} className="size-4 shrink-0" />+{whatsappNumber}
           </a>
         </li>
       )}
       <li>
-        <a className={CONTACT_LINK} href={INSTAGRAM.url} target="_blank" rel="noopener">
+        <a
+          className={CONTACT_LINK}
+          href={INSTAGRAM.url}
+          target="_blank"
+          rel="noopener"
+          aria-label="Instagram @sedarikini"
+        >
           <BrandIcon path={INSTAGRAM.path} className="size-4 shrink-0" />
-          Instagram @sedarikini
+          @sedarikini
         </a>
       </li>
       <li>
@@ -100,7 +110,7 @@ export function SiteFooter({ storeName, tagline, whatsappNumber, posts, categori
           <ContactColumn whatsappNumber={whatsappNumber} />
         </div>
         <div className="flex flex-wrap justify-between gap-3 border-t border-white/10 py-6 text-xs text-white/60">
-          <p>© {storeName}. Produk rumah tangga reusable.</p>
+          <p>© {storeName}. Perlengkapan pakai ulang untuk diri, bayi, dan rumah.</p>
           <p className="flex gap-4">
             <Link href="/privacy" className="hover:text-lime">
               Kebijakan Privasi
