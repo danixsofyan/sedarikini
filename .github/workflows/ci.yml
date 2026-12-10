@@ -154,6 +154,8 @@ jobs:
         run: gitleaks git . --redact --no-banner
 
       - name: Commit messages
+        # Dependabot writes its own long subjects; its updates are re-committed by hand.
+        if: github.actor != 'dependabot[bot]'
         env:
           BEFORE: ${{ github.event.before }}
         run: |
