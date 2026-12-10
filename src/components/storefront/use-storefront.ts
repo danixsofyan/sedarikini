@@ -1,6 +1,6 @@
 'use client'
 
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { CartLine } from '@/components/site/cart-store'
 import { useCart } from '@/components/site/cart-store'
 import { addToCart } from './add-to-cart'
@@ -16,12 +16,26 @@ import {
 import { setSearch, useSearch } from './search-params'
 
 function useDetailParam(params: URLSearchParams, bySlug: Map<string, ProductGroup>) {
+  const pushed = useRef(false)
+  useEffect(() => {
+    const reset = () => {
+      pushed.current = false
+    }
+    window.addEventListener('popstate', reset)
+    return () => window.removeEventListener('popstate', reset)
+  }, [])
   const slug = params.get('product')
-  return {
-    detail: slug ? (bySlug.get(slug) ?? null) : null,
-    open: (next: string) => setSearch({ product: next }, 'push'),
-    close: () => setSearch({ product: null }, 'replace'),
+
+  function open(next: string) {
+    setSearch({ product: next }, 'push')
+    pushed.current = true
   }
+  function close() {
+    if (!pushed.current) return setSearch({ product: null }, 'replace')
+    pushed.current = false
+    window.history.back()
+  }
+  return { detail: slug ? (bySlug.get(slug) ?? null) : null, open, close }
 }
 
 export type Tab = 'products' | 'categories'
