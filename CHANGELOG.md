@@ -18,6 +18,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Changed
 
+- Article cards change colour on hover instead of underlining; the article sidebar shows thumbnails for latest articles and lists best sellers.
 - The homepage shows "Produk terlaris": products with stock ordered by units sold on every channel (Shopee included), with the sold count on each card.
 - Article text sits on a white card with more space between sections.
 - The navbar's primary button is "Belanja sekarang"; the cart is an icon with an item count.

@@ -42,28 +42,31 @@ export function ArticleCard({
         className
       )}
     >
-      <div className="relative aspect-[1.91/1] bg-brand/5">
+      <div className="relative aspect-[1.91/1] overflow-hidden bg-brand/5">
         {post.coverKey && (
           <Image
             src={`/media/${post.coverKey}`}
             alt=""
             fill
             sizes={sizes}
-            className="object-cover"
+            className="object-cover transition duration-300 group-hover:scale-105"
           />
         )}
       </div>
       <div className="flex flex-1 flex-col p-4">
-        <Heading className="line-clamp-3 font-semibold group-hover:underline">
+        <Heading className="line-clamp-3 font-semibold transition-colors group-hover:text-lime-700">
           <Link href={`/blog/${post.slug}`} className="after:absolute after:inset-0">
             {post.title}
           </Link>
         </Heading>
         {post.date && <p className="mt-1 text-xs text-ink/70">{post.date}</p>}
         {post.excerpt && <p className="mt-2 line-clamp-3 text-sm text-ink/80">{post.excerpt}</p>}
-        <span className="mt-auto inline-flex items-center gap-1 pt-3 text-sm font-semibold text-brand group-hover:underline">
+        <span className="mt-auto inline-flex items-center gap-1 pt-3 text-sm font-semibold text-brand transition-colors group-hover:text-lime-700">
           Selengkapnya
-          <ArrowRight className="size-4" aria-hidden />
+          <ArrowRight
+            className="size-4 transition-transform group-hover:translate-x-1"
+            aria-hidden
+          />
         </span>
       </div>
     </li>
