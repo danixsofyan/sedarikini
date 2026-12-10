@@ -66,6 +66,19 @@ function parseFrontmatter(text, file) {
   return { data, body: match[2].trim() }
 }
 
+function readLists(data, fail) {
+  const products = data.products ?? []
+  if (!Array.isArray(products) || products.some((slug) => typeof slug !== 'string'))
+    fail('products must be a list of slugs')
+  const faq = data.faq ?? []
+  if (
+    !Array.isArray(faq) ||
+    faq.some((entry) => typeof entry?.question !== 'string' || typeof entry?.answer !== 'string')
+  )
+    fail('faq must be a list of {question, answer}')
+  return { products, faq }
+}
+
 function loadPost(file) {
   const { data, body } = parseFrontmatter(readFileSync(join(POSTS_DIR, file), 'utf8'), file)
   const fail = (message) => {
@@ -80,15 +93,7 @@ function loadPost(file) {
   if (data.meta_description.length > 160) fail('meta_description is longer than 160 characters')
   const publishedAt = new Date(data.published_at)
   if (Number.isNaN(publishedAt.getTime())) fail('published_at is not a valid date')
-  const products = data.products ?? []
-  if (!Array.isArray(products) || products.some((slug) => typeof slug !== 'string'))
-    fail('products must be a list of slugs')
-  const faq = data.faq ?? []
-  if (
-    !Array.isArray(faq) ||
-    faq.some((entry) => typeof entry?.question !== 'string' || typeof entry?.answer !== 'string')
-  )
-    fail('faq must be a list of {question, answer}')
+  const { products, faq } = readLists(data, fail)
   return {
     slug: data.slug,
     title: data.title,

@@ -45,6 +45,60 @@ const slugify = (text) =>
 const source = postgres(readFileSync(sourceUrlFile, 'utf8').trim(), { prepare: false, max: 1 })
 const target = postgres(process.env.DATABASE_URL, { prepare: false, max: 1 })
 
+function uniqueSlug(name, usedSlugs) {
+  let slug = slugify(name) || 'produk'
+  for (let n = 2; usedSlugs.has(slug); n++) slug = `${slugify(name)}-${n}`
+  usedSlugs.add(slug)
+  return slug
+}
+
+async function upsertProduct(tx, product, slug, variants) {
+  const allArchived = variants.every((variant) => skuMap.get(variant.id).isArchived)
+  const [saved] = await tx`
+    insert into store.products ${tx({
+      slug,
+      name: product.name.trim(),
+      category: product.category,
+      description_markdown: product.description,
+      description_html: toHtml(product.description),
+      status: allArchived ? 'archived' : 'draft',
+    })}
+    on conflict (slug) where deleted_at is null do update set
+      name = excluded.name,
+      category = excluded.category,
+      description_markdown = excluded.description_markdown,
+      description_html = excluded.description_html,
+      updated_at = now()
+    returning id`
+  return saved.id
+}
+
+async function upsertVariant(tx, productId, variant, index) {
+  const { sku, isArchived } = skuMap.get(variant.id)
+  const price = rupiah(variant.storefront_price ?? variant.price) ?? 0
+  const compareAt = rupiah(variant.storefront_compare_at_price ?? variant.compare_at_price)
+  await tx`
+    insert into store.product_variants ${tx({
+      product_id: productId,
+      sku,
+      name: variant.variant_name?.trim() || 'Standar',
+      price,
+      compare_at_price: compareAt && compareAt > price ? compareAt : null,
+      unit_cost: Number(variant.hpp) > 0 ? rupiah(variant.hpp) : null,
+      weight_grams: DEFAULT_WEIGHT_GRAMS,
+      sort_order: index,
+      is_active: !isArchived,
+    })}
+    on conflict (sku) where deleted_at is null do update set
+      product_id = excluded.product_id,
+      name = excluded.name,
+      price = excluded.price,
+      compare_at_price = excluded.compare_at_price,
+      unit_cost = excluded.unit_cost,
+      is_active = excluded.is_active,
+      updated_at = now()`
+}
+
 try {
   await source`set default_transaction_read_only = on`
   const products = await source`
@@ -62,60 +116,16 @@ try {
   const summary = await target
     .begin(async (tx) => {
       const usedSlugs = new Set()
-      let productCount = 0
-      let variantCount = 0
+      const result = { products: 0, variants: 0 }
       for (const product of products) {
         const own = variants.filter((variant) => variant.product_id === product.id)
         if (!own.length) continue
-        let slug = slugify(product.name) || 'produk'
-        for (let n = 2; usedSlugs.has(slug); n++) slug = `${slugify(product.name)}-${n}`
-        usedSlugs.add(slug)
-        const allArchived = own.every((variant) => skuMap.get(variant.id).isArchived)
-        const [saved] = await tx`
-          insert into store.products ${tx({
-            slug,
-            name: product.name.trim(),
-            category: product.category,
-            description_markdown: product.description,
-            description_html: toHtml(product.description),
-            status: allArchived ? 'archived' : 'draft',
-          })}
-          on conflict (slug) where deleted_at is null do update set
-            name = excluded.name,
-            category = excluded.category,
-            description_markdown = excluded.description_markdown,
-            description_html = excluded.description_html,
-            updated_at = now()
-          returning id`
-        productCount++
-        for (const [index, variant] of own.entries()) {
-          const { sku, isArchived } = skuMap.get(variant.id)
-          const price = rupiah(variant.storefront_price ?? variant.price) ?? 0
-          const compareAt = rupiah(variant.storefront_compare_at_price ?? variant.compare_at_price)
-          await tx`
-            insert into store.product_variants ${tx({
-              product_id: saved.id,
-              sku,
-              name: variant.variant_name?.trim() || 'Standar',
-              price,
-              compare_at_price: compareAt && compareAt > price ? compareAt : null,
-              unit_cost: Number(variant.hpp) > 0 ? rupiah(variant.hpp) : null,
-              weight_grams: DEFAULT_WEIGHT_GRAMS,
-              sort_order: index,
-              is_active: !isArchived,
-            })}
-            on conflict (sku) where deleted_at is null do update set
-              product_id = excluded.product_id,
-              name = excluded.name,
-              price = excluded.price,
-              compare_at_price = excluded.compare_at_price,
-              unit_cost = excluded.unit_cost,
-              is_active = excluded.is_active,
-              updated_at = now()`
-          variantCount++
-        }
+        const productId = await upsertProduct(tx, product, uniqueSlug(product.name, usedSlugs), own)
+        result.products++
+        for (const [index, variant] of own.entries())
+          await upsertVariant(tx, productId, variant, index)
+        result.variants += own.length
       }
-      const result = { products: productCount, variants: variantCount }
       if (dryRun) throw Object.assign(new Error('dry run'), { summary: result })
       return result
     })
