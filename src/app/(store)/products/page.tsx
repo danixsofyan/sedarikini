@@ -1,3 +1,4 @@
+import { ArrowLeft } from 'lucide-react'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -34,6 +35,13 @@ export default async function ProductsPage() {
             />
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-transparent" />
+          <Link
+            href="/"
+            className="absolute top-3 left-3 flex items-center gap-1 rounded-full bg-black/45 py-1.5 pr-3 pl-2 text-xs font-semibold text-white backdrop-blur-sm"
+          >
+            <ArrowLeft className="size-4" aria-hidden />
+            Beranda
+          </Link>
           <div className="absolute inset-x-0 bottom-0 flex items-center gap-3 p-4">
             <Link
               href="/"
