@@ -9,7 +9,7 @@ const ATTRIBUTION = /^(co-authored-by:|.*generated with .*claude|.*noreply@anthr
 
 /** @param {string} message @returns {string[]} */
 export function checkCommitMessage(message) {
-  const lines = message.split('\n').filter((line) => !line.startsWith('#'))
+  const lines = message.split('\n')
   const subject = lines[0] ?? ''
   const problems = []
   if (!SUBJECT.test(subject))
@@ -23,6 +23,13 @@ export function checkCommitMessage(message) {
   return problems
 }
 
+/** @param {string} text */
+export const stripComments = (text) =>
+  text
+    .split('\n')
+    .filter((line) => !line.startsWith('#'))
+    .join('\n')
+
 function messagesInRange(range) {
   const out = execFileSync('git', ['log', '--format=%H%x00%B%x01', range], { encoding: 'utf8' })
   return out
@@ -34,7 +41,9 @@ function messagesInRange(range) {
 
 function main(args) {
   const entries =
-    args[0] === '--range' ? messagesInRange(args[1]) : [['message', readFileSync(args[0], 'utf8')]]
+    args[0] === '--range'
+      ? messagesInRange(args[1])
+      : [['message', stripComments(readFileSync(args[0], 'utf8'))]]
   let failed = false
   for (const [id, message] of entries) {
     const problems = checkCommitMessage(message)
