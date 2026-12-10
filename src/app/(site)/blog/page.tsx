@@ -1,3 +1,4 @@
+import { ArrowRight } from 'lucide-react'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -58,6 +59,10 @@ export default async function ArticlesPage() {
                   {post.excerpt && (
                     <p className="mt-2 line-clamp-3 text-sm text-ink/80">{post.excerpt}</p>
                   )}
+                  <span className="mt-auto inline-flex items-center gap-1 pt-3 text-sm font-semibold text-brand group-hover:underline">
+                    Selengkapnya
+                    <ArrowRight className="size-4" aria-hidden />
+                  </span>
                 </div>
               </li>
             ))}
