@@ -37,6 +37,28 @@ const SAVINGS = [
   },
 ] as const
 
+const HOME_FAQ = [
+  {
+    question: 'Berapa lama kapas wajah kain bisa dipakai?',
+    answer: 'Dengan perawatan yang baik, kapas wajah kain umumnya bisa dipakai sekitar dua tahun.',
+  },
+  {
+    question: 'Bagaimana cara mencuci kapas wajah kain?',
+    answer:
+      'Bilas kapas setelah dipakai, lalu rendam 20–30 menit dalam air dingin dengan sedikit deterjen atau sabun. Kapas boleh dicuci dengan mesin asalkan dimasukkan ke kantong cuci. Jemur di tempat teduh sampai benar-benar kering.',
+  },
+  {
+    question: 'Berapa pembalut kain yang dibutuhkan untuk satu siklus haid?',
+    answer:
+      'Lima sampai tujuh pembalut bila dicuci setiap hari. Untuk mencoba, mulai dari Paket Trial 3 pcs + wet bag.',
+  },
+  {
+    question: 'Pembayarannya lewat apa?',
+    answer:
+      'Pembayaran diproses oleh Midtrans melalui QRIS, transfer bank (virtual account), dompet digital, atau kartu.',
+  },
+]
+
 export default async function HomePage() {
   const [products, posts, settings, home] = await Promise.all([
     listPublicProducts(),
@@ -61,6 +83,14 @@ export default async function HomePage() {
               sameAs: SOCIALS.map((social) => social.url),
             },
             { '@type': 'WebSite', name: settings.storeName, url: env.APP_URL, inLanguage: 'id-ID' },
+            {
+              '@type': 'FAQPage',
+              mainEntity: HOME_FAQ.map((item) => ({
+                '@type': 'Question',
+                name: item.question,
+                acceptedAnswer: { '@type': 'Answer', text: item.answer },
+              })),
+            },
           ],
         }}
       />
@@ -183,6 +213,18 @@ export default async function HomePage() {
       </section>
 
       <PartnerLogos partners={home.partners} />
+
+      <section className="mx-auto max-w-3xl px-4 py-14">
+        <h2 className="text-2xl font-bold">Pertanyaan yang sering diajukan</h2>
+        <div className="mt-6 space-y-3">
+          {HOME_FAQ.map((item) => (
+            <details key={item.question} className="rounded-xl bg-white p-4 ring-1 ring-black/5">
+              <summary className="cursor-pointer font-semibold">{item.question}</summary>
+              <p className="mt-2 text-ink/80">{item.answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
 
       {posts.length > 0 && (
         <section className="mx-auto max-w-6xl px-4 py-16">
