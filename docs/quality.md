@@ -26,10 +26,13 @@ Last measured: 2026-12-10
 
 ## Known gaps
 
-| Gap                             | Risk                                          | Plan                                                        |
-| ------------------------------- | --------------------------------------------- | ----------------------------------------------------------- |
-| No least-privilege app role yet | App connects as the database owner            | Add a role with per-schema grants before launch (ADR 0001)  |
-| No coverage provider installed  | The 70% service coverage target is unmeasured | Add `@vitest/coverage-v8` as a dev dependency and a CI step |
+| Gap                                        | Risk                                            | Plan                                                                                   |
+| ------------------------------------------ | ----------------------------------------------- | -------------------------------------------------------------------------------------- |
+| No least-privilege app role yet            | App connects as the database owner              | Add a role with per-schema grants before launch (ADR 0001)                             |
+| No coverage provider installed             | The 70% service coverage target is unmeasured   | Add `@vitest/coverage-v8` as a dev dependency and a CI step                            |
+| Hero stats are hardcoded                   | "1.500+ pesanan", "4,9" and "10 merek" go stale | Read order count from the database; keep the Shopee rating in store settings           |
+| Unused `store.conversations.is_bot_active` | Dead column since the chatbot removal           | Drop it in a migration once the owner approves the destructive change                  |
+| "reusable" in product names and copy       | Foreign word in Indonesian copy                 | Kept on purpose: it is the search keyword buyers type; body copy prefers "pakai ulang" |
 
 ## Lighthouse throttling
 
