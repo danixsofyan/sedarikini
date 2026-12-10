@@ -10,6 +10,8 @@ export const mediaRepository = {
     sizeBytes: number
     alt: string | null
     createdBy: string
+    width?: number
+    height?: number
   }) {
     const [row] = await db
       .insert(media)

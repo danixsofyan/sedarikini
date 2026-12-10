@@ -1,6 +1,7 @@
 import 'server-only'
 import { fileTypeFromBuffer } from 'file-type'
 import { AppError } from '@/lib/errors'
+import { imageSize } from '@/lib/image-size'
 import { deleteObject, getObject, putObject } from '../integrations/storage'
 import { mediaRepository } from '../repositories/media.repository'
 
@@ -28,6 +29,7 @@ export async function storeImage(file: File, alt: string | null, actorId: string
       sizeBytes: data.length,
       alt,
       createdBy: actorId,
+      ...imageSize(data, detected.mime),
     })
   } catch (error) {
     await deleteObject(storageKey)
