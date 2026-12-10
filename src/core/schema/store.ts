@@ -279,8 +279,6 @@ export const orders = storeSchema.table(
     status: text('status', { enum: ORDER_STATUSES }).notNull().default('pending_payment'),
     customerId: uuid('customer_id'),
     customerName: text('customer_name').notNull(),
-    /** Legacy plain-text email; the daily cron moves it into `customerEmailEnc`. */
-    customerEmail: text('customer_email'),
     customerEmailEnc: text('customer_email_enc'),
     customerEmailHash: text('customer_email_hash'),
     customerPhoneEnc: text('customer_phone_enc'),

@@ -1,9 +1,9 @@
 import 'server-only'
 import { after } from 'next/server'
 import { ORDER_STATUS_LABELS } from '@/core/order-status'
-import { canTransition, canonicalPhone, type OrderStatusUpdate } from '@/core/validators/checkout'
+import { canTransition, type OrderStatusUpdate } from '@/core/validators/checkout'
 import { db } from '@/lib/db'
-import { blindIndex, decrypt, encrypt } from '@/lib/crypto'
+import { blindIndex, decrypt } from '@/lib/crypto'
 import { AppError } from '@/lib/errors'
 import { logger } from '@/lib/logger'
 import { mask } from '@/lib/mask'
@@ -47,32 +47,8 @@ export async function getOrderForCustomer(code: string) {
   }
 }
 
-/** The buyer's email; older orders kept it in plain text until the daily cron encrypts it. */
-export function orderEmail(order: {
-  customerEmail: string | null
-  customerEmailEnc: string | null
-}): string | null {
-  if (order.customerEmailEnc) return decrypt(order.customerEmailEnc)
-  return order.customerEmail
-}
-
-/** Encrypts plain-text emails and hashes phone numbers left by older orders, a batch at a time. */
-export async function protectLegacyContacts(limit = 200): Promise<number> {
-  const rows = await orderRepository.unprotectedContacts(limit)
-  for (const row of rows) {
-    const email = row.customerEmail
-    const phone = row.customerPhoneEnc ? decrypt(row.customerPhoneEnc) : null
-    await orderRepository.protectContacts(row.id, {
-      ...(email && {
-        customerEmail: null,
-        customerEmailEnc: encrypt(email),
-        customerEmailHash: blindIndex(email),
-      }),
-      ...(phone && { customerPhoneHash: blindIndex(canonicalPhone(phone)) }),
-    })
-  }
-  return rows.length
-}
+export const orderEmail = (order: { customerEmailEnc: string | null }) =>
+  order.customerEmailEnc ? decrypt(order.customerEmailEnc) : null
 
 export const listOrders = (status: string | null) => orderRepository.listForAdmin(status)
 

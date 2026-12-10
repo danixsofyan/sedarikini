@@ -92,6 +92,13 @@
       "when": 1796907793004,
       "tag": "0012_link_orders_to_customers",
       "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1796943979641,
+      "tag": "0013_drop_orders_customer_email",
+      "breakpoints": true
     }
   ]
 }

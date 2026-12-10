@@ -1,0 +1,1 @@
+ALTER TABLE "store"."orders" DROP COLUMN "customer_email";

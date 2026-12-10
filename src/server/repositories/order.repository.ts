@@ -1,5 +1,5 @@
 import 'server-only'
-import { and, desc, eq, inArray, isNotNull, isNull, lt, or, sql } from 'drizzle-orm'
+import { and, desc, eq, inArray, isNull, lt, or, sql } from 'drizzle-orm'
 import { PAID_STATUSES } from '@/core/order-status'
 import { orderItems, orders, payments } from '@/core/schema'
 import { db } from '@/lib/db'
@@ -142,27 +142,6 @@ export const orderRepository = {
       )
       .orderBy(desc(orders.createdAt))
       .limit(limit)
-  },
-
-  unprotectedContacts(limit: number) {
-    return db
-      .select({
-        id: orders.id,
-        customerEmail: orders.customerEmail,
-        customerPhoneEnc: orders.customerPhoneEnc,
-      })
-      .from(orders)
-      .where(
-        or(
-          isNotNull(orders.customerEmail),
-          and(isNotNull(orders.customerPhoneEnc), isNull(orders.customerPhoneHash))
-        )
-      )
-      .limit(limit)
-  },
-
-  async protectContacts(id: string, values: Partial<NewOrder>) {
-    await db.update(orders).set(values).where(eq(orders.id, id))
   },
 
   findById(id: string) {
