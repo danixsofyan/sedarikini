@@ -1,7 +1,5 @@
-import { readdirSync, readFileSync } from 'node:fs'
-import { join } from 'node:path'
-import { renderMarkdown } from '../src/lib/markdown-options.mjs'
 import { connect, requireDatabaseUrl } from './db.mjs'
+import { loadPosts } from './posts.mjs'
 
 const [POSTS_DIR] = process.argv.slice(2).filter((arg) => !arg.startsWith('--'))
 const dryRun = process.argv.includes('--dry-run')
@@ -10,87 +8,7 @@ requireDatabaseUrl(
   POSTS_DIR
 )
 
-const scalar = (raw) => {
-  const value = raw.trim()
-  if (value.startsWith('"')) return JSON.parse(value)
-  if (value.startsWith("'")) return value.slice(1, -1).replaceAll("''", "'")
-  return value
-}
-
-function parseFrontmatter(text, file) {
-  const match = text.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/)
-  if (!match) throw new Error(`${file}: missing frontmatter`)
-  const data = {}
-  let list = null
-  let item = null
-  for (const line of match[1].split('\n')) {
-    if (!line.trim()) continue
-    let m
-    if ((m = line.match(/^(\w+):\s*(.*)$/))) {
-      item = null
-      list = m[2] ? null : (data[m[1]] = [])
-      if (m[2]) data[m[1]] = scalar(m[2])
-    } else if (list && (m = line.match(/^\s+-\s+(\w+):\s+(.+)$/))) {
-      item = { [m[1]]: scalar(m[2]) }
-      list.push(item)
-    } else if (list && (m = line.match(/^\s+-\s+(.+)$/))) {
-      item = null
-      list.push(scalar(m[1]))
-    } else if (item && (m = line.match(/^\s+(\w+):\s+(.+)$/))) {
-      item[m[1]] = scalar(m[2])
-    } else {
-      throw new Error(`${file}: unsupported frontmatter line: ${line}`)
-    }
-  }
-  return { data, body: match[2].trim() }
-}
-
-function readLists(data, fail) {
-  const products = data.products ?? []
-  if (!Array.isArray(products) || products.some((slug) => typeof slug !== 'string'))
-    fail('products must be a list of slugs')
-  const faq = data.faq ?? []
-  if (
-    !Array.isArray(faq) ||
-    faq.some((entry) => typeof entry?.question !== 'string' || typeof entry?.answer !== 'string')
-  )
-    fail('faq must be a list of {question, answer}')
-  return { products, faq }
-}
-
-function loadPost(file) {
-  const { data, body } = parseFrontmatter(readFileSync(join(POSTS_DIR, file), 'utf8'), file)
-  const fail = (message) => {
-    throw new Error(`${file}: ${message}`)
-  }
-  for (const key of ['title', 'slug', 'excerpt', 'meta_title', 'meta_description', 'published_at'])
-    if (typeof data[key] !== 'string' || !data[key]) fail(`${key} is required`)
-  if (`${data.slug}.md` !== file) fail('slug must match the file name')
-  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(data.slug)) fail('slug must be kebab-case')
-  for (const key of ['title', 'meta_title'])
-    if (data[key].length > 60) fail(`${key} is longer than 60 characters`)
-  if (data.meta_description.length > 160) fail('meta_description is longer than 160 characters')
-  const publishedAt = new Date(data.published_at)
-  if (Number.isNaN(publishedAt.getTime())) fail('published_at is not a valid date')
-  const { products, faq } = readLists(data, fail)
-  return {
-    slug: data.slug,
-    title: data.title,
-    excerpt: data.excerpt,
-    metaTitle: data.meta_title,
-    metaDescription: data.meta_description,
-    publishedAt,
-    products,
-    faq: faq.map(({ question, answer }) => ({ question, answer })),
-    contentMarkdown: body,
-    contentHtml: renderMarkdown(body),
-  }
-}
-
-const posts = readdirSync(POSTS_DIR)
-  .filter((file) => file.endsWith('.md'))
-  .sort()
-  .map(loadPost)
+const posts = loadPosts(POSTS_DIR)
 
 const sql = connect()
 const ROLLBACK = Symbol('dry-run rollback')
