@@ -113,6 +113,17 @@ jobs:
       - name: Secret scan (full history)
         run: gitleaks git . --redact --no-banner
 
+      - name: Commit messages
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "$GITHUB_REF_NAME" = main ] && git cat-file -e "$BEFORE" 2>/dev/null; then
+            node scripts/check-commit-msg.mjs --range "$BEFORE..HEAD"
+          else
+            git fetch --quiet origin main
+            node scripts/check-commit-msg.mjs --range origin/main..HEAD
+          fi
+
       - uses: pnpm/action-setup@v4
 
       - uses: actions/setup-node@v4
