@@ -14,6 +14,8 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Changed
 
 - Articles page: three cards per row with a sidebar (latest articles, featured products, socials); "Blog" is now "Artikel" in the menus.
+- Fuller site footer: call to action, shop, article and contact columns. /products links back to the homepage.
+
 - The product page (/products/<slug>) now uses the storefront shell, photos and buy flow; its JSON-LD, description and FAQ stay server-rendered.
 
 - `/cart` redirects to the cart sheet on `/products`.
