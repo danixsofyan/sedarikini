@@ -19,7 +19,13 @@ import {
   removeProductImage,
   updateProduct,
 } from '@/server/services/catalog.service'
-import { createPost, deletePost, updatePost } from '@/server/services/post.service'
+import {
+  createPost,
+  deletePost,
+  removePostCover,
+  setPostCover,
+  updatePost,
+} from '@/server/services/post.service'
 import { text, toActionState, type ActionState } from './action-state'
 
 function parseJson(value: string): unknown {
@@ -167,4 +173,29 @@ export async function deletePostAction(formData: FormData) {
   const user = await requireUser('posts:write')
   await deletePost(user.id, uuid.parse(text(formData, 'id')))
   redirect('/admin/posts')
+}
+
+export async function uploadPostCoverAction(
+  _state: ActionState,
+  formData: FormData
+): Promise<ActionState> {
+  const user = await requireUser('posts:write')
+  try {
+    const id = uuid.parse(text(formData, 'id'))
+    const t = await getTranslations('posts')
+    const file = formData.get('file')
+    if (!(file instanceof File)) return { error: t('coverRequired') }
+    await setPostCover(user.id, id, file, text(formData, 'alt').trim().slice(0, 200))
+    revalidatePath(`/admin/posts/${id}`)
+    return { message: t('coverSaved') }
+  } catch (error) {
+    return toActionState(error)
+  }
+}
+
+export async function removePostCoverAction(formData: FormData) {
+  const user = await requireUser('posts:write')
+  const id = uuid.parse(text(formData, 'id'))
+  await removePostCover(user.id, id)
+  revalidatePath(`/admin/posts/${id}`)
 }

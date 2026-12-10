@@ -1,6 +1,6 @@
 import 'server-only'
 import { and, desc, eq, inArray, isNull, lte, ne, sql } from 'drizzle-orm'
-import { postProducts, posts, postTaxonomies, products, taxonomies } from '@/core/schema'
+import { media, postProducts, posts, postTaxonomies, products, taxonomies } from '@/core/schema'
 import { db } from '@/lib/db'
 import { slugify } from '@/lib/format'
 
@@ -91,6 +91,16 @@ async function relationsFor(postIds: string[]) {
   return { terms, linkedProducts }
 }
 
+// The uploaded cover, or else the first photo of the first related product that is on sale.
+const coverKey = sql<string | null>`coalesce(
+  (select m.storage_key from core.media m where m.id = posts.cover_media_id),
+  (select m.storage_key from blog.post_products pp
+    join store.products p on p.id = pp.product_id and p.deleted_at is null and p.status = 'active'
+    join store.product_images i on i.product_id = p.id
+    join core.media m on m.id = i.media_id
+    where pp.post_id = posts.id
+    order by p.created_at, i.sort_order, i.created_at limit 1))`
+
 const listColumns = {
   id: posts.id,
   slug: posts.slug,
@@ -99,6 +109,7 @@ const listColumns = {
   status: posts.status,
   publishedAt: posts.publishedAt,
   updatedAt: posts.updatedAt,
+  coverKey,
 }
 
 export const postRepository = {
@@ -114,8 +125,11 @@ export const postRepository = {
   async findPublicBySlug(slug: string) {
     const post = await db.query.posts.findFirst({ where: and(isPublic, eq(posts.slug, slug)) })
     if (!post) return null
-    const { terms, linkedProducts } = await relationsFor([post.id])
-    return { ...post, terms, linkedProducts }
+    const [{ terms, linkedProducts }, [cover]] = await Promise.all([
+      relationsFor([post.id]),
+      db.select({ coverKey }).from(posts).where(eq(posts.id, post.id)),
+    ])
+    return { ...post, coverKey: cover?.coverKey ?? null, terms, linkedProducts }
   },
 
   listAllPublicFull() {
@@ -136,8 +150,32 @@ export const postRepository = {
       where: and(eq(posts.id, id), isNull(posts.deletedAt)),
     })
     if (!post) return null
-    const { terms, linkedProducts } = await relationsFor([id])
-    return { ...post, terms, linkedProducts }
+    const [{ terms, linkedProducts }, [cover]] = await Promise.all([
+      relationsFor([id]),
+      db
+        .select({ key: media.storageKey })
+        .from(posts)
+        .innerJoin(media, eq(media.id, posts.coverMediaId))
+        .where(eq(posts.id, id)),
+    ])
+    return { ...post, uploadedCoverKey: cover?.key ?? null, terms, linkedProducts }
+  },
+
+  /** Points the post at a new cover and returns the media it replaced, for cleanup. */
+  async setCover(id: string, mediaId: string | null, actorId: string) {
+    return db.transaction(async (tx) => {
+      const [before] = await tx
+        .select({ mediaId: posts.coverMediaId, slug: posts.slug })
+        .from(posts)
+        .where(and(eq(posts.id, id), isNull(posts.deletedAt)))
+        .for('update')
+      if (!before) return null
+      await tx
+        .update(posts)
+        .set({ coverMediaId: mediaId, updatedBy: actorId })
+        .where(eq(posts.id, id))
+      return before
+    })
   },
 
   async create(

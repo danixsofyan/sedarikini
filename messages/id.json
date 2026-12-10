@@ -215,7 +215,12 @@
       "save": "Simpan artikel",
       "create": "Buat artikel"
     },
-    "saved": "Artikel tersimpan."
+    "saved": "Artikel tersimpan.",
+    "cover": "Gambar unggulan",
+    "coverHint": "Tampil di daftar blog, halaman artikel, dan pratinjau tautan. Tanpa gambar unggulan, foto produk terkait yang dipakai.",
+    "coverRequired": "Pilih berkas gambar.",
+    "coverSaved": "Gambar unggulan tersimpan.",
+    "removeCover": "Hapus gambar unggulan"
   },
   "channels": {
     "title": "Kanal marketplace",

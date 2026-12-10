@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Suspense } from 'react'
@@ -26,7 +27,11 @@ export async function generateMetadata({ params }: PageProps<'/blog/[slug]'>): P
       canonical: `/blog/${post.slug}`,
       types: { 'text/markdown': `/blog/${post.slug}.md` },
     },
-    openGraph: { type: 'article', publishedTime: post.publishedAt?.toISOString() },
+    openGraph: {
+      type: 'article',
+      publishedTime: post.publishedAt?.toISOString(),
+      images: post.coverKey ? [`/media/${post.coverKey}`] : undefined,
+    },
   }
 }
 
@@ -57,6 +62,7 @@ async function PostPageContent({ params }: { params: PageProps<'/blog/[slug]'>['
               author: { '@type': 'Organization', name: 'Sedarikini', url: env.APP_URL },
               publisher: { '@id': `${env.APP_URL}/#organization` },
               keywords: tags.map((tag) => tag.name).join(', ') || undefined,
+              image: post.coverKey ? `${env.APP_URL}/media/${post.coverKey}` : undefined,
             },
             {
               '@type': 'BreadcrumbList',
@@ -94,6 +100,18 @@ async function PostPageContent({ params }: { params: PageProps<'/blog/[slug]'>['
           Versi Markdown
         </a>
       </p>
+      {post.coverKey && (
+        <div className="relative mt-6 aspect-[1.91/1] overflow-hidden rounded-2xl bg-cream">
+          <Image
+            src={`/media/${post.coverKey}`}
+            alt=""
+            fill
+            priority
+            sizes="(min-width: 768px) 720px, 100vw"
+            className="object-cover"
+          />
+        </div>
+      )}
       {post.excerpt && <p className="mt-6 text-lg text-ink/80">{post.excerpt}</p>}
       <div className="prose-content mt-6" dangerouslySetInnerHTML={{ __html: post.contentHtml }} />
 

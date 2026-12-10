@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import { formatDate } from '@/lib/format'
 import { listPublicPosts } from '@/server/services/post.service'
@@ -19,14 +20,32 @@ export default async function BlogPage() {
       ) : (
         <ul className="mt-8 space-y-6">
           {posts.map((post) => (
-            <li key={post.slug} className="rounded-2xl bg-white p-6 ring-1 ring-black/5">
-              <Link href={`/blog/${post.slug}`} className="text-xl font-semibold hover:underline">
-                {post.title}
-              </Link>
-              {post.publishedAt && (
-                <p className="mt-1 text-sm text-ink/70">{formatDate(post.publishedAt)}</p>
+            <li
+              key={post.slug}
+              className="overflow-hidden rounded-2xl bg-white ring-1 ring-black/5"
+            >
+              {post.coverKey && (
+                <Link href={`/blog/${post.slug}`} tabIndex={-1} aria-hidden>
+                  <div className="relative aspect-[1.91/1] bg-cream">
+                    <Image
+                      src={`/media/${post.coverKey}`}
+                      alt=""
+                      fill
+                      sizes="(min-width: 768px) 720px, 100vw"
+                      className="object-cover"
+                    />
+                  </div>
+                </Link>
               )}
-              {post.excerpt && <p className="mt-3 text-ink/80">{post.excerpt}</p>}
+              <div className="p-6">
+                <Link href={`/blog/${post.slug}`} className="text-xl font-semibold hover:underline">
+                  {post.title}
+                </Link>
+                {post.publishedAt && (
+                  <p className="mt-1 text-sm text-ink/70">{formatDate(post.publishedAt)}</p>
+                )}
+                {post.excerpt && <p className="mt-3 text-ink/80">{post.excerpt}</p>}
+              </div>
             </li>
           ))}
         </ul>

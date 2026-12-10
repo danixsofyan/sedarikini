@@ -127,16 +127,34 @@ export default async function HomePage() {
           <h2 className="text-2xl font-bold">Dari blog</h2>
           <ul className="mt-6 grid gap-4 sm:grid-cols-3">
             {posts.slice(0, 3).map((post) => (
-              <li key={post.slug} className="rounded-2xl bg-white p-5 ring-1 ring-black/5">
-                <Link href={`/blog/${post.slug}`} className="font-semibold hover:underline">
-                  {post.title}
-                </Link>
-                {post.publishedAt && (
-                  <p className="mt-1 text-xs text-ink/70">{formatDate(post.publishedAt)}</p>
+              <li
+                key={post.slug}
+                className="overflow-hidden rounded-2xl bg-white ring-1 ring-black/5"
+              >
+                {post.coverKey && (
+                  <Link href={`/blog/${post.slug}`} tabIndex={-1} aria-hidden>
+                    <div className="relative aspect-[1.91/1] bg-cream">
+                      <Image
+                        src={`/media/${post.coverKey}`}
+                        alt=""
+                        fill
+                        sizes="(min-width: 640px) 33vw, 100vw"
+                        className="object-cover"
+                      />
+                    </div>
+                  </Link>
                 )}
-                {post.excerpt && (
-                  <p className="mt-2 line-clamp-3 text-sm text-ink/70">{post.excerpt}</p>
-                )}
+                <div className="p-5">
+                  <Link href={`/blog/${post.slug}`} className="font-semibold hover:underline">
+                    {post.title}
+                  </Link>
+                  {post.publishedAt && (
+                    <p className="mt-1 text-xs text-ink/70">{formatDate(post.publishedAt)}</p>
+                  )}
+                  {post.excerpt && (
+                    <p className="mt-2 line-clamp-3 text-sm text-ink/70">{post.excerpt}</p>
+                  )}
+                </div>
               </li>
             ))}
           </ul>

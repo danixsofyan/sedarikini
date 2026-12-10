@@ -5,6 +5,7 @@ import { AppError, isUniqueViolation } from '@/lib/errors'
 import { renderMarkdown } from '@/lib/markdown'
 import { auditRepository } from '../repositories/audit.repository'
 import { postRepository } from '../repositories/post.repository'
+import { removeMedia, storeImage } from './media.service'
 
 export const POSTS_TAG = 'posts'
 const postTag = (slug: string) => `post:${slug}`
@@ -76,6 +77,26 @@ export async function deletePost(actorId: string, id: string) {
   if (!deleted) throw new AppError('notFound', 'Artikel tidak ditemukan.')
   await auditRepository.record({ actorId, action: 'post.delete', entityType: 'post', entityId: id })
   invalidate(deleted.slug)
+}
+
+export async function setPostCover(actorId: string, id: string, file: File, alt: string) {
+  const stored = await storeImage(file, alt, actorId)
+  const before = await postRepository.setCover(id, stored.id, actorId)
+  if (!before) {
+    await removeMedia(stored.id)
+    throw new AppError('notFound', 'Artikel tidak ditemukan.')
+  }
+  if (before.mediaId) await removeMedia(before.mediaId)
+  await auditRepository.record({ actorId, action: 'post.cover', entityType: 'post', entityId: id })
+  invalidate(before.slug)
+}
+
+export async function removePostCover(actorId: string, id: string) {
+  const before = await postRepository.setCover(id, null, actorId)
+  if (!before) throw new AppError('notFound', 'Artikel tidak ditemukan.')
+  if (before.mediaId) await removeMedia(before.mediaId)
+  await auditRepository.record({ actorId, action: 'post.cover', entityType: 'post', entityId: id })
+  invalidate(before.slug)
 }
 
 export const listPostsForAdmin = () => postRepository.listForAdmin()
