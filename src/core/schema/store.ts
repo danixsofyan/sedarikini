@@ -498,6 +498,34 @@ export const messages = storeSchema.table(
   ]
 )
 
+/** JNE origin codes (list_origin); the store's origin is picked in Pengaturan. */
+export const jneOrigins = storeSchema.table('jne_origins', {
+  code: text('code').primaryKey(),
+  name: text('name').notNull(),
+})
+
+/** JNE destinations by village (list_dest); `search` backs the checkout area search. */
+export const jneAreas = storeSchema.table(
+  'jne_areas',
+  {
+    id: integer('id').primaryKey().generatedAlwaysAsIdentity(),
+    province: text('province').notNull(),
+    city: text('city').notNull(),
+    district: text('district').notNull(),
+    subdistrict: text('subdistrict').notNull(),
+    zipCode: text('zip_code').notNull(),
+    tariffCode: text('tariff_code').notNull(),
+    search: text('search')
+      .notNull()
+      .generatedAlwaysAs(
+        sql`lower(subdistrict || ' ' || district || ' ' || city || ' ' || province || ' ' || zip_code)`
+      ),
+  },
+  (t) => [index('idx_jne_areas_search').using('gin', sql`${t.search} gin_trgm_ops`)]
+)
+
+export type JneArea = typeof jneAreas.$inferSelect
+
 export type Product = typeof products.$inferSelect
 export type ProductVariant = typeof productVariants.$inferSelect
 export type Order = typeof orders.$inferSelect

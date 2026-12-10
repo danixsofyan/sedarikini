@@ -1,0 +1,35 @@
+name: Import JNE areas
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Count the rows without writing
+        type: boolean
+        default: true
+
+concurrency:
+  group: jne-areas
+  cancel-in-progress: false
+
+jobs:
+  import:
+    name: Load JNE origins and destinations into production
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile --prod
+
+      - name: Import JNE areas
+        run: node scripts/import-jne-areas.mjs ${{ inputs.dry_run && '--dry-run' || '' }}
