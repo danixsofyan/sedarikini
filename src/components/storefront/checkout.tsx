@@ -10,12 +10,16 @@ import { isFormEmpty } from './checkout-fields'
 import { CheckoutSummary } from './checkout-summary'
 import { Steps } from './checkout-ui'
 import { BOTTOM_BAR, CTA } from './ui'
+import { StoreHeader } from './store-header'
 import { useCheckout } from './use-checkout'
 
 const BACK =
   'flex size-12 shrink-0 items-center justify-center rounded-xl border border-neutral-200 text-neutral-700'
 
 type CheckoutState = ReturnType<typeof useCheckout>
+
+const confirmLeave = (state: CheckoutState) =>
+  isFormEmpty(state.form) || window.confirm('Alamat yang sudah diisi akan hilang. Keluar?')
 
 function EmptyCart() {
   return (
@@ -46,8 +50,7 @@ function BackButton({ state }: { state: CheckoutState }) {
     )
   }
   function leave() {
-    if (isFormEmpty(state.form) || window.confirm('Alamat yang sudah diisi akan hilang. Keluar?'))
-      router.push('/products')
+    if (confirmLeave(state)) router.push('/products')
   }
   return (
     <button type="button" onClick={leave} aria-label="Kembali ke produk" className={BACK}>
@@ -88,15 +91,35 @@ function CheckoutBar({ state, total }: { state: CheckoutState; total: number }) 
 }
 
 export function Checkout({
+  storeName,
   shippingFlatRate,
   freeShippingMinimum,
 }: {
+  storeName: string
   shippingFlatRate: number
   freeShippingMinimum: number
 }) {
   const state = useCheckout()
   const shipping = shippingCost(state.subtotal, shippingFlatRate, freeShippingMinimum)
-  if (state.lines.length === 0 && !state.submitting) return <EmptyCart />
+  return (
+    <>
+      <StoreHeader
+        storeName={storeName}
+        title="Pembayaran"
+        onLeave={(event) => {
+          if (!confirmLeave(state)) event.preventDefault()
+        }}
+      />
+      {state.lines.length === 0 && !state.submitting ? (
+        <EmptyCart />
+      ) : (
+        <CheckoutBody state={state} shipping={shipping} />
+      )}
+    </>
+  )
+}
+
+function CheckoutBody({ state, shipping }: { state: CheckoutState; shipping: number }) {
   return (
     <div className="space-y-4 p-4 pb-28">
       <Steps step={state.step} />

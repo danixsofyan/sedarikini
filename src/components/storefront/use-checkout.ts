@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { cart, cartCount, cartTotal, useCart, type CartLine } from '@/components/site/cart-store'
 import { trackEvent } from '@/components/site/pixels'
-import { EMPTY_FORM, FIELDS, type FieldError, type Form } from './checkout-fields'
+import { EMPTY_FORM, FIELDS, isFormEmpty, type FieldError, type Form } from './checkout-fields'
 
 export type Step = 'address' | 'summary'
 
@@ -24,6 +24,15 @@ function useTrackInitiate(lines: CartLine[], subtotal: number) {
       currency: 'IDR',
     })
   }, [lines, subtotal])
+}
+
+function useLeaveGuard(active: boolean) {
+  useEffect(() => {
+    if (!active) return
+    const onBeforeUnload = (event: BeforeUnloadEvent) => event.preventDefault()
+    window.addEventListener('beforeunload', onBeforeUnload)
+    return () => window.removeEventListener('beforeunload', onBeforeUnload)
+  }, [active])
 }
 
 async function postCheckout(form: Form, lines: CartLine[], idempotencyKey: string) {
@@ -50,6 +59,7 @@ export function useCheckout() {
   const idempotencyKey = useRef<string | null>(null)
   const subtotal = cartTotal(lines)
   useTrackInitiate(lines, subtotal)
+  useLeaveGuard(!isFormEmpty(form) && !submitting)
 
   async function pay() {
     setSubmitting(true)
