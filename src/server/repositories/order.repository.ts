@@ -35,6 +35,26 @@ export const orderRepository = {
     })
   },
 
+  listForCustomer(customerId: string, emailHash: string, limit = 50) {
+    return db
+      .select({
+        code: orders.code,
+        status: orders.status,
+        total: orders.total,
+        createdAt: orders.createdAt,
+      })
+      .from(orders)
+      .where(
+        and(
+          eq(orders.channel, 'web'),
+          isNull(orders.deletedAt),
+          or(eq(orders.customerId, customerId), eq(orders.customerEmailHash, emailHash))
+        )
+      )
+      .orderBy(desc(orders.createdAt))
+      .limit(limit)
+  },
+
   findByExternal(channel: 'shopee' | 'tiktok', externalOrderId: string) {
     return db.query.orders.findFirst({
       where: and(eq(orders.channel, channel), eq(orders.externalOrderId, externalOrderId)),

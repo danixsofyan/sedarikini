@@ -1,9 +1,8 @@
 import 'server-only'
 import { after } from 'next/server'
 import { ORDER_STATUS_LABELS } from '@/core/order-status'
-import { canTransition, type OrderStatusUpdate } from '@/core/validators/checkout'
+import { canTransition, canonicalPhone, type OrderStatusUpdate } from '@/core/validators/checkout'
 import { db } from '@/lib/db'
-import { canonicalPhone } from '@/core/validators/checkout'
 import { blindIndex, decrypt, encrypt } from '@/lib/crypto'
 import { AppError } from '@/lib/errors'
 import { logger } from '@/lib/logger'
@@ -12,6 +11,11 @@ import { cancelTransaction } from '../integrations/midtrans'
 import { auditRepository } from '../repositories/audit.repository'
 import { orderRepository } from '../repositories/order.repository'
 import { afterStockChange, releaseStock } from './order-stock'
+
+/** Orders a signed-in buyer placed while signed in or with the same verified email. */
+export function listCustomerOrders(customer: { id: string; email: string }) {
+  return orderRepository.listForCustomer(customer.id, blindIndex(customer.email))
+}
 
 export async function getOrderForCustomer(code: string) {
   const order = await orderRepository.findByCode(code)

@@ -60,9 +60,11 @@ async function pickShipping(
 
 type Placement = { area: Area; subtotal: number; shipping: ShippingOption }
 
+type Buyer = { visitorId: string | null; customerId: string | null }
+
 function orderValues(
   input: CheckoutInput,
-  visitorId: string | null,
+  { visitorId, customerId }: Buyer,
   code: string,
   { area, subtotal, shipping }: Placement
 ) {
@@ -70,6 +72,7 @@ function orderValues(
     code,
     channel: 'web',
     status: 'pending_payment',
+    customerId,
     customerName: input.name,
     customerEmailEnc: input.email ? encrypt(input.email) : null,
     customerEmailHash: input.email ? blindIndex(input.email) : null,
@@ -94,7 +97,7 @@ function orderValues(
 
 function placeOrder(
   input: CheckoutInput,
-  visitorId: string | null,
+  buyer: Buyer,
   code: string,
   lines: Line[],
   placement: Placement
@@ -102,7 +105,7 @@ function placeOrder(
   return db.transaction(async (tx) => {
     const created = await orderRepository.insert(
       tx,
-      orderValues(input, visitorId, code, placement),
+      orderValues(input, buyer, code, placement),
       lines.map(({ variant, qty }) => ({
         variantId: variant.id,
         productName: variant.productName,
@@ -169,7 +172,7 @@ async function cancelUnpaid(order: Order) {
   afterStockChange(released)
 }
 
-export async function checkout(input: CheckoutInput, visitorId: string | null) {
+export async function checkout(input: CheckoutInput, buyer: Buyer) {
   if (!isMidtransConfigured()) {
     throw new AppError('notConfigured', 'Pembayaran belum dikonfigurasi. Hubungi admin toko.')
   }
@@ -181,7 +184,7 @@ export async function checkout(input: CheckoutInput, visitorId: string | null) {
   const area = await findArea(input.areaId)
   const { lines, subtotal, weightGrams } = await priceLines(input.items)
   const shipping = await pickShipping(input, area, subtotal, weightGrams)
-  const order = await placeOrder(input, visitorId, newOrderCode(), lines, {
+  const order = await placeOrder(input, buyer, newOrderCode(), lines, {
     area,
     subtotal,
     shipping,

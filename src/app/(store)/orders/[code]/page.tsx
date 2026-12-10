@@ -106,6 +106,12 @@ export default async function OrderPage({ params }: PageProps<'/orders/[code]'>)
         >
           Belanja lagi
         </Link>
+        <Link
+          href="/orders"
+          className="mt-3 flex h-12 items-center justify-center text-sm font-semibold underline"
+        >
+          Semua pesanan saya
+        </Link>
       </div>
     </>
   )

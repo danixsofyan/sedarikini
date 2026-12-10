@@ -1,5 +1,6 @@
 'use client'
 
+import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import type { Form } from './checkout-fields'
 
@@ -75,9 +76,14 @@ function SignedIn({
       <span className="min-w-0 truncate">
         Masuk sebagai <strong>{customer.name}</strong> ({customer.email})
       </span>
-      <button type="button" onClick={signOut} className="shrink-0 font-semibold underline">
-        Keluar
-      </button>
+      <span className="flex shrink-0 gap-3">
+        <Link href="/orders" className="font-semibold underline">
+          Pesanan saya
+        </Link>
+        <button type="button" onClick={signOut} className="font-semibold underline">
+          Keluar
+        </button>
+      </span>
     </p>
   )
 }
