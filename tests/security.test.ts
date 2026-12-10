@@ -15,8 +15,10 @@ describe('crypto', () => {
   })
 
   it('rejects tampered ciphertext', () => {
-    const cipher = encrypt('081234567890')
-    const tampered = cipher.slice(0, -2) + (cipher.endsWith('A') ? 'B' : 'A') + cipher.slice(-1)
+    const [iv, tag, data] = encrypt('081234567890').split(':')
+    const bytes = Buffer.from(data!, 'base64')
+    bytes[0] = bytes[0]! ^ 1
+    const tampered = [iv, tag, bytes.toString('base64')].join(':')
     expect(() => decrypt(tampered)).toThrow()
   })
 
