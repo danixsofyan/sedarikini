@@ -30,7 +30,7 @@ export function mergeItems(items: CheckoutInput['items']) {
   return merged
 }
 
-async function priceLines(items: CheckoutInput['items']) {
+export async function priceLines(items: CheckoutInput['items']) {
   const merged = mergeItems(items)
   const variants = await productRepository.variantsByIds([...merged.keys()])
   if (variants.length !== merged.size) {
