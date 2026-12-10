@@ -12,7 +12,9 @@ All notable changes to this project are documented here. The format follows [Kee
 - `scripts/import-shopee-stock.mjs` copies Shopee stock from Pebisnice through inventory movements.
 
 ### Changed
+
 - Copy no longer says the products are hand-sewn or handmade in Bandung Barat; the hero shows the product count instead. "Dari blog" is now "Artikel terbaru".
+- Articles live in content/posts; the "Content sync" workflow imports them and patches store settings (WhatsApp number, tagline).
 
 - Article pages: "Semua artikel" back links, og:url and modified time, cover alt text, and long titles without the site suffix.
 

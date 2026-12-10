@@ -1,0 +1,58 @@
+name: Content sync
+
+# Run by hand: imports the articles in content/posts (scripts/import-posts.mjs) and merges store
+# settings such as the WhatsApp number (scripts/patch-settings.mjs). Start with a dry run.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Roll back after reporting what would change
+        type: boolean
+        default: true
+      import_posts:
+        description: Import content/posts
+        type: boolean
+        default: true
+      whatsapp_number:
+        description: WhatsApp number starting with 62 (empty keeps the current one)
+        type: string
+        default: ''
+      tagline:
+        description: Tagline (empty keeps the current one)
+        type: string
+        default: ''
+
+concurrency:
+  group: content-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sync content and settings
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile --prod
+
+      - name: Import articles
+        if: inputs.import_posts
+        run: node scripts/import-posts.mjs content/posts $DRY_RUN
+
+      - name: Patch settings
+        env:
+          SETTINGS_PATCH: ${{ toJSON(inputs) }}
+        run: |
+          SETTINGS_PATCH=$(node -e 'const i=JSON.parse(process.env.SETTINGS_PATCH);process.stdout.write(JSON.stringify({whatsappNumber:i.whatsapp_number,tagline:i.tagline}))') \
+            node scripts/patch-settings.mjs $DRY_RUN
