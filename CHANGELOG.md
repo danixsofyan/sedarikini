@@ -16,27 +16,23 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Changed
 
 - Homepage follows a CRO pass: concrete savings in the hero, Shopee rating as proof, a "Hitung hematnya" section, and an FAQ with FAQPage data.
-
 - Copy and all eight articles edited to standard Indonesian (EYD V, KBBI): Indonesian terms where they exist, foreign terms italicised, sentence fixes.
-
 - Copy no longer says the products are hand-sewn or handmade in Bandung Barat; the hero shows the product count instead. "Dari blog" is now "Artikel terbaru".
 - Articles live in content/posts; the "Content sync" workflow imports them and patches store settings (WhatsApp number, tagline).
-
 - Article pages: "Semua artikel" back links, og:url and modified time, cover alt text, and long titles without the site suffix.
-
 - Branded share image (Open Graph) for pages without their own photo; floating WhatsApp button when a number is set; chat widget gets a close button and tells the visitor who will answer when the assistant does not.
-
 - Articles page: three cards per row with a sidebar (latest articles, featured products, socials); "Blog" is now "Artikel" in the menus.
 - Fuller site footer: call to action, shop, article and contact columns. /products links back to the homepage.
-
 - The product page (/products/<slug>) now uses the storefront shell, photos and buy flow; its JSON-LD, description and FAQ stay server-rendered.
-
 - `/cart` redirects to the cart sheet on `/products`.
 - The homepage lists only products with stock; sold-out products come last on the catalog.
 - Smaller navbar logo, a Beranda menu item, and no llms.txt link in the footer.
+- Storefront components split to the standard size limits; the variant sheet, cart sheet, and product view load on demand, which keeps total blocking time on /products within budget.
 
 ### Fixed
 
+- Storefront dialogs close on Escape (topmost first), return focus to the button that opened them, and hide the backdrop from screen readers.
+- Leaving checkout with a filled address form asks for confirmation first.
 - The homepage hero image sits beside the copy on large screens.
 
 ## [0.1.1] - 2026-12-09
