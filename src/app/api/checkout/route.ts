@@ -15,6 +15,6 @@ export async function POST(request: NextRequest) {
     const data = await checkout(input, await visitorId())
     return NextResponse.json({ data }, { status: 201, headers: { 'Cache-Control': 'no-store' } })
   } catch (error) {
-    return handleRouteError(error, 'checkout')
+    return handleRouteError(error, 'checkout', request)
   }
 }

@@ -8,6 +8,6 @@ export async function POST(request: Request) {
     const outcome = await handleMidtransNotification(payload)
     return NextResponse.json({ data: { outcome } })
   } catch (error) {
-    return handleRouteError(error, 'webhook.midtrans')
+    return handleRouteError(error, 'webhook.midtrans', request)
   }
 }

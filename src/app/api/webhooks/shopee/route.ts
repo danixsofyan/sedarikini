@@ -8,6 +8,6 @@ export async function POST(request: Request) {
     await receiveShopeePush(rawBody, request.headers.get('authorization') ?? '')
     return new NextResponse(null, { status: 204 })
   } catch (error) {
-    return handleRouteError(error, 'webhook.shopee')
+    return handleRouteError(error, 'webhook.shopee', request)
   }
 }

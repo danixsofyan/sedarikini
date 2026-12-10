@@ -2,9 +2,10 @@ import 'server-only'
 import { NextResponse } from 'next/server'
 import { z } from 'zod'
 import { AppError, ERROR_CODES, errorBody } from '@/lib/errors'
-import { logger } from '@/lib/logger'
+import { requestLogger } from '@/lib/logger'
+import { requestId } from '@/lib/request'
 
-export function handleRouteError(error: unknown, event: string) {
+export function handleRouteError(error: unknown, event: string, request?: Request) {
   if (error instanceof AppError) {
     return NextResponse.json(errorBody(error.code, error.message), {
       status: error.status,
@@ -21,7 +22,8 @@ export function handleRouteError(error: unknown, event: string) {
       { status: 400 }
     )
   }
-  logger.error({ event, err: error }, 'request failed')
+  const log = requestLogger(request ? requestId(request.headers) : null)
+  log.error({ event, err: error }, 'request failed')
   return NextResponse.json(errorBody(ERROR_CODES.internal, 'Terjadi kesalahan. Coba lagi nanti.'), {
     status: 500,
   })
@@ -32,6 +34,9 @@ export async function readJson(request: Request, event: string): Promise<Record<
   if (typeof body === 'object' && body !== null && !Array.isArray(body)) {
     return body as Record<string, unknown>
   }
-  logger.warn({ event, reason: 'invalid_json' }, 'request body is not a json object')
+  requestLogger(requestId(request.headers)).warn(
+    { event, reason: 'invalid_json' },
+    'request body is not a json object'
+  )
   throw new AppError('validation', 'Isi permintaan harus berupa objek JSON yang valid.')
 }

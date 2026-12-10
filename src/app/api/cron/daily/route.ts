@@ -21,6 +21,6 @@ export async function GET(request: Request) {
     const expired = await expireStalePendingOrders()
     return NextResponse.json({ data: { retried, reconciled, expired } })
   } catch (error) {
-    return handleRouteError(error, 'cron.daily')
+    return handleRouteError(error, 'cron.daily', request)
   }
 }

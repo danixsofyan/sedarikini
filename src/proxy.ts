@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from 'next/server'
 import { isProduction } from '@/lib/env'
+import { REQUEST_ID_HEADER } from '@/lib/request'
 
-const REQUEST_ID_HEADER = 'x-request-id'
 const VISITOR_COOKIE = 'sdk_visitor'
 const SESSION_COOKIE = 'sdk_session'
 
