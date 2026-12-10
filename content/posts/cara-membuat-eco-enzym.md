@@ -6,6 +6,10 @@ meta_title: 'Cara Membuat Eco Enzym dari Kulit Buah: Rasio 1:3:10'
 meta_description: 'Langkah membuat eco enzym dari kulit buah dengan rasio 1:3:10: takaran, kulit buah yang cocok, wadah, perawatan selama fermentasi, dan label tanggal panen.'
 published_at: '2027-01-03T08:00:00+07:00'
 cover_source: '01-Produk/Eco enzym/foto/2025-07-20_1148_IMG_9752.JPG'
+cover: '2e59b3f4-cddb-4e7a-b71f-30e18f8cdba9.webp'
+cover_width: '1600'
+cover_height: '1200'
+cover_size: '72034'
 products:
   - 'sabun-lerak-cair-and-eco-enzyme'
 faq:

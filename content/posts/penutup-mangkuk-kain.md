@@ -6,6 +6,10 @@ meta_title: 'Penutup Mangkuk Kain: Cara Pakai di Kulkas dan Meja'
 meta_description: 'Cara memakai penutup mangkuk kain di kulkas dan meja: memilih ukuran, bahan katun atau antiair, menutup makanan di kulkas, dan mencuci agar awet.'
 published_at: '2027-01-05T08:00:00+07:00'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-08-31_0700_IMG_4221.JPG'
+cover: 'ebd86fd9-5854-4548-ac43-cc30a29f1eb2.webp'
+cover_width: '1600'
+cover_height: '1200'
+cover_size: '210424'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

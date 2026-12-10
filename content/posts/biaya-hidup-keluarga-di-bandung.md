@@ -6,6 +6,10 @@ meta_title: 'Biaya Hidup Keluarga di Bandung: Cara Menghitung per Pos'
 meta_description: 'Cara menghitung biaya hidup keluarga di Bandung per pos: tempat tinggal, makan, transportasi, listrik, air, internet, serta pos yang paling mudah dihemat.'
 published_at: '2026-12-31T08:00:00+07:00'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-02-01_1429_IMG_7637.JPG'
+cover: '4ece1f8a-82ab-4434-b0b7-58209a11ac7b.webp'
+cover_width: '1600'
+cover_height: '1200'
+cover_size: '374638'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

@@ -6,6 +6,10 @@ meta_title: 'Penutup Mangkuk Kain vs Plastic Wrap: Biaya dan Praktisnya'
 meta_description: 'Perbandingan penutup mangkuk kain vs plastic wrap: cara menghitung biayanya setahun, masa pakai, kerapatan, kepraktisan, dan kapan plastic wrap masih perlu.'
 published_at: '2027-01-08T08:00:00+07:00'
 cover_source: '01-Produk/Lainnya/foto/2026-09-28_1049_IMG_5012.JPG'
+cover: 'ef06a998-3938-4a4a-a188-7b7f67c9a362.webp'
+cover_width: '1600'
+cover_height: '1200'
+cover_size: '52952'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

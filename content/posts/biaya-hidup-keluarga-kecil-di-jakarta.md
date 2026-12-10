@@ -6,6 +6,10 @@ meta_title: 'Biaya Hidup Keluarga Kecil di Jakarta: Pos yang Dihitung'
 meta_description: 'Cara menghitung biaya hidup keluarga kecil di Jakarta: tempat tinggal, makan, transportasi harian, pendidikan anak usia dini, dan pos yang paling bisa dihemat.'
 published_at: '2027-01-06T08:00:00+07:00'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-11-08_0748_IMG_6058.JPG'
+cover: '125d0777-93ed-4273-acfd-6752f1e10171.webp'
+cover_width: '1600'
+cover_height: '900'
+cover_size: '181830'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

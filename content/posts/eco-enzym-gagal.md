@@ -6,6 +6,10 @@ meta_title: 'Eco Enzym Gagal: Tanda, Penyebab, dan Cara Menyelamatkan'
 meta_description: 'Ciri eco enzym gagal, penyebab bau busuk dan belatung, cara menyelamatkan fermentasi yang bermasalah, dan langkah mencegahnya pada pembuatan berikutnya.'
 published_at: '2027-01-08T08:00:00+07:00'
 cover_source: '01-Produk/Eco enzym/foto/2025-07-13_1343_IMG_9342.JPG'
+cover: '20db141d-2456-48a1-bc7c-96aa6d58d0cb.webp'
+cover_width: '1600'
+cover_height: '1200'
+cover_size: '32328'
 products:
   - 'sabun-lerak-cair-and-eco-enzyme'
 faq:
