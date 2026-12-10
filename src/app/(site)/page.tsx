@@ -107,8 +107,8 @@ export default async function HomePage() {
       <SavingsSection />
       <ShortsSection />
       <PartnerLogos partners={home.partners} />
-      <FaqSection />
       {posts.length > 0 && <LatestArticles posts={posts} />}
+      <FaqSection />
     </>
   )
 }

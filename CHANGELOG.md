@@ -15,6 +15,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Changed
 
+- The homepage FAQ sits below the latest articles.
 - The admin login page follows the Pebisnice login layout with the Sedarikini brand colours, a show-password toggle, and a "Lupa kata sandi?" link.
 - Products whose name starts with "[REJECT]" (Shopee-only QC seconds) are no longer listed, linked, or sold on the website.
 
