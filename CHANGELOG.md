@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Changed
+
+- CI runs Lighthouse in its own parallel jobs (mobile and desktop) with three runs per page instead of five, and a newer push to a `ci/**` branch cancels the older run. The budgets are unchanged.
+
 ## [0.3.0] - 2026-12-10
 
 ### Added

@@ -6,6 +6,11 @@ on:
   pull_request:
     branches: [main]
 
+# A newer push to a ci/** branch makes its older run pointless; main runs always finish.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
 jobs:
   lint-typecheck:
     name: Lint, Typecheck & Test
@@ -59,6 +64,48 @@ jobs:
       - name: Build
         run: pnpm build
 
+  # Runs beside lint and tests instead of after them; mobile and desktop run in parallel.
+  lighthouse:
+    name: Lighthouse (${{ matrix.form }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - form: mobile
+            config: ./lighthouserc.json
+            artifact: lighthouse-results
+          - form: desktop
+            config: ./lighthouserc.desktop.json
+            artifact: lighthouse-results-desktop
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Apply migrations
+        run: pnpm db:migrate
+
+      - name: Build
+        run: pnpm build
+
       - name: Start app and warm the pages Lighthouse measures
         env:
           APP_URL: http://localhost:3000
@@ -80,26 +127,16 @@ jobs:
           cat /tmp/next.log
           exit 1
 
-      - name: Lighthouse (mobile)
+      - name: Lighthouse (${{ matrix.form }})
         uses: treosh/lighthouse-ci-action@v12
         with:
           urls: |
             http://localhost:3000/
             http://localhost:3000/products
             http://localhost:3000/blog
-          configPath: ./lighthouserc.json
+          configPath: ${{ matrix.config }}
           uploadArtifacts: true
-
-      - name: Lighthouse (desktop)
-        uses: treosh/lighthouse-ci-action@v12
-        with:
-          urls: |
-            http://localhost:3000/
-            http://localhost:3000/products
-            http://localhost:3000/blog
-          configPath: ./lighthouserc.desktop.json
-          uploadArtifacts: true
-          artifactName: lighthouse-results-desktop
+          artifactName: ${{ matrix.artifact }}
 
   security:
     name: Secret scan & dependency audit
