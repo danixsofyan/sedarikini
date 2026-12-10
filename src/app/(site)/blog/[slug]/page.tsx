@@ -67,7 +67,7 @@ async function PostPageContent({ params }: { params: PageProps<'/blog/[slug]'>['
             {
               '@type': 'BreadcrumbList',
               itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'Blog', item: `${env.APP_URL}/blog` },
+                { '@type': 'ListItem', position: 1, name: 'Artikel', item: `${env.APP_URL}/blog` },
                 { '@type': 'ListItem', position: 2, name: post.title, item: url },
               ],
             },
@@ -88,7 +88,7 @@ async function PostPageContent({ params }: { params: PageProps<'/blog/[slug]'>['
       />
       <nav className="text-sm text-ink/70">
         <Link href="/blog" className="hover:underline">
-          Blog
+          Artikel
         </Link>
         {category && <> / {category.name}</>}
       </nav>

@@ -9,7 +9,7 @@ import { getPublicSettings } from '@/server/services/settings.service'
 const NAV = [
   { href: '/', label: 'Beranda' },
   { href: '/products', label: 'Produk' },
-  { href: '/blog', label: 'Blog' },
+  { href: '/blog', label: 'Artikel' },
 ]
 
 export default async function SiteLayout({ children }: LayoutProps<'/'>) {
