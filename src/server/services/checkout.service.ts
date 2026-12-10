@@ -107,7 +107,7 @@ async function startPayment(input: CheckoutInput, order: Order, lines: Line[], s
         quantity: qty,
       })),
       ...(shipping > 0
-        ? [{ id: 'ONGKIR', name: 'Ongkos kirim', price: shipping, quantity: 1 }]
+        ? [{ id: 'SHIPPING', name: 'Ongkos kirim', price: shipping, quantity: 1 }]
         : []),
     ],
     customer: { firstName: input.name, email: input.email, phone: input.phone },
