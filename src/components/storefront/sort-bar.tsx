@@ -11,7 +11,6 @@ const PILL_IDLE = 'bg-neutral-100 text-neutral-600'
 const SORTS: [SortBy, string][] = [
   ['popular', 'Populer'],
   ['newest', 'Terbaru'],
-  ['bestselling', 'Terlaris'],
 ]
 
 export function SortBar({
