@@ -4,7 +4,7 @@ slug: 'biaya-pembalut-setahun'
 excerpt: 'Biaya pembalut setahun untuk satu perempuan sekitar Rp300.000 dengan asumsi Rp25.000 per siklus. Pelajari cara menghitung sesuai kebiasaanmu, biaya awal pembalut kain, dan kapan selisihnya terasa.'
 meta_title: 'Biaya Pembalut Setahun: Hitungan untuk Satu Perempuan'
 meta_description: 'Hitungan biaya pembalut setahun untuk satu perempuan: jumlah pembalut per siklus, biaya per bulan dan tahun, rumus sendiri, dan biaya awal pembalut kain.'
-published_at: '2027-01-10T08:00:00+07:00'
+published_at: '2026-12-10T13:12:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

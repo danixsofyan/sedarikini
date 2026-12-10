@@ -4,7 +4,7 @@ slug: 'kado-ulang-tahun-untuk-istri'
 excerpt: 'Kado ulang tahun untuk istri paling berkesan bila menjawab kebutuhannya sehari-hari. Pelajari cara mencari tahu kebutuhannya, ide kado perawatan diri dan rumah, anggaran, dan kejutan sederhana.'
 meta_title: 'Kado Ulang Tahun untuk Istri yang Praktis dan Terpakai'
 meta_description: 'Ide kado ulang tahun untuk istri yang praktis: cara mengetahui kebutuhannya, kado perawatan diri dan rumah, menentukan anggaran, dan kejutan sederhana.'
-published_at: '2027-01-07T08:00:00+07:00'
+published_at: '2026-12-10T12:00:00+07:00'
 products:
   - 'eco-hampers-hampers-ramah-lingkungan-gift-lebaran-gift-ulang-tahun'
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'

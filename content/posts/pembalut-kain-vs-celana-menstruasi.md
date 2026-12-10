@@ -4,7 +4,7 @@ slug: 'pembalut-kain-vs-celana-menstruasi'
 excerpt: 'Pembalut kain dipasang di celana dalam, sedangkan celana menstruasi sudah punya lapisan penyerap di dalamnya. Bandingkan cara kerja, daya serap, harga, perawatan, dan cara memadukannya.'
 meta_title: 'Pembalut Kain vs Celana Menstruasi (Period Panties)'
 meta_description: 'Pembalut kain vs celana menstruasi: cara kerja, mana yang lebih fleksibel untuk haid banyak, perbandingan harga dan perawatan, serta cara memadukan keduanya.'
-published_at: '2027-01-08T08:00:00+07:00'
+published_at: '2026-12-10T12:27:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'lapisan-tambahan-pembalut-kain-insert-menspad-kain-penyerap-sedarikini'

@@ -4,7 +4,7 @@ slug: 'kapas-kain-vs-kapas-biasa'
 excerpt: 'Kapas kain vs kapas biasa: bandingkan tekstur, serat yang tertinggal di wajah, pemakaian toner, kepraktisan saat bepergian, dan kapan kapas sekali pakai masih lebih masuk akal.'
 meta_title: 'Kapas Kain vs Kapas Biasa: Mana yang Lebih Nyaman di Kulit?'
 meta_description: 'Kapas kain vs kapas biasa: beda tekstur, serat yang tertinggal di wajah, pemakaian toner, kepraktisan saat bepergian, dan kapan kapas biasa lebih masuk akal.'
-published_at: '2027-01-07T08:00:00+07:00'
+published_at: '2026-12-10T12:09:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'

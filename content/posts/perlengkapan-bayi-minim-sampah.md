@@ -4,7 +4,7 @@ slug: 'perlengkapan-bayi-minim-sampah'
 excerpt: 'Daftar perlengkapan bayi minim sampah yang benar-benar terpakai: barang sekali pakai yang bisa diganti, yang perlu disiapkan sebelum lahir, yang bisa dibeli belakangan, dan cara merawatnya.'
 meta_title: 'Perlengkapan Bayi Minim Sampah | Sedarikini'
 meta_description: 'Daftar perlengkapan bayi minim sampah: pengganti popok, tisu, dan breast pad sekali pakai, yang disiapkan sebelum lahir, anggaran awal, dan perawatannya.'
-published_at: '2026-12-15T08:00:00+07:00'
+published_at: '2026-12-10T06:36:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
   - 'washable-breast-pad-bantalan-penyerap-asi'

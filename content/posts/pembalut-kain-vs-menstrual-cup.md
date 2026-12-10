@@ -4,7 +4,7 @@ slug: 'pembalut-kain-vs-menstrual-cup'
 excerpt: 'Pembalut kain dipakai di luar tubuh seperti pembalut biasa, sedangkan menstrual cup dimasukkan ke dalam vagina. Bandingkan cara kerja, kemudahan untuk pemula, biaya, dan perawatannya.'
 meta_title: 'Pembalut Kain vs Menstrual Cup: Bedanya untuk Pemula'
 meta_description: 'Pembalut kain vs menstrual cup untuk pemula: cara kerja, mana yang lebih mudah, perbandingan biaya, kepraktisan di luar rumah, dan cara merawat masing-masing.'
-published_at: '2027-01-02T08:00:00+07:00'
+published_at: '2026-12-10T10:39:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

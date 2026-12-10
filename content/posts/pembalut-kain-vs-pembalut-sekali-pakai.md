@@ -4,7 +4,7 @@ slug: 'pembalut-kain-vs-pembalut-sekali-pakai'
 excerpt: 'Pembalut kain vs pembalut sekali pakai: bedanya ada pada bahan, rasa di kulit, biaya per tahun, dan sampah yang dihasilkan. Pelajari juga kapan pembalut sekali pakai masih masuk akal.'
 meta_title: 'Pembalut Kain vs Sekali Pakai: Kenyamanan, Biaya, Sampah'
 meta_description: 'Perbandingan pembalut kain vs pembalut sekali pakai: bahan, kenyamanan, biaya per tahun, jumlah sampah, dan kapan pembalut sekali pakai masih masuk akal.'
-published_at: '2027-01-04T08:00:00+07:00'
+published_at: '2026-12-10T11:15:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

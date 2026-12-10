@@ -4,7 +4,7 @@ slug: 'menjemur-pakaian-di-musim-hujan'
 excerpt: 'Menjemur pakaian di musim hujan agar tidak apek: peras cucian sekering mungkin, jemur di tempat berangin, beri jarak antarpakaian, dan bantu dengan kipas angin. Pelajari penyebab dan caranya.'
 meta_title: 'Menjemur Pakaian di Musim Hujan agar Tidak Apek'
 meta_description: 'Cara menjemur pakaian di musim hujan agar tidak apek: penyebab bau, memeras cucian, tempat menjemur di rumah, jarak antarpakaian, dan cara mempercepat kering.'
-published_at: '2027-01-10T08:00:00+07:00'
+published_at: '2026-12-10T13:21:00+07:00'
 products:
   - 'laundry-bag-kantong-cucian-kotor'
 faq:

@@ -4,7 +4,7 @@ slug: 'jenis-produk-menstruasi'
 excerpt: 'Kenali jenis produk menstruasi: pembalut sekali pakai, tampon, menstrual cup, celana haid, dan pembalut kain. Cara kerja, perbandingan biaya, dan cara memilih produk pertama.'
 meta_title: 'Jenis Produk Menstruasi: Pembalut, Tampon, Cup, dan Kain'
 meta_description: 'Jenis produk menstruasi: pembalut, tampon, menstrual cup, celana haid, dan pembalut kain. Cara kerja, mana yang pakai ulang, biaya, dan cara memilihnya.'
-published_at: '2026-12-24T08:00:00+07:00'
+published_at: '2026-12-10T07:57:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

@@ -4,7 +4,7 @@ slug: 'biaya-popok-bayi-sebulan'
 excerpt: 'Berapa biaya popok bayi sebulan? Hitungan popok sekali pakai dan clodi berdasarkan jumlah ganti per hari, modal awal clodi, biaya mencuci, dan kapan clodi balik modal.'
 meta_title: 'Biaya Popok Bayi Sebulan: Popok Sekali Pakai vs Clodi'
 meta_description: 'Hitung biaya popok bayi sebulan: popok sekali pakai menurut jumlah ganti per hari, modal awal clodi, biaya mencuci, waktu balik modal, dan rumus versimu.'
-published_at: '2026-12-25T08:00:00+07:00'
+published_at: '2026-12-10T08:06:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'
