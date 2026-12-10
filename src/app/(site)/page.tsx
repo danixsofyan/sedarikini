@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { ArticleSlider } from '@/components/site/article-slider'
 import { PartnerLogos } from '@/components/site/partner-logos'
 import { ProductCard } from '@/components/site/product-card'
 import { SOCIALS } from '@/components/site/social-links'
@@ -229,39 +230,25 @@ export default async function HomePage() {
       {posts.length > 0 && (
         <section className="mx-auto max-w-6xl px-4 py-16">
           <h2 className="text-2xl font-bold">Artikel terbaru</h2>
-          <ul className="mt-6 grid gap-4 sm:grid-cols-3">
-            {posts.slice(0, 3).map((post) => (
-              <li
-                key={post.slug}
-                className="overflow-hidden rounded-2xl bg-white ring-1 ring-black/5"
-              >
-                {post.coverKey && (
-                  <Link href={`/blog/${post.slug}`} tabIndex={-1} aria-hidden>
-                    <div className="relative aspect-[1.91/1] bg-cream">
-                      <Image
-                        src={`/media/${post.coverKey}`}
-                        alt=""
-                        fill
-                        sizes="(min-width: 640px) 33vw, 100vw"
-                        className="object-cover"
-                      />
-                    </div>
-                  </Link>
-                )}
-                <div className="p-5">
-                  <Link href={`/blog/${post.slug}`} className="font-semibold hover:underline">
-                    {post.title}
-                  </Link>
-                  {post.publishedAt && (
-                    <p className="mt-1 text-xs text-ink/70">{formatDate(post.publishedAt)}</p>
-                  )}
-                  {post.excerpt && (
-                    <p className="mt-2 line-clamp-3 text-sm text-ink/70">{post.excerpt}</p>
-                  )}
-                </div>
-              </li>
-            ))}
-          </ul>
+          <div className="mt-6">
+            <ArticleSlider
+              posts={posts.slice(0, 9).map((post) => ({
+                slug: post.slug,
+                title: post.title,
+                excerpt: post.excerpt,
+                coverKey: post.coverKey,
+                date: post.publishedAt ? formatDate(post.publishedAt) : null,
+              }))}
+            />
+          </div>
+          <div className="mt-8 text-center">
+            <Link
+              href="/blog"
+              className="inline-flex rounded-full bg-brand px-6 py-3 font-semibold text-white hover:opacity-90"
+            >
+              Lihat semua artikel
+            </Link>
+          </div>
         </section>
       )}
     </>
