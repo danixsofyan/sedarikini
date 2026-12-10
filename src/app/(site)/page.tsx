@@ -11,6 +11,32 @@ import { listPublicProducts } from '@/server/services/catalog.service'
 import { listPublicPosts } from '@/server/services/post.service'
 import { getPublicHome, getPublicSettings } from '@/server/services/settings.service'
 
+// Numbers match the savings articles (content/posts/hitungan-hemat-… and panduan-pembalut-kain-…).
+const SAVINGS = [
+  {
+    title: 'Kapas wajah kain',
+    rows: [
+      ['Kapas sekali pakai', 'Sekitar Rp180.000 per tahun'],
+      ['Paket kapas kain 6 pcs + pouch', 'Rp35.000, sekali beli'],
+      ['Umur pakai', 'Sekitar dua tahun'],
+    ],
+    result: 'Balik modal sekitar bulan ketiga.',
+    href: '/blog/hitungan-hemat-kapas-wajah-kain-reusable',
+    link: 'Lihat hitungan lengkapnya',
+  },
+  {
+    title: 'Pembalut kain',
+    rows: [
+      ['Ukuran', 'Pantyliner, day use, night use'],
+      ['Paket Trial 3 pcs + wet bag', 'Rp95.000'],
+      ['Ganti', 'Setiap 4–6 jam'],
+    ],
+    result: 'Hemat sekitar Rp380.000 dalam dua tahun.',
+    href: '/blog/panduan-pembalut-kain-menspad-untuk-pemula',
+    link: 'Baca panduan pembalut kain',
+  },
+] as const
+
 export default async function HomePage() {
   const [products, posts, settings, home] = await Promise.all([
     listPublicProducts(),
@@ -57,20 +83,23 @@ export default async function HomePage() {
               Sekali beli, dipakai bertahun-tahun.{' '}
               <span className="text-lime">Hemat untuk dompet, ringan untuk bumi.</span>
             </h1>
-            <p className="mt-4 max-w-xl text-white/80">{settings.tagline}</p>
+            <p className="mt-4 max-w-xl text-white/80">
+              Paket kapas wajah kain Rp35.000 bisa dipakai sekitar dua tahun. Kapas sekali pakai
+              menghabiskan sekitar Rp180.000 setiap tahun.
+            </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
                 href="/products"
                 className="rounded-full bg-lime px-6 py-3 font-semibold text-brand"
               >
-                Lihat produk
+                Belanja sekarang
               </Link>
-              <Link
-                href="/blog"
+              <a
+                href="#hemat"
                 className="rounded-full px-6 py-3 font-semibold ring-1 ring-white/40"
               >
-                Baca panduan
-              </Link>
+                Hitung hematnya
+              </a>
             </div>
             <dl className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-white/15 pt-6">
               <div>
@@ -120,6 +149,37 @@ export default async function HomePage() {
             ))}
           </div>
         )}
+      </section>
+
+      <section id="hemat" className="scroll-mt-24 bg-white">
+        <div className="mx-auto max-w-6xl px-4 py-14">
+          <h2 className="text-2xl font-bold">Hitung hematnya</h2>
+          <p className="mt-2 max-w-2xl text-ink/70">
+            Harga awalnya memang lebih tinggi, tetapi produk ini dibeli sekali dan dipakai
+            bertahun-tahun.
+          </p>
+          <div className="mt-6 grid gap-4 md:grid-cols-2">
+            {SAVINGS.map((item) => (
+              <article key={item.title} className="rounded-2xl bg-cream p-6 ring-1 ring-black/5">
+                <h3 className="text-lg font-semibold">{item.title}</h3>
+                <dl className="mt-4 space-y-2 text-sm">
+                  {item.rows.map(([label, value]) => (
+                    <div key={label} className="flex justify-between gap-4">
+                      <dt className="text-ink/70">{label}</dt>
+                      <dd className="text-right font-semibold">{value}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <p className="mt-4 rounded-xl bg-brand px-4 py-3 text-sm font-semibold text-lime">
+                  {item.result}
+                </p>
+                <Link href={item.href} className="mt-3 inline-block text-sm text-brand underline">
+                  {item.link}
+                </Link>
+              </article>
+            ))}
+          </div>
+        </div>
       </section>
 
       <PartnerLogos partners={home.partners} />

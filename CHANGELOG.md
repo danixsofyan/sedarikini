@@ -13,6 +13,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Changed
 
+- Homepage shows concrete savings in the hero and a "Hitung hematnya" section.
 - Copy and all eight articles edited to standard Indonesian (EYD V, KBBI): Indonesian terms where they exist, foreign terms italicised, sentence fixes.
 
 - Copy no longer says the products are hand-sewn or handmade in Bandung Barat; the hero shows the product count instead. "Dari blog" is now "Artikel terbaru".
