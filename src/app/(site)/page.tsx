@@ -81,15 +81,27 @@ function LatestArticles({ posts }: { posts: Post[] }) {
 const HERO_ALT = 'Pembalut kain reusable Sedarikini dalam enam warna'
 
 function heroSlides(hero: { key: string } | null, products: Product[]): HeroSlide[] {
-  const productSlides = products
-    .filter((product) => product.totalStock > 0 && product.imageKey)
+  const inStock = products.filter((product) => product.totalStock > 0 && product.imageKey)
+  // The hero photo shows the cloth pads, so it links to that product and the
+  // pads are not repeated among the product slides.
+  const pads = hero ? inStock.find((product) => product.slug.includes('pembalut-kain')) : undefined
+  const cover = hero
+    ? [
+        {
+          src: mediaUrl(hero.key),
+          alt: HERO_ALT,
+          href: pads ? `/products/${pads.slug}` : '/products',
+        },
+      ]
+    : []
+  const productSlides = inStock
+    .filter((product) => !(pads && product.slug.includes('pembalut-kain')))
     .slice(0, 5)
     .map((product) => ({
       src: mediaUrl(product.imageKey!),
       alt: product.name,
-      href: `/products?product=${product.slug}`,
+      href: `/products/${product.slug}`,
     }))
-  const cover = hero ? [{ src: mediaUrl(hero.key), alt: HERO_ALT, href: '/products' }] : []
   return [...cover, ...productSlides]
 }
 
