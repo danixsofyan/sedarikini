@@ -3,7 +3,8 @@ import { after } from 'next/server'
 import { ORDER_STATUS_LABELS } from '@/core/order-status'
 import { canTransition, type OrderStatusUpdate } from '@/core/validators/checkout'
 import { db } from '@/lib/db'
-import { decrypt } from '@/lib/crypto'
+import { canonicalPhone } from '@/core/validators/checkout'
+import { blindIndex, decrypt, encrypt } from '@/lib/crypto'
 import { AppError } from '@/lib/errors'
 import { logger } from '@/lib/logger'
 import { mask } from '@/lib/mask'
@@ -42,6 +43,33 @@ export async function getOrderForCustomer(code: string) {
   }
 }
 
+/** The buyer's email; older orders kept it in plain text until the daily cron encrypts it. */
+export function orderEmail(order: {
+  customerEmail: string | null
+  customerEmailEnc: string | null
+}): string | null {
+  if (order.customerEmailEnc) return decrypt(order.customerEmailEnc)
+  return order.customerEmail
+}
+
+/** Encrypts plain-text emails and hashes phone numbers left by older orders, a batch at a time. */
+export async function protectLegacyContacts(limit = 200): Promise<number> {
+  const rows = await orderRepository.unprotectedContacts(limit)
+  for (const row of rows) {
+    const email = row.customerEmail
+    const phone = row.customerPhoneEnc ? decrypt(row.customerPhoneEnc) : null
+    await orderRepository.protectContacts(row.id, {
+      ...(email && {
+        customerEmail: null,
+        customerEmailEnc: encrypt(email),
+        customerEmailHash: blindIndex(email),
+      }),
+      ...(phone && { customerPhoneHash: blindIndex(canonicalPhone(phone)) }),
+    })
+  }
+  return rows.length
+}
+
 export const listOrders = (status: string | null) => orderRepository.listForAdmin(status)
 
 export async function getOrderForAdmin(id: string) {
@@ -54,6 +82,7 @@ export async function getOrderForAdmin(id: string) {
   return {
     ...order,
     phone: order.customerPhoneEnc ? decrypt(order.customerPhoneEnc) : null,
+    email: orderEmail(order),
     address: order.shippingAddressEnc ? decrypt(order.shippingAddressEnc) : null,
     items,
     payment,

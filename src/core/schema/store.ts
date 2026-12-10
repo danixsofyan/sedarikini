@@ -278,8 +278,12 @@ export const orders = storeSchema.table(
     externalOrderId: text('external_order_id'),
     status: text('status', { enum: ORDER_STATUSES }).notNull().default('pending_payment'),
     customerName: text('customer_name').notNull(),
+    /** Legacy plain-text email; the daily cron moves it into `customerEmailEnc`. */
     customerEmail: text('customer_email'),
+    customerEmailEnc: text('customer_email_enc'),
+    customerEmailHash: text('customer_email_hash'),
     customerPhoneEnc: text('customer_phone_enc'),
+    customerPhoneHash: text('customer_phone_hash'),
     shippingAddressEnc: text('shipping_address_enc'),
     shippingCity: text('shipping_city'),
     shippingPostalCode: text('shipping_postal_code'),
@@ -316,6 +320,8 @@ export const orders = storeSchema.table(
       .on(t.status, t.createdAt.desc())
       .where(sql`${t.deletedAt} is null`),
     index('idx_orders_channel_account_id').on(t.channelAccountId),
+    index('idx_orders_customer_email_hash').on(t.customerEmailHash),
+    index('idx_orders_customer_phone_hash').on(t.customerPhoneHash),
     statusCheck('chk_orders_channel', 'channel', SALES_CHANNELS),
     statusCheck('chk_orders_status', 'status', ORDER_STATUSES),
     check(

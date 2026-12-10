@@ -8,6 +8,7 @@ import {
   reconcileShopee,
   retryPendingEvents,
 } from '@/server/services/channel-sync.service'
+import { protectLegacyContacts } from '@/server/services/order.service'
 import { expireStalePendingOrders } from '@/server/services/payment.service'
 
 export async function GET(request: Request) {
@@ -19,7 +20,8 @@ export async function GET(request: Request) {
     const retried = await retryPendingEvents()
     const reconciled = isShopeeReady() ? await reconcileShopee() : []
     const expired = await expireStalePendingOrders()
-    return NextResponse.json({ data: { retried, reconciled, expired } })
+    const protectedContacts = await protectLegacyContacts()
+    return NextResponse.json({ data: { retried, reconciled, expired, protectedContacts } })
   } catch (error) {
     return handleRouteError(error, 'cron.daily', request)
   }

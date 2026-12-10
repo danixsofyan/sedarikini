@@ -2,7 +2,7 @@ import 'server-only'
 import { randomBytes } from 'node:crypto'
 import type { CheckoutInput } from '@/core/validators/checkout'
 import { db } from '@/lib/db'
-import { encrypt } from '@/lib/crypto'
+import { blindIndex, encrypt } from '@/lib/crypto'
 import { env } from '@/lib/env'
 import { AppError } from '@/lib/errors'
 import { createSnapTransaction, isMidtransConfigured } from '../integrations/midtrans'
@@ -71,8 +71,10 @@ function orderValues(
     channel: 'web',
     status: 'pending_payment',
     customerName: input.name,
-    customerEmail: input.email,
+    customerEmailEnc: input.email ? encrypt(input.email) : null,
+    customerEmailHash: input.email ? blindIndex(input.email) : null,
     customerPhoneEnc: encrypt(input.phone),
+    customerPhoneHash: blindIndex(input.phone),
     shippingAddressEnc: encrypt(
       `${input.address}, ${titleCase(area.subdistrict)}, ${titleCase(area.district)}`
     ),

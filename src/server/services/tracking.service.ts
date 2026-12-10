@@ -4,6 +4,7 @@ import { env } from '@/lib/env'
 import { logger } from '@/lib/logger'
 import { sendMetaPurchase, sendTiktokPurchase, type PurchaseEvent } from '../integrations/ad-events'
 import { orderRepository } from '../repositories/order.repository'
+import { orderEmail } from './order.service'
 import { settingsRepository } from '../repositories/settings.repository'
 
 export async function trackPurchase(orderId: string) {
@@ -17,7 +18,7 @@ export async function trackPurchase(orderId: string) {
     eventId: order.code,
     eventTime: order.paidAt ?? new Date(),
     value: order.total,
-    email: order.customerEmail,
+    email: orderEmail(order),
     phone: decrypt(order.customerPhoneEnc),
     ipAddress: null,
     userAgent: null,

@@ -21,7 +21,7 @@ async function ShippingSection({ order }: { order: Order }) {
       <p className="mt-2 text-sm">
         {order.customerName}
         {order.phone && <> · {order.phone}</>}
-        {order.customerEmail && <> · {order.customerEmail}</>}
+        {order.email && <> · {order.email}</>}
       </p>
       {order.address && <p className="mt-1 text-sm whitespace-pre-wrap">{order.address}</p>}
       <p className="text-sm">
