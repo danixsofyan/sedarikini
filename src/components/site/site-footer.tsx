@@ -1,6 +1,7 @@
+import { MapPin } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { INSTAGRAM_URL, SocialLinks } from '@/components/site/social-links'
+import { BrandIcon, INSTAGRAM, SocialLinks, WHATSAPP_PATH } from '@/components/site/social-links'
 
 type FooterProps = {
   storeName: string
@@ -28,22 +29,32 @@ function FooterCta() {
   )
 }
 
+const CONTACT_LINK = 'flex items-center gap-2 hover:text-lime'
+const MAPS_URL = 'https://maps.app.goo.gl/5sgwx8CpBfyQ3k8D7'
+
 function ContactColumn({ whatsappNumber }: { whatsappNumber: string | null }) {
   return (
     <FooterColumn title="Hubungi kami">
       {whatsappNumber && (
         <li>
-          <a className="hover:text-lime" href={`https://wa.me/${whatsappNumber}`} rel="noopener">
+          <a className={CONTACT_LINK} href={`https://wa.me/${whatsappNumber}`} rel="noopener">
+            <BrandIcon path={WHATSAPP_PATH} className="size-4 shrink-0" />
             WhatsApp +{whatsappNumber}
           </a>
         </li>
       )}
       <li>
-        <a className="hover:text-lime" href={INSTAGRAM_URL} target="_blank" rel="noopener">
+        <a className={CONTACT_LINK} href={INSTAGRAM.url} target="_blank" rel="noopener">
+          <BrandIcon path={INSTAGRAM.path} className="size-4 shrink-0" />
           Instagram @sedarikini
         </a>
       </li>
-      <li>Bandung Barat, Jawa Barat</li>
+      <li>
+        <a className={CONTACT_LINK} href={MAPS_URL} target="_blank" rel="noopener">
+          <MapPin className="size-4 shrink-0" aria-hidden />
+          Bandung Barat, Jawa Barat
+        </a>
+      </li>
     </FooterColumn>
   )
 }
