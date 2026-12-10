@@ -4,6 +4,23 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Added
+
+- Pebisnice-style, mobile-first storefront on `/products`: tabs, sorting, quick add, variant sheet, product view, cart sheet, and a sticky checkout bar (ADR 0010).
+- Step-by-step checkout (Alamat, Ringkasan, Bayar) and the order status page in the storefront layout.
+- Featured images for articles, with a related product photo as the fallback.
+- `scripts/import-shopee-stock.mjs` copies Shopee stock from Pebisnice through inventory movements.
+
+### Changed
+
+- `/cart` redirects to the cart sheet on `/products`.
+- The homepage lists only products with stock; sold-out products come last on the catalog.
+- Smaller navbar logo, a Beranda menu item, and no llms.txt link in the footer.
+
+### Fixed
+
+- The homepage hero image sits beside the copy on large screens.
+
 ## [0.1.1] - 2026-12-09
 
 ### Fixed
