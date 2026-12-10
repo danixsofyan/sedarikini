@@ -91,7 +91,6 @@ async function relationsFor(postIds: string[]) {
   return { terms, linkedProducts }
 }
 
-// The uploaded cover, or else the first photo of the first related product that is on sale.
 const coverKey = sql<string | null>`coalesce(
   (select m.storage_key from core.media m where m.id = posts.cover_media_id),
   (select m.storage_key from blog.post_products pp
@@ -161,7 +160,6 @@ export const postRepository = {
     return { ...post, uploadedCoverKey: cover?.key ?? null, terms, linkedProducts }
   },
 
-  /** Points the post at a new cover and returns the media it replaced, for cleanup. */
   async setCover(id: string, mediaId: string | null, actorId: string) {
     return db.transaction(async (tx) => {
       const [before] = await tx

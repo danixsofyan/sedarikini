@@ -16,7 +16,6 @@ export type ArticleSlide = {
 const ARROW =
   'flex size-10 items-center justify-center rounded-full bg-white text-brand shadow ring-1 ring-black/10 hover:bg-brand hover:text-white'
 
-/** Horizontally scrolling article cards with snap points; the arrows scroll one card at a time. */
 export function ArticleSlider({ posts }: { posts: ArticleSlide[] }) {
   const track = useRef<HTMLUListElement>(null)
   const scroll = (direction: 1 | -1) => {

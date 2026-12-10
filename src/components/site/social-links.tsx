@@ -1,4 +1,3 @@
-// Sedarikini's social profiles; also listed as `sameAs` in the Organization JSON-LD.
 export const SOCIALS = [
   {
     name: 'Instagram',

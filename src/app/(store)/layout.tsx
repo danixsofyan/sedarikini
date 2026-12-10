@@ -2,8 +2,6 @@ import type { CSSProperties } from 'react'
 import { Pixels } from '@/components/site/pixels'
 import { getPublicSettings } from '@/server/services/settings.service'
 
-// Brand colours for the storefront, which follows the Pebisnice storefront layout: a phone-width
-// column centred on wide screens, so the shop reads the same on a phone and a laptop.
 const BRAND = {
   '--sf-primary': '#012b26',
   '--sf-fg': '#bde513',

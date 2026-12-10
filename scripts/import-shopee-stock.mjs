@@ -1,6 +1,3 @@
-// One-off: copy Shopee stock into the web catalog. Pebisnice keeps each variant's Shopee stock in
-// `product_variants.platform_stock`, synced from the Shopee API; this reads it (read-only) and sets
-// the matching web variant, found by the SKU in the map, through an `inventory_movements` row.
 import { readFileSync } from 'node:fs'
 import postgres from 'postgres'
 

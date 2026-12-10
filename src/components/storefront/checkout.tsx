@@ -99,7 +99,6 @@ function Steps({ step }: { step: Step }) {
   )
 }
 
-/** Checkout in the Pebisnice storefront style: address, then summary, then Midtrans payment. */
 export function Checkout({
   shippingFlatRate,
   freeShippingMinimum,

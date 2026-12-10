@@ -28,7 +28,6 @@ import { addToCart } from './add-to-cart'
 export const CTA =
   'flex h-12 items-center justify-center gap-2 rounded-xl bg-[var(--sf-primary)] px-5 text-sm font-semibold text-[var(--sf-fg)] shadow-sm transition active:scale-[0.98] disabled:opacity-40'
 
-/** Product photo, or a tile with the initial when the product has none. */
 export function ProductThumb({
   src,
   name,
@@ -58,7 +57,6 @@ export function ProductThumb({
   )
 }
 
-/** Dimmed backdrop with a bottom sheet capped to the storefront width. */
 function Sheet({
   label,
   onClose,
@@ -319,7 +317,6 @@ export function CartSheet({
   )
 }
 
-/** Sticky bar: cart button, subtotal, and Checkout, like the Pebisnice storefront. */
 export function BottomBar({ lines, onOpenCart }: { lines: CartLine[]; onOpenCart: () => void }) {
   const count = lines.reduce((sum, line) => sum + line.qty, 0)
   return (
@@ -426,7 +423,6 @@ export function PhotoCarousel({ product }: { product: ProductGroup }) {
   )
 }
 
-/** Full-screen product view opened from a card: photos, price, summary, and a sticky Beli bar. */
 export function ProductDetailView({
   product,
   onClose,

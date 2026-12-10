@@ -12,7 +12,6 @@ import { listPublicProducts } from '@/server/services/catalog.service'
 import { listPublicPosts } from '@/server/services/post.service'
 import { getPublicHome, getPublicSettings } from '@/server/services/settings.service'
 
-// Numbers match the savings articles (content/posts/hitungan-hemat-… and panduan-pembalut-kain-…).
 const SAVINGS = [
   {
     title: 'Kapas wajah kain',

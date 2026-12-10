@@ -14,11 +14,6 @@ import {
 } from './catalog'
 import { CTA, CartSheet, PhotoCarousel, VariantSheet } from './sheets'
 
-/**
- * The shareable product page (/products/<slug>) in the storefront shell: the same photos, price
- * and buy flow as the detail view on /products, plus the long description and FAQ passed in as
- * server-rendered children.
- */
 export function ProductPageView({
   product,
   rows,

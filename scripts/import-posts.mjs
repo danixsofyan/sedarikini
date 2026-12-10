@@ -31,7 +31,6 @@ const sanitizeOptions = {
 const renderMarkdown = (markdown) =>
   sanitizeHtml(marked.parse(markdown, { async: false }), sanitizeOptions)
 
-// ponytail: YAML subset only (scalars, lists of scalars, lists of flat maps); add the `yaml` package if frontmatter grows.
 const scalar = (raw) => {
   const value = raw.trim()
   if (value.startsWith('"')) return JSON.parse(value)
@@ -145,7 +144,6 @@ try {
           meta_description: post.metaDescription,
         }
         const columns = Object.keys(row)
-        // Only touch updated_at when something changed, so re-runs keep the "Diperbarui" date.
         await tx`
           insert into blog.posts ${tx(row)}
           on conflict (slug) where deleted_at is null do update set

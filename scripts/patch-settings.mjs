@@ -1,7 +1,5 @@
 import postgres from 'postgres'
 
-// Merges a JSON patch into the store settings row (core.settings, key "store"). Keys left out keep
-// their value; the app fills anything missing from DEFAULT_SETTINGS. Only these keys are accepted.
 const ALLOWED = new Set(['tagline', 'whatsappNumber'])
 
 const dryRun = process.argv.includes('--dry-run')

@@ -41,7 +41,6 @@ const nextConfig: NextConfig = {
   },
   headers: async () => [{ source: '/:path*', headers: securityHeaders }],
   rewrites: async () => [{ source: '/blog/:slug.md', destination: '/blog-md/:slug' }],
-  // The cart is a sheet inside the storefront now; old links open it there.
   redirects: async () => [
     { source: '/cart', destination: '/products?keranjang=1', permanent: false },
   ],

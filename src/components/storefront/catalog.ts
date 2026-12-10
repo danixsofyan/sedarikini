@@ -1,6 +1,5 @@
 import { formatRupiah } from '@/lib/format'
 
-/** One sellable variant, as the storefront query returns it (product fields repeat per row). */
 export type StorefrontVariant = {
   variantId: string
   productId: string
@@ -71,7 +70,6 @@ export function groupByCategory(products: ProductGroup[]): [string, ProductGroup
 const minPrice = (product: ProductGroup) =>
   Math.min(...product.variants.map((variant) => variant.price))
 
-/** Populer keeps the server order (newest first); the other sorts work like Shopee's. */
 export function sortProducts(list: ProductGroup[], sortBy: SortBy, priceAsc: boolean) {
   const sorted = [...list]
   if (sortBy === 'terbaru') sorted.sort((a, b) => b.createdAt.localeCompare(a.createdAt))
@@ -81,7 +79,6 @@ export function sortProducts(list: ProductGroup[], sortBy: SortBy, priceAsc: boo
   return sorted
 }
 
-/** The cheapest price, like Shopee cards; the variant count says there are other options. */
 export const priceLabel = (product: ProductGroup) => formatRupiah(minPrice(product))
 
 export function priceRangeLabel(product: ProductGroup) {
@@ -91,7 +88,6 @@ export function priceRangeLabel(product: ProductGroup) {
   return min === max ? formatRupiah(min) : `${formatRupiah(min)} – ${formatRupiah(max)}`
 }
 
-/** Strikethrough price of the cheapest variant, when it is higher than that variant's price. */
 export function compareLabel(product: ProductGroup) {
   const cheapest = product.variants.reduce((a, b) => (a.price <= b.price ? a : b))
   return cheapest.compareAtPrice && cheapest.compareAtPrice > cheapest.price

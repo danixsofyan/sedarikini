@@ -28,7 +28,6 @@ const SORTS: [SortBy, string][] = [
   ['terlaris', 'Terlaris'],
 ]
 
-/** Keeps `?produk=<slug>` in step with the open detail view, so it can be shared and Back closes it. */
 function useDetailParam(bySlug: Map<string, ProductGroup>) {
   const [detailSlug, setDetailSlug] = useState<string | null>(null)
   useEffect(() => {
@@ -208,7 +207,6 @@ export function Storefront({ rows }: { rows: StorefrontVariant[] }) {
   const detail = useDetailParam(bySlug)
   const lines = useCart()
 
-  // `?keranjang=1` (the header's cart link and the old /cart URL) opens the cart sheet.
   useEffect(() => {
     const params = new URLSearchParams(window.location.search)
     if (params.get('keranjang') !== '1') return

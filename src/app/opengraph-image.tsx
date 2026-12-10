@@ -2,8 +2,6 @@ import { readFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { ImageResponse } from 'next/og'
 
-// The share card for pages without their own photo (homepage, product list, articles list).
-// Product and article pages set their own image in generateMetadata.
 export const alt = 'Sedarikini — produk rumah tangga reusable yang hemat dan awet'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
