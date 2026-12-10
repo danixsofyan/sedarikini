@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { mediaUrl } from '@/lib/media-url'
 import type { HomeImage } from '@/server/services/settings.service'
 
 export function PartnerLogos({ partners }: { partners: (HomeImage & { name: string })[] }) {
@@ -14,7 +15,7 @@ export function PartnerLogos({ partners }: { partners: (HomeImage & { name: stri
           {partners.map((partner) => (
             <li key={partner.name} className="flex h-16 items-center justify-center">
               <Image
-                src={`/media/${partner.key}`}
+                src={mediaUrl(partner.key)}
                 alt={partner.name}
                 width={partner.width}
                 height={partner.height}

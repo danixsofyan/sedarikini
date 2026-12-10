@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { SocialLinks } from '@/components/site/social-links'
 import { formatRupiah } from '@/lib/format'
+import { mediaUrl } from '@/lib/media-url'
 
 const BOX = 'rounded-2xl bg-white p-5 ring-1 ring-black/5'
 
@@ -23,7 +24,7 @@ function ThumbLink({
         <span className="relative size-14 shrink-0 overflow-hidden rounded-xl bg-brand/5">
           {imageKey && (
             <Image
-              src={`/media/${imageKey}`}
+              src={mediaUrl(imageKey)}
               alt=""
               fill
               sizes="56px"

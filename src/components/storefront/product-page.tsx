@@ -3,11 +3,12 @@
 import { ArrowLeft, ShoppingCart } from 'lucide-react'
 import Link from 'next/link'
 import { useMemo, useState, type ReactNode } from 'react'
-import { useCart } from '@/components/site/cart-store'
+import { cartCount, useCart } from '@/components/site/cart-store'
 import { addToCart } from './add-to-cart'
 import {
   compareLabel,
   priceRangeLabel,
+  singleVariant,
   totalStock,
   type ProductGroup,
   type StorefrontVariant,
@@ -107,11 +108,11 @@ export function ProductPageView({
     () => new Map([...rows, ...product.variants].map((row) => [row.variantId, row])),
     [rows, product]
   )
-  const count = lines.reduce((sum, line) => sum + line.qty, 0)
+  const count = cartCount(lines)
   const stock = totalStock(product)
 
   function buy() {
-    const single = product.variants.length === 1 ? product.variants[0]! : null
+    const single = singleVariant(product)
     if (!single) return setSheetOpen(true)
     addToCart(single, 1)
     setCartOpen(true)

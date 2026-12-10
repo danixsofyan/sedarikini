@@ -7,6 +7,7 @@ import { ProductDetails } from '@/components/storefront/product-details'
 import { ProductPageView } from '@/components/storefront/product-page'
 import { env } from '@/lib/env'
 import { breadcrumbs, optionalFaqPage } from '@/lib/json-ld'
+import { mediaUrl } from '@/lib/media-url'
 import { getPublicProduct, listStorefront } from '@/server/services/catalog.service'
 
 const PLACEHOLDER = '__empty'
@@ -28,7 +29,7 @@ export async function generateMetadata({
     title: product.metaTitle ?? product.name,
     description: product.metaDescription ?? product.summary ?? undefined,
     alternates: { canonical: `/products/${product.slug}` },
-    openGraph: { images: image ? [`/media/${image.storageKey}`] : undefined },
+    openGraph: { images: image ? [mediaUrl(image.storageKey)] : undefined },
   }
 }
 
@@ -70,7 +71,7 @@ function productJsonLd(product: Product) {
         name: product.name,
         description: product.summary ?? product.metaDescription ?? product.name,
         url,
-        image: product.images.map((image) => `${env.APP_URL}/media/${image.storageKey}`),
+        image: product.images.map((image) => `${env.APP_URL}${mediaUrl(image.storageKey)}`),
         brand: { '@type': 'Brand', name: 'Sedarikini' },
         sku: product.variants[0]?.sku,
         offers: product.variants.map((variant) => ({

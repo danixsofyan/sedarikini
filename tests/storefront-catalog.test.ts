@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { cartCount, type CartLine } from '@/components/site/cart-store'
 import {
   compareLabel,
   groupByCategory,
@@ -6,6 +7,7 @@ import {
   OTHER_CATEGORY,
   priceLabel,
   priceRangeLabel,
+  singleVariant,
   sortProducts,
   type StorefrontVariant,
 } from '@/components/storefront/catalog'
@@ -68,5 +70,17 @@ describe('storefront catalog', () => {
     expect(compareLabel(kapas!)).toBeNull()
     expect(compareLabel(groupProducts([rows[0]!])[0]!)).toBe('Rp9.000')
     expect(priceRangeLabel(menspad!)).toBe('Rp25.000')
+  })
+
+  it('returns the only variant, or null when there are several', () => {
+    const [kapas, menspad] = groupProducts(rows)
+    expect(singleVariant(kapas!)).toBeNull()
+    expect(singleVariant(menspad!)?.variantId).toBe('b1')
+  })
+
+  it('counts cart items by quantity', () => {
+    const line = (qty: number) => ({ qty }) as CartLine
+    expect(cartCount([])).toBe(0)
+    expect(cartCount([line(2), line(3)])).toBe(5)
   })
 })

@@ -1,8 +1,9 @@
 'use client'
 
 import { Plus } from 'lucide-react'
+import { mediaUrl } from '@/lib/media-url'
 import { addToCart } from './add-to-cart'
-import { compareLabel, mediaUrl, priceLabel, type ProductGroup } from './catalog'
+import { compareLabel, priceLabel, singleVariant, type ProductGroup } from './catalog'
 import { ProductThumb } from './ui'
 
 function CardBody({
@@ -14,7 +15,7 @@ function CardBody({
   index: number
   inCart: number
 }) {
-  const single = product.variants.length === 1 ? product.variants[0]! : null
+  const single = singleVariant(product)
   const compare = compareLabel(product)
   return (
     <>
@@ -48,7 +49,7 @@ function CardBody({
   )
 }
 
-export function ProductCard({
+export function StoreProductCard({
   product,
   index,
   inCart,
@@ -61,7 +62,7 @@ export function ProductCard({
   onOpen: () => void
   onPick: () => void
 }) {
-  const single = product.variants.length === 1 ? product.variants[0]! : null
+  const single = singleVariant(product)
   return (
     <div
       className={`relative overflow-hidden rounded-xl bg-white shadow-sm ${inCart > 0 ? 'ring-2 ring-[var(--sf-light)]' : 'ring-1 ring-neutral-100'}`}

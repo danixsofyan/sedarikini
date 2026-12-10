@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { cart, cartTotal, useCart, type CartLine } from '@/components/site/cart-store'
+import { cart, cartCount, cartTotal, useCart, type CartLine } from '@/components/site/cart-store'
 import { trackEvent } from '@/components/site/pixels'
 import { EMPTY_FORM, FIELDS, type FieldError, type Form } from './checkout-fields'
 
@@ -19,7 +19,7 @@ function useTrackInitiate(lines: CartLine[], subtotal: number) {
     tracked.current = true
     trackEvent('InitiateCheckout', {
       content_ids: lines.map((line) => line.sku),
-      num_items: lines.reduce((sum, line) => sum + line.qty, 0),
+      num_items: cartCount(lines),
       value: subtotal,
       currency: 'IDR',
     })

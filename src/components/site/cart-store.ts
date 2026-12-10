@@ -79,3 +79,5 @@ export const cart = {
 
 export const cartTotal = (lines: CartLine[]) =>
   lines.reduce((sum, line) => sum + line.price * line.qty, 0)
+
+export const cartCount = (lines: CartLine[]) => lines.reduce((sum, line) => sum + line.qty, 0)

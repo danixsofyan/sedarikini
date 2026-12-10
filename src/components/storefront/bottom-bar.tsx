@@ -1,15 +1,14 @@
 'use client'
 
 import { ShoppingCart } from 'lucide-react'
-import Link from 'next/link'
-import { cartTotal, type CartLine } from '@/components/site/cart-store'
+import { cartCount, cartTotal, type CartLine } from '@/components/site/cart-store'
 import { formatRupiah } from '@/lib/format'
-import { CTA } from './ui'
+import { BOTTOM_BAR, CheckoutLink } from './ui'
 
 export function BottomBar({ lines, onOpenCart }: { lines: CartLine[]; onOpenCart: () => void }) {
-  const count = lines.reduce((sum, line) => sum + line.qty, 0)
+  const count = cartCount(lines)
   return (
-    <div className="fixed bottom-0 left-1/2 z-30 w-full max-w-md -translate-x-1/2 border-t border-neutral-200 bg-white/95 p-3 backdrop-blur">
+    <div className={BOTTOM_BAR}>
       <div className="flex items-center gap-3">
         <button
           type="button"
@@ -30,15 +29,7 @@ export function BottomBar({ lines, onOpenCart }: { lines: CartLine[]; onOpenCart
             {formatRupiah(cartTotal(lines))}
           </span>
         </button>
-        {count > 0 ? (
-          <Link href="/checkout" className={CTA}>
-            Lanjut bayar · {count}
-          </Link>
-        ) : (
-          <button type="button" disabled className={CTA}>
-            Lanjut bayar · 0
-          </button>
-        )}
+        <CheckoutLink count={count}>Lanjut bayar · {count}</CheckoutLink>
       </div>
     </div>
   )

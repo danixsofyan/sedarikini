@@ -1,7 +1,8 @@
 'use client'
 
 import { ArrowDown, ArrowDownUp, ArrowUp, ChevronRight } from 'lucide-react'
-import { mediaUrl, type ProductGroup, type SortBy } from './catalog'
+import { mediaUrl } from '@/lib/media-url'
+import type { ProductGroup, SortBy } from './catalog'
 import { ProductThumb } from './ui'
 
 const PILL = 'shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition'

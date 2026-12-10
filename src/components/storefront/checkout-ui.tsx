@@ -2,9 +2,6 @@ import { Check } from 'lucide-react'
 import type { ReactNode } from 'react'
 import type { Step } from './use-checkout'
 
-export const CHECKOUT_CTA =
-  'inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-xl bg-[var(--sf-primary)] px-5 text-sm font-semibold text-[var(--sf-fg)] shadow-sm transition active:scale-[0.98] disabled:opacity-50'
-
 export function Card({
   icon,
   title,

@@ -5,7 +5,7 @@ import { useState } from 'react'
 import { BottomBar } from './bottom-bar'
 import type { StorefrontVariant } from './catalog'
 import { CartSheet, ProductDetailView, VariantSheet } from './lazy-sheets'
-import { ProductCard } from './product-card'
+import { StoreProductCard } from './product-card'
 import { CategoryList, SortBar } from './sort-bar'
 import { useStorefront } from './use-storefront'
 
@@ -59,7 +59,7 @@ function ProductGrid({ state }: { state: StorefrontState }) {
   return (
     <div className="grid grid-cols-2 gap-2">
       {state.visible.map((product, index) => (
-        <ProductCard
+        <StoreProductCard
           key={product.productId}
           product={product}
           index={index}

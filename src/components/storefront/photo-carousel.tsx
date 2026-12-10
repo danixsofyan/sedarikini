@@ -3,6 +3,7 @@
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import Image from 'next/image'
 import { useRef, useState } from 'react'
+import { mediaUrl } from '@/lib/media-url'
 import type { ProductGroup } from './catalog'
 import { ProductThumb } from './ui'
 
@@ -74,7 +75,7 @@ export function PhotoCarousel({ product }: { product: ProductGroup }) {
         {keys.map((key, i) => (
           <div key={key} className="relative aspect-square w-full shrink-0 snap-center">
             <Image
-              src={`/media/${key}`}
+              src={mediaUrl(key)}
               alt={`${product.productName} ${i + 1}`}
               fill
               sizes="(min-width: 448px) 448px, 100vw"

@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { SocialLinks } from '@/components/site/social-links'
+import { INSTAGRAM_URL, SocialLinks } from '@/components/site/social-links'
 
 type FooterProps = {
   storeName: string
@@ -39,12 +39,7 @@ function ContactColumn({ whatsappNumber }: { whatsappNumber: string | null }) {
         </li>
       )}
       <li>
-        <a
-          className="hover:text-lime"
-          href="https://www.instagram.com/sedarikini/"
-          target="_blank"
-          rel="noopener"
-        >
+        <a className="hover:text-lime" href={INSTAGRAM_URL} target="_blank" rel="noopener">
           Instagram @sedarikini
         </a>
       </li>

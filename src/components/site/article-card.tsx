@@ -2,6 +2,7 @@ import { ArrowRight } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { formatDate } from '@/lib/format'
+import { mediaUrl } from '@/lib/media-url'
 import { cn } from '@/lib/utils'
 
 export type ArticleSummary = {
@@ -45,7 +46,7 @@ export function ArticleCard({
       <div className="relative aspect-[1.91/1] overflow-hidden bg-brand/5">
         {post.coverKey && (
           <Image
-            src={`/media/${post.coverKey}`}
+            src={mediaUrl(post.coverKey)}
             alt=""
             fill
             sizes={sizes}

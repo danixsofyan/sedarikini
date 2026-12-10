@@ -7,6 +7,7 @@ import { addToCart } from './add-to-cart'
 import {
   groupByCategory,
   groupProducts,
+  singleVariant,
   sortProducts,
   type ProductGroup,
   type SortBy,
@@ -95,7 +96,7 @@ export function useStorefront(rows: StorefrontVariant[]) {
   }
 
   function buy(product: ProductGroup) {
-    const single = product.variants.length === 1 ? product.variants[0]! : null
+    const single = singleVariant(product)
     if (!single) return setSheet(product)
     addToCart(single, 1)
     detail.close()

@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { LottieOrnament } from '@/components/site/lottie-ornament'
 import { Leaf, ReuseLoop, Sparkle } from '@/components/site/ornaments'
+import { mediaUrl } from '@/lib/media-url'
 import { cn } from '@/lib/utils'
 
 type HeroImage = { key: string; width: number; height: number }
@@ -58,7 +59,7 @@ function HeroPhoto({ hero }: { hero: HeroImage }) {
       <div aria-hidden className="absolute -inset-3 rotate-3 rounded-[2.5rem] bg-lime/90" />
       <div className="relative rounded-[2.5rem] bg-cream p-6 shadow-2xl">
         <Image
-          src={`/media/${hero.key}`}
+          src={mediaUrl(hero.key)}
           alt="Pembalut kain reusable Sedarikini dalam enam warna"
           width={hero.width}
           height={hero.height}

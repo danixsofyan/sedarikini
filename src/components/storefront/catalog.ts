@@ -98,4 +98,5 @@ export function compareLabel(product: ProductGroup) {
 export const totalStock = (product: ProductGroup) =>
   product.variants.reduce((sum, variant) => sum + variant.stockQty, 0)
 
-export const mediaUrl = (key: string | undefined) => (key ? `/media/${key}` : null)
+export const singleVariant = (product: ProductGroup) =>
+  product.variants.length === 1 ? (product.variants[0] ?? null) : null

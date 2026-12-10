@@ -4,6 +4,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { SocialLinks } from '@/components/site/social-links'
 import { Storefront } from '@/components/storefront/storefront'
+import { mediaUrl } from '@/lib/media-url'
 import { listStorefront } from '@/server/services/catalog.service'
 import { getPublicHome, getPublicSettings } from '@/server/services/settings.service'
 
@@ -52,7 +53,7 @@ function StoreHeader({
       <div className="relative aspect-[3/1] w-full overflow-hidden bg-[var(--sf-primary)]">
         {heroKey && (
           <Image
-            src={`/media/${heroKey}`}
+            src={mediaUrl(heroKey)}
             alt=""
             fill
             priority

@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { formatRupiah } from '@/lib/format'
+import { mediaUrl } from '@/lib/media-url'
 
 export type ProductSummary = {
   slug: string
@@ -22,7 +23,7 @@ export function ProductCard({ product }: { product: ProductSummary }) {
       <div className="relative aspect-square bg-brand/5">
         {product.imageKey ? (
           <Image
-            src={`/media/${product.imageKey}`}
+            src={mediaUrl(product.imageKey)}
             alt={product.name}
             fill
             sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"

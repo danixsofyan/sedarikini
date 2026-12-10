@@ -4,8 +4,10 @@ import { notFound } from 'next/navigation'
 import { connection } from 'next/server'
 import { Suspense } from 'react'
 import { PurchasePixel } from '@/components/site/purchase-pixel'
+import { StoreHeader } from '@/components/storefront/store-header'
 import { formatDateTime, formatRupiah } from '@/lib/format'
 import { getOrderForCustomer } from '@/server/services/order.service'
+import { getPublicSettings } from '@/server/services/settings.service'
 
 export const metadata: Metadata = { title: 'Status pesanan', robots: { index: false } }
 
@@ -93,15 +95,11 @@ async function OrderDetail({ params }: { params: PageProps<'/orders/[code]'>['pa
   )
 }
 
-export default function OrderPage({ params }: PageProps<'/orders/[code]'>) {
+export default async function OrderPage({ params }: PageProps<'/orders/[code]'>) {
+  const settings = await getPublicSettings()
   return (
     <>
-      <header className="flex items-center gap-3 bg-[var(--sf-primary)] px-4 py-3 text-white">
-        <Link href="/products" className="text-sm font-semibold">
-          Sedarikini
-        </Link>
-        <span className="text-sm text-white/70">· Status pesanan</span>
-      </header>
+      <StoreHeader storeName={settings.storeName} title="Status pesanan" />
       <div className="p-4">
         <h1 className="text-xl font-bold">Status pesanan</h1>
         <Suspense fallback={<p className="mt-4 text-sm text-neutral-600">Memuat pesanan…</p>}>

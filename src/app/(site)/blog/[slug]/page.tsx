@@ -13,6 +13,7 @@ import {
 import { JsonLd } from '@/components/json-ld'
 import { env } from '@/lib/env'
 import { breadcrumbs, optionalFaqPage } from '@/lib/json-ld'
+import { mediaUrl } from '@/lib/media-url'
 import { getPublicPost } from '@/server/services/post.service'
 
 const PLACEHOLDER = '__empty'
@@ -41,7 +42,7 @@ export async function generateMetadata({ params }: PageProps<'/blog/[slug]'>): P
       url: `/blog/${post.slug}`,
       publishedTime: post.publishedAt?.toISOString(),
       modifiedTime: post.updatedAt.toISOString(),
-      images: post.coverKey ? [`/media/${post.coverKey}`] : undefined,
+      images: post.coverKey ? [mediaUrl(post.coverKey)] : undefined,
     },
   }
 }
@@ -65,7 +66,7 @@ function postJsonLd(post: Post, tags: Post['terms']) {
         author: { '@type': 'Organization', name: 'Sedarikini', url: env.APP_URL },
         publisher: { '@id': `${env.APP_URL}/#organization` },
         keywords: tags.map((tag) => tag.name).join(', ') || undefined,
-        image: post.coverKey ? `${env.APP_URL}/media/${post.coverKey}` : undefined,
+        image: post.coverKey ? `${env.APP_URL}${mediaUrl(post.coverKey)}` : undefined,
       },
       breadcrumbs([
         { name: 'Artikel', url: `${env.APP_URL}/blog` },

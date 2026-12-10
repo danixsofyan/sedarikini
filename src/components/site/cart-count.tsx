@@ -2,11 +2,11 @@
 
 import { ShoppingBag } from 'lucide-react'
 import Link from 'next/link'
-import { useCart } from './cart-store'
+import { cartCount, useCart } from './cart-store'
 
 export function CartCount() {
   const lines = useCart()
-  const count = lines.reduce((sum, line) => sum + line.qty, 0)
+  const count = cartCount(lines)
   return (
     <Link
       href="/products?cart=1"

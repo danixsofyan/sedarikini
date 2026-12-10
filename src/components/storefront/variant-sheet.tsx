@@ -4,11 +4,12 @@ import { ShoppingCart, X } from 'lucide-react'
 import { useState } from 'react'
 import type { CartLine } from '@/components/site/cart-store'
 import { formatRupiah } from '@/lib/format'
+import { mediaUrl } from '@/lib/media-url'
 import { addToCart } from './add-to-cart'
 import {
   compareLabel,
-  mediaUrl,
   priceRangeLabel,
+  singleVariant,
   totalStock,
   type ProductGroup,
   type StorefrontVariant,
@@ -139,7 +140,7 @@ export function VariantSheet({
   lines: CartLine[]
   onClose: () => void
 }) {
-  const only = product.variants.length === 1 ? product.variants[0]! : null
+  const only = singleVariant(product)
   const [variantId, setVariantId] = useState(only?.variantId ?? null)
   const [qty, setQty] = useState(1)
   const selected = product.variants.find((variant) => variant.variantId === variantId) ?? null

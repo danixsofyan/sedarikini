@@ -8,7 +8,8 @@ import { formatRupiah } from '@/lib/format'
 import { AddressForm } from './checkout-address'
 import { isFormEmpty } from './checkout-fields'
 import { CheckoutSummary } from './checkout-summary'
-import { CHECKOUT_CTA, Steps } from './checkout-ui'
+import { Steps } from './checkout-ui'
+import { BOTTOM_BAR, CTA } from './ui'
 import { useCheckout } from './use-checkout'
 
 const BACK =
@@ -57,7 +58,7 @@ function BackButton({ state }: { state: CheckoutState }) {
 
 function CheckoutBar({ state, total }: { state: CheckoutState; total: number }) {
   return (
-    <div className="fixed bottom-0 left-1/2 z-30 w-full max-w-md -translate-x-1/2 border-t border-neutral-200 bg-white/95 p-3 backdrop-blur">
+    <div className={BOTTOM_BAR}>
       <div className="flex items-center gap-3">
         <BackButton state={state} />
         <div className="min-w-0">
@@ -67,7 +68,7 @@ function CheckoutBar({ state, total }: { state: CheckoutState; total: number }) 
           </span>
         </div>
         {state.step === 'address' ? (
-          <button type="submit" form="address-form" className={CHECKOUT_CTA}>
+          <button type="submit" form="address-form" className={`${CTA} flex-1`}>
             Lanjut
           </button>
         ) : (
@@ -75,7 +76,7 @@ function CheckoutBar({ state, total }: { state: CheckoutState; total: number }) 
             type="button"
             onClick={state.pay}
             disabled={state.submitting}
-            className={CHECKOUT_CTA}
+            className={`${CTA} flex-1`}
           >
             {state.submitting && <Loader2 className="size-4 animate-spin" aria-hidden />}
             Bayar sekarang

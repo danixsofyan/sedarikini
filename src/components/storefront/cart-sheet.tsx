@@ -1,11 +1,11 @@
 'use client'
 
 import { ShoppingCart, Trash2, X } from 'lucide-react'
-import Link from 'next/link'
-import { cart, cartTotal, type CartLine } from '@/components/site/cart-store'
+import { cart, cartCount, cartTotal, type CartLine } from '@/components/site/cart-store'
 import { formatRupiah } from '@/lib/format'
-import { mediaUrl, type StorefrontVariant } from './catalog'
-import { CTA, ProductThumb, Sheet, Stepper } from './ui'
+import { mediaUrl } from '@/lib/media-url'
+import type { StorefrontVariant } from './catalog'
+import { CheckoutLink, ProductThumb, Sheet, Stepper } from './ui'
 
 function CartLineItem({
   line,
@@ -62,15 +62,9 @@ function CartFooter({ lines }: { lines: CartLine[] }) {
           {formatRupiah(cartTotal(lines))}
         </span>
       </div>
-      {lines.length > 0 ? (
-        <Link href="/checkout" className={`${CTA} w-full`}>
-          Lanjut bayar
-        </Link>
-      ) : (
-        <button type="button" disabled className={`${CTA} w-full`}>
-          Lanjut bayar
-        </button>
-      )}
+      <CheckoutLink count={cartCount(lines)} className="w-full">
+        Lanjut bayar
+      </CheckoutLink>
     </div>
   )
 }
@@ -84,7 +78,7 @@ export function CartSheet({
   byVariant: Map<string, StorefrontVariant>
   onClose: () => void
 }) {
-  const count = lines.reduce((sum, line) => sum + line.qty, 0)
+  const count = cartCount(lines)
   return (
     <Sheet label="Keranjang" onClose={onClose}>
       <div className="flex items-center justify-between border-b border-neutral-100 p-4">

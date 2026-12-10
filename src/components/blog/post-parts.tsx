@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { FaqList } from '@/components/site/faq-list'
 import { formatDate } from '@/lib/format'
 import type { FaqItem } from '@/lib/json-ld'
+import { mediaUrl } from '@/lib/media-url'
 
 type Term = { slug: string; name: string }
 
@@ -46,7 +47,7 @@ export function PostCover({ coverKey, title }: { coverKey: string; title: string
   return (
     <div className="relative mt-6 aspect-[1.91/1] overflow-hidden rounded-2xl bg-cream">
       <Image
-        src={`/media/${coverKey}`}
+        src={mediaUrl(coverKey)}
         alt={title}
         fill
         priority
