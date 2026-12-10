@@ -9,7 +9,7 @@ import { ProductCard } from './product-card'
 import { CategoryList, SortBar } from './sort-bar'
 import { useStorefront } from './use-storefront'
 
-type Tab = 'produk' | 'kategori'
+type Tab = 'products' | 'categories'
 type StorefrontState = ReturnType<typeof useStorefront>
 
 function TabBar({ tab, onChange }: { tab: Tab; onChange: (tab: Tab) => void }) {
@@ -18,7 +18,7 @@ function TabBar({ tab, onChange }: { tab: Tab; onChange: (tab: Tab) => void }) {
       role="tablist"
       className="sticky top-0 z-10 -mx-4 flex border-b border-neutral-100 bg-neutral-50/95 px-4 backdrop-blur"
     >
-      {(['produk', 'kategori'] as const).map((key) => (
+      {(['products', 'categories'] as const).map((key) => (
         <button
           key={key}
           type="button"
@@ -27,7 +27,7 @@ function TabBar({ tab, onChange }: { tab: Tab; onChange: (tab: Tab) => void }) {
           onClick={() => onChange(key)}
           className={`-mb-px border-b-2 px-4 py-2.5 text-sm font-semibold transition ${tab === key ? 'border-[var(--sf-primary)] text-[var(--sf-primary)]' : 'border-transparent text-neutral-500'}`}
         >
-          {key === 'produk' ? 'Produk' : 'Kategori'}
+          {key === 'products' ? 'Produk' : 'Kategori'}
         </button>
       ))}
     </div>
@@ -103,16 +103,16 @@ function Overlays({ state }: { state: StorefrontState }) {
 
 export function Storefront({ rows }: { rows: StorefrontVariant[] }) {
   const state = useStorefront(rows)
-  const [tab, setTab] = useState<Tab>('produk')
+  const [tab, setTab] = useState<Tab>('products')
   return (
     <div className="space-y-4 px-4 pt-0 pb-4">
       <TabBar tab={tab} onChange={setTab} />
-      {tab === 'kategori' ? (
+      {tab === 'categories' ? (
         <CategoryList
           categories={state.categories}
           onPick={(category) => {
             state.setActiveCategory(category)
-            setTab('produk')
+            setTab('products')
           }}
         />
       ) : (

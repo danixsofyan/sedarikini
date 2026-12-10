@@ -26,9 +26,9 @@ export function Card({
 }
 
 const STEPS = [
-  ['alamat', 'Alamat'],
-  ['ringkasan', 'Ringkasan'],
-  ['bayar', 'Bayar'],
+  ['address', 'Alamat'],
+  ['summary', 'Ringkasan'],
+  ['payment', 'Bayar'],
 ] as const
 
 export function Steps({ step }: { step: Step }) {

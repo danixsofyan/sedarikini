@@ -57,7 +57,7 @@ export default async function SiteLayout({ children }: LayoutProps<'/'>) {
             </div>
             <FooterColumn title="Belanja">
               <FooterLink href="/products">Semua produk</FooterLink>
-              <FooterLink href="/products?keranjang=1">Keranjang</FooterLink>
+              <FooterLink href="/products?cart=1">Keranjang</FooterLink>
             </FooterColumn>
             <FooterColumn title="Artikel">
               {posts.slice(0, 3).map((post) => (

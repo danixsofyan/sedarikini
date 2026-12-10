@@ -29,7 +29,7 @@ export type ProductGroup = {
   variants: StorefrontVariant[]
 }
 
-export type SortBy = 'populer' | 'terbaru' | 'terlaris' | 'harga'
+export type SortBy = 'popular' | 'newest' | 'bestselling' | 'price'
 
 export const OTHER_CATEGORY = 'Lainnya'
 
@@ -72,9 +72,9 @@ const minPrice = (product: ProductGroup) =>
 
 export function sortProducts(list: ProductGroup[], sortBy: SortBy, priceAsc: boolean) {
   const sorted = [...list]
-  if (sortBy === 'terbaru') sorted.sort((a, b) => b.createdAt.localeCompare(a.createdAt))
-  if (sortBy === 'terlaris') sorted.sort((a, b) => b.soldCount - a.soldCount)
-  if (sortBy === 'harga')
+  if (sortBy === 'newest') sorted.sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+  if (sortBy === 'bestselling') sorted.sort((a, b) => b.soldCount - a.soldCount)
+  if (sortBy === 'price')
     sorted.sort((a, b) => (priceAsc ? minPrice(a) - minPrice(b) : minPrice(b) - minPrice(a)))
   return sorted
 }

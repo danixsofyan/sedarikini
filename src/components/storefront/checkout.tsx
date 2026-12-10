@@ -32,11 +32,11 @@ function EmptyCart() {
 
 function BackButton({ state }: { state: CheckoutState }) {
   const router = useRouter()
-  if (state.step === 'ringkasan') {
+  if (state.step === 'summary') {
     return (
       <button
         type="button"
-        onClick={() => state.setStep('alamat')}
+        onClick={() => state.setStep('address')}
         aria-label="Kembali ke alamat"
         className={BACK}
       >
@@ -66,8 +66,8 @@ function CheckoutBar({ state, total }: { state: CheckoutState; total: number }) 
             {formatRupiah(total)}
           </span>
         </div>
-        {state.step === 'alamat' ? (
-          <button type="submit" form="alamat" className={CHECKOUT_CTA}>
+        {state.step === 'address' ? (
+          <button type="submit" form="address-form" className={CHECKOUT_CTA}>
             Lanjut
           </button>
         ) : (
@@ -99,13 +99,13 @@ export function Checkout({
   return (
     <div className="space-y-4 p-4 pb-28">
       <Steps step={state.step} />
-      {state.step === 'alamat' ? (
+      {state.step === 'address' ? (
         <AddressForm
           form={state.form}
           fieldErrors={state.fieldErrors}
           onChange={state.setForm}
           onSubmit={() => {
-            state.setStep('ringkasan')
+            state.setStep('summary')
             window.scrollTo({ top: 0 })
           }}
         />
@@ -116,7 +116,7 @@ export function Checkout({
           subtotal={state.subtotal}
           shipping={shipping}
           error={state.error}
-          onEditAddress={() => state.setStep('alamat')}
+          onEditAddress={() => state.setStep('address')}
         />
       )}
       <CheckoutBar state={state} total={state.subtotal + shipping} />

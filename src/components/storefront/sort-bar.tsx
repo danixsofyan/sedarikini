@@ -8,9 +8,9 @@ const PILL = 'shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transiti
 const PILL_ACTIVE = 'bg-[var(--sf-primary)] text-[var(--sf-fg)] shadow-sm'
 const PILL_IDLE = 'bg-neutral-100 text-neutral-600'
 const SORTS: [SortBy, string][] = [
-  ['populer', 'Populer'],
-  ['terbaru', 'Terbaru'],
-  ['terlaris', 'Terlaris'],
+  ['popular', 'Populer'],
+  ['newest', 'Terbaru'],
+  ['bestselling', 'Terlaris'],
 ]
 
 export function SortBar({
@@ -22,7 +22,7 @@ export function SortBar({
   priceAsc: boolean
   onSort: (sortBy: SortBy) => void
 }) {
-  const priceActive = sortBy === 'harga'
+  const priceActive = sortBy === 'price'
   let priceIcon = <ArrowDownUp className="size-3.5 opacity-70" aria-hidden />
   if (priceActive)
     priceIcon = priceAsc ? (
@@ -45,7 +45,7 @@ export function SortBar({
       ))}
       <button
         type="button"
-        onClick={() => onSort('harga')}
+        onClick={() => onSort('price')}
         aria-pressed={priceActive}
         aria-label={
           priceActive ? `Urutkan harga ${priceAsc ? 'termurah' : 'termahal'} dulu` : 'Urutkan harga'

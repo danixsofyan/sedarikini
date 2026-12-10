@@ -55,10 +55,10 @@ describe('storefront catalog', () => {
     const products = groupProducts(rows)
     const ids = (sortBy: Parameters<typeof sortProducts>[1], asc = true) =>
       sortProducts(products, sortBy, asc).map((p) => p.productId)
-    expect(ids('populer')).toEqual(['a', 'b'])
-    expect(ids('terbaru')).toEqual(['b', 'a'])
-    expect(ids('terlaris')).toEqual(['b', 'a'])
-    expect(ids('harga', false)).toEqual(['b', 'a'])
+    expect(ids('popular')).toEqual(['a', 'b'])
+    expect(ids('newest')).toEqual(['b', 'a'])
+    expect(ids('bestselling')).toEqual(['b', 'a'])
+    expect(ids('price', false)).toEqual(['b', 'a'])
   })
 
   it('labels the cheapest price, the range, and a real discount only', () => {

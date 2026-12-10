@@ -125,7 +125,7 @@ export default async function HomePage() {
                 Belanja sekarang
               </Link>
               <a
-                href="#hemat"
+                href="#savings"
                 className="rounded-full px-6 py-3 font-semibold ring-1 ring-white/40"
               >
                 Hitung hematnya
@@ -181,7 +181,7 @@ export default async function HomePage() {
         )}
       </section>
 
-      <section id="hemat" className="scroll-mt-24 bg-white">
+      <section id="savings" className="scroll-mt-24 bg-white">
         <div className="mx-auto max-w-6xl px-4 py-14">
           <h2 className="text-2xl font-bold">Hitung hematnya</h2>
           <p className="mt-2 max-w-2xl text-ink/70">

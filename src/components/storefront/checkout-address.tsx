@@ -60,7 +60,7 @@ export function AddressForm({
 }) {
   return (
     <form
-      id="alamat"
+      id="address-form"
       onSubmit={(event) => {
         event.preventDefault()
         onSubmit()

@@ -5,7 +5,7 @@ import { cart, cartTotal, useCart, type CartLine } from '@/components/site/cart-
 import { trackEvent } from '@/components/site/pixels'
 import { EMPTY_FORM, FIELDS, type FieldError, type Form } from './checkout-fields'
 
-export type Step = 'alamat' | 'ringkasan'
+export type Step = 'address' | 'summary'
 
 type CheckoutResponse = {
   data?: { code: string; redirectUrl: string | null }
@@ -42,7 +42,7 @@ async function postCheckout(form: Form, lines: CartLine[], idempotencyKey: strin
 
 export function useCheckout() {
   const lines = useCart()
-  const [step, setStep] = useState<Step>('alamat')
+  const [step, setStep] = useState<Step>('address')
   const [form, setForm] = useState<Form>(EMPTY_FORM)
   const [submitting, setSubmitting] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -62,7 +62,7 @@ export function useCheckout() {
         const details = json.error?.details ?? []
         setFieldErrors(details)
         if (details.some((item) => FIELDS.some((field) => field.name === item.field)))
-          setStep('alamat')
+          setStep('address')
         throw new Error(json.error?.message ?? 'Pesanan gagal dibuat.')
       }
       cart.clear()

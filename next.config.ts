@@ -41,9 +41,7 @@ const nextConfig: NextConfig = {
   },
   headers: async () => [{ source: '/:path*', headers: securityHeaders }],
   rewrites: async () => [{ source: '/blog/:slug.md', destination: '/blog-md/:slug' }],
-  redirects: async () => [
-    { source: '/cart', destination: '/products?keranjang=1', permanent: false },
-  ],
+  redirects: async () => [{ source: '/cart', destination: '/products?cart=1', permanent: false }],
 }
 
 const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts')
