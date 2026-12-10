@@ -4,6 +4,20 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-10
+
+### Added
+
+- "Pesanan saya" at `/orders`: a signed-in buyer sees their orders, matched by `orders.customer_id` (migration 0012) or by the blind index of their verified Google email for earlier guest orders. Everyone can open an order's status page by typing its code. See ADR 0017.
+- Admin settings can upload the homepage hero photo and a separate link-preview (OG) image; without a link-preview image the hero photo is used. The share image must be JPG or PNG.
+- Uploaded images now store their width and height, read from the file header.
+
+### Changed
+
+- Checkout requires a Google sign-in. The order API answers 401 without a buyer session and links the order to the buyer. ADR 0017 supersedes the optional sign-in in ADR 0015.
+- Checkout moved to `POST /api/v1/orders` and the Midtrans notification to `POST /api/v1/webhooks/midtrans`. The old paths keep working until 10 June 2027 and answer with `Deprecation`, `Sunset` and `Link` headers. See ADR 0016.
+- `scripts/upload-site-assets.mjs` merges into the homepage settings instead of replacing them, so it keeps the link-preview image.
+
 ## [0.4.0] - 2026-12-10
 
 ### Added
@@ -246,7 +260,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/danixsofyan/sedarikini/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/danixsofyan/sedarikini/compare/v0.3.12...v0.4.0
 [0.3.12]: https://github.com/danixsofyan/sedarikini/compare/v0.3.11...v0.3.12
 [0.3.11]: https://github.com/danixsofyan/sedarikini/compare/v0.3.10...v0.3.11
