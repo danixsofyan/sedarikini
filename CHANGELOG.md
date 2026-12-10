@@ -4,6 +4,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-10
+
 ### Added
 
 - CI checks every article: one H1 (the title), no skipped heading levels, title, meta and excerpt lengths, a direct-answer opening paragraph, at least 600 words and three FAQ entries, and no duplicate titles or meta descriptions. The import script runs the same rules.
@@ -108,6 +110,7 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/danixsofyan/sedarikini/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/danixsofyan/sedarikini/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/danixsofyan/sedarikini/releases/tag/v0.1.0
