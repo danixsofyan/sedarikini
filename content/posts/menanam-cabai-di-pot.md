@@ -4,7 +4,7 @@ slug: 'menanam-cabai-di-pot'
 excerpt: 'Menanam cabai di pot agar rajin berbuah: pilih varietas yang tidak terlalu tinggi, pakai pot besar, beri sinar matahari penuh, siram teratur, dan pupuk rutin saat mulai berbunga.'
 meta_title: 'Menanam Cabai di Pot agar Rajin Berbuah | Sedarikini'
 meta_description: 'Cara menanam cabai di pot agar rajin berbuah: memilih bibit, ukuran pot, cara memupuk, penyebab bunga cabai rontok, dan kapan cabai bisa dipetik.'
-published_at: '2027-01-17T08:00:00+07:00'
+published_at: '2026-12-10T16:39:00+07:00'
 faq:
   - question: 'Cabai apa yang cocok ditanam di pot?'
     answer: 'Cabai rawit dan varietas cabai yang tidak terlalu tinggi biasanya lebih mudah dirawat di pot. Pilih benih atau bibit dari tanaman yang sehat dan baca keterangan tinggi tanaman di kemasan benih.'

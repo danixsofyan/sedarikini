@@ -4,7 +4,7 @@ slug: 'cara-memasang-clodi'
 excerpt: 'Cara memasang clodi agar pas dan tidak bocor: pilih ukuran sesuai berat bayi, masukkan insert rata sampai ke ujung kantong, pasang di pinggang dan lipatan paha, lalu cek dengan dua jari.'
 meta_title: 'Cara Memasang Clodi agar Pas dan Tidak Bocor | Sedarikini'
 meta_description: 'Cara memasang clodi agar pas dan tidak bocor: menyetel ukuran, memasukkan insert, posisi di pinggang dan paha, cara mengecek, dan kesalahan yang sering terjadi.'
-published_at: '2027-01-17T08:00:00+07:00'
+published_at: '2026-12-10T16:21:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
 faq:

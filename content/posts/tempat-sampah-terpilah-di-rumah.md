@@ -4,7 +4,7 @@ slug: 'tempat-sampah-terpilah-di-rumah'
 excerpt: 'Tempat sampah terpilah di rumah cukup tiga wadah utama: sisa dapur, sampah yang bisa disetor, dan residu, ditambah wadah kecil untuk sampah berbahaya. Pelajari wadah, letak, label, dan perawatannya.'
 meta_title: 'Tempat Sampah Terpilah di Rumah: Berapa Wadah yang Perlu?'
 meta_description: 'Berapa wadah untuk tempat sampah terpilah di rumah, wadah bekas yang bisa dipakai, letak tiap wadah, cara memberi label, dan cara menjaganya tetap bersih.'
-published_at: '2027-01-11T08:00:00+07:00'
+published_at: '2026-12-10T13:57:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

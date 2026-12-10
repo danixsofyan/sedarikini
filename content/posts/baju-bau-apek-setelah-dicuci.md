@@ -4,7 +4,7 @@ slug: 'baju-bau-apek-setelah-dicuci'
 excerpt: 'Baju bau apek setelah dicuci biasanya karena terlalu lama lembap: cucian dibiarkan di mesin, deterjen berlebih, bilasan kurang, atau jemuran lambat kering. Kenali penyebab dan cara menghilangkannya.'
 meta_title: 'Baju Bau Apek setelah Dicuci: Penyebab dan Solusinya'
 meta_description: 'Penyebab baju bau apek setelah dicuci: cucian terlalu lama di mesin, deterjen berlebih, bilasan kurang, mesin kotor, serta cara menghilangkan dan mencegahnya.'
-published_at: '2027-01-16T08:00:00+07:00'
+published_at: '2026-12-10T16:03:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
   - 'laundry-bag-kantong-cucian-kotor'

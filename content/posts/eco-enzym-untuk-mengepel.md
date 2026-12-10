@@ -4,7 +4,7 @@ slug: 'eco-enzym-untuk-mengepel'
 excerpt: 'Eco enzym untuk mengepel selalu diencerkan. Mulailah dari takaran kecil, misalnya sekitar satu sendok makan untuk satu ember, lalu sesuaikan. Kenali lantai yang cocok dan hal yang perlu dihindari.'
 meta_title: 'Eco Enzym untuk Mengepel Lantai: Takaran Pengencerannya'
 meta_description: 'Cara memakai eco enzym untuk mengepel lantai: takaran pengenceran untuk satu ember, jenis lantai yang cocok, soal bau, campuran dengan sabun, dan lantai kayu.'
-published_at: '2027-01-15T08:00:00+07:00'
+published_at: '2026-12-10T15:36:00+07:00'
 products:
   - 'sabun-lerak-cair-and-eco-enzyme'
 faq:

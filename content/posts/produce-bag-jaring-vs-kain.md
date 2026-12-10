@@ -4,7 +4,7 @@ slug: 'produce-bag-jaring-vs-kain'
 excerpt: 'Produce bag jaring cocok untuk sayur dan buah utuh yang perlu udara, sedangkan kantong kain rapat cocok untuk bahan kecil, curah, dan roti. Lihat perbandingan dan cara mencucinya.'
 meta_title: 'Produce Bag Jaring vs Kain: Mana untuk Apa? | Sedarikini'
 meta_description: 'Produce bag jaring vs kain: kelebihan masing-masing, belanjaan yang cocok, cara mencuci, dan alasan memiliki keduanya untuk belanja sayur dan bahan curah.'
-published_at: '2027-01-13T08:00:00+07:00'
+published_at: '2026-12-10T14:42:00+07:00'
 products:
   - 'reusable-cotton-mesh-product-tas-jaring-kantong-ramah-lingkungan-pengganti-sekal'
   - 'produce-bag'

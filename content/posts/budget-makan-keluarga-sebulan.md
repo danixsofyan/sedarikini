@@ -4,7 +4,7 @@ slug: 'budget-makan-keluarga-sebulan'
 excerpt: 'Budget makan keluarga sebulan paling realistis dihitung dari catatan sendiri: catat dua minggu, hitung biaya per orang per hari, kalikan sebulan, lalu tambahkan pos jajan dan cadangan.'
 meta_title: 'Budget Makan Keluarga Sebulan: Cara Menghitungnya'
 meta_description: 'Cara menghitung budget makan keluarga sebulan: kebutuhan per orang, porsi anggaran, jajan dan makan di luar, saat harga naik, dan memantau tiap minggu.'
-published_at: '2027-01-18T08:00:00+07:00'
+published_at: '2026-12-10T17:06:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

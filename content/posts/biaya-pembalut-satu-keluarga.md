@@ -4,7 +4,7 @@ slug: 'biaya-pembalut-satu-keluarga'
 excerpt: 'Biaya pembalut satu keluarga dengan ibu dan satu anak remaja sekitar Rp600.000 setahun bila tiap orang menghabiskan Rp25.000 per siklus. Lihat cara menghitung dan biaya pembalut kain.'
 meta_title: 'Biaya Pembalut Ibu dan Anak Remaja dalam Setahun'
 meta_description: 'Hitungan biaya pembalut satu keluarga untuk ibu dan anak remaja: kebutuhan per siklus, total setahun, biaya pembalut kain, pembagian ukuran, dan cara bertahap.'
-published_at: '2027-01-12T08:00:00+07:00'
+published_at: '2026-12-10T14:15:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

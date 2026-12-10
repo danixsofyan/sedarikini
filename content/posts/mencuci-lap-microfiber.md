@@ -4,7 +4,7 @@ slug: 'mencuci-lap-microfiber'
 excerpt: 'Mencuci lap microfiber agar tetap menyerap: pakai air biasa dan sabun secukupnya, jangan memakai pelembut pakaian, pisahkan dari handuk, lalu keringkan dengan diangin-anginkan.'
 meta_title: 'Mencuci Lap Microfiber agar Tidak Kehilangan Daya Serap'
 meta_description: 'Cara mencuci lap microfiber agar daya serapnya awet: mengapa tanpa pelembut, boleh tidaknya bersama handuk, cara mengeringkan, dan kapan lap perlu diganti.'
-published_at: '2027-01-16T08:00:00+07:00'
+published_at: '2026-12-10T16:12:00+07:00'
 products:
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'
   - 'loundry-net-kantong-pencuci-kapas'

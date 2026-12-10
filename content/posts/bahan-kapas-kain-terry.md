@@ -4,7 +4,7 @@ slug: 'bahan-kapas-kain-terry'
 excerpt: 'Bahan kapas kain terry berupa kain handuk dengan lingkaran benang yang menahan toner. Kenali bedanya dengan katun dan bambu, alasan poly terry banyak dipakai, kecepatan kering, dan cara merawatnya.'
 meta_title: 'Bahan Kapas Kain: Mengenal Terry, Katun, dan Bambu'
 meta_description: 'Bahan kapas kain terry, katun, dan bambu: perbedaan tekstur dan daya serap, alasan campuran katun dan poly terry dipakai, kecepatan kering, dan cara merawat.'
-published_at: '2027-01-12T08:00:00+07:00'
+published_at: '2026-12-10T14:06:00+07:00'
 products:
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'
   - 'reusable-cotton-pads-material-cotton'

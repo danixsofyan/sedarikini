@@ -4,7 +4,7 @@ slug: 'insert-clodi'
 excerpt: 'Insert clodi adalah lapisan penyerap di dalam popok kain. Microfiber menyerap cepat tetapi tidak boleh menyentuh kulit, bambu menyerap banyak tetapi lama kering, dan katun awet serta mudah dirawat.'
 meta_title: 'Insert Clodi: Microfiber, Bambu, atau Katun? | Sedarikini'
 meta_description: 'Panduan insert clodi: fungsi, sifat insert microfiber, bambu, dan katun, pilihan insert untuk malam hari, dan cara merawat tiap jenis agar daya serapnya awet.'
-published_at: '2027-01-13T08:00:00+07:00'
+published_at: '2026-12-10T14:33:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
 faq:

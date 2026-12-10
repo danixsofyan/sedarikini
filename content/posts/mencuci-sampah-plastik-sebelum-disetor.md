@@ -4,7 +4,7 @@ slug: 'mencuci-sampah-plastik-sebelum-disetor'
 excerpt: 'Mencuci sampah plastik sebelum disetor perlu bila plastik bekas makanan atau minuman. Bilas singkat dengan air bekas cucian, keringkan, lalu simpan di wadah kering sampai jadwal setor.'
 meta_title: 'Mencuci Sampah Plastik sebelum Disetor: Perlu atau Tidak?'
 meta_description: 'Perlukah mencuci sampah plastik sebelum disetor? Alasannya, cara membersihkan dengan hemat air, mengeringkan, plastik yang tidak perlu dicuci, dan penyimpanan.'
-published_at: '2027-01-15T08:00:00+07:00'
+published_at: '2026-12-10T15:45:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

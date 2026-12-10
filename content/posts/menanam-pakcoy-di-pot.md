@@ -4,7 +4,7 @@ slug: 'menanam-pakcoy-di-pot'
 excerpt: 'Menanam pakcoy di pot cukup dengan pot berdiameter sekitar 20–25 cm, media gembur campuran tanah dan kompos, penyiraman rutin, dan perlindungan dari ulat. Panen sekitar sebulan setelah pindah tanam.'
 meta_title: 'Menanam Pakcoy di Pot untuk Pemula | Sedarikini'
 meta_description: 'Cara menanam pakcoy di pot untuk pemula: ukuran pot, media tanam, lama tumbuh, cara mencegah daun berlubang karena ulat, dan cara memanen pakcoy di rumah.'
-published_at: '2027-01-14T08:00:00+07:00'
+published_at: '2026-12-10T15:18:00+07:00'
 faq:
   - question: 'Pot seukuran apa yang cocok untuk menanam pakcoy?'
     answer: 'Pot berdiameter sekitar 20–25 cm dengan kedalaman minimal sekitar 15–20 cm cukup untuk satu tanaman pakcoy. Pastikan pot punya lubang di bagian bawah.'

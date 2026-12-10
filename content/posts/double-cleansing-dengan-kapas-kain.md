@@ -4,7 +4,7 @@ slug: 'double-cleansing-dengan-kapas-kain'
 excerpt: 'Double cleansing dengan kapas kain: pakai pembersih berbasis minyak dan hapus dengan makeup remover kain, lanjutkan sabun wajah, lalu pakai kapas kain baru untuk toner. Ini urutan dan tipsnya.'
 meta_title: 'Double Cleansing dengan Kapas Kain: Urutan dan Tipsnya'
 meta_description: 'Urutan double cleansing dengan kapas kain: langkah pembersih minyak dan sabun wajah, jumlah kapas per malam, cleansing balm, dan mencuci kapas berminyak.'
-published_at: '2027-01-16T08:00:00+07:00'
+published_at: '2026-12-10T15:54:00+07:00'
 products:
   - 'reusable-makeup-remover-remover-cotton-pads-eco-pads'
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'

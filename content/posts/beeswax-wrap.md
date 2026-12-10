@@ -4,7 +4,7 @@ slug: 'beeswax-wrap'
 excerpt: 'Beeswax wrap adalah kain katun berlapis lilin lebah yang menempel saat dihangatkan tangan. Pelajari cara memakainya, makanan yang tidak cocok, cara merawat, dan alternatif yang lebih mudah dicuci.'
 meta_title: 'Beeswax Wrap: Cara Kerja dan Alternatifnya'
 meta_description: 'Beeswax wrap: apa itu, cara kerja dan cara memakainya, makanan yang tidak cocok dibungkus, cara merawat, dan alternatif kain yang lebih mudah dicuci.'
-published_at: '2027-01-11T08:00:00+07:00'
+published_at: '2026-12-10T13:39:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

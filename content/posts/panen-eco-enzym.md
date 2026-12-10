@@ -4,7 +4,7 @@ slug: 'panen-eco-enzym'
 excerpt: 'Panen eco enzym dilakukan setelah fermentasi sekitar tiga bulan: cek aroma asam segar, saring cairannya dengan kain atau saringan halus, simpan di botol tertutup, lalu manfaatkan ampasnya.'
 meta_title: 'Panen Eco Enzym setelah 3 Bulan: Menyaring dan Menyimpan'
 meta_description: 'Cara panen eco enzym setelah tiga bulan: tanda siap panen, alat untuk menyaring, wadah penyimpanan, berapa lama bisa disimpan, dan cara memanfaatkan ampasnya.'
-published_at: '2027-01-12T08:00:00+07:00'
+published_at: '2026-12-10T14:24:00+07:00'
 products:
   - 'sabun-lerak-cair-and-eco-enzyme'
 faq:

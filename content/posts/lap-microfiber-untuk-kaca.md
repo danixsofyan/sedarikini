@@ -4,7 +4,7 @@ slug: 'lap-microfiber-untuk-kaca'
 excerpt: 'Lap microfiber untuk kaca bisa membersihkan jendela dan cermin hanya dengan air, karena seratnya yang sangat halus mengangkat debu dan minyak. Pelajari teknik mengelap tanpa bekas.'
 meta_title: 'Lap Microfiber untuk Kaca dan Cermin tanpa Cairan Pembersih'
 meta_description: 'Cara memakai lap microfiber untuk kaca dan cermin tanpa cairan pembersih: alasan seratnya efektif, teknik mengelap tanpa bekas, dan kapan dibasahi.'
-published_at: '2027-01-13T08:00:00+07:00'
+published_at: '2026-12-10T14:51:00+07:00'
 products:
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'
 faq:

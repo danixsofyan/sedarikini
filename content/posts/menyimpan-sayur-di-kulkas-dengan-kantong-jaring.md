@@ -4,7 +4,7 @@ slug: 'menyimpan-sayur-di-kulkas-dengan-kantong-jaring'
 excerpt: 'Menyimpan sayur di kulkas dengan kantong jaring cocok untuk sayur yang butuh udara, seperti wortel, buncis, dan kol. Simpan kering, atur kelembapan dengan kain, dan taruh di laci sayur.'
 meta_title: 'Menyimpan Sayur di Kulkas dengan Kantong Jaring | Sedarikini'
 meta_description: 'Cara menyimpan sayur di kulkas dengan kantong jaring: sayur yang cocok, perlu tidaknya dicuci, mengatur kelembapan, letak di kulkas, dan daya tahannya.'
-published_at: '2027-01-17T08:00:00+07:00'
+published_at: '2026-12-10T16:30:00+07:00'
 products:
   - 'reusable-cotton-mesh-product-tas-jaring-kantong-ramah-lingkungan-pengganti-sekal'
   - 'reuseable-cotton-mesh-produce-bag-tas-jaring-pengganti-plastik-sekali-pakai'

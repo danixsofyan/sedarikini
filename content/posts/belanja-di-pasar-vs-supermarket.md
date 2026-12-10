@@ -4,7 +4,7 @@ slug: 'belanja-di-pasar-vs-supermarket'
 excerpt: 'Belanja di pasar vs supermarket: pasar fleksibel untuk sayur, bumbu, dan lauk segar, sedangkan supermarket memudahkan membandingkan harga barang kemasan. Paling hemat bila dipadukan.'
 meta_title: 'Belanja di Pasar vs Supermarket: Mana Lebih Hemat?'
 meta_description: 'Belanja di pasar vs supermarket: harga sayur dan lauk, sampah kemasan, waktu dan ongkos, barang yang lebih praktis di supermarket, dan cara memadukan keduanya.'
-published_at: '2027-01-14T08:00:00+07:00'
+published_at: '2026-12-10T15:09:00+07:00'
 products:
   - 'produce-bag'
 faq:

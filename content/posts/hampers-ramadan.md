@@ -4,7 +4,7 @@ slug: 'hampers-ramadan'
 excerpt: 'Hampers Ramadan yang berguna berisi perlengkapan ibadah dan makanan untuk sahur dan berbuka, dikemas dalam wadah yang bisa dipakai ulang. Lihat ide isi, contoh anggaran, dan waktu terbaik mengirimnya.'
 meta_title: 'Hampers Ramadan: Isi Praktis untuk Keluarga dan Kerabat'
 meta_description: 'Ide hampers Ramadan yang praktis: isi yang berguna selama puasa, memadukan makanan dan barang, kemasan pakai ulang, contoh anggaran, dan waktu mengirimnya.'
-published_at: '2027-01-18T08:00:00+07:00'
+published_at: '2026-12-10T16:57:00+07:00'
 products:
   - 'eco-hampers-hampers-ramah-lingkungan-gift-lebaran-gift-ulang-tahun'
   - 'hampers-mukena-mini-travel-dan-upcycle-sajadah-lipat-sedarikini-x-shalihara'

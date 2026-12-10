@@ -4,7 +4,7 @@ slug: 'menanam-selada'
 excerpt: 'Menanam selada dimulai dari menyemai benih, memindahkan bibit berdaun tiga sampai empat ke bedeng, menyiram rutin, lalu memanen saat daun sudah lebat. Ini langkah lengkapnya untuk pemula.'
 meta_title: 'Menanam Selada dari Semai sampai Panen'
 meta_description: 'Cara menanam selada di rumah untuk pemula: menyemai benih, memindahkan bibit ke bedeng, jarak tanam, cara menyiram, dan tanda selada siap dipanen.'
-published_at: '2027-01-10T08:00:00+07:00'
+published_at: '2026-12-10T13:30:00+07:00'
 faq:
   - question: 'Berapa lama benih selada berkecambah?'
     answer: 'Benih selada umumnya berkecambah dalam beberapa hari sampai sekitar satu minggu bila media semai lembap dan tidak terkena terik langsung. Waktu tepatnya bergantung pada varietas dan suhu.'

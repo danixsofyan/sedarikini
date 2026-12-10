@@ -4,7 +4,7 @@ slug: 'cara-memakai-pembalut-kain'
 excerpt: 'Cara memakai pembalut kain: letakkan sisi lembut menghadap tubuh di tengah celana dalam, lipat sayap ke bawah, kunci kancingnya, lalu lepas dan lipat sisi kotor ke dalam saat mengganti.'
 meta_title: 'Cara Memakai Pembalut Kain: Pasang, Kancing, dan Lepas'
 meta_description: 'Cara memakai pembalut kain langkah demi langkah: memasang di celana dalam, mengunci kancing, memastikan posisi pas, melepasnya, dan tips pemakaian pertama.'
-published_at: '2027-01-15T08:00:00+07:00'
+published_at: '2026-12-10T15:27:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

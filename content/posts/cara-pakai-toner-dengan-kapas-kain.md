@@ -4,7 +4,7 @@ slug: 'cara-pakai-toner-dengan-kapas-kain'
 excerpt: 'Cara pakai toner dengan kapas kain supaya tidak boros: lembapkan kapas dengan sedikit air, teteskan toner secukupnya, usap dari tengah ke luar, lalu pakai kedua sisi kapas untuk seluruh wajah.'
 meta_title: 'Cara Pakai Toner dengan Kapas Kain supaya Tidak Boros'
 meta_description: 'Cara pakai toner dengan kapas kain agar hemat: berapa tetes toner, perlu tidaknya kapas dibasahi, gerakan mengusap, area per kapas, dan cara menyimpan kapas.'
-published_at: '2027-01-14T08:00:00+07:00'
+published_at: '2026-12-10T15:00:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'

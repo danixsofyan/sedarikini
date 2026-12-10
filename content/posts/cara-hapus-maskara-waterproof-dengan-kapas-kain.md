@@ -4,7 +4,7 @@ slug: 'cara-hapus-maskara-waterproof-dengan-kapas-kain'
 excerpt: 'Cara hapus maskara waterproof dengan kapas kain: basahi kapas dengan pembersih berbasis minyak, tempelkan di kelopak mata beberapa saat, lalu usap perlahan ke bawah tanpa menggosok.'
 meta_title: 'Cara Menghapus Maskara Waterproof dengan Kapas Kain'
 meta_description: 'Cara hapus maskara waterproof dengan kapas kain: pembersih yang cocok, teknik menahan kapas, mencegah bulu mata rontok, dan membersihkan noda di kapas.'
-published_at: '2027-01-18T08:00:00+07:00'
+published_at: '2026-12-10T16:48:00+07:00'
 products:
   - 'reusable-makeup-remover-remover-cotton-pads-eco-pads'
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'

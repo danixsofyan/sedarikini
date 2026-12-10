@@ -4,7 +4,7 @@ slug: 'menghemat-belanja-dapur'
 excerpt: 'Menghemat belanja dapur bulanan dimulai dari menu mingguan, daftar belanja, memilih tempat belanja, membeli curah seperlunya, dan mengurangi bahan terbuang. Ini sepuluh cara yang bisa langsung dicoba.'
 meta_title: 'Menghemat Belanja Dapur Bulanan: 10 Cara yang Mudah Dicoba'
 meta_description: 'Sepuluh cara menghemat belanja dapur bulanan: menyusun menu, daftar belanja, memilih tempat belanja, membeli curah, mengurangi sisa, dan mencatat hasilnya.'
-published_at: '2027-01-11T08:00:00+07:00'
+published_at: '2026-12-10T13:48:00+07:00'
 products:
   - 'produce-bag'
   - 'reusable-cotton-mesh-product-tas-jaring-kantong-ramah-lingkungan-pengganti-sekal'
