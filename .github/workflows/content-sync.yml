@@ -19,6 +19,18 @@ on:
         description: Tagline (empty keeps the current one)
         type: string
         default: ''
+      free_shipping_minimum:
+        description: Free-shipping promo from this order total in rupiah, 0 turns it off (empty keeps)
+        type: string
+        default: ''
+      free_shipping_maximum:
+        description: Most the promo pays toward shipping in rupiah, 0 = all of it (empty keeps)
+        type: string
+        default: ''
+      shipping_origin_code:
+        description: JNE origin code, e.g. BDO10000 (empty keeps)
+        type: string
+        default: ''
 
 concurrency:
   group: content-sync
@@ -48,9 +60,9 @@ jobs:
         if: inputs.import_posts
         run: node scripts/import-posts.mjs content/posts $DRY_RUN
 
-      - name: Patch settings (WhatsApp number, tagline)
+      - name: Patch settings (WhatsApp number, tagline, shipping promo, JNE origin)
         env:
           SETTINGS_PATCH: ${{ toJSON(inputs) }}
         run: |
-          SETTINGS_PATCH=$(node -e 'const i=JSON.parse(process.env.SETTINGS_PATCH);process.stdout.write(JSON.stringify({whatsappNumber:i.whatsapp_number,tagline:i.tagline}))') \
+          SETTINGS_PATCH=$(node -e 'const i=JSON.parse(process.env.SETTINGS_PATCH);process.stdout.write(JSON.stringify({whatsappNumber:i.whatsapp_number,tagline:i.tagline,freeShippingMinimum:i.free_shipping_minimum,freeShippingMaximum:i.free_shipping_maximum,shippingOriginCode:i.shipping_origin_code}))') \
             node scripts/patch-settings.mjs $DRY_RUN
