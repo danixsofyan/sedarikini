@@ -1,12 +1,12 @@
 import Link from 'next/link'
 import { LottieOrnament } from '@/components/site/lottie-ornament'
-import { ReuseLoop } from '@/components/site/ornaments'
+import { CoinStack } from '@/components/site/ornaments'
 import { SAVINGS } from './home-content'
 
 export function SavingsSection() {
   return (
     <section id="savings" className="relative scroll-mt-24 overflow-hidden bg-white">
-      <ReuseLoop className="absolute -right-12 -bottom-12 size-48 text-lime/20" />
+      <CoinStack className="absolute -right-8 -bottom-8 size-40 text-lime opacity-25" />
       <div className="relative mx-auto max-w-6xl px-4 py-14">
         <div className="flex items-center justify-between gap-6">
           <div>

@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { HeroSlides, type HeroSlide } from '@/components/home/hero-slides'
 import { LottieOrnament } from '@/components/site/lottie-ornament'
-import { Leaf, ReuseLoop, Sparkle } from '@/components/site/ornaments'
+import { DotRing, Leaf, ReuseLoop, Sparkle } from '@/components/site/ornaments'
 import { cn } from '@/lib/utils'
 
 const STATS = [
@@ -81,8 +81,8 @@ export function Hero({ slides }: { slides: HeroSlide[] }) {
         aria-hidden
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_85%_30%,rgba(189,229,19,0.22),transparent_45%),radial-gradient(circle_at_10%_90%,rgba(189,229,19,0.12),transparent_40%)]"
       />
-      <ReuseLoop className="absolute -top-16 -left-16 size-56 text-lime/15" />
-      <ReuseLoop className="absolute -right-24 -bottom-28 size-80 text-lime/10 [animation-direction:reverse]" />
+      <ReuseLoop className="absolute -top-16 -left-16 size-56 text-lime opacity-15" />
+      <DotRing className="absolute -right-24 -bottom-28 size-80 text-lime opacity-20 [animation-direction:reverse]" />
       <Leaf className="absolute top-20 left-[50%] hidden size-9 -rotate-12 text-lime/50 [animation-delay:2s] lg:block" />
       <Leaf className="absolute bottom-6 left-[46%] hidden size-12 text-lime/40 lg:block" />
       <Sparkle className="absolute top-10 right-8 size-5 text-lime/70" />
