@@ -40,3 +40,19 @@ export async function readJson(request: Request, event: string): Promise<Record<
   )
   throw new AppError('validation', 'Isi permintaan harus berupa objek JSON yang valid.')
 }
+
+const SUNSET = 'Thu, 10 Jun 2027 00:00:00 GMT'
+
+/** Keeps a moved endpoint answering at its old path until the sunset date. */
+export function deprecated<R extends Request>(
+  handler: (request: R) => Promise<Response>,
+  successor: string
+) {
+  return async (request: R) => {
+    const response = await handler(request)
+    response.headers.set('Deprecation', 'true')
+    response.headers.set('Sunset', SUNSET)
+    response.headers.set('Link', `<${successor}>; rel="successor-version"`)
+    return response
+  }
+}

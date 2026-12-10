@@ -86,7 +86,7 @@ async function postCheckout(
   service: string
 ) {
   const fields = Object.fromEntries(FIELDS.map((field) => [field.name, form[field.name]]))
-  const response = await fetch('/api/checkout', {
+  const response = await fetch('/api/v1/orders', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({

@@ -10,10 +10,10 @@ servers:
   - url: https://sedarikini.my.id
   - url: http://localhost:3000
 paths:
-  /api/checkout:
+  /api/v1/orders:
     post:
       summary: Create a web order and start a Midtrans Snap payment
-      operationId: createCheckout
+      operationId: createOrder
       parameters:
         - name: Idempotency-Key
           in: header
@@ -286,7 +286,7 @@ paths:
         '401': { $ref: '#/components/responses/Unauthorized' }
         '500': { $ref: '#/components/responses/Internal' }
 
-  /api/webhooks/midtrans:
+  /api/v1/webhooks/midtrans:
     post:
       summary: Midtrans payment notification
       description: >-
@@ -336,6 +336,28 @@ paths:
             application/json:
               schema: { $ref: '#/components/schemas/Error' }
         '500': { $ref: '#/components/responses/Internal' }
+
+  /api/checkout:
+    post:
+      summary: Old path of POST /api/v1/orders
+      description: >-
+        Same request and responses as POST /api/v1/orders. Responses carry Deprecation, Sunset
+        (Thu, 10 Jun 2027) and Link headers; the path is removed after the sunset date.
+      operationId: createOrderDeprecated
+      deprecated: true
+      responses:
+        '201': { description: Same as POST /api/v1/orders }
+
+  /api/webhooks/midtrans:
+    post:
+      summary: Old path of POST /api/v1/webhooks/midtrans
+      description: >-
+        Kept for transactions created before the move and for the URL set in the Midtrans
+        dashboard. Same behaviour as the new path, plus Deprecation, Sunset and Link headers.
+      operationId: midtransNotificationDeprecated
+      deprecated: true
+      responses:
+        '200': { description: Same as POST /api/v1/webhooks/midtrans }
 
   /api/webhooks/shopee:
     post:

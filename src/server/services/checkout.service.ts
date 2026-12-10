@@ -153,7 +153,7 @@ async function startPayment(input: CheckoutInput, order: Order, lines: Line[]) {
     ],
     customer: { firstName: input.name, email: input.email, phone: input.phone },
     finishUrl: `${env.APP_URL}/orders/${order.code}`,
-    notificationUrl: `${env.APP_URL}/api/webhooks/midtrans`,
+    notificationUrl: `${env.APP_URL}/api/v1/webhooks/midtrans`,
   })
   await orderRepository.upsertPayment(db, {
     orderId: order.id,

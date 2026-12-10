@@ -61,15 +61,15 @@ Both are sequential and idempotent. The homepage hero image and partner logos co
 
 One Next.js app on Vercel and one Postgres database on Supabase with three schemas: `core`, `blog`, `store` ([ADR 0001](docs/adr/0001-one-database-three-schemas.md)). Code follows route, service, repository layers: `src/app` (pages, route handlers, server actions), `src/server/services`, `src/server/repositories`, `src/server/integrations` (Midtrans, Shopee, Meta, TikTok).
 
-| Path                                                       | Purpose                                                        |
-| ---------------------------------------------------------- | -------------------------------------------------------------- |
-| `/`, `/products`, `/blog`                                  | Storefront and GEO blog                                        |
-| `/cart`, `/checkout`, `/orders/{code}`                     | Cart, Midtrans checkout, order status                          |
-| `/llms.txt`, `/llms-full.txt`, `/blog/{slug}.md`           | Content for AI search engines                                  |
-| `/admin`                                                   | Admin panel                                                    |
-| `POST /api/checkout`, `GET /api/health`                    | Checkout (Midtrans Snap) and the running commit                |
-| `POST /api/webhooks/midtrans`, `POST /api/webhooks/shopee` | Payment and marketplace notifications                          |
-| `GET /api/cron/daily`                                      | Shopee reconciliation and event retries (Bearer `CRON_SECRET`) |
+| Path                                                          | Purpose                                                        |
+| ------------------------------------------------------------- | -------------------------------------------------------------- |
+| `/`, `/products`, `/blog`                                     | Storefront and GEO blog                                        |
+| `/cart`, `/checkout`, `/orders/{code}`                        | Cart, Midtrans checkout, order status                          |
+| `/llms.txt`, `/llms-full.txt`, `/blog/{slug}.md`              | Content for AI search engines                                  |
+| `/admin`                                                      | Admin panel                                                    |
+| `POST /api/v1/orders`, `GET /api/health`                      | Checkout (Midtrans Snap) and the running commit                |
+| `POST /api/v1/webhooks/midtrans`, `POST /api/webhooks/shopee` | Payment and marketplace notifications                          |
+| `GET /api/cron/daily`                                         | Shopee reconciliation and event retries (Bearer `CRON_SECRET`) |
 
 The API contract (bodies, status codes, error codes) is in [docs/openapi.yaml](docs/openapi.yaml).
 
@@ -77,7 +77,7 @@ The API contract (bodies, status codes, error codes) is in [docs/openapi.yaml](d
 
 | Variable                                                                                                     | Where it comes from                                                                                           |
 | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- |
-| `MIDTRANS_SERVER_KEY`                                                                                        | Midtrans dashboard; set notification URL to `https://sedarikini.my.id/api/webhooks/midtrans`                  |
+| `MIDTRANS_SERVER_KEY`                                                                                        | Midtrans dashboard; set notification URL to `https://sedarikini.my.id/api/v1/webhooks/midtrans`               |
 | `META_CAPI_ACCESS_TOKEN`, `TIKTOK_EVENTS_ACCESS_TOKEN`                                                       | Meta Events Manager, TikTok Events Manager (pixel IDs go in Admin > Pengaturan)                               |
 | `SHOPEE_PARTNER_ID`, `SHOPEE_PARTNER_KEY`                                                                    | Shopee Open Platform app; push URL `https://sedarikini.my.id/api/webhooks/shopee`                             |
 | `STORAGE_ENDPOINT`, `STORAGE_REGION`, `STORAGE_BUCKET`, `STORAGE_ACCESS_KEY_ID`, `STORAGE_SECRET_ACCESS_KEY` | Supabase > Storage > S3 connection (endpoint includes `/storage/v1/s3`); required in production               |
