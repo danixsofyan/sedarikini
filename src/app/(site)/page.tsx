@@ -107,8 +107,8 @@ export default async function HomePage() {
                 <dd className="mt-1 text-2xl font-bold text-lime">1.500+</dd>
               </div>
               <div>
-                <dt className="text-xs whitespace-nowrap text-white/80">Pilihan produk</dt>
-                <dd className="mt-1 text-2xl font-bold text-lime">{products.length}</dd>
+                <dt className="text-xs whitespace-nowrap text-white/80">Rating Shopee</dt>
+                <dd className="mt-1 text-2xl font-bold text-lime">4,9</dd>
               </div>
               <div>
                 <dt className="text-xs whitespace-nowrap text-white/80">Merek pemesan</dt>
