@@ -4,6 +4,20 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-11
+
+### Added
+
+- Logs for Google sign-in (`auth.google.callback`: `user_id` and `duration_ms` on success, a warning with the reason and Google's `error` parameter when a sign-in is rejected) and for new web orders (`order.create` with `order_code`, `user_id`, `duration_ms`).
+
+### Security
+
+- The logger also redacts `email`, `secret`, `clientSecret`, `idToken` and `apiKey` fields.
+
+### Removed
+
+- The legacy plain-text `orders.customer_email` column (migration 0013) and the daily cron step that encrypted it; there were no orders left to move. Run the migration after this version is deployed.
+
 ## [0.6.1] - 2026-12-10
 
 ### Fixed
@@ -272,7 +286,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.6.1...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.7.0...HEAD
+[0.7.0]: https://github.com/danixsofyan/sedarikini/compare/v0.6.1...v0.7.0
 [0.6.1]: https://github.com/danixsofyan/sedarikini/compare/v0.6.0...v0.6.1
 [0.6.0]: https://github.com/danixsofyan/sedarikini/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/danixsofyan/sedarikini/compare/v0.4.0...v0.5.0
