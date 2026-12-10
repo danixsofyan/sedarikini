@@ -1,5 +1,6 @@
 import 'server-only'
 import { after } from 'next/server'
+import { ORDER_STATUS_LABELS } from '@/core/order-status'
 import { canTransition, type OrderStatusUpdate } from '@/core/validators/checkout'
 import { db } from '@/lib/db'
 import { decrypt } from '@/lib/crypto'
@@ -68,7 +69,7 @@ export async function updateOrderStatus(actorId: string, id: string, input: Orde
     if (!canTransition(order.status, input.status)) {
       throw new AppError(
         'conflict',
-        `Status tidak bisa diubah dari ${order.status} ke ${input.status}.`
+        `Status tidak bisa diubah dari ${ORDER_STATUS_LABELS[order.status]} ke ${ORDER_STATUS_LABELS[input.status]}.`
       )
     }
     if (input.status === 'shipped' && !input.trackingNumber) {

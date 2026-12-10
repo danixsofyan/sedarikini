@@ -87,12 +87,12 @@
     "replySent": "Balasan terkirim."
   },
   "orderStatus": {
-    "pending_payment": "Menunggu bayar",
+    "pending_payment": "Menunggu pembayaran",
     "paid": "Dibayar",
     "processing": "Dikemas",
     "shipped": "Dikirim",
     "completed": "Selesai",
-    "cancelled": "Batal",
+    "cancelled": "Dibatalkan",
     "expired": "Kedaluwarsa"
   },
   "orders": {
