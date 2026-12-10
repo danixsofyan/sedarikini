@@ -40,10 +40,15 @@
     "agent": "Agent"
   },
   "login": {
-    "title": "Admin sign-in",
-    "description": "Manage the store, orders, and customer chats.",
+    "title": "Welcome back",
+    "description": "Sign in to manage the store, orders, and customer chats.",
     "submit": "Sign in",
-    "password": "Password"
+    "password": "Password",
+    "forgot": "Forgot password?",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "resetDone": "Your password was changed. Sign in with the new password.",
+    "panelTagline": "Sedarikini store, orders, and content in one place."
   },
   "dashboard": {
     "greeting": "Hello, {name}",

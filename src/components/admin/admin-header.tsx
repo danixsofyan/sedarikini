@@ -25,6 +25,7 @@ import { Separator } from '@/components/ui/separator'
 import { SidebarTrigger } from '@/components/ui/sidebar'
 import type { USER_ROLES } from '@/core/schema/core'
 import { useMounted } from '@/hooks/use-mounted'
+import { cn } from '@/lib/utils'
 import { LocaleSwitcher } from './locale-switcher'
 
 type HeaderUser = { name: string; email: string; role: (typeof USER_ROLES)[number] }
@@ -103,6 +104,16 @@ function UserMenu({ user }: { user: HeaderUser }) {
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>
+  )
+}
+
+export function AuthToolbar({ className }: { className?: string }) {
+  const mounted = useMounted()
+  return (
+    <div className={cn('flex items-center gap-2', className)}>
+      <LocaleSwitcher />
+      {mounted ? <ThemeMenu /> : <div className="size-9" />}
+    </div>
   )
 }
 

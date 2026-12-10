@@ -40,10 +40,15 @@
     "agent": "Agen"
   },
   "login": {
-    "title": "Masuk admin",
-    "description": "Kelola toko, pesanan, dan obrolan pelanggan.",
+    "title": "Selamat datang kembali",
+    "description": "Masuk untuk mengelola toko, pesanan, dan obrolan pelanggan.",
     "submit": "Masuk",
-    "password": "Kata sandi"
+    "password": "Kata sandi",
+    "forgot": "Lupa kata sandi?",
+    "showPassword": "Tampilkan kata sandi",
+    "hidePassword": "Sembunyikan kata sandi",
+    "resetDone": "Kata sandi sudah diganti. Silakan masuk dengan kata sandi baru.",
+    "panelTagline": "Toko, pesanan, dan konten Sedarikini dalam satu tempat."
   },
   "dashboard": {
     "greeting": "Halo, {name}",
