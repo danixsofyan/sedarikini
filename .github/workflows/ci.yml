@@ -42,6 +42,11 @@ jobs:
       - name: Typecheck
         run: pnpm typecheck
 
+      - name: Duplication (jscpd, fails above 3%)
+        run: >-
+          npx --yes jscpd@4 src scripts --min-lines 10 --min-tokens 60 --threshold 3 --gitignore
+          --ignore "**/src/components/ui/**" --reporters console
+
       - name: Apply migrations
         run: pnpm db:migrate
 
