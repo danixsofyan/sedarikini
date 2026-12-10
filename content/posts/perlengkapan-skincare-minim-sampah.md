@@ -88,6 +88,6 @@ Modal awalnya bisa sangat kecil bila kamu mulai dari barang yang paling sering d
 | Nyaman      | Kapas wajah kain isi 12 + _pouch_, _laundry net_  | Rp67.000 |
 | Plus riasan | Pilihan nyaman + _reusable makeup remover_ 8,5 cm | Rp82.000 |
 
-Harga kantong sabun bisa dicek di halaman produknya. Setelah barang awal ini terasa nyaman, kamu bisa menambah yang lain secara bertahap.
+Bila kamu juga beralih ke sabun batang, tambahkan kantong sabun seharga Rp24.000. Setelah barang awal ini terasa nyaman, kamu bisa menambah yang lain secara bertahap.
 
 Siap mulai mengganti kapas sekali pakai? Cek produknya di halaman [paket kapas wajah pakai ulang](/products/paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki), [_laundry net_](/products/loundry-net-kantong-pencuci-kapas), [_reusable makeup remover_](/products/reusable-makeup-remover-remover-cotton-pads-eco-pads), dan [kantong sabun](/products/soap-saver-foaming-net-kantong-sabun).
