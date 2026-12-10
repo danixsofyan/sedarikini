@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-10
+
+### Added
+
+- 25 blog articles from the 500-article plan (numbers 51–75): kitchen and garden (lettuce, bok choy and chili in pots, beeswax wrap, fridge storage), cloth pads and clodi (inserts, how to wear and fit them, family pad costs), cotton pads and skincare (terry cloth, toner, double cleansing, waterproof mascara), cleaning (eco enzyme harvest and mopping, microfiber cloths, musty laundry), waste and shopping (sorting bins, rinsing plastic, produce bags, market vs supermarket, food budget) and Ramadan hampers. They are published today like the earlier batches; covers follow once the photos are uploaded.
+
 ## [0.5.0] - 2026-12-10
 
 ### Added
@@ -260,7 +266,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.6.0...HEAD
+[0.6.0]: https://github.com/danixsofyan/sedarikini/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/danixsofyan/sedarikini/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/danixsofyan/sedarikini/compare/v0.3.12...v0.4.0
 [0.3.12]: https://github.com/danixsofyan/sedarikini/compare/v0.3.11...v0.3.12
