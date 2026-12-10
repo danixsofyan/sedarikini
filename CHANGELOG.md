@@ -4,6 +4,20 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.3.6] - 2026-12-10
+
+### Added
+
+- Articles show the free-shipping promo above the breadcrumb and under the linked products.
+
+### Changed
+
+- The hero copy names what Sedarikini sells (cloth face pads, cloth pads, wet bags and other reusable goods) and keeps the Rp35.000 versus Rp180.000 comparison; the main button reads "Lihat produk".
+
+### Fixed
+
+- Hero slides open the product page instead of a `?product=` link the store ignored; the cover photo opens the cloth pad product, which is no longer repeated as its own slide.
+
 ## [0.3.5] - 2026-12-10
 
 ### Changed
@@ -177,7 +191,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.5...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.6...HEAD
+[0.3.6]: https://github.com/danixsofyan/sedarikini/compare/v0.3.5...v0.3.6
 [0.3.5]: https://github.com/danixsofyan/sedarikini/compare/v0.3.4...v0.3.5
 [0.3.4]: https://github.com/danixsofyan/sedarikini/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/danixsofyan/sedarikini/compare/v0.3.2...v0.3.3
