@@ -3,7 +3,7 @@
     "save": "Simpan",
     "processing": "Memproses…",
     "invalidForm": "Periksa kembali isian formulir.",
-    "email": "Email",
+    "email": "Surel",
     "status": "Status",
     "active": "Aktif",
     "delete": "Hapus",
@@ -16,7 +16,7 @@
   "nav": {
     "heading": "Menu toko",
     "overview": "Ringkasan",
-    "inbox": "Inbox chat",
+    "inbox": "Kotak masuk obrolan",
     "orders": "Pesanan",
     "products": "Produk & stok",
     "posts": "Artikel",
@@ -41,7 +41,7 @@
   },
   "login": {
     "title": "Masuk admin",
-    "description": "Kelola toko, pesanan, dan chat pelanggan.",
+    "description": "Kelola toko, pesanan, dan obrolan pelanggan.",
     "submit": "Masuk",
     "password": "Kata sandi"
   },
@@ -53,10 +53,10 @@
     "revenueMonth": "Omzet 30 hari",
     "paidOrders": "{count} pesanan dibayar",
     "toPack": "Perlu dikemas",
-    "unreadChats": "Chat belum dibaca"
+    "unreadChats": "Obrolan belum dibaca"
   },
   "inbox": {
-    "title": "Inbox chat",
+    "title": "Kotak masuk obrolan",
     "filters": {
       "open": "Terbuka",
       "pending": "Perlu admin",
