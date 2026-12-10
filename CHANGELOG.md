@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-11
+
+### Added
+
+- 50 blog articles from the 500-article plan (numbers 126–175, 183 in total): cloth pads, panty liners and inserts (heavy flow, school use, drying), clodi (storage, cleaning, newborns, line drying), cotton pads (price, how many you need, monthly use, odour, pilling, foundation stains), cleaning with lerak (hair, jewellery, vs. detergent, softener), kitchen and food storage (meal prep, freezing, glass vs. plastic, strawberries, chilli), gardening (cucumber, chayote, seedlings, mulch, azolla), waste (batteries, residual waste, TPS emergencies, ecobricks, plastic bag bans) and family finance (50/30/20, sinking fund, emergency fund, school savings, household budget template). Covers follow once the photos are uploaded.
+
 ## [0.8.1] - 2026-12-11
 
 ### Fixed
@@ -298,7 +304,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.8.1...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.9.0...HEAD
+[0.9.0]: https://github.com/danixsofyan/sedarikini/compare/v0.8.1...v0.9.0
 [0.8.1]: https://github.com/danixsofyan/sedarikini/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/danixsofyan/sedarikini/compare/v0.7.0...v0.8.0
 [0.7.0]: https://github.com/danixsofyan/sedarikini/compare/v0.6.1...v0.7.0
