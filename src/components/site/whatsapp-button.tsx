@@ -9,6 +9,11 @@ const PATH =
 const DISMISSED_KEY = 'wa-tip-dismissed'
 const TIP_DELAY_MS = 3000
 
+function dismiss(setOpen: (open: boolean) => void) {
+  sessionStorage.setItem(DISMISSED_KEY, '1')
+  setOpen(false)
+}
+
 function useTip() {
   const [open, setOpen] = useState(false)
   useEffect(() => {
@@ -16,10 +21,15 @@ function useTip() {
     const timer = setTimeout(() => setOpen(true), TIP_DELAY_MS)
     return () => clearTimeout(timer)
   }, [])
-  const close = () => {
-    sessionStorage.setItem(DISMISSED_KEY, '1')
-    setOpen(false)
-  }
+  const close = () => dismiss(setOpen)
+  useEffect(() => {
+    if (!open) return
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') dismiss(setOpen)
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [open])
   return { open, close }
 }
 
