@@ -17,6 +17,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Changed
 
+- Article text sits on a white card with more space between sections.
 - The navbar's primary button is "Belanja sekarang"; the cart is an icon with an item count.
 - Storefront URLs and internal values are in English: `?product=<slug>`, `?cart=1`, and `#savings`; the labels people see stay Indonesian.
 - Homepage follows a CRO pass: concrete savings in the hero, Shopee rating as proof, a "Hitung hematnya" section, and an FAQ with FAQPage data.

@@ -85,14 +85,19 @@ async function PostPageContent({ params }: { params: PageProps<'/blog/[slug]'>['
   const tags = post.terms.filter((term) => term.type === 'tag')
 
   return (
-    <article className="mx-auto max-w-3xl px-4 py-12">
+    <article className="mx-auto max-w-3xl px-4 py-8 sm:py-12">
       <JsonLd data={postJsonLd(post, tags)} />
       <PostBreadcrumb category={category} />
-      <h1 className="mt-3 text-3xl font-bold sm:text-4xl">{post.title}</h1>
-      <PostMeta slug={post.slug} publishedAt={post.publishedAt} updatedAt={post.updatedAt} />
-      {post.coverKey && <PostCover coverKey={post.coverKey} title={post.title} />}
-      {post.excerpt && <p className="mt-6 text-lg text-ink/80">{post.excerpt}</p>}
-      <div className="prose-content mt-6" dangerouslySetInnerHTML={{ __html: post.contentHtml }} />
+      <div className="mt-4 rounded-3xl bg-white p-5 shadow-sm ring-1 ring-black/5 sm:p-10">
+        <h1 className="text-3xl font-bold sm:text-4xl">{post.title}</h1>
+        <PostMeta slug={post.slug} publishedAt={post.publishedAt} updatedAt={post.updatedAt} />
+        {post.coverKey && <PostCover coverKey={post.coverKey} title={post.title} />}
+        {post.excerpt && <p className="mt-6 text-lg text-ink/80">{post.excerpt}</p>}
+        <div
+          className="prose-content mt-6 text-[17px]"
+          dangerouslySetInnerHTML={{ __html: post.contentHtml }}
+        />
+      </div>
       <PostFaq items={post.faq} />
       <PostProducts products={post.linkedProducts} />
       <PostTags tags={tags} />
