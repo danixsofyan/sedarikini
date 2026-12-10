@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { connection } from 'next/server'
 import { Suspense } from 'react'
@@ -35,32 +36,32 @@ async function OrderDetail({ params }: { params: PageProps<'/orders/[code]'>['pa
           contentIds={order.items.map((item) => item.sku)}
         />
       )}
-      <p className="mt-2 text-ink/70">
+      <p className="text-sm text-neutral-600">
         Kode pesanan <span className="font-mono font-semibold">{order.code}</span> ·{' '}
         {formatDateTime(order.createdAt)}
       </p>
-      <p className="mt-4 inline-block rounded-full bg-lime px-4 py-1 font-semibold text-brand">
+      <p className="mt-3 inline-block rounded-full bg-[var(--sf-primary)] px-4 py-1 text-sm font-semibold text-[var(--sf-fg)]">
         {STATUS_LABEL[order.status] ?? order.status}
       </p>
       {order.paymentUrl && (
         <p className="mt-4">
           <a
             href={order.paymentUrl}
-            className="rounded-full bg-brand px-5 py-2 font-semibold text-white"
+            className="flex h-12 w-full items-center justify-center rounded-xl bg-[var(--sf-primary)] text-sm font-semibold text-[var(--sf-fg)] shadow-sm"
           >
             Lanjutkan pembayaran
           </a>
         </p>
       )}
       {order.trackingNumber && (
-        <p className="mt-4">
+        <p className="mt-4 text-sm">
           Resi {order.shippingCourier ?? ''}:{' '}
           <span className="font-mono">{order.trackingNumber}</span>
         </p>
       )}
-      <ul className="mt-6 divide-y divide-black/10 rounded-2xl bg-white ring-1 ring-black/5">
+      <ul className="mt-4 divide-y divide-neutral-100 rounded-2xl bg-white shadow-sm ring-1 ring-neutral-100">
         {order.items.map((item) => (
-          <li key={item.sku} className="flex justify-between gap-4 p-4 text-sm">
+          <li key={item.sku} className="flex justify-between gap-4 p-4 text-sm text-neutral-700">
             <span>
               {item.name} × {item.qty}
             </span>
@@ -73,10 +74,10 @@ async function OrderDetail({ params }: { params: PageProps<'/orders/[code]'>['pa
         </li>
         <li className="flex justify-between p-4 font-bold">
           <span>Total</span>
-          <span>{formatRupiah(order.total)}</span>
+          <span className="text-[var(--sf-primary)]">{formatRupiah(order.total)}</span>
         </li>
       </ul>
-      <p className="mt-4 text-sm text-ink/70">
+      <p className="mt-4 text-sm text-neutral-600">
         Dikirim ke {order.customerName} ({order.phone}), {order.city}. Simpan halaman ini untuk
         memantau status.
       </p>
@@ -86,11 +87,25 @@ async function OrderDetail({ params }: { params: PageProps<'/orders/[code]'>['pa
 
 export default function OrderPage({ params }: PageProps<'/orders/[code]'>) {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-12">
-      <h1 className="text-3xl font-bold">Status pesanan</h1>
-      <Suspense fallback={<p className="mt-4 text-ink/70">Memuat pesanan…</p>}>
-        <OrderDetail params={params} />
-      </Suspense>
-    </div>
+    <>
+      <header className="flex items-center gap-3 bg-[var(--sf-primary)] px-4 py-3 text-white">
+        <Link href="/products" className="text-sm font-semibold">
+          Sedarikini
+        </Link>
+        <span className="text-sm text-white/70">· Status pesanan</span>
+      </header>
+      <div className="p-4">
+        <h1 className="text-xl font-bold">Status pesanan</h1>
+        <Suspense fallback={<p className="mt-4 text-sm text-neutral-600">Memuat pesanan…</p>}>
+          <OrderDetail params={params} />
+        </Suspense>
+        <Link
+          href="/products"
+          className="mt-6 flex h-12 items-center justify-center rounded-xl border border-neutral-300 text-sm font-semibold"
+        >
+          Belanja lagi
+        </Link>
+      </div>
+    </>
   )
 }
