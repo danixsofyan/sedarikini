@@ -1,13 +1,11 @@
 import { readFileSync } from 'node:fs'
-import postgres from 'postgres'
+import { connect, connectFromFile, requireDatabaseUrl } from './db.mjs'
 
 const [sourceUrlFile, projectId, mapFile, ...flags] = process.argv.slice(2)
-if (!process.env.DATABASE_URL || !sourceUrlFile || !projectId || !mapFile) {
-  process.stderr.write(
-    'Usage: DATABASE_URL=... node scripts/import-shopee-stock.mjs <source-url-file> <project-id> <sku-map.csv> [--dry-run]\n'
-  )
-  process.exit(1)
-}
+requireDatabaseUrl(
+  'Usage: DATABASE_URL=... node scripts/import-shopee-stock.mjs <source-url-file> <project-id> <sku-map.csv> [--dry-run]',
+  sourceUrlFile && projectId && mapFile
+)
 const dryRun = flags.includes('--dry-run')
 
 const skuByVariant = new Map(
@@ -21,8 +19,8 @@ const skuByVariant = new Map(
     })
 )
 
-const source = postgres(readFileSync(sourceUrlFile, 'utf8').trim(), { prepare: false, max: 1 })
-const target = postgres(process.env.DATABASE_URL, { prepare: false, max: 1 })
+const source = connectFromFile(sourceUrlFile)
+const target = connect()
 
 try {
   // Pebisnice scopes rows to a project through row-level security on app.current_project_id.

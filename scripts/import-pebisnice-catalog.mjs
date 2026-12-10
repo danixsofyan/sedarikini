@@ -1,14 +1,12 @@
 import { readFileSync } from 'node:fs'
-import postgres from 'postgres'
+import { connect, connectFromFile, requireDatabaseUrl } from './db.mjs'
 
 const [sourceUrlFile, projectId, mapFile, ...flags] = process.argv.slice(2)
 const dryRun = flags.includes('--dry-run')
-if (!process.env.DATABASE_URL || !sourceUrlFile || !projectId || !mapFile) {
-  process.stderr.write(
-    'Usage: DATABASE_URL=... node scripts/import-pebisnice-catalog.mjs <source-url-file> <project-id> <sku-map.csv> [--dry-run]\n'
-  )
-  process.exit(1)
-}
+requireDatabaseUrl(
+  'Usage: DATABASE_URL=... node scripts/import-pebisnice-catalog.mjs <source-url-file> <project-id> <sku-map.csv> [--dry-run]',
+  sourceUrlFile && projectId && mapFile
+)
 
 const DEFAULT_WEIGHT_GRAMS = 100
 const skuMap = new Map(
@@ -42,8 +40,8 @@ const slugify = (text) =>
     .slice(0, 80)
     .replace(/-+$/g, '')
 
-const source = postgres(readFileSync(sourceUrlFile, 'utf8').trim(), { prepare: false, max: 1 })
-const target = postgres(process.env.DATABASE_URL, { prepare: false, max: 1 })
+const source = connectFromFile(sourceUrlFile)
+const target = connect()
 
 function uniqueSlug(name, usedSlugs) {
   let slug = slugify(name) || 'produk'

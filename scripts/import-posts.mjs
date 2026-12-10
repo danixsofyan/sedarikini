@@ -1,16 +1,14 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import postgres from 'postgres'
 import { renderMarkdown } from '../src/lib/markdown-options.mjs'
+import { connect, requireDatabaseUrl } from './db.mjs'
 
 const [POSTS_DIR] = process.argv.slice(2).filter((arg) => !arg.startsWith('--'))
 const dryRun = process.argv.includes('--dry-run')
-if (!process.env.DATABASE_URL || !POSTS_DIR) {
-  process.stderr.write(
-    'Usage: DATABASE_URL=... node scripts/import-posts.mjs <posts-dir> [--dry-run]\n'
-  )
-  process.exit(1)
-}
+requireDatabaseUrl(
+  'Usage: DATABASE_URL=... node scripts/import-posts.mjs <posts-dir> [--dry-run]',
+  POSTS_DIR
+)
 
 const scalar = (raw) => {
   const value = raw.trim()
@@ -94,7 +92,7 @@ const posts = readdirSync(POSTS_DIR)
   .sort()
   .map(loadPost)
 
-const sql = postgres(process.env.DATABASE_URL, { prepare: false, max: 1 })
+const sql = connect()
 const ROLLBACK = Symbol('dry-run rollback')
 
 try {

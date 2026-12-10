@@ -1,14 +1,12 @@
 import { readFileSync } from 'node:fs'
-import postgres from 'postgres'
+import { connect, connectFromFile, requireDatabaseUrl } from './db.mjs'
 
 const [sourceUrlFile, projectId, ...flags] = process.argv.slice(2)
 const dryRun = flags.includes('--dry-run')
-if (!process.env.DATABASE_URL || !sourceUrlFile || !projectId) {
-  process.stderr.write(
-    'Usage: DATABASE_URL=... node scripts/import-pebisnice-orders.mjs <source-url-file> <project-id> [--dry-run]\n'
-  )
-  process.exit(1)
-}
+requireDatabaseUrl(
+  'Usage: DATABASE_URL=... node scripts/import-pebisnice-orders.mjs <source-url-file> <project-id> [--dry-run]',
+  sourceUrlFile && projectId
+)
 
 const skuMapFile = new URL('./data/pebisnice-sku-map.csv', import.meta.url)
 const proposedSku = new Map(
@@ -20,8 +18,8 @@ const proposedSku = new Map(
     .map(([variantId, , sku]) => [variantId, sku])
 )
 
-const source = postgres(readFileSync(sourceUrlFile, 'utf8').trim(), { prepare: false, max: 1 })
-const target = postgres(process.env.DATABASE_URL, { prepare: false, max: 1 })
+const source = connectFromFile(sourceUrlFile)
+const target = connect()
 
 const STATUSES = new Set(['processing', 'shipped', 'completed', 'cancelled'])
 const FEE_TYPES = new Set(['commission', 'service_fee', 'ams', 'voucher'])

@@ -2,16 +2,14 @@ import { randomUUID } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileTypeFromBuffer } from 'file-type'
-import postgres from 'postgres'
 import { objectSize, putVerified } from './storage.mjs'
+import { connect, requireDatabaseUrl } from './db.mjs'
 
 const [assetsDir] = process.argv.slice(2)
-if (!process.env.DATABASE_URL || !assetsDir) {
-  process.stderr.write(
-    'Usage: DATABASE_URL=... STORAGE_...=... node scripts/upload-site-assets.mjs <assets-dir>\n'
-  )
-  process.exit(1)
-}
+requireDatabaseUrl(
+  'Usage: DATABASE_URL=... STORAGE_...=... node scripts/upload-site-assets.mjs <assets-dir>',
+  assetsDir
+)
 
 const HERO_ALT = 'Pembalut kain reusable Sedarikini dalam enam warna'
 const PARTNERS = [
@@ -27,7 +25,7 @@ const PARTNERS = [
   ['erha-skinsitive', 'ERHA Skinsitive'],
 ]
 
-const sql = postgres(process.env.DATABASE_URL, { prepare: false, max: 1 })
+const sql = connect()
 const summary = { uploaded: 0, reused: 0 }
 
 async function upload(file, alt) {

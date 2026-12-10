@@ -1,4 +1,4 @@
-import postgres from 'postgres'
+import { connect, requireDatabaseUrl } from './db.mjs'
 
 const ALLOWED = new Set(['tagline', 'whatsappNumber'])
 
@@ -11,13 +11,15 @@ for (const key of Object.keys(patch)) {
 if (patch.whatsappNumber && !/^62\d{8,13}$/.test(patch.whatsappNumber)) {
   throw new Error('whatsappNumber must start with 62, e.g. 6281234567890')
 }
-if (!process.env.DATABASE_URL) throw new Error('DATABASE_URL is not set')
+requireDatabaseUrl(
+  'Usage: DATABASE_URL=... SETTINGS_PATCH=<json> node scripts/patch-settings.mjs [--dry-run]'
+)
 if (Object.keys(patch).length === 0) {
   process.stdout.write('Nothing to change\n')
   process.exit(0)
 }
 
-const sql = postgres(process.env.DATABASE_URL, { max: 1 })
+const sql = connect()
 const ROLLBACK = new Error('rollback')
 try {
   await sql.begin(async (tx) => {

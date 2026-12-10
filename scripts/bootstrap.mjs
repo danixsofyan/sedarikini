@@ -1,17 +1,15 @@
 import { randomBytes, randomUUID } from 'node:crypto'
 import { writeFileSync } from 'node:fs'
 import { hash } from '@node-rs/argon2'
-import postgres from 'postgres'
+import { connect, requireDatabaseUrl } from './db.mjs'
 
 const [email, name = 'Owner', passwordFile] = process.argv.slice(2)
-if (!process.env.DATABASE_URL || !email || !passwordFile) {
-  process.stderr.write(
-    'Usage: DATABASE_URL=... node scripts/bootstrap.mjs <email> <name> <password-file>\n'
-  )
-  process.exit(1)
-}
+requireDatabaseUrl(
+  'Usage: DATABASE_URL=... node scripts/bootstrap.mjs <email> <name> <password-file>',
+  email && passwordFile
+)
 
-const sql = postgres(process.env.DATABASE_URL, { prepare: false, max: 1 })
+const sql = connect()
 
 try {
   const [{ count }] = await sql`select count(*)::int as count from core.users where role = 'owner'`

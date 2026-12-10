@@ -1,17 +1,15 @@
 import { randomUUID } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { fileTypeFromBuffer } from 'file-type'
-import postgres from 'postgres'
 import { putVerified } from './storage.mjs'
+import { connect, connectFromFile, requireDatabaseUrl } from './db.mjs'
 
 const [sourceUrlFile, projectId, ...flags] = process.argv.slice(2)
 const dryRun = flags.includes('--dry-run')
-if (!process.env.DATABASE_URL || !sourceUrlFile || !projectId) {
-  process.stderr.write(
-    'Usage: DATABASE_URL=... STORAGE_...=... node scripts/import-pebisnice-images.mjs <source-url-file> <project-id> [--dry-run]\n'
-  )
-  process.exit(1)
-}
+requireDatabaseUrl(
+  'Usage: DATABASE_URL=... STORAGE_...=... node scripts/import-pebisnice-images.mjs <source-url-file> <project-id> [--dry-run]',
+  sourceUrlFile && projectId
+)
 
 const MAP_FILE = new URL('./data/pebisnice-sku-map.csv', import.meta.url)
 const MAX_IMAGES = 6
@@ -63,8 +61,8 @@ async function download(url) {
   return { error: lastError?.message ?? 'download failed' }
 }
 
-const source = postgres(readFileSync(sourceUrlFile, 'utf8').trim(), { prepare: false, max: 1 })
-const target = postgres(process.env.DATABASE_URL, { prepare: false, max: 1 })
+const source = connectFromFile(sourceUrlFile)
+const target = connect()
 
 try {
   await source`set default_transaction_read_only = on`

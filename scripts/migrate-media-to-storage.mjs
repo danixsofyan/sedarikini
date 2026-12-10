@@ -1,14 +1,11 @@
-import postgres from 'postgres'
+import { connect, requireDatabaseUrl } from './db.mjs'
 import { putVerified } from './storage.mjs'
 
-if (!process.env.DATABASE_URL) {
-  process.stderr.write(
-    'Usage: DATABASE_URL=... STORAGE_...=... node scripts/migrate-media-to-storage.mjs\n'
-  )
-  process.exit(1)
-}
+requireDatabaseUrl(
+  'Usage: DATABASE_URL=... STORAGE_...=... node scripts/migrate-media-to-storage.mjs'
+)
 
-const sql = postgres(process.env.DATABASE_URL, { prepare: false, max: 1 })
+const sql = connect()
 const summary = { moved: 0, bytes: 0, failures: [] }
 
 try {
