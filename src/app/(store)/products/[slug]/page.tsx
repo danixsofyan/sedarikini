@@ -3,8 +3,10 @@ import { notFound } from 'next/navigation'
 import { Suspense } from 'react'
 import { JsonLd } from '@/components/json-ld'
 import type { ProductGroup } from '@/components/storefront/catalog'
+import { ProductDetails } from '@/components/storefront/product-details'
 import { ProductPageView } from '@/components/storefront/product-page'
 import { env } from '@/lib/env'
+import { breadcrumbs, optionalFaqPage } from '@/lib/json-ld'
 import { getPublicProduct, listStorefront } from '@/server/services/catalog.service'
 
 const PLACEHOLDER = '__empty'
@@ -30,16 +32,11 @@ export async function generateMetadata({
   }
 }
 
-async function ProductPageContent({ params }: { params: PageProps<'/products/[slug]'>['params'] }) {
-  const { slug } = await params
-  const product = slug === PLACEHOLDER ? null : await getPublicProduct(slug)
-  if (!product) notFound()
+type Product = NonNullable<Awaited<ReturnType<typeof getPublicProduct>>>
 
-  const url = `${env.APP_URL}/products/${product.slug}`
-  const specs = Object.entries(product.specs)
-  const rows = await listStorefront()
+function toProductGroup(product: Product): ProductGroup {
   const imageKeys = product.images.map((image) => image.storageKey)
-  const group: ProductGroup = {
+  const shared = {
     productId: product.id,
     slug: product.slug,
     productName: product.name,
@@ -48,130 +45,73 @@ async function ProductPageContent({ params }: { params: PageProps<'/products/[sl
     imageKeys,
     createdAt: '',
     soldCount: 0,
+  }
+  return {
+    ...shared,
     variants: product.variants.map((variant) => ({
+      ...shared,
       variantId: variant.id,
-      productId: product.id,
-      slug: product.slug,
-      productName: product.name,
       variantName: variant.name,
       sku: variant.sku,
-      summary: product.summary,
-      category: product.category,
       price: variant.price,
       compareAtPrice: variant.compareAtPrice,
       stockQty: variant.stockQty,
-      createdAt: '',
-      imageKeys,
-      soldCount: 0,
     })),
   }
+}
+
+function productJsonLd(product: Product) {
+  const url = `${env.APP_URL}/products/${product.slug}`
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Product',
+        name: product.name,
+        description: product.summary ?? product.metaDescription ?? product.name,
+        url,
+        image: product.images.map((image) => `${env.APP_URL}/media/${image.storageKey}`),
+        brand: { '@type': 'Brand', name: 'Sedarikini' },
+        sku: product.variants[0]?.sku,
+        offers: product.variants.map((variant) => ({
+          '@type': 'Offer',
+          name: variant.name,
+          sku: variant.sku,
+          price: variant.price,
+          priceCurrency: 'IDR',
+          availability:
+            variant.stockQty > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
+          url,
+        })),
+      },
+      breadcrumbs([
+        { name: 'Produk', url: `${env.APP_URL}/products` },
+        { name: product.name, url },
+      ]),
+      ...optionalFaqPage(product.faq),
+    ],
+  }
+}
+
+async function ProductPageContent({ params }: { params: PageProps<'/products/[slug]'>['params'] }) {
+  const { slug } = await params
+  const product = slug === PLACEHOLDER ? null : await getPublicProduct(slug)
+  if (!product) notFound()
+  const rows = await listStorefront()
 
   return (
     <>
-      <JsonLd
-        data={{
-          '@context': 'https://schema.org',
-          '@graph': [
-            {
-              '@type': 'Product',
-              name: product.name,
-              description: product.summary ?? product.metaDescription ?? product.name,
-              url,
-              image: product.images.map((image) => `${env.APP_URL}/media/${image.storageKey}`),
-              brand: { '@type': 'Brand', name: 'Sedarikini' },
-              sku: product.variants[0]?.sku,
-              offers: product.variants.map((variant) => ({
-                '@type': 'Offer',
-                name: variant.name,
-                sku: variant.sku,
-                price: variant.price,
-                priceCurrency: 'IDR',
-                availability:
-                  variant.stockQty > 0
-                    ? 'https://schema.org/InStock'
-                    : 'https://schema.org/OutOfStock',
-                url,
-              })),
-            },
-            {
-              '@type': 'BreadcrumbList',
-              itemListElement: [
-                {
-                  '@type': 'ListItem',
-                  position: 1,
-                  name: 'Produk',
-                  item: `${env.APP_URL}/products`,
-                },
-                { '@type': 'ListItem', position: 2, name: product.name, item: url },
-              ],
-            },
-            ...(product.faq.length > 0
-              ? [
-                  {
-                    '@type': 'FAQPage',
-                    mainEntity: product.faq.map((item) => ({
-                      '@type': 'Question',
-                      name: item.question,
-                      acceptedAnswer: { '@type': 'Answer', text: item.answer },
-                    })),
-                  },
-                ]
-              : []),
-          ],
-        }}
-      />
+      <JsonLd data={productJsonLd(product)} />
       <ProductPageView
-        product={group}
+        product={toProductGroup(product)}
         rows={rows.map((row) => ({ ...row, createdAt: row.createdAt.toISOString() }))}
       >
-        {specs.length > 0 && (
-          <section className="border-t border-neutral-100 pt-3">
-            <h2 className="mb-2 text-sm font-semibold text-neutral-700">Spesifikasi</h2>
-            <dl className="divide-y divide-neutral-100 rounded-xl border border-neutral-200 bg-white text-sm">
-              {specs.map(([key, value]) => (
-                <div key={key} className="grid grid-cols-3 gap-2 px-3 py-2">
-                  <dt className="font-medium text-neutral-700">{key}</dt>
-                  <dd className="col-span-2 text-neutral-600">{value}</dd>
-                </div>
-              ))}
-            </dl>
-          </section>
-        )}
-        {(product.descriptionHtml || product.summary) && (
-          <section className="border-t border-neutral-100 pt-3">
-            <h2 className="mb-1 text-sm font-semibold text-neutral-700">Deskripsi</h2>
-            {product.descriptionHtml ? (
-              <div
-                className="prose-content text-sm text-neutral-600"
-                dangerouslySetInnerHTML={{ __html: product.descriptionHtml }}
-              />
-            ) : (
-              <p className="text-sm leading-relaxed whitespace-pre-line text-neutral-600">
-                {product.summary}
-              </p>
-            )}
-          </section>
-        )}
-        {product.faq.length > 0 && (
-          <section className="border-t border-neutral-100 pt-3">
-            <h2 className="mb-2 text-sm font-semibold text-neutral-700">
-              Pertanyaan yang sering diajukan
-            </h2>
-            <div className="space-y-2">
-              {product.faq.map((item) => (
-                <details
-                  key={item.question}
-                  className="rounded-xl border border-neutral-200 bg-white p-3 text-sm"
-                >
-                  <summary className="cursor-pointer font-medium text-neutral-800">
-                    {item.question}
-                  </summary>
-                  <p className="mt-2 text-neutral-600">{item.answer}</p>
-                </details>
-              ))}
-            </div>
-          </section>
-        )}
+        <ProductDetails
+          specs={Object.entries(product.specs)}
+          descriptionHtml={product.descriptionHtml}
+          summary={product.summary}
+          faq={product.faq}
+        />
       </ProductPageView>
     </>
   )
