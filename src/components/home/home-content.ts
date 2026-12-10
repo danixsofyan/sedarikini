@@ -44,3 +44,14 @@ export const HOME_FAQ = [
       'Pembayaran diproses oleh Midtrans melalui QRIS, transfer bank (virtual account), dompet digital, atau kartu.',
   },
 ]
+
+export const SHORTS = [
+  { id: 'YwEzQCzdXMY', title: 'Kapas Rp35.000 yang awet dua tahun' },
+  { id: 'aepx-538N48', title: 'Cara merawat kapas kain agar tetap lembut' },
+  { id: 'mT7HxMWihr0', title: 'Berapa pembalut kain yang dibutuhkan' },
+  { id: 'hLlMur9OJdw', title: 'Ganti ke pembalut kain kalau sering iritasi' },
+  { id: 'zJTybFgQ7cU', title: 'Stop pakai produk sekali pakai' },
+  { id: 'ASTPOKEGFsE', title: 'Lima barang aneh di rumah kami' },
+  { id: 'd_s2wA5nbFY', title: 'Cara kami mengurangi sampah kemasan' },
+  { id: 'yy1Vwp3OUOQ', title: 'Pembungkus kain pengganti plastik wrap' },
+]

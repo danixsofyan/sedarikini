@@ -3,6 +3,7 @@ import { FaqSection } from '@/components/home/faq-section'
 import { Hero } from '@/components/home/hero'
 import { HOME_FAQ } from '@/components/home/home-content'
 import { SavingsSection } from '@/components/home/savings-section'
+import { ShortsSection } from '@/components/home/shorts-section'
 import { toArticleSummary } from '@/components/site/article-card'
 import { ArticleSlider } from '@/components/site/article-slider'
 import { PartnerLogos } from '@/components/site/partner-logos'
@@ -87,6 +88,7 @@ export default async function HomePage() {
       <Hero hero={home.hero} />
       <FeaturedProducts products={products.filter((product) => product.totalStock > 0)} />
       <SavingsSection />
+      <ShortsSection />
       <PartnerLogos partners={home.partners} />
       <FaqSection />
       {posts.length > 0 && <LatestArticles posts={posts} />}
