@@ -10,6 +10,24 @@ requireDatabaseUrl(
 
 const posts = loadPosts(POSTS_DIR)
 
+async function upsertCover(tx, post) {
+  const { key, width, height, size } = post.cover
+  await tx`
+    insert into core.media (storage_key, mime_type, size_bytes, width, height, alt)
+    values (${key}, 'image/webp', ${size}, ${width}, ${height}, ${post.title})
+    on conflict (storage_key) do nothing`
+  return tx`select id as media_id from core.media where storage_key = ${key} and deleted_at is null`
+}
+
+async function findCover(tx, post, ids) {
+  if (post.cover) return upsertCover(tx, post)
+  if (!post.products.length) return []
+  return tx`
+    select media_id from store.product_images
+    where product_id = ${ids.get(post.products[0])}
+    order by sort_order, created_at limit 1`
+}
+
 const sql = connect()
 const ROLLBACK = Symbol('dry-run rollback')
 
@@ -26,12 +44,7 @@ try {
         const missing = post.products.filter((slug) => !ids.has(slug))
         if (missing.length) throw new Error(`${post.slug}: unknown products ${missing.join(', ')}`)
 
-        const [cover] = post.products.length
-          ? await tx`
-              select media_id from store.product_images
-              where product_id = ${ids.get(post.products[0])}
-              order by sort_order, created_at limit 1`
-          : []
+        const [cover] = await findCover(tx, post, ids)
         const row = {
           slug: post.slug,
           title: post.title,

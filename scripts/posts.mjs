@@ -124,6 +124,15 @@ function readLists(data, fail) {
   return { products, faq }
 }
 
+function readCover(data, fail) {
+  if (!data.cover) return null
+  if (!/^[0-9a-f-]{36}\.webp$/.test(data.cover)) fail('cover must be an uploaded <uuid>.webp key')
+  const [width, height, size] = [data.cover_width, data.cover_height, data.cover_size].map(Number)
+  if (![width, height, size].every((value) => Number.isInteger(value) && value > 0))
+    fail('cover_width, cover_height and cover_size must be positive integers')
+  return { key: data.cover, width, height, size }
+}
+
 function loadPost(dir, file) {
   const { data, body } = parseFrontmatter(readFileSync(join(dir, file), 'utf8'), file)
   const fail = (message) => {
@@ -147,6 +156,7 @@ function loadPost(dir, file) {
     faq: faq.map(({ question, answer }) => ({ question, answer })),
     contentMarkdown: body,
     contentHtml: renderMarkdown(body),
+    cover: readCover(data, fail),
   }
 }
 
