@@ -40,7 +40,7 @@ function HelpTip({ href, onClose }: { href: string; onClose: () => void }) {
           Butuh bantuan?
         </p>
         <p className="mt-1.5 text-sm leading-relaxed text-neutral-600">
-          Halo! Ada yang bisa kami bantu? Chat admin kami lewat WhatsApp di sini.
+          Halo! Ada yang bisa kami bantu? Hubungi admin kami lewat WhatsApp di sini.
         </p>
       </a>
       <span
