@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   description:
     'Sedarikini membuat kapas wajah kain, menspad kain, dan wet bag reusable handmade di Bandung Barat. Hemat, awet, dan mengurangi sampah sekali pakai.',
   openGraph: { siteName: 'Sedarikini', locale: 'id_ID', type: 'website' },
+  twitter: { card: 'summary_large_image' },
   alternates: { types: { 'text/plain': '/llms.txt' } },
 }
 
