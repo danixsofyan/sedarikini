@@ -14,14 +14,14 @@ faq:
   - question: 'Apakah Sedarikini menerima custom order untuk merek?'
     answer: "Ya. Sedarikini menerima custom order produk reusable untuk merek, kantor, dan acara. Merek seperti Wardah, Sociolla, L'Oréal Paris, ERHA, dan Astra pernah memesan produk khusus dari Sedarikini."
   - question: 'Berapa jumlah pesanan minimal dan lama produksi custom order?'
-    answer: 'Jumlah pesanan minimal dan lama produksi bergantung pada jenis produk, jumlah, dan permintaan khusus yang diinginkan. Hubungi Sedarikini lewat WhatsApp atau fitur obrolan di situs, lalu sebutkan produk, jumlah, dan tenggat acaramu untuk mendapat jawaban pasti.'
+    answer: 'Jumlah pesanan minimal dan lama produksi bergantung pada jenis produk, jumlah, dan permintaan khusus yang diinginkan. Hubungi Sedarikini lewat WhatsApp, lalu sebutkan produk, jumlah, dan tenggat acaramu untuk mendapat jawaban pasti.'
   - question: 'Produk apa yang cocok untuk suvenir ramah lingkungan?'
     answer: 'Produk yang dipakai sehari-hari dan awet, seperti paket kapas wajah kain dengan pouch, makeup remover kain, tisu kain, wet bag, atau pembalut kain. Untuk merek kecantikan, kapas wajah kain biasanya paling relevan karena langsung berkaitan dengan rutinitas perawatan kulit.'
   - question: 'Apakah bisa menambahkan kartu ucapan di hampers?'
     answer: 'Bisa. Kartu ucapan dapat diminta saat memesan hampers. Tanyakan dulu ketersediaan produk sebelum memesan.'
 ---
 
-Sedarikini menerima pesanan khusus (_custom order_) produk _reusable_ untuk suvenir acara, _merchandise_ merek, dan _hampers_. Merek seperti Wardah, Sociolla, L'Oréal Paris, ERHA, dan Astra pernah memesan produk khusus dari Sedarikini. Untuk memulai, siapkan jenis produk, jumlah, tenggat, dan anggaran per paket, lalu hubungi kami lewat WhatsApp atau fitur obrolan di situs.
+Sedarikini menerima pesanan khusus (_custom order_) produk _reusable_ untuk suvenir acara, _merchandise_ merek, dan _hampers_. Merek seperti Wardah, Sociolla, L'Oréal Paris, ERHA, dan Astra pernah memesan produk khusus dari Sedarikini. Untuk memulai, siapkan jenis produk, jumlah, tenggat, dan anggaran per paket, lalu hubungi kami lewat WhatsApp.
 
 ## Ringkasan
 
@@ -74,11 +74,11 @@ Supaya konsultasi berjalan cepat, siapkan informasi berikut:
 5. **Permintaan khusus**, misalnya pilihan warna, kartu ucapan, atau label.
 6. **Alamat pengiriman**, terutama bila barang dikirim ke beberapa lokasi.
 
-Hubungi kami lewat tombol WhatsApp di bagian bawah situs atau lewat fitur obrolan. Jumlah pesanan minimal dan lama produksi bergantung pada produk dan jumlahnya, jadi kami akan memberi jawaban pasti setelah kebutuhanmu jelas. Untuk acara dengan tenggat tertentu, hubungi kami jauh-jauh hari karena setiap produk dijahit satu per satu.
+Hubungi kami lewat tombol WhatsApp di kanan bawah layar. Jumlah pesanan minimal dan lama produksi bergantung pada produk dan jumlahnya, jadi kami akan memberi jawaban pasti setelah kebutuhanmu jelas. Untuk acara dengan tenggat tertentu, hubungi kami jauh-jauh hari agar waktu produksinya cukup.
 
 ## Bagaimana alur pemesanannya?
 
-1. **Konsultasi.** Kirim kebutuhanmu lewat WhatsApp atau fitur obrolan: produk, jumlah, tenggat, dan anggaran.
+1. **Konsultasi.** Kirim kebutuhanmu lewat WhatsApp: produk, jumlah, tenggat, dan anggaran.
 2. **Rekomendasi.** Kami menyarankan kombinasi produk dan pilihan penyesuaian yang sesuai dengan anggaranmu.
 3. **Konfirmasi.** Setelah rincian, harga, dan jadwal disepakati, pesanan masuk antrean produksi.
 4. **Produksi.** Produk dijahit sesuai pesanan, lalu dikemas tanpa plastik.
