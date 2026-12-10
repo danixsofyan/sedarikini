@@ -6,12 +6,22 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Added
 
+- CI checks every article: one H1 (the title), no skipped heading levels, title, meta and excerpt lengths, a direct-answer opening paragraph, at least 600 words and three FAQ entries, and no duplicate titles or meta descriptions. The import script runs the same rules.
+- The Produk and Kategori tabs and the chosen category have their own shareable URLs and work with the arrow keys.
+- YouTube in the social links and the Organization `sameAs`.
+- Footer contacts have icons, the address links to Google Maps, and the Belanja column lists the largest shop categories and a custom-order link.
+- `Idempotency-Key` header on `POST /api/checkout`, and `X-RateLimit-*` headers on 429 responses.
+- The request id is logged with route errors.
+- `docs/openapi.yaml` describes the route handlers.
+- Last-modified dates on the sitemap's static URLs.
+- A jscpd duplication gate in CI (3%).
+- Unit tests for checkout pricing, order codes, Midtrans status handling, passwords, session tokens, rate limiting, magic-byte uploads, JSON-LD escaping, the cart and `formatRupiah`.
 - Lottie animations on the homepage: a growing seedling in the hero, a piggy bank in "Hitung hematnya" and a leaf loop in the footer call to action, loaded when visible and still for reduced motion (ADR 0012).
 - Homepage "Video singkat" row with eight YouTube Shorts; the player loads only after a click (youtube-nocookie).
 - The WhatsApp button shows a dismissible "Butuh bantuan?" tip after three seconds, once per session.
 - CI rejects commit messages that break the commit rules (Conventional Commits, subject of at most 72 characters, no AI attribution); `scripts/check-commit-msg.mjs` also works as a local commit-msg hook.
 - Homepage article slider with nine latest articles, a "Lihat semua artikel" button, and "Selengkapnya" on every article card.
-- WhatsApp is now the single contact button, bottom-right; the "Tanya kami" chat widget is removed from the storefront.
+- WhatsApp is now the single contact button, bottom-right.
 - Pebisnice-style, mobile-first storefront on `/products`: tabs, sorting, quick add, variant sheet, product view, cart sheet, and a sticky checkout bar (ADR 0010).
 - Step-by-step checkout (Alamat, Ringkasan, Bayar) and the order status page in the storefront layout.
 - Featured images for articles, with a related product photo as the fallback.
@@ -19,6 +29,13 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Changed
 
+- Populer sorts by units sold, then newest; the duplicate Terlaris sort was removed.
+- The order status page shows the store name from settings and the shared Indonesian status labels ("Menunggu pembayaran", "Dibatalkan").
+- One shared source each for the sanitize options, paid statuses, order status labels, FAQ Markdown and the scripts' database helper.
+- Admin labels read "Kotak masuk obrolan", "Obrolan belum dibaca" and "Surel"; the Markdown FAQ heading is Indonesian.
+- The Midtrans shipping item id is `SHIPPING`; `NODE_ENV` and the `APP_URL` default are read only in `env.ts`; `.env.example` documents `VERCEL_ENV`, `BUILD_STANDALONE` and `TEST_DATABASE_URL`.
+- ADR 0007 lists the shipped CSP, ADR 0011 notes the Satori `<img>` exception, and `docs/quality.md` is re-measured.
+- ESLint fails on functions over 50 lines, complexity over 15 and files over 800 lines; admin pages and forms were split to fit.
 - Article cards change colour on hover instead of underlining; the article sidebar shows thumbnails for latest articles and lists best sellers.
 - The homepage shows "Produk terlaris": products with stock ordered by units sold on every channel (Shopee included), with the sold count on each card.
 - Article text sits on a white card with more space between sections.
@@ -29,7 +46,7 @@ All notable changes to this project are documented here. The format follows [Kee
 - Copy no longer says the products are hand-sewn or handmade in Bandung Barat; the hero shows the product count instead. "Dari blog" is now "Artikel terbaru".
 - Articles live in content/posts; the "Content sync" workflow imports them and patches store settings (WhatsApp number, tagline).
 - Article pages: "Semua artikel" back links, og:url and modified time, cover alt text, and long titles without the site suffix.
-- Branded share image (Open Graph) for pages without their own photo; floating WhatsApp button when a number is set; chat widget gets a close button and tells the visitor who will answer when the assistant does not.
+- Branded share image (Open Graph) for pages without their own photo; floating WhatsApp button when a number is set.
 - Articles page: three cards per row with a sidebar (latest articles, featured products, socials); "Blog" is now "Artikel" in the menus.
 - Fuller site footer: call to action, shop, article and contact columns. /products links back to the homepage.
 - The product page (/products/<slug>) now uses the storefront shell, photos and buy flow; its JSON-LD, description and FAQ stay server-rendered.
@@ -40,9 +57,20 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Fixed
 
+- Store sheets and the product view keep keyboard focus inside the dialog, and the page behind is inert while one is open.
+- Scrolling and hover animations respect the reduced-motion setting.
+- Closing a product opened from the storefront goes back in history, so Back no longer reopens it.
+- Escape closes the WhatsApp help tip.
+- Invalid JSON on checkout and the Midtrans webhook returns 400 instead of 500.
+- The order status error shows labels instead of codes.
+- `check-commit-msg --range` keeps `#` lines in commit bodies.
 - Storefront dialogs close on Escape (topmost first), return focus to the button that opened them, and hide the backdrop from screen readers.
 - Leaving checkout with a filled address form asks for confirmation first.
 - The homepage hero image sits beside the copy on large screens.
+
+### Removed
+
+- The "Tanya kami" chat widget, `POST`/`GET /api/chat`, the Claude chatbot, its settings, `ANTHROPIC_API_KEY`, `CHATBOT_MODEL` and the `@anthropic-ai/sdk` dependency (ADR 0006 superseded). The admin inbox keeps stored conversations.
 
 ## [0.1.1] - 2026-12-09
 
