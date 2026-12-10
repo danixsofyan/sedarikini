@@ -10,6 +10,8 @@ type Me = { customer: Buyer | null; googleEnabled: boolean }
 const GOOGLE_PATH =
   'M21.35 11.1H12v2.98h5.35c-.23 1.4-1.66 4.1-5.35 4.1-3.22 0-5.85-2.67-5.85-5.96S8.78 6.26 12 6.26c1.83 0 3.06.78 3.76 1.45l2.57-2.47C16.68 3.7 14.55 2.75 12 2.75 6.89 2.75 2.75 6.89 2.75 12s4.14 9.25 9.25 9.25c5.34 0 8.88-3.75 8.88-9.04 0-.61-.07-1.07-.15-1.53z'
 
+const CENTERED = 'flex min-h-[calc(100svh-3.5rem)] flex-col items-center justify-center p-6'
+
 const loginFailed = () =>
   typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('login')
 
@@ -47,13 +49,15 @@ export function useBuyer(onSignedIn: (buyer: Buyer) => void) {
 export function SignInGate({ me }: { me: Me | null }) {
   if (!me)
     return (
-      <p className="flex items-center justify-center gap-2 p-6 text-sm text-neutral-600">
-        <Loader2 className="size-4 animate-spin" aria-hidden />
-        Memeriksa akun…
-      </p>
+      <div className={CENTERED}>
+        <p className="flex items-center gap-2 text-sm text-neutral-600">
+          <Loader2 className="size-4 animate-spin" aria-hidden />
+          Memeriksa akun…
+        </p>
+      </div>
     )
   return (
-    <div className="space-y-4 p-6 text-center">
+    <div className={`${CENTERED} gap-4 text-center`}>
       <h2 className="text-lg font-bold">Masuk dulu untuk memesan</h2>
       <p className="text-sm text-neutral-600">
         Dengan akun Google, nama dan emailmu terisi otomatis dan semua pesananmu tersimpan di
