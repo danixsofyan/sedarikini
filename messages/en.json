@@ -304,6 +304,10 @@
     "current": "Current password",
     "next": "New password (min. 12 characters)",
     "confirm": "Repeat new password",
-    "hint": "After the change, all sessions are signed out and you need to sign in again."
+    "hint": "After the change, all sessions are signed out and you need to sign in again.",
+    "changeEmail": "Change email",
+    "newEmail": "New email",
+    "emailHint": "Enter your current password to confirm the change.",
+    "emailChanged": "Your email was changed."
   }
 }

@@ -1,10 +1,12 @@
 'use server'
 
+import { revalidatePath } from 'next/cache'
 import { headers } from 'next/headers'
 import { after } from 'next/server'
 import { getTranslations } from 'next-intl/server'
 import { redirect } from 'next/navigation'
 import {
+  emailChangeSchema,
   forgotPasswordSchema,
   loginSchema,
   passwordChangeSchema,
@@ -14,7 +16,7 @@ import { LIMITS, enforce } from '@/lib/rate-limit'
 import { clientIp } from '@/lib/request'
 import { endSession, requireUser, startSession } from '@/server/auth/session'
 import { requestPasswordReset, resetPassword } from '@/server/services/password-reset.service'
-import { authenticate, changePassword } from '@/server/services/user.service'
+import { authenticate, changeEmail, changePassword } from '@/server/services/user.service'
 import { text, toActionState, type ActionState } from './action-state'
 
 export async function loginAction(_state: ActionState, formData: FormData): Promise<ActionState> {
@@ -87,4 +89,23 @@ export async function resetPasswordAction(
     return toActionState(error)
   }
   redirect('/admin/login?reset=done')
+}
+
+export async function changeEmailAction(
+  _state: ActionState,
+  formData: FormData
+): Promise<ActionState> {
+  const user = await requireUser()
+  try {
+    await enforce(`email-change:${user.id}`, LIMITS.login)
+    const input = emailChangeSchema.parse({
+      email: text(formData, 'email'),
+      current: text(formData, 'current'),
+    })
+    await changeEmail(user.id, input.current, input.email)
+  } catch (error) {
+    return toActionState(error)
+  }
+  revalidatePath('/admin', 'layout')
+  return { message: (await getTranslations('account'))('emailChanged') }
 }

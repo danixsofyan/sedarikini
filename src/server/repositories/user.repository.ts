@@ -33,7 +33,7 @@ export const userRepository = {
 
   async update(
     id: string,
-    input: Partial<Pick<User, 'name' | 'role' | 'isActive' | 'passwordHash'>>
+    input: Partial<Pick<User, 'name' | 'email' | 'role' | 'isActive' | 'passwordHash'>>
   ) {
     await db.update(users).set(input).where(eq(users.id, id))
   },

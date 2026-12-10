@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server'
 import { ActionForm } from '@/components/admin/action-form'
 import { requireUser } from '@/server/auth/session'
-import { changePasswordAction } from '../../auth-actions'
+import { changeEmailAction, changePasswordAction } from '../../auth-actions'
 
 function PasswordField({
   label,
@@ -48,6 +48,19 @@ export default async function AccountPage() {
         <PasswordField label={t('next')} name="next" autoComplete="new-password" minLength={12} />
         <PasswordField label={t('confirm')} name="confirm" autoComplete="new-password" />
         <p className="text-xs text-muted-foreground">{t('hint')}</p>
+      </ActionForm>
+      <h2 className="mt-8 font-semibold">{t('changeEmail')}</h2>
+      <ActionForm
+        action={changeEmailAction}
+        submitLabel={t('changeEmail')}
+        className="mt-3 space-y-3"
+      >
+        <label className="label">
+          {t('newEmail')}
+          <input name="email" type="email" autoComplete="email" required className="input" />
+        </label>
+        <PasswordField label={t('current')} name="current" autoComplete="current-password" />
+        <p className="text-xs text-muted-foreground">{t('emailHint')}</p>
       </ActionForm>
     </div>
   )

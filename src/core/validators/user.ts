@@ -34,3 +34,5 @@ export const forgotPasswordSchema = z.object({ email })
 export const passwordResetSchema = z
   .object({ token: z.string().min(32).max(128), next: password, confirm: z.string() })
   .refine(confirmed, confirmIssue)
+
+export const emailChangeSchema = z.object({ email, current: z.string().min(1).max(200) })

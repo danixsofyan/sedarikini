@@ -85,3 +85,23 @@ export async function changePassword(userId: string, current: string, next: stri
     entityId: userId,
   })
 }
+
+export async function changeEmail(userId: string, current: string, email: string) {
+  const user = await verifiedUser(userId, current)
+  if (user.email === email) {
+    throw new AppError('validation', 'Email baru sama dengan email saat ini.')
+  }
+  try {
+    await userRepository.update(userId, { email })
+  } catch (error) {
+    if (isUniqueViolation(error)) throw new AppError('conflict', 'Email sudah terdaftar.')
+    throw error
+  }
+  await passwordResetRepository.deleteForUser(userId)
+  await auditRepository.record({
+    actorId: userId,
+    action: 'user.email',
+    entityType: 'user',
+    entityId: userId,
+  })
+}

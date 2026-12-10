@@ -304,6 +304,10 @@
     "current": "Kata sandi saat ini",
     "next": "Kata sandi baru (minimal 12 karakter)",
     "confirm": "Ulangi kata sandi baru",
-    "hint": "Setelah diganti, semua sesi keluar dan Anda perlu masuk lagi."
+    "hint": "Setelah diganti, semua sesi keluar dan Anda perlu masuk lagi.",
+    "changeEmail": "Ganti surel",
+    "newEmail": "Surel baru",
+    "emailHint": "Masukkan kata sandi saat ini untuk mengonfirmasi perubahan.",
+    "emailChanged": "Surel sudah diganti."
   }
 }
