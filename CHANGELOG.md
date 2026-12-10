@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.3.7] - 2026-12-10
+
+### Changed
+
+- CI no longer groups or cancels runs. A run cancelled by a newer push left a failed mark on commits that later reached `main`.
+
 ## [0.3.6] - 2026-12-10
 
 ### Added
@@ -191,7 +197,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.6...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.7...HEAD
+[0.3.7]: https://github.com/danixsofyan/sedarikini/compare/v0.3.6...v0.3.7
 [0.3.6]: https://github.com/danixsofyan/sedarikini/compare/v0.3.5...v0.3.6
 [0.3.5]: https://github.com/danixsofyan/sedarikini/compare/v0.3.4...v0.3.5
 [0.3.4]: https://github.com/danixsofyan/sedarikini/compare/v0.3.3...v0.3.4
