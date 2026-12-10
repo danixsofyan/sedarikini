@@ -51,7 +51,7 @@ export default async function HomePage() {
         >
           <div>
             <p className="inline-flex rounded-full bg-lime/15 px-3 py-1 text-xs font-semibold tracking-wide text-lime uppercase ring-1 ring-lime/30">
-              Reusable · Handmade di Bandung Barat
+              Reusable · Bisa dicuci ulang
             </p>
             <h1 className="mt-5 max-w-2xl text-4xl leading-tight font-bold sm:text-5xl">
               Sekali beli, dipakai bertahun-tahun.{' '}
@@ -78,8 +78,8 @@ export default async function HomePage() {
                 <dd className="mt-1 text-2xl font-bold text-lime">1.500+</dd>
               </div>
               <div>
-                <dt className="text-xs text-white/80">Dijahit tangan</dt>
-                <dd className="mt-1 text-2xl font-bold text-lime">100%</dd>
+                <dt className="text-xs text-white/80">Pilihan produk</dt>
+                <dd className="mt-1 text-2xl font-bold text-lime">{products.length}</dd>
               </div>
               <div>
                 <dt className="text-xs text-white/80">Brand custom order</dt>

@@ -4,7 +4,7 @@ import { ImageResponse } from 'next/og'
 
 // The share card for pages without their own photo (homepage, product list, articles list).
 // Product and article pages set their own image in generateMetadata.
-export const alt = 'Sedarikini — produk rumah tangga reusable, handmade di Bandung Barat'
+export const alt = 'Sedarikini — produk rumah tangga reusable yang hemat dan awet'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -30,7 +30,7 @@ export default function OpengraphImage() {
         <span style={{ color: '#bde513' }}>Hemat untuk dompet, ringan untuk bumi.</span>
       </div>
       <span style={{ fontSize: 28, color: 'rgba(255,255,255,0.75)' }}>
-        sedarikini.my.id · Handmade di Bandung Barat
+        sedarikini.my.id · Bisa dicuci dan dipakai ulang
       </span>
     </div>,
     size

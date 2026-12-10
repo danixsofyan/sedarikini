@@ -94,7 +94,7 @@ export default async function SiteLayout({ children }: LayoutProps<'/'>) {
             </FooterColumn>
           </div>
           <p className="border-t border-white/10 py-6 text-xs text-white/60">
-            © {settings.storeName}. Produk reusable, dijahit tangan di Bandung Barat.
+            © {settings.storeName}. Produk rumah tangga reusable.
           </p>
         </div>
       </footer>

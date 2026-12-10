@@ -30,7 +30,7 @@ export type StoreSettings = z.infer<typeof settingsSchema>
 
 export const DEFAULT_SETTINGS: StoreSettings = {
   storeName: 'Sedarikini',
-  tagline: 'Produk rumah tangga reusable, handmade di Bandung Barat.',
+  tagline: 'Produk rumah tangga reusable: hemat, awet, dan bisa dicuci ulang.',
   whatsappNumber: null,
   shippingFlatRate: 15000,
   freeShippingMinimum: 0,

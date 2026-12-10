@@ -16,7 +16,7 @@ export async function llmsIndex() {
     '',
     `> ${settings.tagline}`,
     '',
-    'Sedarikini is an Indonesian shop that makes reusable household products: washable cotton face pads (kapas wajah kain), cloth menstrual pads (menspad kain), and wet bags. All products are handmade in Bandung Barat, West Java. Prices are in Indonesian rupiah and orders ship across Indonesia.',
+    'Sedarikini is an Indonesian shop that makes reusable household products: washable cotton face pads (kapas wajah kain), cloth menstrual pads (menspad kain), and wet bags. Prices are in Indonesian rupiah and orders ship across Indonesia.',
     '',
     '## Products',
     ...products.map((product) =>
