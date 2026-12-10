@@ -44,7 +44,7 @@ function HelpTip({ href, onClose }: { href: string; onClose: () => void }) {
       </button>
       <a href={href} target="_blank" rel="noopener" className="block">
         <p className="flex items-center gap-2 text-xs font-bold tracking-wider text-brand uppercase">
-          <span className="size-2 rounded-full bg-lime ring-2 ring-brand" aria-hidden />
+          <span className="size-2 rounded-full bg-[#25d366]" aria-hidden />
           Butuh bantuan?
         </p>
         <p className="mt-1.5 text-sm leading-relaxed text-neutral-600">
