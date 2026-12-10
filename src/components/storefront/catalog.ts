@@ -67,6 +67,22 @@ export function groupByCategory(products: ProductGroup[]): [string, ProductGroup
   )
 }
 
+export function topCategories(
+  rows: Pick<StorefrontVariant, 'productId' | 'category'>[],
+  limit: number
+) {
+  const productsByCategory = new Map<string, Set<string>>()
+  for (const row of rows) {
+    const name = row.category?.trim()
+    if (name)
+      productsByCategory.set(name, (productsByCategory.get(name) ?? new Set()).add(row.productId))
+  }
+  return [...productsByCategory]
+    .sort(([nameA, a], [nameB, b]) => b.size - a.size || nameA.localeCompare(nameB, 'id'))
+    .slice(0, limit)
+    .map(([name]) => name)
+}
+
 const minPrice = (product: ProductGroup) =>
   Math.min(...product.variants.map((variant) => variant.price))
 

@@ -8,6 +8,7 @@ type FooterProps = {
   tagline: string
   whatsappNumber: string | null
   posts: { slug: string; title: string }[]
+  categories: string[]
 }
 
 function FooterCta() {
@@ -31,6 +32,21 @@ function FooterCta() {
 
 const CONTACT_LINK = 'flex items-center gap-2 hover:text-lime'
 const MAPS_URL = 'https://maps.app.goo.gl/5sgwx8CpBfyQ3k8D7'
+
+function ShopColumn({ categories }: { categories: string[] }) {
+  return (
+    <FooterColumn title="Belanja">
+      {categories.map((name) => (
+        <FooterLink key={name} href={`/products?${new URLSearchParams({ category: name })}`}>
+          {name}
+        </FooterLink>
+      ))}
+      <FooterLink href="/products">Semua produk</FooterLink>
+      <FooterLink href="/blog/custom-order-souvenir-ramah-lingkungan">Pesanan khusus</FooterLink>
+      <FooterLink href="/products?cart=1">Keranjang</FooterLink>
+    </FooterColumn>
+  )
+}
 
 function ContactColumn({ whatsappNumber }: { whatsappNumber: string | null }) {
   return (
@@ -59,7 +75,7 @@ function ContactColumn({ whatsappNumber }: { whatsappNumber: string | null }) {
   )
 }
 
-export function SiteFooter({ storeName, tagline, whatsappNumber, posts }: FooterProps) {
+export function SiteFooter({ storeName, tagline, whatsappNumber, posts, categories }: FooterProps) {
   return (
     <footer className="bg-brand text-sm text-white/75">
       <div className="mx-auto max-w-6xl px-4">
@@ -70,10 +86,7 @@ export function SiteFooter({ storeName, tagline, whatsappNumber, posts }: Footer
             <p className="mt-4 max-w-xs">{tagline}</p>
             <SocialLinks className="mt-3 -ml-2 text-white" />
           </div>
-          <FooterColumn title="Belanja">
-            <FooterLink href="/products">Semua produk</FooterLink>
-            <FooterLink href="/products?cart=1">Keranjang</FooterLink>
-          </FooterColumn>
+          <ShopColumn categories={categories} />
           <FooterColumn title="Artikel">
             {posts.slice(0, 3).map((post) => (
               <FooterLink key={post.slug} href={`/blog/${post.slug}`}>

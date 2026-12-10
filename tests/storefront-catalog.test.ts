@@ -9,6 +9,7 @@ import {
   priceRangeLabel,
   singleVariant,
   sortProducts,
+  topCategories,
   type StorefrontVariant,
 } from '@/components/storefront/catalog'
 
@@ -83,11 +84,24 @@ describe('storefront catalog', () => {
     expect(compareLabel(groupProducts([rows[0]!])[0]!)).toBe('Rp9.000')
     expect(priceRangeLabel(menspad!)).toBe('Rp25.000')
   })
+})
 
+describe('storefront helpers', () => {
   it('returns the only variant, or null when there are several', () => {
     const [kapas, menspad] = groupProducts(rows)
     expect(singleVariant(kapas!)).toBeNull()
     expect(singleVariant(menspad!)?.variantId).toBe('b1')
+  })
+
+  it('lists the largest named categories first', () => {
+    const many = [
+      row({ productId: 'w1', category: 'Wajah' }),
+      row({ productId: 'w2', category: 'Wajah' }),
+      row({ productId: 'd1', category: 'Dapur' }),
+      row({ productId: 'x1', category: null }),
+    ]
+    expect(topCategories(many, 5)).toEqual(['Wajah', 'Dapur'])
+    expect(topCategories(many, 1)).toEqual(['Wajah'])
   })
 
   it('counts cart items by quantity', () => {
