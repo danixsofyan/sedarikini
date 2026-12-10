@@ -21,6 +21,31 @@ const STATUS_LABEL: Record<string, string> = {
 
 const PAID = new Set(['paid', 'processing', 'shipped', 'completed'])
 
+type Order = NonNullable<Awaited<ReturnType<typeof getOrderForCustomer>>>
+
+function OrderLines({ order }: { order: Order }) {
+  return (
+    <ul className="mt-4 divide-y divide-neutral-100 rounded-2xl bg-white shadow-sm ring-1 ring-neutral-100">
+      {order.items.map((item) => (
+        <li key={item.sku} className="flex justify-between gap-4 p-4 text-sm text-neutral-700">
+          <span>
+            {item.name} × {item.qty}
+          </span>
+          <span>{formatRupiah(item.unitPrice * item.qty)}</span>
+        </li>
+      ))}
+      <li className="flex justify-between p-4 text-sm">
+        <span>Ongkos kirim</span>
+        <span>{formatRupiah(order.shippingCost)}</span>
+      </li>
+      <li className="flex justify-between p-4 font-bold">
+        <span>Total</span>
+        <span className="text-[var(--sf-primary)]">{formatRupiah(order.total)}</span>
+      </li>
+    </ul>
+  )
+}
+
 async function OrderDetail({ params }: { params: PageProps<'/orders/[code]'>['params'] }) {
   await connection()
   const { code } = await params
@@ -59,24 +84,7 @@ async function OrderDetail({ params }: { params: PageProps<'/orders/[code]'>['pa
           <span className="font-mono">{order.trackingNumber}</span>
         </p>
       )}
-      <ul className="mt-4 divide-y divide-neutral-100 rounded-2xl bg-white shadow-sm ring-1 ring-neutral-100">
-        {order.items.map((item) => (
-          <li key={item.sku} className="flex justify-between gap-4 p-4 text-sm text-neutral-700">
-            <span>
-              {item.name} × {item.qty}
-            </span>
-            <span>{formatRupiah(item.unitPrice * item.qty)}</span>
-          </li>
-        ))}
-        <li className="flex justify-between p-4 text-sm">
-          <span>Ongkos kirim</span>
-          <span>{formatRupiah(order.shippingCost)}</span>
-        </li>
-        <li className="flex justify-between p-4 font-bold">
-          <span>Total</span>
-          <span className="text-[var(--sf-primary)]">{formatRupiah(order.total)}</span>
-        </li>
-      </ul>
+      <OrderLines order={order} />
       <p className="mt-4 text-sm text-neutral-600">
         Dikirim ke {order.customerName} ({order.phone}), {order.city}. Simpan halaman ini untuk
         memantau status.
