@@ -1,0 +1,42 @@
+name: Migrate production
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: migrate-production
+  cancel-in-progress: false
+
+jobs:
+  migrate:
+    name: Apply pending migrations to production
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Show applied migrations
+        id: journal
+        run: |
+          applied=$(psql "$DATABASE_URL" -Atc "select count(*) from drizzle.__drizzle_migrations" 2>/dev/null || echo none)
+          echo "applied=$applied" >> "$GITHUB_OUTPUT"
+          echo "Applied migrations: $applied; files: $(ls drizzle/*.sql | wc -l)"
+
+      - name: Apply migrations
+        if: steps.journal.outputs.applied != 'none'
+        run: pnpm db:migrate
+
+      - name: Report a missing journal
+        if: steps.journal.outputs.applied == 'none'
+        run: echo "::warning::drizzle.__drizzle_migrations was not found; apply migrations by hand once."
