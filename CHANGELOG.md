@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.3.11] - 2026-12-10
+
+### Fixed
+
+- Three more article covers (bank sampah, eco enzym and natural cleaners) showed sideways; they are uploaded again upright.
+
 ## [0.3.10] - 2026-12-10
 
 ### Fixed
@@ -217,7 +223,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.10...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.11...HEAD
+[0.3.11]: https://github.com/danixsofyan/sedarikini/compare/v0.3.10...v0.3.11
 [0.3.10]: https://github.com/danixsofyan/sedarikini/compare/v0.3.9...v0.3.10
 [0.3.9]: https://github.com/danixsofyan/sedarikini/compare/v0.3.8...v0.3.9
 [0.3.8]: https://github.com/danixsofyan/sedarikini/compare/v0.3.7...v0.3.8
