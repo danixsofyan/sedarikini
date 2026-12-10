@@ -73,7 +73,7 @@ Noda kuning atau cokelat bisa tertinggal bila pup dibiarkan mengering. Beberapa 
 - **Jemur di bawah sinar matahari.** Sinar matahari membantu memudarkan noda yang tersisa.
 - **Gunakan takaran deterjen yang tepat** dan bilas sampai tidak berbusa.
 
-Noda yang tersisa tipis biasanya tidak memengaruhi kebersihan clodi selama sudah dicuci dengan benar. Bila clodi juga berbau setelah dicuci, cek penyebabnya di [clodi bau pesing](/blog/clodi-bau-pesing).
+Clodi berlapis dalam yang halus, seperti _microfleece_, biasanya lebih mudah dibersihkan karena pup tidak terlalu menempel. Noda yang tersisa tipis biasanya tidak memengaruhi kebersihan clodi selama sudah dicuci dengan benar. Bila clodi juga berbau setelah dicuci, cek penyebabnya di [clodi bau pesing](/blog/clodi-bau-pesing).
 
 ## Bagaimana menjaga kebersihan tangan setelah membersihkan clodi?
 

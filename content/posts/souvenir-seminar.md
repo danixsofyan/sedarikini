@@ -49,7 +49,7 @@ Untuk acara dengan banyak peserta, satu barang sederhana biasanya paling mudah d
 - **[_Reusable makeup remover_](/products/reusable-makeup-remover-remover-cotton-pads-eco-pads) ukuran 8,5 cm** seharga Rp15.000, cocok untuk acara kecantikan.
 - **Kapas wajah kain satuan** seharga Rp5.500 per lembar, bisa dikemas beberapa lembar dalam kantong kecil.
 
-Harga di atas adalah harga eceran. Harga untuk pesanan dalam jumlah besar dibahas saat konsultasi.
+Tambahkan kartu kecil berisi cara memakai dan merawat barangnya, supaya peserta tahu bahwa _souvenir_ itu bisa dipakai berulang kali. Harga di atas adalah harga eceran. Harga untuk pesanan dalam jumlah besar dibahas saat konsultasi.
 
 ## Ide souvenir seminar di atas Rp50.000
 
