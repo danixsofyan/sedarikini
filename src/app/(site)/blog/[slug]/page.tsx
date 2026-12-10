@@ -21,8 +21,10 @@ export async function generateMetadata({ params }: PageProps<'/blog/[slug]'>): P
   const { slug } = await params
   const post = slug === PLACEHOLDER ? null : await getPublicPost(slug)
   if (!post) return {}
+  const title = post.metaTitle ?? post.title
   return {
-    title: post.metaTitle ?? post.title,
+    // Search results cut titles near 60 characters, so long ones drop the " · Sedarikini" suffix.
+    title: title.length > 47 ? { absolute: title } : title,
     description: post.metaDescription ?? post.excerpt ?? undefined,
     alternates: {
       canonical: `/blog/${post.slug}`,
@@ -30,7 +32,9 @@ export async function generateMetadata({ params }: PageProps<'/blog/[slug]'>): P
     },
     openGraph: {
       type: 'article',
+      url: `/blog/${post.slug}`,
       publishedTime: post.publishedAt?.toISOString(),
+      modifiedTime: post.updatedAt.toISOString(),
       images: post.coverKey ? [`/media/${post.coverKey}`] : undefined,
     },
   }
@@ -109,7 +113,7 @@ async function PostPageContent({ params }: { params: PageProps<'/blog/[slug]'>['
         <div className="relative mt-6 aspect-[1.91/1] overflow-hidden rounded-2xl bg-cream">
           <Image
             src={`/media/${post.coverKey}`}
-            alt=""
+            alt={post.title}
             fill
             priority
             sizes="(min-width: 768px) 720px, 100vw"
