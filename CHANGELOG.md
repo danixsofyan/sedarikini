@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.3.8] - 2026-12-10
+
+### Changed
+
+- Tailwind CSS and its Turbopack plugin are updated from 4.3.3 to 4.3.5.
+- CI skips the commit-message check on Dependabot pull requests, whose generated subjects are longer than 72 characters; their updates reach `main` as hand-written commits.
+
 ## [0.3.7] - 2026-12-10
 
 ### Changed
@@ -197,7 +204,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.7...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.8...HEAD
+[0.3.8]: https://github.com/danixsofyan/sedarikini/compare/v0.3.7...v0.3.8
 [0.3.7]: https://github.com/danixsofyan/sedarikini/compare/v0.3.6...v0.3.7
 [0.3.6]: https://github.com/danixsofyan/sedarikini/compare/v0.3.5...v0.3.6
 [0.3.5]: https://github.com/danixsofyan/sedarikini/compare/v0.3.4...v0.3.5
