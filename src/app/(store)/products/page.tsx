@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import { SocialLinks } from '@/components/site/social-links'
 import { Storefront } from '@/components/storefront/storefront'
 import { listStorefront } from '@/server/services/catalog.service'
 import { getPublicHome, getPublicSettings } from '@/server/services/settings.service'
@@ -56,6 +57,9 @@ export default async function ProductsPage() {
         </div>
       </header>
       <Storefront rows={rows.map((row) => ({ ...row, createdAt: row.createdAt.toISOString() }))} />
+      <footer className="border-t border-neutral-200 px-4 pt-6 pb-28 text-neutral-700">
+        <SocialLinks className="justify-center" />
+      </footer>
     </>
   )
 }

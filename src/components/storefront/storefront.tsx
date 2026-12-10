@@ -248,7 +248,7 @@ export function Storefront({ rows }: { rows: StorefrontVariant[] }) {
   }
 
   return (
-    <div className="space-y-4 px-4 pt-0 pb-28">
+    <div className="space-y-4 px-4 pt-0 pb-4">
       <div
         role="tablist"
         className="sticky top-0 z-10 -mx-4 flex border-b border-neutral-100 bg-neutral-50/95 px-4 backdrop-blur"

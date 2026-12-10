@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { PartnerLogos } from '@/components/site/partner-logos'
 import { ProductCard } from '@/components/site/product-card'
+import { SOCIALS } from '@/components/site/social-links'
 import { JsonLd } from '@/components/json-ld'
 import { env } from '@/lib/env'
 import { formatDate } from '@/lib/format'
@@ -31,6 +32,7 @@ export default async function HomePage() {
               url: env.APP_URL,
               logo: `${env.APP_URL}/icon.png`,
               description: settings.tagline,
+              sameAs: SOCIALS.map((social) => social.url),
             },
             { '@type': 'WebSite', name: settings.storeName, url: env.APP_URL, inLanguage: 'id-ID' },
           ],

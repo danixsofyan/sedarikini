@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { CartCount } from '@/components/site/cart-count'
 import { ChatWidget } from '@/components/site/chat-widget'
 import { Pixels } from '@/components/site/pixels'
+import { SocialLinks } from '@/components/site/social-links'
 import { getPublicSettings } from '@/server/services/settings.service'
 
 const NAV = [
@@ -36,6 +37,7 @@ export default async function SiteLayout({ children }: LayoutProps<'/'>) {
           <div>
             <p className="font-semibold text-white">{settings.storeName}</p>
             <p className="mt-2">{settings.tagline}</p>
+            <SocialLinks className="mt-4 -ml-2 text-white" />
           </div>
           <ul className="space-y-1">
             <li>
