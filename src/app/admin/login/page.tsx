@@ -10,6 +10,27 @@ import { loginAction } from '../auth-actions'
 
 export const metadata: Metadata = { title: 'Masuk admin', robots: { index: false } }
 
+function LoginLogo() {
+  return (
+    <>
+      <Image
+        src="/logo-green.png"
+        alt="Sedarikini"
+        width={600}
+        height={213}
+        className="mx-auto h-12 w-auto dark:hidden"
+      />
+      <Image
+        src="/logo.png"
+        alt="Sedarikini"
+        width={600}
+        height={213}
+        className="mx-auto hidden h-12 w-auto dark:block"
+      />
+    </>
+  )
+}
+
 async function LoginCard() {
   const t = await getTranslations('login')
   const tc = await getTranslations('common')
@@ -18,20 +39,7 @@ async function LoginCard() {
       <LocaleSwitcher className="absolute top-4 right-4 z-20" />
       <Card className="relative z-10 w-full max-w-sm shadow-lg">
         <CardHeader className="items-center text-center">
-          <Image
-            src="/logo-green.png"
-            alt="Sedarikini"
-            width={600}
-            height={213}
-            className="mx-auto h-12 w-auto dark:hidden"
-          />
-          <Image
-            src="/logo.png"
-            alt="Sedarikini"
-            width={600}
-            height={213}
-            className="mx-auto hidden h-12 w-auto dark:block"
-          />
+          <LoginLogo />
           <CardTitle className="mt-4 text-xl">{t('title')}</CardTitle>
           <CardDescription>{t('description')}</CardDescription>
         </CardHeader>

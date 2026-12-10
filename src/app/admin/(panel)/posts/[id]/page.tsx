@@ -2,7 +2,7 @@ import { getTranslations } from 'next-intl/server'
 import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { ActionForm } from '@/components/admin/action-form'
+import { ImageUploadForm } from '@/components/admin/panel/image-upload-form'
 import { PostForm } from '@/components/admin/post-form'
 import { uuid } from '@/core/validators/common'
 import { requireUser } from '@/server/auth/session'
@@ -14,10 +14,26 @@ import {
   uploadPostCoverAction,
 } from '../../../content-actions'
 
+async function CurrentCover({ postId, coverKey }: { postId: string; coverKey: string }) {
+  const t = await getTranslations('posts')
+  return (
+    <div className="mt-3 max-w-sm rounded-xl border border-border bg-card p-2 shadow-sm">
+      <div className="relative aspect-[1.91/1] overflow-hidden rounded-lg">
+        <Image src={`/media/${coverKey}`} alt="" fill sizes="384px" className="object-cover" />
+      </div>
+      <form action={removePostCoverAction} className="mt-2">
+        <input type="hidden" name="id" value={postId} />
+        <button type="submit" className="text-xs text-destructive underline">
+          {t('removeCover')}
+        </button>
+      </form>
+    </div>
+  )
+}
+
 export default async function EditPostPage({ params }: PageProps<'/admin/posts/[id]'>) {
   await requireUser('posts:write')
   const t = await getTranslations('posts')
-  const tp = await getTranslations('products')
   const { id } = await params
   if (!uuid.safeParse(id).success) notFound()
   const [post, products] = await Promise.all([getPostForEdit(id), listProductOptions()])
@@ -35,45 +51,9 @@ export default async function EditPostPage({ params }: PageProps<'/admin/posts/[
         <h2 className="text-lg font-semibold">{t('cover')}</h2>
         <p className="mt-1 text-sm text-muted-foreground">{t('coverHint')}</p>
         {post.uploadedCoverKey && (
-          <div className="mt-3 max-w-sm rounded-xl border border-border bg-card p-2 shadow-sm">
-            <div className="relative aspect-[1.91/1] overflow-hidden rounded-lg">
-              <Image
-                src={`/media/${post.uploadedCoverKey}`}
-                alt=""
-                fill
-                sizes="384px"
-                className="object-cover"
-              />
-            </div>
-            <form action={removePostCoverAction} className="mt-2">
-              <input type="hidden" name="id" value={post.id} />
-              <button type="submit" className="text-xs text-destructive underline">
-                {t('removeCover')}
-              </button>
-            </form>
-          </div>
+          <CurrentCover postId={post.id} coverKey={post.uploadedCoverKey} />
         )}
-        <ActionForm
-          action={uploadPostCoverAction}
-          submitLabel={tp('uploadImage')}
-          className="mt-4 space-y-3"
-        >
-          <input type="hidden" name="id" value={post.id} />
-          <label className="label">
-            {tp('file')}
-            <input
-              name="file"
-              type="file"
-              accept="image/jpeg,image/png,image/webp"
-              required
-              className="input"
-            />
-          </label>
-          <label className="label">
-            {tp('alt')}
-            <input name="alt" maxLength={200} className="input" />
-          </label>
-        </ActionForm>
+        <ImageUploadForm action={uploadPostCoverAction} idName="id" idValue={post.id} />
       </section>
       <form action={deletePostAction}>
         <input type="hidden" name="id" value={post.id} />

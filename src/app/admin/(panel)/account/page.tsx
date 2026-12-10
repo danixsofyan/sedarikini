@@ -3,6 +3,32 @@ import { ActionForm } from '@/components/admin/action-form'
 import { requireUser } from '@/server/auth/session'
 import { changePasswordAction } from '../../auth-actions'
 
+function PasswordField({
+  label,
+  name,
+  autoComplete,
+  minLength,
+}: {
+  label: string
+  name: string
+  autoComplete: string
+  minLength?: number
+}) {
+  return (
+    <label className="label">
+      {label}
+      <input
+        name={name}
+        type="password"
+        minLength={minLength}
+        autoComplete={autoComplete}
+        required
+        className="input"
+      />
+    </label>
+  )
+}
+
 export default async function AccountPage() {
   const user = await requireUser()
   const t = await getTranslations('account')
@@ -18,37 +44,9 @@ export default async function AccountPage() {
         submitLabel={t('changePassword')}
         className="mt-3 space-y-3"
       >
-        <label className="label">
-          {t('current')}
-          <input
-            name="current"
-            type="password"
-            autoComplete="current-password"
-            required
-            className="input"
-          />
-        </label>
-        <label className="label">
-          {t('next')}
-          <input
-            name="next"
-            type="password"
-            minLength={12}
-            autoComplete="new-password"
-            required
-            className="input"
-          />
-        </label>
-        <label className="label">
-          {t('confirm')}
-          <input
-            name="confirm"
-            type="password"
-            autoComplete="new-password"
-            required
-            className="input"
-          />
-        </label>
+        <PasswordField label={t('current')} name="current" autoComplete="current-password" />
+        <PasswordField label={t('next')} name="next" autoComplete="new-password" minLength={12} />
+        <PasswordField label={t('confirm')} name="confirm" autoComplete="new-password" />
         <p className="text-xs text-muted-foreground">{t('hint')}</p>
       </ActionForm>
     </div>

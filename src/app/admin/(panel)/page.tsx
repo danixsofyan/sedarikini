@@ -48,6 +48,30 @@ function Stat({
   return href ? <Link href={href}>{body}</Link> : body
 }
 
+type DashboardStats = NonNullable<Awaited<ReturnType<typeof dashboardStats>>>
+
+async function RevenueStats({ stats }: { stats: DashboardStats }) {
+  const t = await getTranslations('dashboard')
+  return (
+    <>
+      <Stat
+        label={t('revenueWeek')}
+        value={formatRupiah(stats.week.total)}
+        hint={t('paidOrders', { count: stats.week.count })}
+        icon={<TrendingUp className="size-5" />}
+        iconClassName="bg-primary/10 text-primary"
+      />
+      <Stat
+        label={t('revenueMonth')}
+        value={formatRupiah(stats.month.total)}
+        hint={t('paidOrders', { count: stats.month.count })}
+        icon={<Wallet className="size-5" />}
+        iconClassName="bg-sky-500/10 text-sky-600 dark:text-sky-400"
+      />
+    </>
+  )
+}
+
 export default async function DashboardPage({ searchParams }: PageProps<'/admin'>) {
   const user = await requireUser()
   const showRevenue = can(user.role, 'orders:write')
@@ -75,24 +99,7 @@ export default async function DashboardPage({ searchParams }: PageProps<'/admin'
         </p>
       )}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {showRevenue && stats && (
-          <>
-            <Stat
-              label={t('revenueWeek')}
-              value={formatRupiah(stats.week.total)}
-              hint={t('paidOrders', { count: stats.week.count })}
-              icon={<TrendingUp className="size-5" />}
-              iconClassName="bg-primary/10 text-primary"
-            />
-            <Stat
-              label={t('revenueMonth')}
-              value={formatRupiah(stats.month.total)}
-              hint={t('paidOrders', { count: stats.month.count })}
-              icon={<Wallet className="size-5" />}
-              iconClassName="bg-sky-500/10 text-sky-600 dark:text-sky-400"
-            />
-          </>
-        )}
+        {showRevenue && stats && <RevenueStats stats={stats} />}
         {showOrders && (
           <Stat
             label={t('toPack')}
