@@ -41,6 +41,8 @@ const schema = z.object({
   JNE_API_URL: optional,
   JNE_USERNAME: optional,
   JNE_API_KEY: optional,
+  GOOGLE_CLIENT_ID: optional,
+  GOOGLE_CLIENT_SECRET: optional,
 
   META_CAPI_ACCESS_TOKEN: optional,
   TIKTOK_EVENTS_ACCESS_TOKEN: optional,

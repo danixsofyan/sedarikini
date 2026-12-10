@@ -71,6 +71,13 @@
       "when": 1796878323165,
       "tag": "0009_add_jne_areas",
       "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1796906390126,
+      "tag": "0010_add_customers",
+      "breakpoints": true
     }
   ]
 }

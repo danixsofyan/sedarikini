@@ -531,3 +531,46 @@ export type ProductVariant = typeof productVariants.$inferSelect
 export type Order = typeof orders.$inferSelect
 export type Conversation = typeof conversations.$inferSelect
 export type Message = typeof messages.$inferSelect
+
+/**
+ * Buyers who signed in with Google; `googleSub` is Google's stable account id. The email is
+ * stored encrypted, with a keyed hash for lookups.
+ */
+export const customers = storeSchema.table(
+  'customers',
+  {
+    ...id,
+    googleSub: text('google_sub').notNull(),
+    emailEnc: text('email_enc').notNull(),
+    emailHash: text('email_hash').notNull(),
+    name: text('name').notNull(),
+    lastLoginAt: tz('last_login_at'),
+    ...timestamps,
+  },
+  (t) => [
+    uniqueIndex('uix_customers_google_sub').on(t.googleSub),
+    index('idx_customers_email_hash').on(t.emailHash),
+  ]
+)
+
+export const customerSessions = storeSchema.table(
+  'customer_sessions',
+  {
+    ...id,
+    customerId: uuid('customer_id').notNull(),
+    tokenHash: text('token_hash').notNull(),
+    expiresAt: tz('expires_at').notNull(),
+    ...timestamps,
+  },
+  (t) => [
+    foreignKey({
+      name: 'fk_customer_sessions_customer_id',
+      columns: [t.customerId],
+      foreignColumns: [customers.id],
+    }).onDelete('cascade'),
+    uniqueIndex('uix_customer_sessions_token_hash').on(t.tokenHash),
+    index('idx_customer_sessions_customer_id').on(t.customerId),
+  ]
+)
+
+export type Customer = typeof customers.$inferSelect
