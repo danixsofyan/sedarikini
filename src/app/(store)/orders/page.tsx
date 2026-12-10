@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { connection } from 'next/server'
 import { Suspense } from 'react'
 import { StoreHeader } from '@/components/storefront/store-header'
+import { TrackOrder } from '@/components/storefront/track-order'
 import { ORDER_STATUS_LABELS } from '@/core/order-status'
 import { formatDateTime, formatRupiah } from '@/lib/format'
 import { isGoogleConfigured } from '@/server/integrations/google'
@@ -13,12 +14,7 @@ import { getPublicSettings } from '@/server/services/settings.service'
 export const metadata: Metadata = { title: 'Pesanan saya', robots: { index: false } }
 
 function SignInPrompt() {
-  if (!isGoogleConfigured())
-    return (
-      <p className="mt-4 text-sm text-neutral-600">
-        Buka tautan status pesanan yang muncul setelah pembayaran untuk memantau pesananmu.
-      </p>
-    )
+  if (!isGoogleConfigured()) return null
   return (
     <>
       <p className="mt-4 text-sm text-neutral-600">
@@ -78,6 +74,7 @@ export default async function OrdersPage() {
         <Suspense fallback={<p className="mt-4 text-sm text-neutral-600">Memuat pesanan…</p>}>
           <OrderList />
         </Suspense>
+        <TrackOrder />
         <Link
           href="/products"
           className="mt-6 flex h-12 items-center justify-center rounded-xl border border-neutral-300 text-sm font-semibold"

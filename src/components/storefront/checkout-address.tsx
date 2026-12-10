@@ -6,7 +6,6 @@ import { useState } from 'react'
 import { type Area, AreaSearch, INPUT } from './area-search'
 import { AREA_PARTS, FIELDS, type FieldError, type Form } from './checkout-fields'
 import { Card } from './checkout-ui'
-import { GoogleSignIn } from './google-sign-in'
 
 const AREA_REQUIRED = 'Pilih daerah tujuan dari daftar.'
 
@@ -99,7 +98,7 @@ export function AddressForm({
 }: {
   form: Form
   fieldErrors: FieldError[]
-  onChange: React.Dispatch<React.SetStateAction<Form>>
+  onChange: (form: Form) => void
   onSubmit: () => void
 }) {
   const [areaMissing, setAreaMissing] = useState(false)
@@ -120,7 +119,6 @@ export function AddressForm({
         icon={<MapPin className="size-4 text-[var(--sf-primary)]" aria-hidden />}
         title="Alamat pengiriman"
       >
-        <GoogleSignIn onProfile={onChange} />
         <div className="space-y-3">
           {FIELDS.map((field) => {
             const message = errors.find((item) => item.field === field.name)?.message

@@ -13,6 +13,7 @@ paths:
   /api/v1/orders:
     post:
       summary: Create a web order and start a Midtrans Snap payment
+      description: Needs the buyer's `sdk_customer` session from Google sign-in; the order is linked to that customer.
       operationId: createOrder
       parameters:
         - name: Idempotency-Key
@@ -57,6 +58,11 @@ paths:
                         format: uri
                         description: Midtrans Snap payment page
         '400': { $ref: '#/components/responses/Validation' }
+        '401':
+          description: The buyer is not signed in with Google (SDK-4011)
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
         '409':
           description: >-
             A variant is no longer available or the chosen shipping service is gone (SDK-4091),

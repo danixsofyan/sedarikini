@@ -1,6 +1,6 @@
 # ADR-0015: Let buyers sign in with Google at checkout
 
-- **Status:** accepted
+- **Status:** accepted; optional sign-in superseded by ADR-0017
 - **Date:** 2026-12-10
 
 ## Context

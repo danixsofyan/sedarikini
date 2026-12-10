@@ -3,10 +3,12 @@
 import { ArrowLeft, Loader2 } from 'lucide-react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
+import { useCallback } from 'react'
 import { formatRupiah } from '@/lib/format'
 import { AddressForm } from './checkout-address'
 import { isFormEmpty } from './checkout-fields'
 import { CheckoutSummary } from './checkout-summary'
+import { SignInGate, SignedIn, useBuyer, type Buyer } from './google-sign-in'
 import { Steps } from './checkout-ui'
 import { BOTTOM_BAR, CTA } from './ui'
 import { StoreHeader } from './store-header'
@@ -91,6 +93,17 @@ function CheckoutBar({ state, total }: { state: CheckoutState; total: number }) 
 
 export function Checkout({ storeName }: { storeName: string }) {
   const state = useCheckout()
+  const { setForm } = state
+  const fillProfile = useCallback(
+    (buyer: Buyer) =>
+      setForm((form) => ({
+        ...form,
+        name: form.name || buyer.name,
+        email: form.email || buyer.email,
+      })),
+    [setForm]
+  )
+  const { me, signOut } = useBuyer(fillProfile)
   const selected = state.shipping.selected
   const shipping = selected ? selected.price - selected.discount : 0
   return (
@@ -104,16 +117,29 @@ export function Checkout({ storeName }: { storeName: string }) {
       />
       {state.lines.length === 0 && !state.submitting ? (
         <EmptyCart />
+      ) : me?.customer ? (
+        <CheckoutBody state={state} shipping={shipping}>
+          <SignedIn buyer={me.customer} onSignOut={signOut} />
+        </CheckoutBody>
       ) : (
-        <CheckoutBody state={state} shipping={shipping} />
+        <SignInGate me={me} />
       )}
     </>
   )
 }
 
-function CheckoutBody({ state, shipping }: { state: CheckoutState; shipping: number }) {
+function CheckoutBody({
+  state,
+  shipping,
+  children,
+}: {
+  state: CheckoutState
+  shipping: number
+  children: React.ReactNode
+}) {
   return (
     <div className="space-y-4 p-4 pb-28">
+      {children}
       <Steps step={state.step} />
       {state.step === 'address' ? (
         <AddressForm
