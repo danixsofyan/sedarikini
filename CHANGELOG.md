@@ -16,6 +16,7 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Changed
 
 - The homepage FAQ sits below the latest articles.
+- Mobile layout: hero buttons sit side by side, product names wrap to three lines, sliders keep their side padding, and article tables scroll sideways instead of widening the page.
 - The admin login page follows the Pebisnice login layout with the Sedarikini brand colours, a show-password toggle, and a "Lupa kata sandi?" link.
 - Products whose name starts with "[REJECT]" (Shopee-only QC seconds) are no longer listed, linked, or sold on the website.
 

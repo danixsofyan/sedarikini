@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { CartCount } from '@/components/site/cart-count'
 
 const NAV = [
-  { href: '/', label: 'Beranda', className: '' },
+  { href: '/', label: 'Beranda', className: 'hidden sm:inline' },
   { href: '/products', label: 'Produk', className: 'hidden sm:inline' },
   { href: '/blog', label: 'Artikel', className: '' },
 ]

@@ -60,7 +60,7 @@ function FeaturedProducts({ products }: { products: Product[] }) {
 
 function LatestArticles({ posts }: { posts: Post[] }) {
   return (
-    <section className="mx-auto max-w-6xl px-4 py-16">
+    <section className="mx-auto max-w-6xl px-4 pt-14 pb-4">
       <h2 className="text-2xl font-bold">Artikel terbaru</h2>
       <div className="mt-6">
         <ArticleSlider posts={posts.slice(0, 9).map(toArticleSummary)} />

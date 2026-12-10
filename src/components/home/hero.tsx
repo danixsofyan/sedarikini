@@ -37,11 +37,17 @@ function HeroCopy() {
         Paket kapas wajah kain Rp35.000 bisa dipakai sekitar dua tahun. Kapas sekali pakai
         menghabiskan sekitar Rp180.000 setiap tahun.
       </p>
-      <div className="mt-8 flex flex-wrap gap-3">
-        <Link href="/products" className="rounded-full bg-lime px-6 py-3 font-semibold text-brand">
+      <div className="mt-8 grid grid-cols-2 gap-3 sm:flex">
+        <Link
+          href="/products"
+          className="rounded-full bg-lime px-4 py-3 text-center text-sm font-semibold text-brand sm:px-6 sm:text-base"
+        >
           Belanja sekarang
         </Link>
-        <a href="#savings" className="rounded-full px-6 py-3 font-semibold ring-1 ring-white/40">
+        <a
+          href="#savings"
+          className="rounded-full px-4 py-3 text-center text-sm font-semibold ring-1 ring-white/40 sm:px-6 sm:text-base"
+        >
           Hitung hematnya
         </a>
       </div>
@@ -62,7 +68,7 @@ function HeroPhoto({ slides }: { slides: HeroSlide[] }) {
       </div>
       <LottieOrnament
         name="seedling"
-        className="absolute -bottom-10 -left-10 size-32 overflow-hidden rounded-full bg-cream shadow-xl ring-4 ring-lime sm:size-40 [&>svg]:origin-bottom [&>svg]:scale-[1.35]"
+        className="absolute -bottom-8 -left-3 size-24 overflow-hidden rounded-full bg-cream shadow-xl ring-4 ring-lime sm:-bottom-10 sm:-left-10 sm:size-32 lg:size-40 [&>svg]:origin-bottom [&>svg]:scale-[1.35]"
       />
     </div>
   )
@@ -83,7 +89,7 @@ export function Hero({ slides }: { slides: HeroSlide[] }) {
       <Sparkle className="absolute right-[42%] bottom-16 hidden size-3 text-lime/60 [animation-delay:1.5s] lg:block" />
       <div
         className={cn(
-          'relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:py-20',
+          'relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-10 sm:py-20',
           slides.length > 0 && 'lg:grid-cols-[1.1fr_0.9fr]'
         )}
       >

@@ -47,7 +47,7 @@ function ShortCard({ video }: { video: Short }) {
 
 export function VideoShorts({ videos }: { videos: Short[] }) {
   return (
-    <ul className="-mx-4 flex snap-x gap-4 overflow-x-auto px-4 pb-2">
+    <ul className="-mx-4 flex snap-x scroll-px-4 gap-4 overflow-x-auto px-4 pb-2">
       {videos.map((video) => (
         <li
           key={video.id}

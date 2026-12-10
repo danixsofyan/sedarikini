@@ -36,7 +36,7 @@ export function ProductCard({ product }: { product: ProductSummary }) {
         )}
       </div>
       <div className="flex flex-1 flex-col gap-1 p-4">
-        <h3 className="font-semibold">{product.name}</h3>
+        <h3 className="line-clamp-3 text-sm font-semibold sm:text-base">{product.name}</h3>
         {product.summary && <p className="line-clamp-2 text-sm text-ink/70">{product.summary}</p>}
         <p className="mt-auto pt-2 font-semibold text-brand">
           {product.minPrice > 0 ? `Mulai ${formatRupiah(product.minPrice)}` : 'Lihat detail'}
