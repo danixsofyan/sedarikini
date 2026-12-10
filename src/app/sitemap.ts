@@ -4,13 +4,28 @@ import { env } from '@/lib/env'
 import { listPublicProducts } from '@/server/services/catalog.service'
 import { listPublicPosts } from '@/server/services/post.service'
 
+const latest = (dates: Date[]) => new Date(Math.max(0, ...dates.map((date) => date.getTime())))
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   await connection()
   const [products, posts] = await Promise.all([listPublicProducts(), listPublicPosts()])
+  const productsModified = latest(products.map((product) => product.updatedAt))
+  const postsModified = latest(posts.map((post) => post.updatedAt))
+  const siteModified = latest([productsModified, postsModified])
   return [
-    { url: env.APP_URL, changeFrequency: 'weekly', priority: 1 },
-    { url: `${env.APP_URL}/products`, changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${env.APP_URL}/blog`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: env.APP_URL, lastModified: siteModified, changeFrequency: 'weekly', priority: 1 },
+    {
+      url: `${env.APP_URL}/products`,
+      lastModified: productsModified,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
+      url: `${env.APP_URL}/blog`,
+      lastModified: postsModified,
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
     ...products.map((product) => ({
       url: `${env.APP_URL}/products/${product.slug}`,
       lastModified: product.updatedAt,
