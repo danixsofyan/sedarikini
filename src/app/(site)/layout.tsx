@@ -18,7 +18,7 @@ export default async function SiteLayout({ children }: LayoutProps<'/'>) {
       <header className="sticky top-0 z-40 bg-brand/95 text-white shadow-sm backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
           <Link href="/" aria-label={`${settings.storeName} — beranda`}>
-            <Image src="/logo.png" alt={settings.storeName} width={150} height={53} priority />
+            <Image src="/logo.png" alt={settings.storeName} width={110} height={39} priority />
           </Link>
           <nav className="flex items-center gap-5 text-sm font-medium">
             {NAV.map((item) => (
