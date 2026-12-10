@@ -5,23 +5,12 @@ import { connection } from 'next/server'
 import { Suspense } from 'react'
 import { PurchasePixel } from '@/components/site/purchase-pixel'
 import { StoreHeader } from '@/components/storefront/store-header'
+import { ORDER_STATUS_LABELS, PAID_STATUSES } from '@/core/order-status'
 import { formatDateTime, formatRupiah } from '@/lib/format'
 import { getOrderForCustomer } from '@/server/services/order.service'
 import { getPublicSettings } from '@/server/services/settings.service'
 
 export const metadata: Metadata = { title: 'Status pesanan', robots: { index: false } }
-
-const STATUS_LABEL: Record<string, string> = {
-  pending_payment: 'Menunggu pembayaran',
-  paid: 'Sudah dibayar',
-  processing: 'Sedang dikemas',
-  shipped: 'Dikirim',
-  completed: 'Selesai',
-  cancelled: 'Dibatalkan',
-  expired: 'Kedaluwarsa',
-}
-
-const PAID = new Set(['paid', 'processing', 'shipped', 'completed'])
 
 type Order = NonNullable<Awaited<ReturnType<typeof getOrderForCustomer>>>
 
@@ -56,7 +45,7 @@ async function OrderDetail({ params }: { params: PageProps<'/orders/[code]'>['pa
 
   return (
     <>
-      {PAID.has(order.status) && (
+      {(PAID_STATUSES as readonly string[]).includes(order.status) && (
         <PurchasePixel
           code={order.code}
           value={order.total}
@@ -68,7 +57,7 @@ async function OrderDetail({ params }: { params: PageProps<'/orders/[code]'>['pa
         {formatDateTime(order.createdAt)}
       </p>
       <p className="mt-3 inline-block rounded-full bg-[var(--sf-primary)] px-4 py-1 text-sm font-semibold text-[var(--sf-fg)]">
-        {STATUS_LABEL[order.status] ?? order.status}
+        {ORDER_STATUS_LABELS[order.status]}
       </p>
       {order.paymentUrl && (
         <p className="mt-4">
