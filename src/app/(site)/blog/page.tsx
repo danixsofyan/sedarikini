@@ -8,7 +8,8 @@ import { listPublicPosts } from '@/server/services/post.service'
 
 export const metadata: Metadata = {
   title: 'Artikel',
-  description: 'Panduan memakai, merawat, dan menghitung hemat produk reusable dari Sedarikini.',
+  description:
+    'Panduan memakai, merawat, dan menghitung penghematan produk reusable dari Sedarikini.',
   alternates: { canonical: '/blog' },
 }
 
@@ -22,7 +23,7 @@ export default async function ArticlesPage() {
     <div className="mx-auto max-w-6xl px-4 py-12">
       <h1 className="text-3xl font-bold">Artikel dan panduan</h1>
       <p className="mt-2 text-ink/70">
-        Cara memakai, merawat, dan menghitung hemat produk reusable.
+        Cara memakai, merawat, dan menghitung penghematan produk pakai ulang.
       </p>
       <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_280px]">
         {posts.length === 0 ? (

@@ -96,7 +96,7 @@ export function ProductPageView({
             ? 'Stok habis'
             : product.variants.length > 1
               ? 'Beli · pilih varian'
-              : 'Masukkan Keranjang'}
+              : 'Masukkan ke keranjang'}
         </button>
       </div>
 

@@ -219,7 +219,7 @@ export function VariantSheet({
         >
           <ShoppingCart className="size-4" aria-hidden />
           {selected
-            ? `Masukkan Keranjang · ${formatRupiah(selected.price * qty)}`
+            ? `Masukkan ke keranjang · ${formatRupiah(selected.price * qty)}`
             : 'Pilih varian dulu'}
         </button>
       </div>
@@ -307,11 +307,11 @@ export function CartSheet({
         </div>
         {lines.length > 0 ? (
           <Link href="/checkout" className={`${CTA} w-full`}>
-            Checkout
+            Lanjut bayar
           </Link>
         ) : (
           <button type="button" disabled className={`${CTA} w-full`}>
-            Checkout
+            Lanjut bayar
           </button>
         )}
       </div>
@@ -346,11 +346,11 @@ export function BottomBar({ lines, onOpenCart }: { lines: CartLine[]; onOpenCart
         </button>
         {count > 0 ? (
           <Link href="/checkout" className={CTA}>
-            Checkout · {count}
+            Lanjut bayar · {count}
           </Link>
         ) : (
           <button type="button" disabled className={CTA}>
-            Checkout · 0
+            Lanjut bayar · 0
           </button>
         )}
       </div>
@@ -489,7 +489,7 @@ export function ProductDetailView({
           </button>
           <button type="button" onClick={onBuy} className={`${CTA} flex-1`}>
             <ShoppingCart className="size-4" aria-hidden />
-            {product.variants.length > 1 ? 'Beli · pilih varian' : 'Masukkan Keranjang'}
+            {product.variants.length > 1 ? 'Beli · pilih varian' : 'Masukkan ke keranjang'}
           </button>
         </div>
       </div>

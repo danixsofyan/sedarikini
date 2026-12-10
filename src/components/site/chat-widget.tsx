@@ -82,7 +82,7 @@ export function ChatWidget({
           id: `notice-${Date.now()}`,
           sender: 'system',
           body: whatsappNumber
-            ? 'Pesan kamu sudah kami terima. Admin akan membalas di sini pada jam kerja, atau chat langsung lewat WhatsApp.'
+            ? 'Pesan kamu sudah kami terima. Admin akan membalas di sini pada jam kerja, atau hubungi kami langsung lewat WhatsApp.'
             : 'Pesan kamu sudah kami terima. Admin akan membalas di sini pada jam kerja.',
           createdAt: new Date().toISOString(),
         })
@@ -106,13 +106,13 @@ export function ChatWidget({
             <div className="flex-1">
               <p className="font-semibold">Tanya {storeName}</p>
               <p className="text-xs text-white/70">
-                Asisten menjawab seputar produk. Admin membalas di jam kerja.
+                Asisten menjawab seputar produk. Admin membalas pada jam kerja.
               </p>
             </div>
             <button
               type="button"
               onClick={() => setOpen(false)}
-              aria-label="Tutup chat"
+              aria-label="Tutup obrolan"
               className="-mr-1 flex size-8 shrink-0 items-center justify-center rounded-full hover:bg-white/10"
             >
               <X className="size-5" aria-hidden />
@@ -151,7 +151,7 @@ export function ChatWidget({
               rel="noopener"
               className="border-t border-black/10 px-3 py-2 text-center text-xs font-semibold text-brand underline"
             >
-              Lebih cepat? Chat lewat WhatsApp
+              Ingin jawaban lebih cepat? Hubungi kami lewat WhatsApp
             </a>
           )}
           <form onSubmit={send} className="flex gap-2 border-t border-black/10 p-3">
@@ -182,7 +182,7 @@ export function ChatWidget({
         aria-expanded={open}
         className="rounded-full bg-lime px-5 py-3 font-semibold text-brand shadow-lg ring-2 ring-brand"
       >
-        {open ? 'Tutup chat' : 'Tanya kami'}
+        {open ? 'Tutup obrolan' : 'Tanya kami'}
       </button>
     </div>
   )

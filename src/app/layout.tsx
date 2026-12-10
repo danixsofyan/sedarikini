@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(env.APP_URL || 'http://localhost:3000'),
   title: { default: 'Sedarikini — Produk reusable untuk rumah', template: '%s · Sedarikini' },
   description:
-    'Sedarikini membuat kapas wajah kain, menspad kain, dan wet bag reusable. Hemat, awet, dan mengurangi sampah sekali pakai.',
+    'Sedarikini membuat kapas wajah kain, menspad kain, dan wet bag reusable yang hemat, awet, dan mengurangi sampah sekali pakai.',
   openGraph: { siteName: 'Sedarikini', locale: 'id_ID', type: 'website' },
   twitter: { card: 'summary_large_image' },
   alternates: { types: { 'text/plain': '/llms.txt' } },

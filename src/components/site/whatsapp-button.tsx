@@ -8,7 +8,7 @@ export function WhatsAppButton({ number }: { number: string }) {
       href={`https://wa.me/${number}?text=${encodeURIComponent('Halo Sedarikini, saya mau tanya produk.')}`}
       target="_blank"
       rel="noopener"
-      aria-label="Chat Sedarikini lewat WhatsApp"
+      aria-label="Hubungi Sedarikini lewat WhatsApp"
       className="fixed bottom-4 left-4 z-50 flex size-14 items-center justify-center rounded-full bg-[#25d366] text-white shadow-lg transition hover:scale-105"
     >
       <svg viewBox="0 0 24 24" className="size-7" fill="currentColor" aria-hidden>

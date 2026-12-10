@@ -293,8 +293,8 @@ export function Checkout({
           </Card>
           <p className="flex items-start gap-2 px-1 text-xs text-neutral-600">
             <ShieldCheck className="size-4 shrink-0 text-[var(--sf-primary)]" aria-hidden />
-            Pembayaran diproses aman oleh Midtrans: QRIS, transfer virtual account, e-wallet, atau
-            kartu.
+            Pembayaran diproses dengan aman oleh Midtrans melalui QRIS, transfer bank (virtual
+            account), dompet digital, atau kartu.
           </p>
           {error && (
             <p role="alert" className="text-sm text-red-700">

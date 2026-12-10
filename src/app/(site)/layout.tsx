@@ -87,7 +87,7 @@ export default async function SiteLayout({ children }: LayoutProps<'/'>) {
                   target="_blank"
                   rel="noopener"
                 >
-                  DM Instagram @sedarikini
+                  Instagram @sedarikini
                 </a>
               </li>
               <li>Bandung Barat, Jawa Barat</li>

@@ -51,7 +51,7 @@ export default async function HomePage() {
         >
           <div>
             <p className="inline-flex rounded-full bg-lime/15 px-3 py-1 text-xs font-semibold tracking-wide text-lime uppercase ring-1 ring-lime/30">
-              Reusable · Bisa dicuci ulang
+              Pakai ulang · Bisa dicuci
             </p>
             <h1 className="mt-5 max-w-2xl text-4xl leading-tight font-bold sm:text-5xl">
               Sekali beli, dipakai bertahun-tahun.{' '}
@@ -74,15 +74,15 @@ export default async function HomePage() {
             </div>
             <dl className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-white/15 pt-6">
               <div>
-                <dt className="text-xs text-white/80">Pesanan selesai</dt>
+                <dt className="text-xs whitespace-nowrap text-white/80">Pesanan selesai</dt>
                 <dd className="mt-1 text-2xl font-bold text-lime">1.500+</dd>
               </div>
               <div>
-                <dt className="text-xs text-white/80">Pilihan produk</dt>
+                <dt className="text-xs whitespace-nowrap text-white/80">Pilihan produk</dt>
                 <dd className="mt-1 text-2xl font-bold text-lime">{products.length}</dd>
               </div>
               <div>
-                <dt className="text-xs text-white/80">Brand custom order</dt>
+                <dt className="text-xs whitespace-nowrap text-white/80">Merek pemesan</dt>
                 <dd className="mt-1 text-2xl font-bold text-lime">10</dd>
               </div>
             </dl>
@@ -101,7 +101,7 @@ export default async function HomePage() {
                   className="h-auto w-full"
                 />
                 <p className="absolute right-6 bottom-6 rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white shadow-lg">
-                  Bisa dicuci &amp; dipakai ulang
+                  Bisa dicuci dan dipakai ulang
                 </p>
               </div>
             </div>

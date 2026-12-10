@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { Checkout } from '@/components/storefront/checkout'
 import { getPublicSettings } from '@/server/services/settings.service'
 
-export const metadata: Metadata = { title: 'Checkout', robots: { index: false } }
+export const metadata: Metadata = { title: 'Pembayaran', robots: { index: false } }
 
 export default async function CheckoutPage() {
   const settings = await getPublicSettings()
@@ -13,7 +13,7 @@ export default async function CheckoutPage() {
         <Link href="/products" className="text-sm font-semibold">
           {settings.storeName}
         </Link>
-        <span className="text-sm text-white/70">· Checkout</span>
+        <span className="text-sm text-white/70">· Pembayaran</span>
       </header>
       <Checkout
         shippingFlatRate={settings.shippingFlatRate}
