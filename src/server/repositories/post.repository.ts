@@ -2,6 +2,7 @@ import 'server-only'
 import { and, desc, eq, inArray, isNull, lte, ne, sql } from 'drizzle-orm'
 import { media, postProducts, posts, postTaxonomies, products, taxonomies } from '@/core/schema'
 import { db } from '@/lib/db'
+import { isListed } from './product.repository'
 import { slugify } from '@/lib/format'
 
 type Executor = Parameters<Parameters<typeof db.transaction>[0]>[0]
@@ -80,13 +81,7 @@ async function relationsFor(postIds: string[]) {
       })
       .from(postProducts)
       .innerJoin(products, eq(products.id, postProducts.productId))
-      .where(
-        and(
-          inArray(postProducts.postId, postIds),
-          isNull(products.deletedAt),
-          eq(products.status, 'active')
-        )
-      ),
+      .where(and(inArray(postProducts.postId, postIds), isNull(products.deletedAt), isListed())),
   ])
   return { terms, linkedProducts }
 }

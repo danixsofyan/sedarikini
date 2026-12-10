@@ -1,9 +1,26 @@
 import 'server-only'
-import { and, asc, desc, eq, ilike, inArray, isNull, notInArray, or, sql } from 'drizzle-orm'
+import {
+  and,
+  asc,
+  desc,
+  eq,
+  ilike,
+  inArray,
+  isNull,
+  notIlike,
+  notInArray,
+  or,
+  sql,
+} from 'drizzle-orm'
 import { PAID_STATUSES } from '@/core/order-status'
 import { productImages, products, productVariants } from '@/core/schema'
 import type { ProductInput } from '@/core/validators/product'
 import { db } from '@/lib/db'
+
+const SHOPEE_ONLY_PREFIX = '[REJECT]'
+
+export const isListed = () =>
+  and(eq(products.status, 'active'), notIlike(products.name, `${SHOPEE_ONLY_PREFIX}%`))
 
 const liveVariant = and(isNull(productVariants.deletedAt), eq(productVariants.isActive, true))
 
@@ -98,7 +115,7 @@ export const productRepository = {
     return db
       .select(summaryColumns)
       .from(products)
-      .where(and(isNull(products.deletedAt), eq(products.status, 'active')))
+      .where(and(isNull(products.deletedAt), isListed()))
       .orderBy(
         desc(sql`${summaryColumns.totalStock} > 0`),
         desc(soldCount),
@@ -134,7 +151,7 @@ export const productRepository = {
         and(
           liveVariant,
           isNull(products.deletedAt),
-          eq(products.status, 'active'),
+          isListed(),
           sql`${summaryColumns.totalStock} > 0`
         )
       )
@@ -146,10 +163,7 @@ export const productRepository = {
   },
 
   findPublicBySlug(slug: string) {
-    return detail(
-      and(eq(products.slug, slug), eq(products.status, 'active'), isNull(products.deletedAt)),
-      true
-    )
+    return detail(and(eq(products.slug, slug), isListed(), isNull(products.deletedAt)), true)
   },
 
   listForAdmin() {
@@ -240,7 +254,7 @@ export const productRepository = {
       .where(
         and(
           isNull(products.deletedAt),
-          eq(products.status, 'active'),
+          isListed(),
           or(
             ilike(products.name, pattern),
             ilike(products.summary, pattern),
@@ -269,12 +283,7 @@ export const productRepository = {
       .from(productVariants)
       .innerJoin(products, eq(products.id, productVariants.productId))
       .where(
-        and(
-          inArray(productVariants.id, ids),
-          liveVariant,
-          eq(products.status, 'active'),
-          isNull(products.deletedAt)
-        )
+        and(inArray(productVariants.id, ids), liveVariant, isListed(), isNull(products.deletedAt))
       )
   },
 
