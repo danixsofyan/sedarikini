@@ -1,6 +1,7 @@
 import { MapPin } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
+import { LottieOrnament } from '@/components/site/lottie-ornament'
 import { BrandIcon, INSTAGRAM, SocialLinks, WHATSAPP_PATH } from '@/components/site/social-links'
 
 type FooterProps = {
@@ -14,11 +15,14 @@ type FooterProps = {
 function FooterCta() {
   return (
     <div className="flex flex-col items-start justify-between gap-4 border-b border-white/10 py-10 sm:flex-row sm:items-center">
-      <div>
-        <p className="text-xl font-bold text-white">
-          Sekali beli, dipakai <span className="text-lime">bertahun-tahun.</span>
-        </p>
-        <p className="mt-1">Hemat untuk dompet, ringan untuk bumi.</p>
+      <div className="flex items-center gap-4">
+        <LottieOrnament name="eco-white" className="size-16 shrink-0 sm:size-20" />
+        <div>
+          <p className="text-xl font-bold text-white">
+            Sekali beli, dipakai <span className="text-lime">bertahun-tahun.</span>
+          </p>
+          <p className="mt-1">Hemat untuk dompet, ringan untuk bumi.</p>
+        </div>
       </div>
       <Link
         href="/products"
