@@ -4,6 +4,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-10
+
 ### Added
 
 - JNE shipping rates (ADR 0014): buyers type their village or district and pick it from JNE's list, then choose JNE OKE, REG or YES at the price JNE quotes for the cart's weight. `GET /api/v1/shipping/areas` and `POST /api/v1/shipping/rates` back the checkout; the "Import JNE areas" workflow loads JNE's origin and destination lists, and the origin is set in Pengaturan.
@@ -137,7 +139,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/danixsofyan/sedarikini/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/danixsofyan/sedarikini/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/danixsofyan/sedarikini/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/danixsofyan/sedarikini/releases/tag/v0.1.0
