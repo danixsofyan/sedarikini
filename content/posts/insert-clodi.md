@@ -88,6 +88,6 @@ Uji dulu kombinasinya saat tidur siang. Bila masih basah di pagi hari, tambah sa
 - **Hindari menyetrika _microfiber_ terlalu panas** karena seratnya sintetis.
 - **Periksa daya serap secara berkala.** Bila air hanya menggenang di permukaan, bilas ulang dengan air bersih tanpa sabun sampai tidak berbusa lagi.
 
-Clodi Sedarikini dijual dengan _insert_, mulai Rp35.000 (perekat + _insert_, ukuran S), dan _insert_ tambahan tersedia mulai Rp15.000. Bahan _insert_ setiap varian bisa kamu lihat di halaman produk. Perbandingan biaya clodi dengan popok sekali pakai ada di [clodi vs pospak](/blog/clodi-vs-pospak).
+Clodi Sedarikini dijual dengan _insert_, mulai Rp35.000 (perekat + _insert_, ukuran S), dan _insert_ tambahan tersedia mulai Rp15.000. Menurut keterangan produknya, _insert_ clodi Sedarikini berbahan _microfleece_ yang bersifat _stay dry_, sehingga permukaannya terasa lebih kering di kulit. Ukuran S untuk berat 2,5–7 kg dan ukuran M untuk berat 7–12 kg. Perbandingan biaya clodi dengan popok sekali pakai ada di [clodi vs pospak](/blog/clodi-vs-pospak).
 
 Ingin menyiapkan stok _insert_ untuk siang dan malam? Cek produknya di halaman [clodi popok kain](/products/clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis).
