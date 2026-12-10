@@ -10,7 +10,9 @@ export const LIMITS = {
   publicRead: { max: 60, windowSeconds: 60 },
 } as const
 
-export async function hit(key: string, limit: { max: number; windowSeconds: number }) {
+type Limit = { max: number; windowSeconds: number }
+
+export async function hit(key: string, limit: Limit) {
   const rows = await db.execute<{ hits: number; window_ends_at: string }>(sql`
     insert into core.rate_limits (key, hits, window_ends_at)
     values (${key}, 1, now() + make_interval(secs => ${limit.windowSeconds}))
@@ -28,10 +30,22 @@ export async function hit(key: string, limit: { max: number; windowSeconds: numb
   }
 }
 
-export async function enforce(key: string, limit: { max: number; windowSeconds: number }) {
+export function rateLimitHeaders(limit: Limit, result: { remaining: number; resetAt: Date }) {
+  return {
+    'X-RateLimit-Limit': String(limit.max),
+    'X-RateLimit-Remaining': String(result.remaining),
+    'X-RateLimit-Reset': String(Math.ceil(result.resetAt.getTime() / 1000)),
+  }
+}
+
+export async function enforce(key: string, limit: Limit) {
   const result = await hit(key, limit)
   if (!result.allowed) {
-    throw new AppError('rateLimited', 'Terlalu banyak percobaan. Coba lagi beberapa saat lagi.')
+    throw new AppError(
+      'rateLimited',
+      'Terlalu banyak percobaan. Coba lagi beberapa saat lagi.',
+      rateLimitHeaders(limit, result)
+    )
   }
   return result
 }

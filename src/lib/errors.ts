@@ -29,12 +29,14 @@ const STATUS: Record<ErrorKind, number> = {
 export class AppError extends Error {
   readonly code: string
   readonly status: number
+  readonly headers: Record<string, string>
 
-  constructor(kind: ErrorKind, message: string) {
+  constructor(kind: ErrorKind, message: string, headers: Record<string, string> = {}) {
     super(message)
     this.name = 'AppError'
     this.code = ERROR_CODES[kind]
     this.status = STATUS[kind]
+    this.headers = headers
   }
 }
 

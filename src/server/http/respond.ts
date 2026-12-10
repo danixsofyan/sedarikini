@@ -6,7 +6,10 @@ import { logger } from '@/lib/logger'
 
 export function handleRouteError(error: unknown, event: string) {
   if (error instanceof AppError) {
-    return NextResponse.json(errorBody(error.code, error.message), { status: error.status })
+    return NextResponse.json(errorBody(error.code, error.message), {
+      status: error.status,
+      headers: error.headers,
+    })
   }
   if (error instanceof z.ZodError) {
     return NextResponse.json(
