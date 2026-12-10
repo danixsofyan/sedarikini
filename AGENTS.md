@@ -31,7 +31,7 @@ Update it after each milestone, before long-running commands, and before you sto
 
 ## Project
 
-- **What it is:** sedarikini.my.id, the Sedarikini shop: a GEO blog, a storefront with Midtrans checkout, a product chatbot with a chat inbox, and omnichannel stock and chat sync with Shopee and TikTok Shop (Tokopedia).
+- **What it is:** sedarikini.my.id, the Sedarikini shop: a GEO blog, a storefront with Midtrans checkout, an admin inbox for stored conversations, and omnichannel stock sync with Shopee and TikTok Shop (Tokopedia). Customers contact the shop through WhatsApp; the public chat widget and the chatbot were removed ([ADR 0006](docs/adr/0006-catalog-grounded-chatbot.md)).
 - **Stack:** Next.js 16 (App Router), TypeScript strict, Tailwind v4, Drizzle ORM on PostgreSQL (Supabase), zod 4, Vitest.
 - **Owner:** Personal project.
 - **Production:** https://sedarikini.my.id (not live yet)
@@ -77,15 +77,15 @@ Definition of done for every change: all of the checks above pass on the **whole
 
 ## Where things live
 
-| Path               | Contents                                                                     |
-| ------------------ | ---------------------------------------------------------------------------- |
-| `src/app/`         | Routes, pages, route handlers (`api/`)                                       |
-| `src/core/schema/` | Drizzle schema: `core.ts`, `blog.ts`, `store.ts`                             |
-| `src/lib/`         | `env.ts`, `db.ts`, shared server utilities                                   |
-| `src/server/`      | Services, repositories, integrations (Midtrans, Shopee, TikTok Shop, Claude) |
-| `drizzle/`         | SQL migrations                                                               |
-| `tests/`           | Integration tests                                                            |
-| `docs/`            | Plan, ADRs, engineering standard, quality bar                                |
+| Path               | Contents                                                                      |
+| ------------------ | ----------------------------------------------------------------------------- |
+| `src/app/`         | Routes, pages, route handlers (`api/`)                                        |
+| `src/core/schema/` | Drizzle schema: `core.ts`, `blog.ts`, `store.ts`                              |
+| `src/lib/`         | `env.ts`, `db.ts`, shared server utilities                                    |
+| `src/server/`      | Services, repositories, integrations (Midtrans, Shopee, TikTok Shop, storage) |
+| `drizzle/`         | SQL migrations                                                                |
+| `tests/`           | Integration tests                                                             |
+| `docs/`            | Plan, ADRs, engineering standard, quality bar                                 |
 
 <!-- BEGIN:nextjs-agent-rules -->
 

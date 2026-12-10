@@ -36,9 +36,6 @@ const schema = z.object({
   MIDTRANS_SERVER_KEY: optional,
   MIDTRANS_IS_PRODUCTION: flag,
 
-  ANTHROPIC_API_KEY: optional,
-  CHATBOT_MODEL: optional,
-
   META_CAPI_ACCESS_TOKEN: optional,
   TIKTOK_EVENTS_ACCESS_TOKEN: optional,
 

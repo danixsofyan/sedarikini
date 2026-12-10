@@ -1,6 +1,6 @@
 # sedarikini.my.id
 
-The Sedarikini shop: a GEO blog, a storefront with Midtrans checkout, a product chatbot with a chat inbox, and omnichannel stock and chat sync with Shopee and TikTok Shop.
+The Sedarikini shop: a GEO blog, a storefront with Midtrans checkout, an admin inbox for stored conversations, and omnichannel stock sync with Shopee and TikTok Shop. Customers contact the shop through WhatsApp.
 
 See [docs/PLAN.md](docs/PLAN.md) for the plan (in Indonesian) and [AGENTS.md](AGENTS.md) for the rules.
 
@@ -61,22 +61,20 @@ Both are sequential and idempotent. The homepage hero image and partner logos co
 
 One Next.js app on Vercel and one Postgres database on Supabase with three schemas: `core`, `blog`, `store` ([ADR 0001](docs/adr/0001-one-database-three-schemas.md)). Code follows route, service, repository layers: `src/app` (pages, route handlers, server actions), `src/server/services`, `src/server/repositories`, `src/server/integrations` (Midtrans, Shopee, Meta, TikTok).
 
-| Path                                                       | Purpose                                                         |
-| ---------------------------------------------------------- | --------------------------------------------------------------- |
-| `/`, `/products`, `/blog`                                  | Storefront and GEO blog                                         |
-| `/cart`, `/checkout`, `/orders/{code}`                     | Cart, Midtrans checkout, order status                           |
-| `/llms.txt`, `/llms-full.txt`, `/blog/{slug}.md`           | Content for AI search engines                                   |
-| `/admin`                                                   | Admin panel                                                     |
-| `POST /api/chat`                                           | Chatbot ([ADR 0006](docs/adr/0006-catalog-grounded-chatbot.md)) |
-| `POST /api/webhooks/midtrans`, `POST /api/webhooks/shopee` | Payment and marketplace notifications                           |
-| `GET /api/cron/daily`                                      | Shopee reconciliation and event retries (Bearer `CRON_SECRET`)  |
+| Path                                                       | Purpose                                                        |
+| ---------------------------------------------------------- | -------------------------------------------------------------- |
+| `/`, `/products`, `/blog`                                  | Storefront and GEO blog                                        |
+| `/cart`, `/checkout`, `/orders/{code}`                     | Cart, Midtrans checkout, order status                          |
+| `/llms.txt`, `/llms-full.txt`, `/blog/{slug}.md`           | Content for AI search engines                                  |
+| `/admin`                                                   | Admin panel                                                    |
+| `POST /api/webhooks/midtrans`, `POST /api/webhooks/shopee` | Payment and marketplace notifications                          |
+| `GET /api/cron/daily`                                      | Shopee reconciliation and event retries (Bearer `CRON_SECRET`) |
 
 ### Integrations to configure
 
 | Variable                                                                                                     | Where it comes from                                                                             |
 | ------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
 | `MIDTRANS_SERVER_KEY`                                                                                        | Midtrans dashboard; set notification URL to `https://sedarikini.my.id/api/webhooks/midtrans`    |
-| `ANTHROPIC_API_KEY`                                                                                          | Claude Console                                                                                  |
 | `META_CAPI_ACCESS_TOKEN`, `TIKTOK_EVENTS_ACCESS_TOKEN`                                                       | Meta Events Manager, TikTok Events Manager (pixel IDs go in Admin > Pengaturan)                 |
 | `SHOPEE_PARTNER_ID`, `SHOPEE_PARTNER_KEY`                                                                    | Shopee Open Platform app; push URL `https://sedarikini.my.id/api/webhooks/shopee`               |
 | `STORAGE_ENDPOINT`, `STORAGE_REGION`, `STORAGE_BUCKET`, `STORAGE_ACCESS_KEY_ID`, `STORAGE_SECRET_ACCESS_KEY` | Supabase > Storage > S3 connection (endpoint includes `/storage/v1/s3`); required in production |

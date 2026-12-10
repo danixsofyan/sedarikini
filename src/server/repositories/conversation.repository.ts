@@ -1,5 +1,5 @@
 import 'server-only'
-import { and, asc, desc, eq, sql } from 'drizzle-orm'
+import { asc, desc, eq, sql } from 'drizzle-orm'
 import { conversations, messages, type Conversation } from '@/core/schema'
 import { db } from '@/lib/db'
 
@@ -11,21 +11,6 @@ export const conversationRepository = {
     return db.query.conversations.findFirst({ where: (t, { eq }) => eq(t.id, id) })
   },
 
-  findWebByVisitor(visitorId: string) {
-    return db.query.conversations.findFirst({
-      where: (t, { and, eq }) => and(eq(t.channel, 'web'), eq(t.visitorId, visitorId)),
-      orderBy: (t, { desc }) => desc(t.lastMessageAt),
-    })
-  },
-
-  async createWeb(visitorId: string, isBotActive: boolean) {
-    const [row] = await db
-      .insert(conversations)
-      .values({ channel: 'web', visitorId, isBotActive })
-      .returning()
-    return row!
-  },
-
   messages(conversationId: string, limit = 100) {
     return db
       .select()
@@ -33,16 +18,6 @@ export const conversationRepository = {
       .where(eq(messages.conversationId, conversationId))
       .orderBy(asc(messages.createdAt))
       .limit(limit)
-  },
-
-  messagesSince(conversationId: string, since: Date) {
-    return db
-      .select()
-      .from(messages)
-      .where(
-        and(eq(messages.conversationId, conversationId), sql`${messages.createdAt} > ${since}`)
-      )
-      .orderBy(asc(messages.createdAt))
   },
 
   async addMessage(input: {
@@ -72,10 +47,7 @@ export const conversationRepository = {
     })
   },
 
-  update(
-    id: string,
-    values: Partial<Pick<Conversation, 'status' | 'isBotActive' | 'assignedTo' | 'unreadCount'>>
-  ) {
+  update(id: string, values: Partial<Pick<Conversation, 'status' | 'assignedTo' | 'unreadCount'>>) {
     return db.update(conversations).set(values).where(eq(conversations.id, id))
   },
 
@@ -87,7 +59,6 @@ export const conversationRepository = {
         customerName: conversations.customerName,
         visitorId: conversations.visitorId,
         status: conversations.status,
-        isBotActive: conversations.isBotActive,
         unreadCount: conversations.unreadCount,
         lastMessageAt: conversations.lastMessageAt,
         preview: sql<string | null>`(select m.body from store.messages m

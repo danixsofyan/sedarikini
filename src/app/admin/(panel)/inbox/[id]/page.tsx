@@ -14,21 +14,11 @@ type OpenedConversation = Awaited<ReturnType<typeof openConversation>>
 type Conversation = OpenedConversation['conversation']
 type Message = OpenedConversation['messages'][number]
 
-function UpdateButton({
-  id,
-  field,
-  value,
-  label,
-}: {
-  id: string
-  field: 'isBotActive' | 'status'
-  value: string
-  label: string
-}) {
+function UpdateButton({ id, value, label }: { id: string; value: string; label: string }) {
   return (
     <form action={updateConversationAction}>
       <input type="hidden" name="id" value={id} />
-      <input type="hidden" name={field} value={value} />
+      <input type="hidden" name="status" value={value} />
       <button type="submit" className="rounded-full border bg-background px-3 py-1">
         {label}
       </button>
@@ -40,19 +30,12 @@ async function ConversationControls({ conversation }: { conversation: Conversati
   const t = await getTranslations('inbox')
   return (
     <div className="mt-3 flex flex-wrap gap-2 text-sm">
-      <UpdateButton
-        id={conversation.id}
-        field="isBotActive"
-        value={String(!conversation.isBotActive)}
-        label={conversation.isBotActive ? t('botOff') : t('botOn')}
-      />
       {(['open', 'pending', 'closed'] as const)
         .filter((status) => status !== conversation.status)
         .map((status) => (
           <UpdateButton
             key={status}
             id={conversation.id}
-            field="status"
             value={status}
             label={t(`markAs.${status}`)}
           />
@@ -96,7 +79,6 @@ async function ReplyBox({ conversation }: { conversation: Conversation }) {
         {t('reply')}
       </label>
       <textarea id="body" name="body" rows={3} maxLength={1000} required className="input" />
-      <p className="text-xs text-muted-foreground">{t('replyHint')}</p>
     </ActionForm>
   )
 }

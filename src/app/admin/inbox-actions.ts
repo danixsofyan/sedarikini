@@ -23,11 +23,7 @@ export async function replyAction(_state: ActionState, formData: FormData): Prom
 
 const conversationUpdateSchema = z.object({
   id: uuid,
-  status: z.enum(['open', 'pending', 'closed']).optional(),
-  isBotActive: z
-    .enum(['true', 'false'])
-    .transform((value) => value === 'true')
-    .optional(),
+  status: z.enum(['open', 'pending', 'closed']),
 })
 
 export async function updateConversationAction(formData: FormData) {
@@ -35,7 +31,6 @@ export async function updateConversationAction(formData: FormData) {
   const input = conversationUpdateSchema.parse({
     id: text(formData, 'id'),
     status: formData.get('status') ?? undefined,
-    isBotActive: formData.get('isBotActive') ?? undefined,
   })
   const { id, ...values } = input
   await updateConversation(user.id, id, values)

@@ -65,10 +65,7 @@
     },
     "empty": "Belum ada percakapan.",
     "visitor": "Pengunjung {id}",
-    "adminBadge": "admin",
     "back": "Kembali ke inbox",
-    "botOff": "Matikan bot (ambil alih)",
-    "botOn": "Aktifkan bot lagi",
     "markAs": {
       "open": "Tandai terbuka",
       "pending": "Tandai perlu admin",
@@ -82,7 +79,6 @@
     },
     "sendReply": "Kirim balasan",
     "reply": "Balasan",
-    "replyHint": "Mengirim balasan otomatis mematikan bot di percakapan ini.",
     "replyElsewhere": "Balas percakapan {channel} dari aplikasi marketplace.",
     "replySent": "Balasan terkirim."
   },
@@ -260,10 +256,6 @@
     "adsHint": "Pixel dimuat di peramban. Event Purchase juga dikirim dari server (Meta Conversions API dan TikTok Events API) bila token akses diisi di variabel lingkungan server.",
     "metaPixelId": "Meta Pixel ID",
     "tiktokPixelId": "TikTok Pixel ID",
-    "chatbot": "Chatbot",
-    "chatbotMissingKey": "ANTHROPIC_API_KEY belum diisi. Widget chat tetap tampil, tetapi semua pesan dijawab admin.",
-    "chatbotEnabled": "Tampilkan widget chat dan aktifkan bot",
-    "chatbotInstructions": "Instruksi tambahan untuk bot (promo yang berlaku, jam operasional, gaya bahasa)",
     "saved": "Pengaturan tersimpan."
   },
   "users": {

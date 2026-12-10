@@ -35,8 +35,6 @@ export async function saveSettingsAction(
       freeShippingMinimum: text(formData, 'freeShippingMinimum'),
       metaPixelId: text(formData, 'metaPixelId'),
       tiktokPixelId: text(formData, 'tiktokPixelId'),
-      isChatbotEnabled: checked(formData, 'isChatbotEnabled'),
-      chatbotInstructions: text(formData, 'chatbotInstructions'),
     })
     await saveSettings(user.id, value)
     return { message: (await getTranslations('settings'))('saved') }

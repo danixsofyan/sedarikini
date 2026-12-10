@@ -65,10 +65,7 @@
     },
     "empty": "No conversations yet.",
     "visitor": "Visitor {id}",
-    "adminBadge": "admin",
     "back": "Back to inbox",
-    "botOff": "Turn off bot (take over)",
-    "botOn": "Turn bot back on",
     "markAs": {
       "open": "Mark as open",
       "pending": "Mark as needs admin",
@@ -82,7 +79,6 @@
     },
     "sendReply": "Send reply",
     "reply": "Reply",
-    "replyHint": "Sending a reply automatically turns off the bot in this conversation.",
     "replyElsewhere": "Reply to {channel} conversations from the marketplace app.",
     "replySent": "Reply sent."
   },
@@ -260,10 +256,6 @@
     "adsHint": "Pixels load in the browser. The Purchase event is also sent from the server (Meta Conversions API and TikTok Events API) when access tokens are set in the server environment variables.",
     "metaPixelId": "Meta Pixel ID",
     "tiktokPixelId": "TikTok Pixel ID",
-    "chatbot": "Chatbot",
-    "chatbotMissingKey": "ANTHROPIC_API_KEY is not set. The chat widget still shows, but every message is answered by an admin.",
-    "chatbotEnabled": "Show the chat widget and enable the bot",
-    "chatbotInstructions": "Extra instructions for the bot (current promotions, opening hours, tone of voice)",
     "saved": "Settings saved."
   },
   "users": {

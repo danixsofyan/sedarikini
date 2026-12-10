@@ -1,7 +1,6 @@
 import { getTranslations } from 'next-intl/server'
 import { ActionForm } from '@/components/admin/action-form'
 import { requireUser } from '@/server/auth/session'
-import { isChatbotConfigured } from '@/server/services/chatbot.service'
 import { getSettings } from '@/server/services/settings.service'
 import { saveSettingsAction } from '../../settings-actions'
 
@@ -77,34 +76,6 @@ async function AdsSection({ settings }: { settings: Settings }) {
   )
 }
 
-async function ChatbotSection({ settings }: { settings: Settings }) {
-  const t = await getTranslations('settings')
-  return (
-    <section className="space-y-4 rounded-xl border border-border bg-card p-5 shadow-sm">
-      <h2 className="font-semibold">{t('chatbot')}</h2>
-      {!isChatbotConfigured() && (
-        <p className="rounded-lg bg-amber-50 p-3 text-sm text-amber-900">
-          {t('chatbotMissingKey')}
-        </p>
-      )}
-      <label className="flex items-center gap-2 text-sm">
-        <input type="checkbox" name="isChatbotEnabled" defaultChecked={settings.isChatbotEnabled} />
-        {t('chatbotEnabled')}
-      </label>
-      <label className="label">
-        {t('chatbotInstructions')}
-        <textarea
-          name="chatbotInstructions"
-          rows={6}
-          maxLength={4000}
-          defaultValue={settings.chatbotInstructions}
-          className="input"
-        />
-      </label>
-    </section>
-  )
-}
-
 export default async function SettingsPage() {
   await requireUser('settings:manage')
   const t = await getTranslations('settings')
@@ -115,7 +86,6 @@ export default async function SettingsPage() {
       <ActionForm action={saveSettingsAction} className="mt-6 space-y-6">
         <StoreSection settings={settings} />
         <AdsSection settings={settings} />
-        <ChatbotSection settings={settings} />
       </ActionForm>
     </div>
   )

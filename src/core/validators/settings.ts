@@ -22,8 +22,6 @@ export const settingsSchema = z.object({
   tiktokPixelId: optionalText(32).refine((value) => !value || /^[A-Z0-9]{10,32}$/.test(value), {
     message: 'ID TikTok Pixel berisi huruf kapital dan angka.',
   }),
-  isChatbotEnabled: z.coerce.boolean(),
-  chatbotInstructions: z.string().trim().max(4000),
 })
 
 export type StoreSettings = z.infer<typeof settingsSchema>
@@ -36,8 +34,6 @@ export const DEFAULT_SETTINGS: StoreSettings = {
   freeShippingMinimum: 0,
   metaPixelId: null,
   tiktokPixelId: null,
-  isChatbotEnabled: true,
-  chatbotInstructions: '',
 }
 
 export const homeSettingsSchema = z.object({

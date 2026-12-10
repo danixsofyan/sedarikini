@@ -11,8 +11,7 @@ const FILTERS = ['open', 'pending', 'closed', 'all'] as const
 
 type InboxItem = Awaited<ReturnType<typeof listInbox>>[number]
 
-async function ConversationRow({ conversation }: { conversation: InboxItem }) {
-  const t = await getTranslations('inbox')
+function ConversationRow({ conversation }: { conversation: InboxItem }) {
   return (
     <li>
       <Link href={`/admin/inbox/${conversation.id}`} className="flex gap-4 p-4 hover:bg-muted/40">
@@ -22,11 +21,6 @@ async function ConversationRow({ conversation }: { conversation: InboxItem }) {
             <span className="ml-2 rounded bg-muted/50 px-2 py-0.5 text-xs font-normal uppercase">
               {conversation.channel}
             </span>
-            {!conversation.isBotActive && (
-              <span className="ml-2 rounded bg-primary/10 px-2 py-0.5 text-xs font-normal">
-                {t('adminBadge')}
-              </span>
-            )}
           </p>
           <p className="truncate text-sm text-muted-foreground">{conversation.preview}</p>
         </div>
