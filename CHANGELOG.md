@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.3.4] - 2026-12-10
+
+### Changed
+
+- All 58 written articles publish today instead of one to three a day until 10 January; their order is kept.
+
 ## [0.3.3] - 2026-12-10
 
 ### Added
@@ -157,7 +163,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.3...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.4...HEAD
+[0.3.4]: https://github.com/danixsofyan/sedarikini/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/danixsofyan/sedarikini/compare/v0.3.2...v0.3.3
 [0.3.2]: https://github.com/danixsofyan/sedarikini/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/danixsofyan/sedarikini/compare/v0.3.0...v0.3.1
