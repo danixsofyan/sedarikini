@@ -94,6 +94,53 @@ export const productRepository = {
     )
   },
 
+  /**
+   * One row per sellable variant of every active product with stock, for the storefront catalog.
+   * Product-level fields repeat on each row; the client groups them back into products.
+   */
+  listStorefront() {
+    return db
+      .select({
+        variantId: productVariants.id,
+        productId: products.id,
+        slug: products.slug,
+        productName: products.name,
+        variantName: productVariants.name,
+        sku: productVariants.sku,
+        summary: products.summary,
+        category: products.category,
+        price: productVariants.price,
+        compareAtPrice: productVariants.compareAtPrice,
+        stockQty: productVariants.stockQty,
+        createdAt: products.createdAt,
+        imageKeys: sql<
+          string[]
+        >`coalesce((select array_agg(m.storage_key order by i.sort_order, i.created_at)
+          from store.product_images i join core.media m on m.id = i.media_id
+          where i.product_id = ${products.id}), '{}')`,
+        soldCount: sql<number>`coalesce((select sum(oi.qty) from store.order_items oi
+          join store.product_variants pv on pv.id = oi.variant_id
+          join store.orders o on o.id = oi.order_id
+          where pv.product_id = ${products.id}
+            and o.status in ('paid', 'processing', 'shipped', 'completed')), 0)`.mapWith(Number),
+      })
+      .from(productVariants)
+      .innerJoin(products, eq(products.id, productVariants.productId))
+      .where(
+        and(
+          liveVariant,
+          isNull(products.deletedAt),
+          eq(products.status, 'active'),
+          sql`${summaryColumns.totalStock} > 0`
+        )
+      )
+      .orderBy(
+        desc(products.createdAt),
+        asc(productVariants.sortOrder),
+        asc(productVariants.createdAt)
+      )
+  },
+
   findPublicBySlug(slug: string) {
     return detail(
       and(eq(products.slug, slug), eq(products.status, 'active'), isNull(products.deletedAt)),

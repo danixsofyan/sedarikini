@@ -21,6 +21,13 @@ export async function listPublicProducts() {
   return productRepository.listPublic()
 }
 
+export async function listStorefront() {
+  'use cache'
+  cacheLife('minutes')
+  cacheTag(PRODUCTS_TAG)
+  return productRepository.listStorefront()
+}
+
 export async function getPublicProduct(slug: string) {
   'use cache'
   cacheLife('minutes')
