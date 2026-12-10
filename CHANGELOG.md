@@ -4,6 +4,20 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.3.5] - 2026-12-10
+
+### Changed
+
+- The store tagline and footer describe Sedarikini as reusable goods for self-care, babies and the home, not only household goods.
+- The footer contact links show the number and handle beside their icons, without the repeated WhatsApp and Instagram words.
+- The eco leaf animation in the footer has a dark outline instead of white.
+- The hero and savings sections use different background ornaments (a reuse loop, a dotted ring and a coin stack) instead of the same arrows three times.
+
+### Fixed
+
+- The reuse-loop arrows end in open chevrons drawn with the arcs, so the heads no longer overlap the lines.
+- The social icons in the article sidebar spread evenly across the card, so YouTube no longer sits past the right padding.
+
 ## [0.3.4] - 2026-12-10
 
 ### Changed
@@ -163,7 +177,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.4...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.5...HEAD
+[0.3.5]: https://github.com/danixsofyan/sedarikini/compare/v0.3.4...v0.3.5
 [0.3.4]: https://github.com/danixsofyan/sedarikini/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/danixsofyan/sedarikini/compare/v0.3.2...v0.3.3
 [0.3.2]: https://github.com/danixsofyan/sedarikini/compare/v0.3.1...v0.3.2
