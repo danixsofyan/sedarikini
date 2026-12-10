@@ -26,3 +26,12 @@ export function handleRouteError(error: unknown, event: string) {
     status: 500,
   })
 }
+
+export async function readJson(request: Request, event: string): Promise<Record<string, unknown>> {
+  const body: unknown = await request.json().catch(() => undefined)
+  if (typeof body === 'object' && body !== null && !Array.isArray(body)) {
+    return body as Record<string, unknown>
+  }
+  logger.warn({ event, reason: 'invalid_json' }, 'request body is not a json object')
+  throw new AppError('validation', 'Isi permintaan harus berupa objek JSON yang valid.')
+}
