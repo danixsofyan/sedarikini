@@ -4,6 +4,22 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-10
+
+### Added
+
+- Buyers can sign in with Google at checkout (`/api/v1/auth/google/start` and `/callback`, PKCE, 30-day `sdk_customer` session, `POST /api/v1/auth/logout`, `GET /api/v1/me`). Their name and email fill the empty fields; checkout still works without signing in. New tables `store.customers` and `store.customer_sessions` (migration 0010). See ADR 0015.
+
+### Changed
+
+- Checkout asks for the destination area first. After a pick, the village, district, city, province and postal code show read-only, followed by the street address, name, WhatsApp number and email. `GET /api/v1/shipping/areas` returns those parts.
+- The area field is called "Daerah tujuan".
+- The WhatsApp field shows a fixed `+62`; buyers type the number without the leading 0, and every accepted form (`0812…`, `62812…`, `+62 812-…`) is stored as `62812…`.
+
+### Security
+
+- Order emails are now encrypted (`customer_email_enc`) and order emails and phone numbers get keyed hashes (`customer_email_hash`, `customer_phone_hash`) for lookups (migration 0011). The daily cron encrypts and hashes older orders in batches of 200; `customer_email` stays only until that backfill finishes.
+
 ## [0.3.12] - 2026-12-10
 
 ### Changed
@@ -230,7 +246,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.12...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/danixsofyan/sedarikini/compare/v0.3.12...v0.4.0
 [0.3.12]: https://github.com/danixsofyan/sedarikini/compare/v0.3.11...v0.3.12
 [0.3.11]: https://github.com/danixsofyan/sedarikini/compare/v0.3.10...v0.3.11
 [0.3.10]: https://github.com/danixsofyan/sedarikini/compare/v0.3.9...v0.3.10
