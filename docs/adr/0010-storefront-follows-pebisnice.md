@@ -10,10 +10,10 @@ The owner wants the shop to look and work like the Pebisnice storefront (`app.pe
 ## Decision
 
 - `/products`, `/checkout` and `/orders/[code]` live in a `(store)` route group with its own layout: a phone-width column centred on wide screens, coloured with the brand green and lime through `--sf-*` CSS variables.
-- `/products` is one page like Pebisnice: banner header, Produk/Kategori tabs, Populer/Terbaru/Terlaris/Harga sorting, product cards with quick add, a variant sheet, a full-screen product view kept in `?produk=<slug>`, a cart sheet, and a sticky subtotal bar. Only products with stock are listed.
+- `/products` is one page like Pebisnice: banner header, Produk/Kategori tabs, Populer/Terbaru/Terlaris/Harga sorting, product cards with quick add, a variant sheet, a full-screen product view kept in `?product=<slug>`, a cart sheet, and a sticky subtotal bar. Only products with stock are listed.
 - The catalog comes from one cached query (`listStorefront`), so the page stays static and never reads cookies or the session.
 - `/products/[slug]` stays as the indexable product page; the storefront links to it.
-- The cart remains the existing localStorage cart. `/cart` redirects to `/products?keranjang=1`, which opens the cart sheet.
+- The cart remains the existing localStorage cart. `/cart` redirects to `/products?cart=1`, which opens the cart sheet.
 - Checkout is a step-by-step page (Alamat, Ringkasan, Bayar) and pays through Midtrans, as before.
 
 Planned, waiting on credentials:
@@ -25,5 +25,5 @@ Planned, waiting on credentials:
 
 - Buyers who know the Pebisnice storefront see the same shop; the layout works the same on a phone and a laptop.
 - The site header and footer do not appear on store pages; the logo in the banner links back home.
-- The chat widget is not shown on store pages, because it would cover the sticky cart bar.
+- The WhatsApp button is not shown on store pages, because it would cover the sticky cart bar.
 - Until Google sign-in and JNE rates are added, checkout is guest checkout with the flat shipping rate from settings.
