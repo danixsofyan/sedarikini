@@ -8,7 +8,7 @@ import {
   reconcileShopee,
   retryPendingEvents,
 } from '@/server/services/channel-sync.service'
-import { expireStalePendingOrders } from '@/server/services/order.service'
+import { expireStalePendingOrders } from '@/server/services/payment.service'
 
 export async function GET(request: Request) {
   const token = request.headers.get('authorization')?.replace(/^Bearer /, '') ?? ''

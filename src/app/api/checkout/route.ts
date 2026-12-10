@@ -4,7 +4,7 @@ import { LIMITS, enforce } from '@/lib/rate-limit'
 import { clientIp } from '@/lib/request'
 import { handleRouteError } from '@/server/http/respond'
 import { visitorId } from '@/server/http/visitor'
-import { checkout } from '@/server/services/order.service'
+import { checkout } from '@/server/services/checkout.service'
 
 export async function POST(request: NextRequest) {
   try {

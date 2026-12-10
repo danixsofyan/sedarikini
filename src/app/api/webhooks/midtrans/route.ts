@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server'
 import { handleRouteError } from '@/server/http/respond'
-import { handleMidtransNotification } from '@/server/services/order.service'
+import { handleMidtransNotification } from '@/server/services/payment.service'
 
 export async function POST(request: Request) {
   try {
