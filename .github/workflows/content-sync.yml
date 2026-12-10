@@ -66,3 +66,14 @@ jobs:
         run: |
           SETTINGS_PATCH=$(node -e 'const i=JSON.parse(process.env.SETTINGS_PATCH);process.stdout.write(JSON.stringify({whatsappNumber:i.whatsapp_number,tagline:i.tagline,freeShippingMinimum:i.free_shipping_minimum,freeShippingMaximum:i.free_shipping_maximum,shippingOriginCode:i.shipping_origin_code}))') \
             node scripts/patch-settings.mjs $DRY_RUN
+
+      - name: Refresh the site caches
+        if: ${{ !inputs.dry_run }}
+        env:
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          if [ -z "$CRON_SECRET" ]; then
+            echo "::warning::Add the CRON_SECRET repository secret (same value as on Vercel) so new content shows at once."
+            exit 0
+          fi
+          curl -fsS -X POST -H "Authorization: Bearer $CRON_SECRET" https://sedarikini.my.id/api/v1/cache/revalidate
