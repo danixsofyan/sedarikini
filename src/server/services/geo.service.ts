@@ -1,4 +1,5 @@
 import 'server-only'
+import type { FaqItem } from '@/core/schema'
 import { env } from '@/lib/env'
 import { formatRupiah } from '@/lib/format'
 import { listPublicProducts } from './catalog.service'
@@ -37,18 +38,22 @@ export async function llmsIndex() {
 export async function llmsFull() {
   const posts = await listPublicPostsFull()
   return posts
-    .map((post) =>
-      [
-        `# ${post.title}`,
-        '',
-        `Source: ${env.APP_URL}/blog/${post.slug}`,
-        post.publishedAt ? `Published: ${post.publishedAt.toISOString().slice(0, 10)}` : '',
-        '',
-        post.contentMarkdown,
-        ...(post.faq.length > 0
-          ? ['', '## FAQ', ...post.faq.map((item) => `\n### ${item.question}\n\n${item.answer}`)]
-          : []),
-      ].join('\n')
+    .map(
+      (post) =>
+        [
+          `# ${post.title}`,
+          '',
+          `Source: ${env.APP_URL}/blog/${post.slug}`,
+          post.publishedAt ? `Published: ${post.publishedAt.toISOString().slice(0, 10)}` : '',
+          '',
+          post.contentMarkdown,
+        ].join('\n') + faqMarkdown(post.faq)
     )
     .join('\n\n---\n\n')
+}
+
+export function faqMarkdown(faq: FaqItem[]) {
+  if (faq.length === 0) return ''
+  const items = faq.map((item) => `### ${item.question}\n\n${item.answer}`)
+  return `\n\n## Pertanyaan yang sering diajukan\n\n${items.join('\n\n')}`
 }
