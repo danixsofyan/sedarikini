@@ -208,6 +208,16 @@ export function Storefront({ rows }: { rows: StorefrontVariant[] }) {
   const detail = useDetailParam(bySlug)
   const lines = useCart()
 
+  // `?keranjang=1` (the header's cart link and the old /cart URL) opens the cart sheet.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    if (params.get('keranjang') !== '1') return
+    queueMicrotask(() => setCartOpen(true))
+    params.delete('keranjang')
+    const query = params.toString()
+    window.history.replaceState(null, '', window.location.pathname + (query ? `?${query}` : ''))
+  }, [])
+
   const qtyByProduct = useMemo(() => {
     const totals = new Map<string, number>()
     for (const line of lines) {

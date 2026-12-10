@@ -1,5 +1,6 @@
 'use client'
 
+import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { formatRupiah } from '@/lib/format'
 import { cart } from './cart-store'
@@ -126,9 +127,9 @@ export function AddToCart({
       {added && (
         <p className="text-sm text-brand">
           Masuk keranjang.{' '}
-          <a href="/cart" className="font-semibold underline">
+          <Link href="/products?keranjang=1" className="font-semibold underline">
             Lihat keranjang
-          </a>
+          </Link>
         </p>
       )}
     </div>
