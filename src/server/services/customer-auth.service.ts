@@ -66,7 +66,7 @@ export async function completeGoogleSignIn(code: string | null, state: string | 
     expiresAt,
   })
   ;(await cookies()).set(SESSION_COOKIE, token, { ...cookieBase, expires: expiresAt })
-  return saved.next
+  return { next: saved.next, customerId: customer.id }
 }
 
 export async function currentCustomer(): Promise<SessionCustomer | null> {
