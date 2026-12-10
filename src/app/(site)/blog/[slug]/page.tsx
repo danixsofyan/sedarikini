@@ -11,10 +11,12 @@ import {
   PostTags,
 } from '@/components/blog/post-parts'
 import { JsonLd } from '@/components/json-ld'
+import { FreeShippingBanner } from '@/components/site/free-shipping-banner'
 import { env } from '@/lib/env'
 import { breadcrumbs, optionalFaqPage } from '@/lib/json-ld'
 import { mediaUrl } from '@/lib/media-url'
 import { getPublicPost } from '@/server/services/post.service'
+import { getPublicSettings } from '@/server/services/settings.service'
 
 const PLACEHOLDER = '__empty'
 
@@ -79,7 +81,10 @@ function postJsonLd(post: Post, tags: Post['terms']) {
 
 async function PostPageContent({ params }: { params: PageProps<'/blog/[slug]'>['params'] }) {
   const { slug } = await params
-  const post = slug === PLACEHOLDER ? null : await getPublicPost(slug)
+  const [post, settings] = await Promise.all([
+    slug === PLACEHOLDER ? null : getPublicPost(slug),
+    getPublicSettings(),
+  ])
   if (!post) notFound()
 
   const category = post.terms.find((term) => term.type === 'category')
@@ -88,6 +93,7 @@ async function PostPageContent({ params }: { params: PageProps<'/blog/[slug]'>['
   return (
     <article className="mx-auto max-w-3xl px-4 py-8 sm:py-12">
       <JsonLd data={postJsonLd(post, tags)} />
+      <FreeShippingBanner rules={settings} className="mb-4 rounded-full" />
       <PostBreadcrumb category={category} />
       <div className="mt-4 rounded-3xl bg-white p-5 shadow-sm ring-1 ring-black/5 sm:p-10">
         <h1 className="text-3xl font-bold sm:text-4xl">{post.title}</h1>
@@ -101,6 +107,9 @@ async function PostPageContent({ params }: { params: PageProps<'/blog/[slug]'>['
       </div>
       <PostFaq items={post.faq} />
       <PostProducts products={post.linkedProducts} />
+      {post.linkedProducts.length > 0 && (
+        <FreeShippingBanner rules={settings} className="mt-4 rounded-2xl" />
+      )}
       <PostTags tags={tags} />
       <BackToArticles />
     </article>
