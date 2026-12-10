@@ -1,11 +1,8 @@
-import Image from 'next/image'
 import Link from 'next/link'
+import { HeroSlides, type HeroSlide } from '@/components/home/hero-slides'
 import { LottieOrnament } from '@/components/site/lottie-ornament'
 import { Leaf, ReuseLoop, Sparkle } from '@/components/site/ornaments'
-import { mediaUrl } from '@/lib/media-url'
 import { cn } from '@/lib/utils'
-
-type HeroImage = { key: string; width: number; height: number }
 
 const STATS = [
   ['Pesanan selesai', '1.500+'],
@@ -53,20 +50,12 @@ function HeroCopy() {
   )
 }
 
-function HeroPhoto({ hero }: { hero: HeroImage }) {
+function HeroPhoto({ slides }: { slides: HeroSlide[] }) {
   return (
     <div className="relative mx-auto w-full max-w-md">
       <div aria-hidden className="absolute -inset-3 rotate-3 rounded-[2.5rem] bg-lime/90" />
       <div className="relative rounded-[2.5rem] bg-cream p-6 shadow-2xl">
-        <Image
-          src={mediaUrl(hero.key)}
-          alt="Pembalut kain reusable Sedarikini dalam enam warna"
-          width={hero.width}
-          height={hero.height}
-          priority
-          sizes="(min-width: 1024px) 400px, 80vw"
-          className="h-auto w-full"
-        />
+        <HeroSlides slides={slides} />
         <p className="absolute right-6 bottom-6 rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white shadow-lg">
           Bisa dicuci dan dipakai ulang
         </p>
@@ -79,7 +68,7 @@ function HeroPhoto({ hero }: { hero: HeroImage }) {
   )
 }
 
-export function Hero({ hero }: { hero: HeroImage | null }) {
+export function Hero({ slides }: { slides: HeroSlide[] }) {
   return (
     <section className="relative overflow-hidden bg-brand text-white">
       <div
@@ -95,11 +84,11 @@ export function Hero({ hero }: { hero: HeroImage | null }) {
       <div
         className={cn(
           'relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:py-20',
-          hero && 'lg:grid-cols-[1.1fr_0.9fr]'
+          slides.length > 0 && 'lg:grid-cols-[1.1fr_0.9fr]'
         )}
       >
         <HeroCopy />
-        {hero && <HeroPhoto hero={hero} />}
+        {slides.length > 0 && <HeroPhoto slides={slides} />}
       </div>
     </section>
   )

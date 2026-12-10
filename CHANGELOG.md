@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Added
+
+- The hero photo rotates every few seconds through the main photo and the best sellers' photos, with dots to pick one; it pauses on hover and stays still for reduced motion.
+
 ## [0.2.0] - 2026-12-10
 
 ### Added

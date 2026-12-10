@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { FaqSection } from '@/components/home/faq-section'
 import { Hero } from '@/components/home/hero'
+import type { HeroSlide } from '@/components/home/hero-slides'
 import { HOME_FAQ } from '@/components/home/home-content'
 import { SavingsSection } from '@/components/home/savings-section'
 import { ShortsSection } from '@/components/home/shorts-section'
@@ -12,6 +13,7 @@ import { SOCIALS } from '@/components/site/social-links'
 import { JsonLd } from '@/components/json-ld'
 import { env } from '@/lib/env'
 import { faqPage } from '@/lib/json-ld'
+import { mediaUrl } from '@/lib/media-url'
 import { listPublicProducts } from '@/server/services/catalog.service'
 import { listPublicPosts } from '@/server/services/post.service'
 import { getPublicHome, getPublicSettings } from '@/server/services/settings.service'
@@ -75,6 +77,21 @@ function LatestArticles({ posts }: { posts: Post[] }) {
   )
 }
 
+const HERO_ALT = 'Pembalut kain reusable Sedarikini dalam enam warna'
+
+function heroSlides(hero: { key: string } | null, products: Product[]): HeroSlide[] {
+  const productSlides = products
+    .filter((product) => product.totalStock > 0 && product.imageKey)
+    .slice(0, 5)
+    .map((product) => ({
+      src: mediaUrl(product.imageKey!),
+      alt: product.name,
+      href: `/products?product=${product.slug}`,
+    }))
+  const cover = hero ? [{ src: mediaUrl(hero.key), alt: HERO_ALT, href: '/products' }] : []
+  return [...cover, ...productSlides]
+}
+
 export default async function HomePage() {
   const [products, posts, settings, home] = await Promise.all([
     listPublicProducts(),
@@ -85,7 +102,7 @@ export default async function HomePage() {
   return (
     <>
       <JsonLd data={homeJsonLd(settings)} />
-      <Hero hero={home.hero} />
+      <Hero slides={heroSlides(home.hero, products)} />
       <FeaturedProducts products={products.filter((product) => product.totalStock > 0)} />
       <SavingsSection />
       <ShortsSection />
