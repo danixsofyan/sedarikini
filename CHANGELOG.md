@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-11
+
+### Added
+
+- 50 blog articles from the 500-article plan (numbers 76–125, 133 in total): cloth pads (soaking, folding, leaks, odour, shifting, drying time), clodi (leaks, ammonia smell, night use, travel), cotton pads and skincare (micellar water, cleansing oil, matte lipstick, exfoliating and toner pads, two-sided pads, lotion masks), cleaning and laundry (kitchen rag colours and odours, turmeric, oil and blood stains, batik with lerak, coir brushes), eco enzyme (for plants, leftover pulp, molasses, vs. liquid fertiliser), gardening (spring onion, water spinach, turmeric, cassava, lemongrass), waste (plastic codes, paper and cardboard, e-waste), saving (electricity, water, LPG, Ramadan budget, daily spending log) and gifts (new mothers, wedding souvenirs). Covers follow once the photos are uploaded.
+
 ## [0.7.0] - 2026-12-11
 
 ### Added
@@ -286,7 +292,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.7.0...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.8.0...HEAD
+[0.8.0]: https://github.com/danixsofyan/sedarikini/compare/v0.7.0...v0.8.0
 [0.7.0]: https://github.com/danixsofyan/sedarikini/compare/v0.6.1...v0.7.0
 [0.6.1]: https://github.com/danixsofyan/sedarikini/compare/v0.6.0...v0.6.1
 [0.6.0]: https://github.com/danixsofyan/sedarikini/compare/v0.5.0...v0.6.0
