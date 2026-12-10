@@ -5,9 +5,9 @@ import { DotRing, Leaf, ReuseLoop, Sparkle } from '@/components/site/ornaments'
 import { cn } from '@/lib/utils'
 
 const STATS = [
-  ['Pesanan selesai', '1.500+'],
+  ['Pesanan terkirim', '1.500+'],
   ['Rating Shopee', '4,9'],
-  ['Merek pemesan', '10'],
+  ['Merek pesan custom', '10'],
 ] as const
 
 function HeroStats() {
@@ -27,22 +27,23 @@ function HeroCopy() {
   return (
     <div>
       <p className="inline-flex rounded-full bg-lime/15 px-3 py-1 text-xs font-semibold tracking-wide text-lime uppercase ring-1 ring-lime/30">
-        Pakai ulang · Bisa dicuci
+        Kapas wajah &amp; pembalut kain pakai ulang
       </p>
       <h1 className="mt-5 max-w-2xl text-4xl leading-tight font-bold sm:text-5xl">
-        Sekali beli, dipakai bertahun-tahun.{' '}
-        <span className="text-lime">Hemat untuk dompet, ringan untuk bumi.</span>
+        Cuci, jemur, pakai lagi.{' '}
+        <span className="text-lime">Satu paket cukup untuk bertahun-tahun.</span>
       </h1>
       <p className="mt-4 max-w-xl text-white/80">
-        Paket kapas wajah kain Rp35.000 bisa dipakai sekitar dua tahun. Kapas sekali pakai
-        menghabiskan sekitar Rp180.000 setiap tahun.
+        Sedarikini menjual kapas wajah kain, pembalut kain, wet bag, dan perlengkapan pakai ulang
+        lain. Paket enam kapas wajah kain seharga Rp35.000 awet sekitar dua tahun, sedangkan kapas
+        sekali pakai bisa menghabiskan Rp180.000 setahun.
       </p>
       <div className="mt-8 grid grid-cols-2 gap-3 sm:flex">
         <Link
           href="/products"
           className="rounded-full bg-lime px-4 py-3 text-center text-sm font-semibold text-brand sm:px-6 sm:text-base"
         >
-          Belanja sekarang
+          Lihat produk
         </Link>
         <a
           href="#savings"
