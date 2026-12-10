@@ -6,7 +6,19 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Added
 
+- Forgot and reset password pages for admins: single-use reset links that expire after 30 minutes, sent by email through optional SMTP (nodemailer); without SMTP the page points to the owner on WhatsApp (ADR 0013).
+- Change email on /admin/account, confirmed with the current password.
+- A manual "Migrate production" workflow applies pending migrations when the migration journal exists.
 - The hero photo rotates every few seconds through the main photo and the best sellers' photos, with dots to pick one; it pauses on hover and stays still for reduced motion.
+
+### Changed
+
+- The admin login page follows the Pebisnice login layout with the Sedarikini brand colours, a show-password toggle, and a "Lupa kata sandi?" link.
+- Products whose name starts with "[REJECT]" (Shopee-only QC seconds) are no longer listed, linked, or sold on the website.
+
+### Security
+
+- Resetting or changing a password ends all sessions and clears pending reset tokens; reset requests answer with the same message for every address and are rate limited per IP and per email.
 
 ## [0.2.0] - 2026-12-10
 
