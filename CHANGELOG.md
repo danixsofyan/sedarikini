@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.3.12] - 2026-12-10
+
+### Changed
+
+- The share image (Open Graph) uses the new hero copy, the store tagline from the admin settings and the home hero product photo, so it follows those settings.
+- The hero stats count up when they come into view (the final value is rendered first, and reduced motion keeps it still). "Merek pesan custom" is replaced by "Kapas terjual 10.000+".
+
 ## [0.3.11] - 2026-12-10
 
 ### Fixed
@@ -223,7 +230,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.11...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.3.12...HEAD
+[0.3.12]: https://github.com/danixsofyan/sedarikini/compare/v0.3.11...v0.3.12
 [0.3.11]: https://github.com/danixsofyan/sedarikini/compare/v0.3.10...v0.3.11
 [0.3.10]: https://github.com/danixsofyan/sedarikini/compare/v0.3.9...v0.3.10
 [0.3.9]: https://github.com/danixsofyan/sedarikini/compare/v0.3.8...v0.3.9
