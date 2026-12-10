@@ -1,8 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { marked } from 'marked'
 import postgres from 'postgres'
-import sanitizeHtml from 'sanitize-html'
+import { renderMarkdown } from '../src/lib/markdown-options.mjs'
 
 const [POSTS_DIR] = process.argv.slice(2).filter((arg) => !arg.startsWith('--'))
 const dryRun = process.argv.includes('--dry-run')
@@ -12,24 +11,6 @@ if (!process.env.DATABASE_URL || !POSTS_DIR) {
   )
   process.exit(1)
 }
-
-// Keep in sync with src/lib/markdown.ts (that module is server-only TypeScript).
-const sanitizeOptions = {
-  allowedTags: [...sanitizeHtml.defaults.allowedTags, 'img', 'h1', 'h2'],
-  allowedAttributes: {
-    a: ['href', 'title', 'rel', 'target'],
-    img: ['src', 'alt', 'title', 'width', 'height', 'loading'],
-  },
-  allowedSchemes: ['http', 'https', 'mailto'],
-  allowedSchemesByTag: { img: ['https'] },
-  allowProtocolRelative: false,
-  transformTags: {
-    a: sanitizeHtml.simpleTransform('a', { rel: 'noopener noreferrer' }),
-    img: sanitizeHtml.simpleTransform('img', { loading: 'lazy' }),
-  },
-}
-const renderMarkdown = (markdown) =>
-  sanitizeHtml(marked.parse(markdown, { async: false }), sanitizeOptions)
 
 const scalar = (raw) => {
   const value = raw.trim()
