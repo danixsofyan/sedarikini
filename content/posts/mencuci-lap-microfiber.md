@@ -17,7 +17,6 @@ faq:
     answer: 'Angin-anginkan di tempat berangin atau jemur di tempat teduh. Hindari panas tinggi, seperti setrika panas atau pengering bersuhu tinggi, karena serat microfiber adalah serat sintetis.'
   - question: 'Kapan lap microfiber perlu diganti?'
     answer: 'Ganti bila lap tidak lagi menyerap air, meninggalkan garis atau serabut di kaca, terasa kasar, atau berbau meski sudah dicuci dengan benar.'
-cover_source: '05-Dapur/Sisa dapur/foto/2026-02-01_1424_IMG_7636.JPG'
 ---
 
 Cara mencuci lap _microfiber_ agar tidak kehilangan daya serap adalah mencucinya dengan air biasa dan sabun secukupnya, **tanpa pelembut pakaian dan tanpa pemutih**, terpisah dari handuk dan kain katun, lalu mengeringkannya dengan diangin-anginkan. Serat _microfiber_ sangat halus dan bekerja dengan menangkap debu di sela-sela seratnya. Pelembut, serabut dari kain lain, dan panas tinggi bisa menutup sela-sela itu sehingga lap tidak lagi menyerap.

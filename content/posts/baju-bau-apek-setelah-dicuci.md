@@ -17,7 +17,6 @@ faq:
     answer: 'Cuci ulang dengan takaran sabun yang pas, bilas sampai air jernih, lalu jemur di tempat berangin sampai benar-benar kering. Sebagian orang merendam pakaian sebentar dalam air yang diberi sedikit cuka sebelum dicuci ulang.'
   - question: 'Berapa lama cucian boleh dibiarkan di mesin cuci?'
     answer: 'Sebaiknya segera dijemur begitu mesin selesai. Cucian basah yang dibiarkan berjam-jam di dalam mesin yang tertutup adalah salah satu penyebab bau apek yang paling sering.'
-cover_source: '03-Kebun/Suasana kebun/foto/2025-04-15_0749_IMG_5034.JPG'
 ---
 
 Baju bau apek setelah dicuci hampir selalu berakar pada satu hal: pakaian terlalu lama dalam keadaan lembap. Penyebab yang paling sering adalah cucian dibiarkan di mesin setelah selesai, deterjen terlalu banyak sehingga sisanya tidak terbilas, mesin cuci yang kotor, dan jemuran yang lambat kering. Solusinya, cuci ulang dengan takaran sabun yang pas, bilas sampai air jernih, segera jemur di tempat berangin, dan pastikan pakaian benar-benar kering sebelum disimpan.

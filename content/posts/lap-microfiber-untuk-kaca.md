@@ -16,7 +16,6 @@ faq:
     answer: 'Basahi sedikit bila ada noda kering, cipratan, atau bekas sidik jari yang tebal. Peras sampai hanya lembap, bukan menetes.'
   - question: 'Permukaan apa lagi yang cocok dibersihkan dengan lap microfiber?'
     answer: 'Layar televisi dan laptop (dengan lap kering dan bersih), meja kaca, keramik dapur, permukaan stainless, dan perabot berlapis cat.'
-cover_source: '05-Dapur/Belanja pasar/foto/2026-10-04_2038_IMG_5286.JPG'
 ---
 
 Lap _microfiber_ untuk kaca bisa membersihkan jendela dan cermin hanya dengan air, bahkan sering cukup dalam keadaan kering. Seratnya yang sangat halus mengangkat debu, sidik jari, dan lapisan minyak tipis, lalu menahannya di dalam kain. Kuncinya adalah memakai dua lap: satu lap lembap untuk membersihkan dan satu lap kering untuk memoles, dengan gerakan searah dari atas ke bawah supaya kaca tidak bergaris.
