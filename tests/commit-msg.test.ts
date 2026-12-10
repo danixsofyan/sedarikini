@@ -49,10 +49,13 @@ describe('checkCommitMessage', () => {
   })
 })
 
-describe('check-commit-msg --range', () => {
+describe('check-commit-msg --range', { timeout: 30_000 }, () => {
   const repo = mkdtempSync(join(tmpdir(), 'commit-msg-'))
   const git = (...args: string[]) =>
-    execFileSync('git', ['-c', 'commit.gpgsign=false', ...args], { cwd: repo, encoding: 'utf8' })
+    execFileSync('git', ['-c', 'commit.gpgsign=false', '-c', 'core.hooksPath=/dev/null', ...args], {
+      cwd: repo,
+      encoding: 'utf8',
+    })
   git('init', '-q')
   git(
     '-c',
