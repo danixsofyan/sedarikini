@@ -1,3 +1,4 @@
+import { ArrowLeft } from 'lucide-react'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -86,11 +87,15 @@ async function PostPageContent({ params }: { params: PageProps<'/blog/[slug]'>['
           ],
         }}
       />
-      <nav className="text-sm text-ink/70">
-        <Link href="/blog" className="hover:underline">
-          Artikel
+      <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm text-ink/70">
+        <Link
+          href="/blog"
+          className="inline-flex items-center gap-1 rounded-full bg-white px-3 py-1.5 font-medium text-brand ring-1 ring-black/10 hover:bg-brand/5"
+        >
+          <ArrowLeft className="size-4" aria-hidden />
+          Semua artikel
         </Link>
-        {category && <> / {category.name}</>}
+        {category && <span>/ {category.name}</span>}
       </nav>
       <h1 className="mt-3 text-3xl font-bold sm:text-4xl">{post.title}</h1>
       <p className="mt-2 text-sm text-ink/70">
@@ -153,6 +158,14 @@ async function PostPageContent({ params }: { params: PageProps<'/blog/[slug]'>['
           ))}
         </p>
       )}
+
+      <Link
+        href="/blog"
+        className="mt-10 inline-flex items-center gap-2 rounded-full bg-brand px-5 py-3 text-sm font-semibold text-white hover:opacity-90"
+      >
+        <ArrowLeft className="size-4" aria-hidden />
+        Kembali ke semua artikel
+      </Link>
     </article>
   )
 }
