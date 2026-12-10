@@ -1,9 +1,9 @@
 ---
-title: 'Custom Order Suvenir dan Hampers Ramah Lingkungan'
+title: 'Custom Order Souvenir dan Hampers Ramah Lingkungan'
 slug: 'custom-order-souvenir-ramah-lingkungan'
-excerpt: 'Ide suvenir acara, merchandise merek, dan hampers dari produk reusable, serta cara menyiapkan pesanan khusus.'
-meta_title: 'Custom Order Suvenir dan Hampers Ramah Lingkungan'
-meta_description: 'Ide suvenir dan hampers ramah lingkungan untuk merek, kantor, dan acara: kapas wajah kain, pembalut kain, tisu kain, wet bag. Harga acuan dan cara memesan.'
+excerpt: 'Ide souvenir acara, merchandise merek, dan hampers dari produk reusable, serta cara menyiapkan pesanan khusus.'
+meta_title: 'Custom Order Souvenir dan Hampers Ramah Lingkungan'
+meta_description: 'Ide souvenir dan hampers ramah lingkungan untuk merek, kantor, dan acara: kapas wajah kain, pembalut kain, tisu kain, wet bag. Harga acuan dan cara memesan.'
 published_at: '2026-12-03T08:00:00+07:00'
 products:
   - 'eco-hampers-hampers-ramah-lingkungan-kado-souvenir'
