@@ -5,7 +5,6 @@ excerpt: 'Cara mengatur keuangan rumah tangga dengan sistem amplop atau spreadsh
 meta_title: 'Mengatur Keuangan Rumah Tangga | Sedarikini'
 meta_description: 'Cara mengatur keuangan rumah tangga: sistem amplop, spreadsheet, pos anggaran yang perlu dibuat, tinjauan bulanan, dan cara melibatkan pasangan.'
 published_at: '2026-12-27T08:00:00+07:00'
-cover_source: '04-Ternak/Ayam/foto/2025-06-11_1014_IMG_7565.JPG'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

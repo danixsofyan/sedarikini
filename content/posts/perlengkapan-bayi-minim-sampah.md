@@ -5,7 +5,6 @@ excerpt: 'Daftar perlengkapan bayi minim sampah yang benar-benar terpakai: baran
 meta_title: 'Perlengkapan Bayi Minim Sampah | Sedarikini'
 meta_description: 'Daftar perlengkapan bayi minim sampah: pengganti popok, tisu, dan breast pad sekali pakai, yang disiapkan sebelum lahir, anggaran awal, dan perawatannya.'
 published_at: '2026-12-15T08:00:00+07:00'
-cover_source: '01-Produk/Menspad/foto/2026-03-03_1727_IMG_5343.HEIC'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
   - 'washable-breast-pad-bantalan-penyerap-asi'

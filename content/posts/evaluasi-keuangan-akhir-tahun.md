@@ -6,6 +6,10 @@ meta_title: 'Evaluasi Keuangan Akhir Tahun: 10 Pertanyaan untuk Keluarga'
 meta_description: 'Evaluasi keuangan akhir tahun dengan 10 pertanyaan untuk keluarga: total pemasukan dan pengeluaran, pos yang meleset, target, kebiasaan, dan rencana.'
 published_at: '2026-12-27T08:00:00+07:00'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-07-28_1122_IMG_E3336.JPG'
+cover: 'edcfbce1-f7a6-4a48-858f-88c23f1c455e.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '92152'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

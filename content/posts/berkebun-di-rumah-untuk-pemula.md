@@ -6,6 +6,10 @@ meta_title: 'Berkebun di Rumah untuk Pemula: Mulai dari Lahan Sempit'
 meta_description: 'Panduan berkebun di rumah untuk pemula: tanaman yang mudah, lahan sempit, media tanam, alat dasar, jadwal merawat kebun, dan cara memakai sisa dapur.'
 published_at: '2026-12-20T08:00:00+07:00'
 cover_source: '03-Kebun/Suasana kebun/foto/2026-11-08_1241_IMG_E6130.JPG'
+cover: 'cac4ab0e-4d5f-46fb-af2a-8dd101e6c1b8.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '342128'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

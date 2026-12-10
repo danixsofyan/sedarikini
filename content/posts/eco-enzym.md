@@ -6,6 +6,10 @@ meta_title: 'Eco Enzym: Cara Membuat, Masa Panen, dan Kegunaannya'
 meta_description: 'Cara membuat eco enzym dari sisa buah dan sayur dengan rasio 1:3:10, masa panen tiga bulan, kegunaannya untuk bersih-bersih dan tanaman, serta batasan klaimnya.'
 published_at: '2026-12-18T08:00:00+07:00'
 cover_source: '01-Produk/Eco enzym/foto/2025-07-20_1208_IMG_9767.JPG'
+cover: '176e5dce-8278-45d4-ab3e-f6f8a43ba5ef.webp'
+cover_width: '1600'
+cover_height: '1200'
+cover_size: '95032'
 products:
   - 'sabun-lerak-cair-and-eco-enzyme'
 faq:

@@ -6,6 +6,10 @@ meta_title: 'Bank Sampah: Cara Menabung Sampah dan Harga Setornya'
 meta_description: 'Panduan bank sampah: cara menjadi nasabah, sampah yang diterima, cara harga setor ditentukan, menyiapkan sampah, dan mencari bank sampah terdekat.'
 published_at: '2026-12-28T08:00:00+07:00'
 cover_source: '06-Sampah/Pilah sampah/foto/2025-07-05_0906_IMG_8787.JPG'
+cover: 'afb17500-3655-43e9-9858-467935758262.webp'
+cover_width: '1600'
+cover_height: '1200'
+cover_size: '301626'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:
