@@ -1,7 +1,5 @@
-name: Shopee stock import
+name: Shopee stock import (one-off; start with a dry run)
 
-# One-off, run by hand: copies each variant's Shopee stock from Pebisnice into the web catalog
-# through inventory movements (scripts/import-shopee-stock.mjs). Start with a dry run.
 on:
   workflow_dispatch:
     inputs:
@@ -33,7 +31,7 @@ jobs:
 
       - run: pnpm install --frozen-lockfile --prod
 
-      - name: Import stock
+      - name: Copy Shopee stock from Pebisnice through inventory movements
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           PEBISNICE_DATABASE_URL: ${{ secrets.PEBISNICE_DATABASE_URL }}

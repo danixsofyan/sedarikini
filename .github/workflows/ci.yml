@@ -56,7 +56,7 @@ jobs:
       - name: Build
         run: pnpm build
 
-      - name: Start app
+      - name: Start app and warm the pages Lighthouse measures
         env:
           APP_URL: http://localhost:3000
           # Placeholders: CI has no media rows, so storage is never called.
@@ -69,7 +69,6 @@ jobs:
           ENCRYPTION_KEY="$(openssl rand -hex 32)" CRON_SECRET="$(openssl rand -hex 32)" pnpm start > /tmp/next.log 2>&1 &
           for _ in $(seq 1 30); do
             if curl -fsS http://localhost:3000/api/health; then
-              # Warm the server so Lighthouse measures steady state, as production serves it.
               for path in / /products /blog; do curl -fsS -o /dev/null "http://localhost:3000$path"; done
               exit 0
             fi

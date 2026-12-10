@@ -1,7 +1,5 @@
-name: Content sync
+name: Content sync (import articles, patch settings; start with a dry run)
 
-# Run by hand: imports the articles in content/posts (scripts/import-posts.mjs) and merges store
-# settings such as the WhatsApp number (scripts/patch-settings.mjs). Start with a dry run.
 on:
   workflow_dispatch:
     inputs:
@@ -50,7 +48,7 @@ jobs:
         if: inputs.import_posts
         run: node scripts/import-posts.mjs content/posts $DRY_RUN
 
-      - name: Patch settings
+      - name: Patch settings (WhatsApp number, tagline)
         env:
           SETTINGS_PATCH: ${{ toJSON(inputs) }}
         run: |
