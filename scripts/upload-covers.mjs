@@ -3,6 +3,7 @@ import { randomUUID } from 'node:crypto'
 import { mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
+import sharp from 'sharp'
 import { putVerified } from './storage.mjs'
 
 const [postsDir, photosRoot] = process.argv.slice(2)
@@ -16,20 +17,24 @@ if (!postsDir || !photosRoot) {
 const MAX_WIDTH = 1600
 const work = mkdtempSync(join(tmpdir(), 'covers-'))
 
-function toWebp(source) {
+// sharp's bundled libvips cannot decode HEIC, so sips turns it into a JPEG first;
+// the JPEG keeps the EXIF orientation for sharp to apply.
+function readable(source) {
+  if (!/\.heic$/i.test(source)) return source
   const jpeg = join(work, 'cover.jpg')
-  const webp = join(work, 'cover.webp')
-  execFileSync('sips', ['-s', 'format', 'jpeg', '-Z', String(MAX_WIDTH), source, '--out', jpeg], {
-    stdio: 'ignore',
-  })
-  execFileSync('cwebp', ['-q', '78', '-metadata', 'none', jpeg, '-o', webp], { stdio: 'ignore' })
-  const size = execFileSync('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', jpeg], {
-    encoding: 'utf8',
-  })
-  const [width, height] = ['pixelWidth', 'pixelHeight'].map((name) =>
-    Number(size.match(new RegExp(`${name}: (\\d+)`))[1])
-  )
-  return { data: readFileSync(webp), width, height }
+  execFileSync('sips', ['-s', 'format', 'jpeg', source, '--out', jpeg], { stdio: 'ignore' })
+  return jpeg
+}
+
+// rotate() with no angle applies the EXIF orientation, so phone photos stay upright
+// after the metadata is stripped.
+async function toWebp(source) {
+  const { data, info } = await sharp(readable(source))
+    .rotate()
+    .resize({ width: MAX_WIDTH, height: MAX_WIDTH, fit: 'inside', withoutEnlargement: true })
+    .webp({ quality: 78 })
+    .toBuffer({ resolveWithObject: true })
+  return { data, width: info.width, height: info.height }
 }
 
 async function uploadCover(file) {
@@ -37,7 +42,7 @@ async function uploadCover(file) {
   const text = readFileSync(path, 'utf8')
   const source = text.match(/^cover_source: '(.+)'$/m)?.[1]
   if (!source || /^cover: /m.test(text)) return false
-  const { data, width, height } = toWebp(join(photosRoot, source))
+  const { data, width, height } = await toWebp(join(photosRoot, source))
   const key = `${randomUUID()}.webp`
   await putVerified(key, data, 'image/webp')
   const fields = `cover: '${key}'\ncover_width: '${width}'\ncover_height: '${height}'\ncover_size: '${data.length}'\n`
