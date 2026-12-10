@@ -1,3 +1,4 @@
+import type { ShippingRules } from './settings'
 import { z } from 'zod'
 import { nullableText, uuid } from './common'
 
@@ -54,6 +55,13 @@ export function canTransition(from: keyof typeof ORDER_TRANSITIONS, to: string):
   return (ORDER_TRANSITIONS[from] as readonly string[]).includes(to)
 }
 
-export function shippingCost(subtotal: number, flatRate: number, freeMinimum: number): number {
-  return freeMinimum > 0 && subtotal >= freeMinimum ? 0 : flatRate
+/**
+ * Flat-rate shipping minus the free-shipping promo. The promo applies from
+ * `freeShippingMinimum` (0 = no promo) and covers at most `freeShippingMaximum`
+ * (0 = the whole fee).
+ */
+export function shippingCost(subtotal: number, rules: ShippingRules): number {
+  const { shippingFlatRate, freeShippingMinimum, freeShippingMaximum } = rules
+  if (freeShippingMinimum <= 0 || subtotal < freeShippingMinimum) return shippingFlatRate
+  return freeShippingMaximum > 0 ? Math.max(0, shippingFlatRate - freeShippingMaximum) : 0
 }

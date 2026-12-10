@@ -41,9 +41,17 @@ describe('checkout', () => {
   })
 
   it('computes shipping with free threshold', () => {
-    expect(shippingCost(100000, 15000, 0)).toBe(15000)
-    expect(shippingCost(100000, 15000, 100000)).toBe(0)
-    expect(shippingCost(99999, 15000, 100000)).toBe(15000)
+    const rules = (freeShippingMinimum: number, freeShippingMaximum = 0) => ({
+      shippingFlatRate: 15000,
+      freeShippingMinimum,
+      freeShippingMaximum,
+    })
+    expect(shippingCost(100000, rules(0))).toBe(15000)
+    expect(shippingCost(100000, rules(100000))).toBe(0)
+    expect(shippingCost(99999, rules(100000))).toBe(15000)
+    expect(shippingCost(50000, rules(50000, 15000))).toBe(0)
+    expect(shippingCost(50000, rules(50000, 10000))).toBe(5000)
+    expect(shippingCost(49999, rules(50000, 10000))).toBe(15000)
   })
 
   it('only allows forward order transitions', () => {

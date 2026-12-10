@@ -1,3 +1,4 @@
+import { FreeShippingBanner } from '@/components/site/free-shipping-banner'
 import { ArrowLeft } from 'lucide-react'
 import type { Metadata } from 'next'
 import Image from 'next/image'
@@ -89,6 +90,7 @@ export default async function ProductsPage() {
         heroKey={home.hero?.key}
         productCount={productCount}
       />
+      <FreeShippingBanner rules={settings} />
       <Storefront rows={rows.map((row) => ({ ...row, createdAt: row.createdAt.toISOString() }))} />
       <footer className="border-t border-neutral-200 px-4 pt-6 pb-28 text-neutral-700">
         <SocialLinks className="justify-center" />

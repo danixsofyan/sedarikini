@@ -33,6 +33,7 @@ export async function saveSettingsAction(
       whatsappNumber: text(formData, 'whatsappNumber'),
       shippingFlatRate: text(formData, 'shippingFlatRate'),
       freeShippingMinimum: text(formData, 'freeShippingMinimum'),
+      freeShippingMaximum: text(formData, 'freeShippingMaximum'),
       metaPixelId: text(formData, 'metaPixelId'),
       tiktokPixelId: text(formData, 'tiktokPixelId'),
     })

@@ -6,6 +6,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Added
 
+- Free-shipping promo with a cap: admins set the minimum order and the most the store pays toward shipping in Pengaturan, and a lime promo strip shows on the homepage and the product page while the promo is on.
 - Articles 26–50 (budget, zero waste, pads, diapers, garden, gifts), 16 of them with uploaded covers.
 - Kebijakan Privasi (`/privacy`) and Syarat dan Ketentuan (`/terms`) pages, linked in the footer and the sitemap; the text lives in `content/legal/`.
 - Article covers from the photo archive: `scripts/upload-covers.mjs` converts each post's `cover_source` photo to WebP, uploads it to storage, and records the key in the frontmatter; the article import uses it before falling back to a product photo.

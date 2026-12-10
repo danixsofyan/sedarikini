@@ -273,6 +273,7 @@
     "whatsapp": "WhatsApp number (format 62…)",
     "flatRate": "Flat shipping rate (Rp)",
     "freeShippingMinimum": "Free shipping from order total (Rp, 0 = none)",
+    "freeShippingMaximum": "Maximum shipping discount (Rp, 0 = all of it)",
     "ads": "Ads (pixels)",
     "adsHint": "Pixels load in the browser. The Purchase event is also sent from the server (Meta Conversions API and TikTok Events API) when access tokens are set in the server environment variables.",
     "metaPixelId": "Meta Pixel ID",

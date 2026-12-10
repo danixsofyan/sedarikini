@@ -6,6 +6,33 @@ import { saveSettingsAction } from '../../settings-actions'
 
 type Settings = Awaited<ReturnType<typeof getSettings>>
 
+const SHIPPING_FIELDS = ['shippingFlatRate', 'freeShippingMinimum', 'freeShippingMaximum'] as const
+const SHIPPING_LABELS = {
+  shippingFlatRate: 'flatRate',
+  freeShippingMinimum: 'freeShippingMinimum',
+  freeShippingMaximum: 'freeShippingMaximum',
+} as const
+
+async function ShippingFields({ settings }: { settings: Settings }) {
+  const t = await getTranslations('settings')
+  return (
+    <div className="grid gap-4 sm:grid-cols-3">
+      {SHIPPING_FIELDS.map((name) => (
+        <label key={name} className="label">
+          {t(SHIPPING_LABELS[name])}
+          <input
+            name={name}
+            type="number"
+            min={0}
+            defaultValue={settings[name]}
+            className="input"
+          />
+        </label>
+      ))}
+    </div>
+  )
+}
+
 async function StoreSection({ settings }: { settings: Settings }) {
   const t = await getTranslations('settings')
   return (
@@ -27,28 +54,7 @@ async function StoreSection({ settings }: { settings: Settings }) {
           className="input"
         />
       </label>
-      <div className="grid gap-4 sm:grid-cols-2">
-        <label className="label">
-          {t('flatRate')}
-          <input
-            name="shippingFlatRate"
-            type="number"
-            min={0}
-            defaultValue={settings.shippingFlatRate}
-            className="input"
-          />
-        </label>
-        <label className="label">
-          {t('freeShippingMinimum')}
-          <input
-            name="freeShippingMinimum"
-            type="number"
-            min={0}
-            defaultValue={settings.freeShippingMinimum}
-            className="input"
-          />
-        </label>
-      </div>
+      <ShippingFields settings={settings} />
     </section>
   )
 }

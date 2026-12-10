@@ -4,6 +4,7 @@ import { ArrowLeft, Loader2 } from 'lucide-react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { shippingCost } from '@/core/validators/checkout'
+import type { ShippingRules } from '@/core/validators/settings'
 import { formatRupiah } from '@/lib/format'
 import { AddressForm } from './checkout-address'
 import { isFormEmpty } from './checkout-fields'
@@ -90,17 +91,9 @@ function CheckoutBar({ state, total }: { state: CheckoutState; total: number }) 
   )
 }
 
-export function Checkout({
-  storeName,
-  shippingFlatRate,
-  freeShippingMinimum,
-}: {
-  storeName: string
-  shippingFlatRate: number
-  freeShippingMinimum: number
-}) {
+export function Checkout({ storeName, rules }: { storeName: string; rules: ShippingRules }) {
   const state = useCheckout()
-  const shipping = shippingCost(state.subtotal, shippingFlatRate, freeShippingMinimum)
+  const shipping = shippingCost(state.subtotal, rules)
   return (
     <>
       <StoreHeader

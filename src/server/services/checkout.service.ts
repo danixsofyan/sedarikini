@@ -42,7 +42,7 @@ export async function priceLines(items: CheckoutInput['items']) {
   const settings = await settingsRepository.get()
   const lines: Line[] = variants.map((variant) => ({ variant, qty: merged.get(variant.id)! }))
   const subtotal = lines.reduce((sum, line) => sum + line.variant.price * line.qty, 0)
-  const shipping = shippingCost(subtotal, settings.shippingFlatRate, settings.freeShippingMinimum)
+  const shipping = shippingCost(subtotal, settings)
   return { lines, totals: { subtotal, shipping } }
 }
 

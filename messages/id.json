@@ -273,6 +273,7 @@
     "whatsapp": "Nomor WhatsApp (format 62…)",
     "flatRate": "Ongkos kirim flat (Rp)",
     "freeShippingMinimum": "Gratis ongkir mulai belanja (Rp, 0 = tidak ada)",
+    "freeShippingMaximum": "Potongan ongkir maksimal (Rp, 0 = gratis penuh)",
     "ads": "Iklan (pixel)",
     "adsHint": "Pixel dimuat di peramban. Event Purchase juga dikirim dari server (Meta Conversions API dan TikTok Events API) bila token akses diisi di variabel lingkungan server.",
     "metaPixelId": "Meta Pixel ID",

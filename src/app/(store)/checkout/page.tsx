@@ -9,8 +9,11 @@ export default async function CheckoutPage() {
   return (
     <Checkout
       storeName={settings.storeName}
-      shippingFlatRate={settings.shippingFlatRate}
-      freeShippingMinimum={settings.freeShippingMinimum}
+      rules={{
+        shippingFlatRate: settings.shippingFlatRate,
+        freeShippingMinimum: settings.freeShippingMinimum,
+        freeShippingMaximum: settings.freeShippingMaximum,
+      }}
     />
   )
 }

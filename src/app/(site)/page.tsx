@@ -7,6 +7,7 @@ import { SavingsSection } from '@/components/home/savings-section'
 import { ShortsSection } from '@/components/home/shorts-section'
 import { toArticleSummary } from '@/components/site/article-card'
 import { ArticleSlider } from '@/components/site/article-slider'
+import { FreeShippingBanner } from '@/components/site/free-shipping-banner'
 import { PartnerLogos } from '@/components/site/partner-logos'
 import { ProductCard } from '@/components/site/product-card'
 import { SOCIALS } from '@/components/site/social-links'
@@ -102,6 +103,7 @@ export default async function HomePage() {
   return (
     <>
       <JsonLd data={homeJsonLd(settings)} />
+      <FreeShippingBanner rules={settings} />
       <Hero slides={heroSlides(home.hero, products)} />
       <FeaturedProducts products={products.filter((product) => product.totalStock > 0)} />
       <SavingsSection />
