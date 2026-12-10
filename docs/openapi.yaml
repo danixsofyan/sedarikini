@@ -378,10 +378,15 @@ components:
 
     ShippingArea:
       type: object
-      required: [id, label]
+      required: [id, label, village, district, city, province, zipCode]
       properties:
         id: { type: integer }
         label: { type: string, description: 'Village, district, city, province and postal code' }
+        village: { type: string, example: Ngamprah }
+        district: { type: string, example: Ngamprah }
+        city: { type: string, example: Bandung Barat }
+        province: { type: string, example: Jawa Barat }
+        zipCode: { type: string, example: '40552' }
 
     ShippingOption:
       type: object
@@ -436,7 +441,7 @@ components:
             error:
               code: SDK-4001
               message: Data tidak valid.
-              details: [{ field: areaId, message: Pilih kecamatan atau desa tujuan. }]
+              details: [{ field: areaId, message: Pilih daerah tujuan dari daftar. }]
     Unauthorized:
       description: Missing or invalid signature or token (SDK-4011)
       content:

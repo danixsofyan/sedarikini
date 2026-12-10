@@ -1,6 +1,22 @@
 export type FieldError = { field: string; message: string }
 
 export const FIELDS = [
+  {
+    name: 'areaId',
+    label: 'Daerah tujuan',
+    type: 'area',
+    autoComplete: 'off',
+    required: true,
+    placeholder: 'Cari desa, kecamatan, atau kota, misalnya Ngamprah',
+  },
+  {
+    name: 'address',
+    label: 'Alamat lengkap',
+    type: 'textarea',
+    autoComplete: 'street-address',
+    required: true,
+    placeholder: 'Nama jalan, nomor rumah, RT/RW, patokan',
+  },
   { name: 'name', label: 'Nama penerima', type: 'text', autoComplete: 'name', required: true },
   {
     name: 'phone',
@@ -12,22 +28,6 @@ export const FIELDS = [
   },
   { name: 'email', label: 'Email (opsional)', type: 'email', autoComplete: 'email' },
   {
-    name: 'areaId',
-    label: 'Kecamatan atau desa',
-    type: 'area',
-    autoComplete: 'off',
-    required: true,
-    placeholder: 'Ketik nama desa atau kecamatan, misalnya Ngamprah',
-  },
-  {
-    name: 'address',
-    label: 'Alamat lengkap',
-    type: 'textarea',
-    autoComplete: 'street-address',
-    required: true,
-    placeholder: 'Nama jalan, nomor rumah, RT/RW, patokan',
-  },
-  {
     name: 'note',
     label: 'Catatan untuk penjual (opsional)',
     type: 'textarea',
@@ -36,10 +36,20 @@ export const FIELDS = [
 ] as const
 
 export type FieldName = (typeof FIELDS)[number]['name']
-/** `areaLabel` holds the chosen village's full name for display; `areaId` is what is sent. */
-export type Form = Record<FieldName | 'areaLabel', string>
+/** The chosen village's names, filled in from the search and shown read-only. */
+export const AREA_PARTS = [
+  ['village', 'Desa/kelurahan'],
+  ['district', 'Kecamatan'],
+  ['city', 'Kota/kabupaten'],
+  ['province', 'Provinsi'],
+  ['zipCode', 'Kode pos'],
+] as const
+export type AreaPart = (typeof AREA_PARTS)[number][0]
+/** `areaLabel` and the parts are for display; `areaId` is what is sent. */
+export type Form = Record<FieldName | 'areaLabel' | AreaPart, string>
 export const EMPTY_FORM = {
   ...Object.fromEntries(FIELDS.map((field) => [field.name, ''])),
+  ...Object.fromEntries(AREA_PARTS.map(([key]) => [key, ''])),
   areaLabel: '',
 } as Form
 

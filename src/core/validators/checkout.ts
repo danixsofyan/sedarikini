@@ -8,9 +8,9 @@ const items = z
   .max(30)
 
 const areaId = z.coerce
-  .number({ message: 'Pilih kecamatan atau desa tujuan.' })
+  .number({ message: 'Pilih daerah tujuan dari daftar.' })
   .int()
-  .positive('Pilih kecamatan atau desa tujuan.')
+  .positive('Pilih daerah tujuan dari daftar.')
 
 export const shippingRatesSchema = z.object({ items, areaId })
 

@@ -2,8 +2,9 @@
 
 import { Loader2, MapPin } from 'lucide-react'
 import { useEffect, useState } from 'react'
+import { AREA_PARTS, type AreaPart } from './checkout-fields'
 
-type Area = { id: number; label: string }
+export type Area = { id: number; label: string } & Record<AreaPart, string>
 
 export const INPUT =
   'h-11 w-full rounded-lg border border-neutral-300 bg-white px-3 text-base focus:border-[var(--sf-primary)] focus:outline-none'
@@ -34,17 +35,30 @@ function useAreaSearch(query: string) {
   return { results: done ? found.items : [], loading: q.length >= 3 && !done }
 }
 
-function SelectedArea({ label, onChange }: { label: string; onChange: () => void }) {
+function SelectedArea({
+  parts,
+  onChange,
+}: {
+  parts: Record<AreaPart, string>
+  onChange: () => void
+}) {
   return (
-    <div className="mt-1 flex items-start gap-2 rounded-lg border border-neutral-300 bg-neutral-50 p-3 text-sm">
-      <MapPin className="mt-0.5 size-4 shrink-0 text-[var(--sf-primary)]" aria-hidden />
-      <span className="flex-1 text-neutral-800">{label}</span>
+    <div className="mt-1 rounded-lg border border-neutral-300 bg-neutral-50 p-3 text-sm">
+      <dl className="grid grid-cols-2 gap-x-4 gap-y-2">
+        {AREA_PARTS.map(([key, label]) => (
+          <div key={key}>
+            <dt className="text-xs text-neutral-500">{label}</dt>
+            <dd className="font-medium text-neutral-800">{parts[key]}</dd>
+          </div>
+        ))}
+      </dl>
       <button
         type="button"
         onClick={onChange}
-        className="shrink-0 text-xs font-semibold text-[var(--sf-primary)] underline"
+        className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[var(--sf-primary)] underline"
       >
-        Ganti
+        <MapPin className="size-3.5" aria-hidden />
+        Ganti daerah tujuan
       </button>
     </div>
   )
@@ -83,19 +97,19 @@ function AreaList({
 /** Village search: the buyer types a village or district and picks one; JNE codes come with it. */
 export function AreaSearch({
   id,
-  label,
+  selected,
   placeholder,
   onSelect,
 }: {
   id: string
-  label: string
+  selected: Record<AreaPart, string> | null
   placeholder: string
   onSelect: (area: Area | null) => void
 }) {
   const [query, setQuery] = useState('')
   const { results, loading } = useAreaSearch(query)
 
-  if (label) return <SelectedArea label={label} onChange={() => onSelect(null)} />
+  if (selected) return <SelectedArea parts={selected} onChange={() => onSelect(null)} />
   return (
     <div className="relative mt-1">
       <input
@@ -118,7 +132,7 @@ export function AreaSearch({
       {results.length > 0 && <AreaList id={`${id}-list`} areas={results} onSelect={onSelect} />}
       {!loading && query.trim().length >= 3 && results.length === 0 && (
         <p className="mt-1 text-xs text-neutral-500">
-          Tidak ditemukan. Coba nama kecamatan atau kode pos.
+          Tidak ditemukan. Coba nama kecamatan, kota, atau kode pos.
         </p>
       )}
     </div>

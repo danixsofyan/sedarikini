@@ -3,13 +3,20 @@
 import { MapPin } from 'lucide-react'
 import { useState } from 'react'
 // INPUT is text-base (16px): smaller inputs make iOS Safari zoom the page on focus.
-import { AreaSearch, INPUT } from './area-search'
-import { FIELDS, type FieldError, type Form } from './checkout-fields'
+import { type Area, AreaSearch, INPUT } from './area-search'
+import { AREA_PARTS, FIELDS, type FieldError, type Form } from './checkout-fields'
 import { Card } from './checkout-ui'
 
-const AREA_REQUIRED = 'Pilih kecamatan atau desa dari daftar.'
+const AREA_REQUIRED = 'Pilih daerah tujuan dari daftar.'
 
 type Field = (typeof FIELDS)[number]
+
+const withArea = (form: Form, area: Area | null): Form => ({
+  ...form,
+  areaId: area ? String(area.id) : '',
+  areaLabel: area?.label ?? '',
+  ...Object.fromEntries(AREA_PARTS.map(([key]) => [key, area?.[key] ?? ''])),
+})
 
 function FieldInput({
   field,
@@ -24,11 +31,9 @@ function FieldInput({
     return (
       <AreaSearch
         id={field.name}
-        label={form.areaLabel}
+        selected={form.areaId ? form : null}
         placeholder={field.placeholder}
-        onSelect={(area) =>
-          onChange({ ...form, areaId: area ? String(area.id) : '', areaLabel: area?.label ?? '' })
-        }
+        onSelect={(area) => onChange(withArea(form, area))}
       />
     )
   }

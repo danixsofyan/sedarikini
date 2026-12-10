@@ -30,14 +30,22 @@ export const areaLabel = (area: Omit<Area, 'tariffCode' | 'id'>) =>
 
 export async function searchAreas(query: string) {
   const rows = await shippingRepository.searchAreas(query)
-  return rows.map((area) => ({ id: area.id, label: areaLabel(area) }))
+  return rows.map((area) => ({
+    id: area.id,
+    label: areaLabel(area),
+    village: titleCase(area.subdistrict),
+    district: titleCase(area.district),
+    city: titleCase(area.city),
+    province: titleCase(area.province),
+    zipCode: area.zipCode,
+  }))
 }
 
 export const listOrigins = () => shippingRepository.listOrigins()
 
 export async function findArea(id: number): Promise<Area> {
   const area = await shippingRepository.areaById(id)
-  if (!area) throw new AppError('validation', 'Pilih kecamatan atau desa tujuan dari daftar.')
+  if (!area) throw new AppError('validation', 'Pilih daerah tujuan dari daftar.')
   return area
 }
 
