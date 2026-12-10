@@ -2,6 +2,7 @@
 
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { useRef } from 'react'
+import { scrollBehavior } from '@/lib/scroll-behavior'
 import { ArticleCard, type ArticleSummary } from './article-card'
 
 const ARROW =
@@ -12,7 +13,8 @@ export function ArticleSlider({ posts }: { posts: ArticleSummary[] }) {
   const scroll = (direction: 1 | -1) => {
     const el = track.current
     const card = el?.querySelector('li')
-    if (el && card) el.scrollBy({ left: direction * (card.offsetWidth + 16), behavior: 'smooth' })
+    if (el && card)
+      el.scrollBy({ left: direction * (card.offsetWidth + 16), behavior: scrollBehavior() })
   }
 
   return (
@@ -37,7 +39,7 @@ export function ArticleSlider({ posts }: { posts: ArticleSummary[] }) {
       </div>
       <ul
         ref={track}
-        className="-mx-4 flex snap-x snap-mandatory [scrollbar-width:none] gap-4 overflow-x-auto scroll-smooth px-4 pb-2 [&::-webkit-scrollbar]:hidden"
+        className="-mx-4 flex snap-x snap-mandatory [scrollbar-width:none] gap-4 overflow-x-auto px-4 pb-2 motion-safe:scroll-smooth [&::-webkit-scrollbar]:hidden"
       >
         {posts.map((post) => (
           <ArticleCard

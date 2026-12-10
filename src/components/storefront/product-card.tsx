@@ -74,7 +74,7 @@ export function StoreProductCard({
         type="button"
         onClick={() => (single ? addToCart(single, 1) : onPick())}
         disabled={single !== null && inCart >= single.stockQty}
-        className="absolute right-2 bottom-2 flex size-8 items-center justify-center rounded-full bg-[var(--sf-primary)] text-[var(--sf-fg)] shadow-md transition active:scale-90 disabled:opacity-40"
+        className="absolute right-2 bottom-2 flex size-8 items-center justify-center rounded-full bg-[var(--sf-primary)] text-[var(--sf-fg)] shadow-md transition disabled:opacity-40 motion-safe:active:scale-90"
         aria-label={
           single ? `Tambah ${product.productName}` : `Pilih varian ${product.productName}`
         }

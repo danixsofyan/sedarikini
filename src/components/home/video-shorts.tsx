@@ -35,7 +35,7 @@ function ShortCard({ video }: { video: Short }) {
         className="object-cover"
       />
       <span className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
-      <span className="absolute top-1/2 left-1/2 flex size-12 -translate-1/2 items-center justify-center rounded-full bg-white/90 text-brand shadow-md transition group-hover:scale-110">
+      <span className="absolute top-1/2 left-1/2 flex size-12 -translate-1/2 items-center justify-center rounded-full bg-white/90 text-brand shadow-md transition motion-safe:group-hover:scale-110">
         <Play className="size-5 fill-current" aria-hidden />
       </span>
       <span className="absolute inset-x-0 bottom-0 p-3 text-left text-sm font-semibold text-white">

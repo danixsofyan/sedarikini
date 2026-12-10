@@ -62,7 +62,7 @@ export function WhatsAppButton({ number }: { number: string }) {
         target="_blank"
         rel="noopener"
         aria-label="Hubungi Sedarikini lewat WhatsApp"
-        className="flex size-14 items-center justify-center rounded-full bg-[#25d366] text-white shadow-lg transition hover:scale-105"
+        className="flex size-14 items-center justify-center rounded-full bg-[#25d366] text-white shadow-lg transition motion-safe:hover:scale-105"
       >
         <svg viewBox="0 0 24 24" className="size-7" fill="currentColor" aria-hidden>
           <path d={PATH} />

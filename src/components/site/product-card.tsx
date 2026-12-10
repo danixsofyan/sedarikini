@@ -27,7 +27,7 @@ export function ProductCard({ product }: { product: ProductSummary }) {
             alt={product.name}
             fill
             sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
-            className="object-cover transition group-hover:scale-105"
+            className="object-cover transition motion-safe:group-hover:scale-105"
           />
         ) : (
           <div className="flex h-full items-center justify-center text-sm text-ink/70">

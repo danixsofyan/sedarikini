@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight } from 'lucide-react'
 import Image from 'next/image'
 import { useRef, useState } from 'react'
 import { mediaUrl } from '@/lib/media-url'
+import { scrollBehavior } from '@/lib/scroll-behavior'
 import type { ProductGroup } from './catalog'
 import { ProductThumb } from './ui'
 
@@ -61,7 +62,7 @@ export function PhotoCarousel({ product }: { product: ProductGroup }) {
     )
   }
   const go = (next: number) =>
-    ref.current?.scrollTo({ left: next * ref.current.clientWidth, behavior: 'smooth' })
+    ref.current?.scrollTo({ left: next * ref.current.clientWidth, behavior: scrollBehavior() })
   return (
     <div className="relative">
       <div

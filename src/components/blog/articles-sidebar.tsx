@@ -28,7 +28,7 @@ function ThumbLink({
               alt=""
               fill
               sizes="56px"
-              className="object-cover transition duration-300 group-hover:scale-105"
+              className="object-cover transition duration-300 motion-safe:group-hover:scale-105"
             />
           )}
         </span>

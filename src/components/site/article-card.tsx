@@ -50,7 +50,7 @@ export function ArticleCard({
             alt=""
             fill
             sizes={sizes}
-            className="object-cover transition duration-300 group-hover:scale-105"
+            className="object-cover transition duration-300 motion-safe:group-hover:scale-105"
           />
         )}
       </div>
@@ -65,7 +65,7 @@ export function ArticleCard({
         <span className="mt-auto inline-flex items-center gap-1 pt-3 text-sm font-semibold text-brand transition-colors group-hover:text-lime-700">
           Selengkapnya
           <ArrowRight
-            className="size-4 transition-transform group-hover:translate-x-1"
+            className="size-4 transition-transform motion-safe:group-hover:translate-x-1"
             aria-hidden
           />
         </span>

@@ -7,7 +7,7 @@ import type { ReactNode } from 'react'
 import { useDialog } from './use-dialog'
 
 export const CTA =
-  'flex h-12 items-center justify-center gap-2 rounded-xl bg-[var(--sf-primary)] px-5 text-sm font-semibold text-[var(--sf-fg)] shadow-sm transition active:scale-[0.98] disabled:opacity-40'
+  'flex h-12 items-center justify-center gap-2 rounded-xl bg-[var(--sf-primary)] px-5 text-sm font-semibold text-[var(--sf-fg)] shadow-sm transition motion-safe:active:scale-[0.98] disabled:opacity-40'
 
 export const BOTTOM_BAR =
   'fixed bottom-0 left-1/2 z-30 w-full max-w-md -translate-x-1/2 border-t border-neutral-200 bg-white/95 p-3 backdrop-blur'
