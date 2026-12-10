@@ -12,14 +12,14 @@ faq:
   - question: 'Apa itu lotion mask?'
     answer: 'Lotion mask adalah cara memakai toner pelembap dengan menempelkan kapas yang sudah dibasahi toner di wajah selama beberapa menit, sehingga kulit mendapat lapisan toner lebih lama daripada sekadar diusap.'
   - question: 'Apakah kapas kain bisa dibelah seperti kapas sekali pakai?'
-    answer: 'Tidak perlu dan sebaiknya tidak, karena kapas kain dijahit di tepinya. Sebagai gantinya, pakai beberapa lembar kapas kain sekaligus untuk dahi, kedua pipi, dan dagu.'
+    answer: 'Tidak perlu dan sebaiknya tidak, karena kapas kain punya jahitan di tepinya. Sebagai gantinya, pakai beberapa lembar kapas kain sekaligus untuk dahi, kedua pipi, dan dagu.'
   - question: 'Berapa lama kapas ditempelkan untuk lotion mask?'
     answer: 'Cukup beberapa menit saja dan lepaskan sebelum kapas mengering. Kapas yang dibiarkan sampai kering justru bisa membuat kulit terasa kering.'
   - question: 'Toner apa yang cocok untuk lotion mask?'
     answer: 'Toner pelembap yang tidak mengandung asam eksfoliasi dan sudah cocok di kulitmu. Toner eksfoliasi tidak disarankan untuk ditempelkan lama di wajah kecuali kemasannya menyatakan boleh.'
 ---
 
-_Lotion mask_ dengan kapas kain dibuat dengan membasahi tiga sampai lima lembar kapas kain memakai _toner_ pelembap, lalu menempelkannya di dahi, kedua pipi, dan dagu selama beberapa menit. Karena kapas kain dijahit di tepinya, kapas tidak perlu dibelah seperti kapas sekali pakai; cukup pakai beberapa lembar sekaligus. Lepaskan kapas sebelum mengering, tepuk sisa _toner_ ke kulit, lalu lanjutkan dengan pelembap.
+_Lotion mask_ dengan kapas kain dibuat dengan membasahi tiga sampai lima lembar kapas kain memakai _toner_ pelembap, lalu menempelkannya di dahi, kedua pipi, dan dagu selama beberapa menit. Karena kapas kain punya jahitan di tepinya, kapas tidak perlu dibelah seperti kapas sekali pakai; cukup pakai beberapa lembar sekaligus. Lepaskan kapas sebelum mengering, tepuk sisa _toner_ ke kulit, lalu lanjutkan dengan pelembap.
 
 ## Ringkasan
 
@@ -40,7 +40,7 @@ Versi yang umum memakai kapas sekali pakai yang dibelah menjadi beberapa lapisan
 
 ## Bagaimana menyiapkan dan membasahi kapas kain untuk lotion mask?
 
-Kapas kain dijahit di tepinya supaya lapisannya tidak terpisah. Jadi, kapas tidak dibelah. Sebagai gantinya:
+Kapas kain punya jahitan di tepinya supaya lapisannya tidak terpisah. Jadi, kapas tidak dibelah. Sebagai gantinya:
 
 1. **Siapkan tiga sampai lima kapas kain** yang bersih dan kering: satu untuk dahi, satu untuk tiap pipi, dan satu untuk dagu. Tambah satu bila ingin menutup hidung.
 2. **Lembapkan kapas dengan air bersih**, lalu peras sampai tidak menetes. Langkah ini membuat _toner_ tidak terserap habis ke dalam kapas.
