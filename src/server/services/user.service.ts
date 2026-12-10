@@ -3,6 +3,7 @@ import type { User } from '@/core/schema'
 import { AppError, isUniqueViolation } from '@/lib/errors'
 import { hashPassword, verifyPassword } from '../auth/password'
 import { auditRepository } from '../repositories/audit.repository'
+import { passwordResetRepository } from '../repositories/password-reset.repository'
 import { userRepository } from '../repositories/user.repository'
 
 let dummyHash: Promise<string> | null = null
@@ -64,13 +65,19 @@ export async function updateUser(
   })
 }
 
-export async function changePassword(userId: string, current: string, next: string) {
+async function verifiedUser(userId: string, current: string) {
   const user = await userRepository.findById(userId)
   if (!user?.passwordHash || !(await verifyPassword(user.passwordHash, current))) {
     throw new AppError('validation', 'Kata sandi saat ini salah.')
   }
+  return user
+}
+
+export async function changePassword(userId: string, current: string, next: string) {
+  await verifiedUser(userId, current)
   await userRepository.update(userId, { passwordHash: await hashPassword(next) })
   await userRepository.deleteSessionsForUser(userId)
+  await passwordResetRepository.deleteForUser(userId)
   await auditRepository.record({
     actorId: userId,
     action: 'user.password',

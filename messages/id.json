@@ -50,6 +50,22 @@
     "resetDone": "Kata sandi sudah diganti. Silakan masuk dengan kata sandi baru.",
     "panelTagline": "Toko, pesanan, dan konten Sedarikini dalam satu tempat."
   },
+  "resetPassword": {
+    "title": "Atur ulang kata sandi",
+    "description": "Buat kata sandi baru untuk akun admin Anda.",
+    "submit": "Simpan kata sandi",
+    "invalid": "Tautan tidak lengkap. Minta tautan baru dari halaman lupa kata sandi.",
+    "requestNew": "Minta tautan baru"
+  },
+  "forgotPassword": {
+    "title": "Lupa kata sandi",
+    "description": "Masukkan surel akun admin Anda. Kami akan mengirim tautan untuk mengatur ulang kata sandi.",
+    "submit": "Kirim tautan",
+    "sent": "Jika surel itu terdaftar, tautan atur ulang sudah dikirim. Periksa kotak masuk dan folder spam Anda.",
+    "noMail": "Pengiriman surel belum diaktifkan. Hubungi pemilik toko untuk mengatur ulang kata sandi Anda.",
+    "whatsapp": "Hubungi lewat WhatsApp",
+    "backToLogin": "Kembali ke halaman masuk"
+  },
   "dashboard": {
     "greeting": "Halo, {name}",
     "subtitle": "Ringkasan penjualan web dan marketplace Sedarikini.",

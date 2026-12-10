@@ -61,6 +61,27 @@ export const sessions = coreSchema.table(
   ]
 )
 
+export const passwordResetTokens = coreSchema.table(
+  'password_reset_tokens',
+  {
+    ...id,
+    userId: text('user_id').notNull(),
+    tokenHash: text('token_hash').notNull(),
+    expiresAt: tz('expires_at').notNull(),
+    usedAt: tz('used_at'),
+    ...timestamps,
+  },
+  (t) => [
+    foreignKey({
+      name: 'fk_password_reset_tokens_user_id',
+      columns: [t.userId],
+      foreignColumns: [users.id],
+    }).onDelete('cascade'),
+    uniqueIndex('uix_password_reset_tokens_token_hash').on(t.tokenHash),
+    index('idx_password_reset_tokens_user_id').on(t.userId),
+  ]
+)
+
 export const rateLimits = coreSchema.table('rate_limits', {
   key: text('key').primaryKey(),
   hits: integer('hits').notNull(),
@@ -126,4 +147,5 @@ export const auditLogs = coreSchema.table(
 )
 
 export type User = typeof users.$inferSelect
+export type PasswordResetToken = typeof passwordResetTokens.$inferSelect
 export type UserRole = (typeof USER_ROLES)[number]

@@ -5,6 +5,7 @@ import { AppError } from './errors'
 
 export const LIMITS = {
   login: { max: 5, windowSeconds: 15 * 60 },
+  auth: { max: 10, windowSeconds: 60 },
   write: { max: 10, windowSeconds: 60 },
   publicRead: { max: 60, windowSeconds: 60 },
 } as const

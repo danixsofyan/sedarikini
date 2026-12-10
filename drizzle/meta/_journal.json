@@ -57,6 +57,13 @@
       "when": 1796791212920,
       "tag": "0007_make_media_data_nullable",
       "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1796875385651,
+      "tag": "0008_add_password_reset_tokens",
+      "breakpoints": true
     }
   ]
 }

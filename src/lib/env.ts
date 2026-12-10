@@ -51,8 +51,29 @@ const schema = z.object({
   STORAGE_ACCESS_KEY_ID: required,
   STORAGE_SECRET_ACCESS_KEY: required,
   STORAGE_PREFIX: z.string().trim().default(''),
+
+  SMTP_HOST: optional,
+  SMTP_PORT: optional
+    .transform((value) => (value === undefined ? undefined : Number(value)))
+    .pipe(z.number().int().min(1).max(65535).optional()),
+  SMTP_USER: optional,
+  SMTP_PASSWORD: optional,
+  MAIL_FROM: optional,
 })
 
-export const env = schema.parse(process.env)
+const SMTP_KEYS = ['SMTP_HOST', 'SMTP_PORT', 'SMTP_USER', 'SMTP_PASSWORD', 'MAIL_FROM'] as const
+
+export const env = schema
+  .superRefine((value, context) => {
+    const set = SMTP_KEYS.filter((key) => value[key] !== undefined)
+    if (set.length > 0 && set.length < SMTP_KEYS.length) {
+      context.addIssue({
+        code: 'custom',
+        message: `Set all of ${SMTP_KEYS.join(', ')} or none of them`,
+        path: SMTP_KEYS.filter((key) => value[key] === undefined),
+      })
+    }
+  })
+  .parse(process.env)
 
 export const isProduction = env.NODE_ENV === 'production'

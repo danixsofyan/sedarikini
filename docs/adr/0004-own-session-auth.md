@@ -14,4 +14,4 @@ Email and password with argon2id hashes in `core.users`. A login creates a rando
 ## Consequences
 
 - No third-party auth dependency and nothing to migrate when the host changes.
-- Password reset is manual (an owner sets a new password) until email sending exists.
+- Password reset is manual (an owner sets a new password) until email sending exists. Superseded by [ADR 0013](0013-password-reset-by-email.md) once SMTP is configured.

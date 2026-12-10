@@ -75,12 +75,13 @@ The API contract (bodies, status codes, error codes) is in [docs/openapi.yaml](d
 
 ### Integrations to configure
 
-| Variable                                                                                                     | Where it comes from                                                                             |
-| ------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
-| `MIDTRANS_SERVER_KEY`                                                                                        | Midtrans dashboard; set notification URL to `https://sedarikini.my.id/api/webhooks/midtrans`    |
-| `META_CAPI_ACCESS_TOKEN`, `TIKTOK_EVENTS_ACCESS_TOKEN`                                                       | Meta Events Manager, TikTok Events Manager (pixel IDs go in Admin > Pengaturan)                 |
-| `SHOPEE_PARTNER_ID`, `SHOPEE_PARTNER_KEY`                                                                    | Shopee Open Platform app; push URL `https://sedarikini.my.id/api/webhooks/shopee`               |
-| `STORAGE_ENDPOINT`, `STORAGE_REGION`, `STORAGE_BUCKET`, `STORAGE_ACCESS_KEY_ID`, `STORAGE_SECRET_ACCESS_KEY` | Supabase > Storage > S3 connection (endpoint includes `/storage/v1/s3`); required in production |
-| `STORAGE_PREFIX`                                                                                             | Object key prefix: `sedarikini-dev/` locally, `sedarikini/` in production                       |
+| Variable                                                                                                     | Where it comes from                                                                                           |
+| ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- |
+| `MIDTRANS_SERVER_KEY`                                                                                        | Midtrans dashboard; set notification URL to `https://sedarikini.my.id/api/webhooks/midtrans`                  |
+| `META_CAPI_ACCESS_TOKEN`, `TIKTOK_EVENTS_ACCESS_TOKEN`                                                       | Meta Events Manager, TikTok Events Manager (pixel IDs go in Admin > Pengaturan)                               |
+| `SHOPEE_PARTNER_ID`, `SHOPEE_PARTNER_KEY`                                                                    | Shopee Open Platform app; push URL `https://sedarikini.my.id/api/webhooks/shopee`                             |
+| `STORAGE_ENDPOINT`, `STORAGE_REGION`, `STORAGE_BUCKET`, `STORAGE_ACCESS_KEY_ID`, `STORAGE_SECRET_ACCESS_KEY` | Supabase > Storage > S3 connection (endpoint includes `/storage/v1/s3`); required in production               |
+| `STORAGE_PREFIX`                                                                                             | Object key prefix: `sedarikini-dev/` locally, `sedarikini/` in production                                     |
+| `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `MAIL_FROM`                                          | SMTP relay for password reset emails; all five or none ([ADR 0013](docs/adr/0013-password-reset-by-email.md)) |
 
 Shopee chat and TikTok Shop are not connected yet ([ADR 0005](docs/adr/0005-marketplace-sync-scope.md)).

@@ -4,12 +4,17 @@ import { REQUEST_ID_HEADER } from '@/lib/request'
 
 const VISITOR_COOKIE = 'sdk_visitor'
 const SESSION_COOKIE = 'sdk_session'
+const PUBLIC_ADMIN_PATHS = new Set([
+  '/admin/login',
+  '/admin/forgot-password',
+  '/admin/reset-password',
+])
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl
   if (
     pathname.startsWith('/admin') &&
-    pathname !== '/admin/login' &&
+    !PUBLIC_ADMIN_PATHS.has(pathname) &&
     !request.cookies.has(SESSION_COOKIE)
   ) {
     return NextResponse.redirect(new URL('/admin/login', request.url))
