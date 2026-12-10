@@ -6,6 +6,7 @@ import { Pixels } from '@/components/site/pixels'
 import { getPublicSettings } from '@/server/services/settings.service'
 
 const NAV = [
+  { href: '/', label: 'Beranda' },
   { href: '/products', label: 'Produk' },
   { href: '/blog', label: 'Blog' },
 ]
