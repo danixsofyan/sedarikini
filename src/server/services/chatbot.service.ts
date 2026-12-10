@@ -152,61 +152,74 @@ const textOf = (content: BetaContentBlock[]) =>
     .join('\n')
     .trim()
 
+const FALLBACK_REPLY: BotReply = {
+  text: 'Maaf, aku lagi gangguan sebentar. Admin akan membalas pesanmu di sini, ya.',
+  handoff: true,
+}
+const REFUSAL_REPLY: BotReply = {
+  text: 'Maaf, aku belum bisa bantu soal itu. Admin akan membalas di sini, ya.',
+  handoff: true,
+}
+
+type ChatMessages = ReturnType<typeof toHistory>
+
+function createMessage(system: string, messages: ChatMessages) {
+  return anthropic().beta.messages.create({
+    model: env.CHATBOT_MODEL ?? DEFAULT_MODEL,
+    max_tokens: 16000,
+    betas: ['server-side-fallback-2026-07-01'],
+    fallbacks: 'default',
+    thinking: { type: 'adaptive' },
+    output_config: { effort: 'low' },
+    system: [{ type: 'text', text: system, cache_control: { type: 'ephemeral' } }],
+    tools: TOOLS,
+    messages,
+  })
+}
+
+type ChatResponse = Awaited<ReturnType<typeof createMessage>>
+
+async function runTools(content: ChatResponse['content']) {
+  let handoff = false
+  const results: BetaToolResultBlockParam[] = []
+  for (const block of content) {
+    if (block.type !== 'tool_use') continue
+    const result = await runTool(block.name, block.input)
+    if (result.handoff) handoff = true
+    results.push({ type: 'tool_result', tool_use_id: block.id, content: result.content })
+  }
+  return { results, handoff }
+}
+
+async function converse(system: string, messages: ChatMessages): Promise<BotReply | null> {
+  let handoff = false
+  for (let round = 0; round <= MAX_TOOL_ROUNDS; round++) {
+    const response = await createMessage(system, messages)
+    if (response.stop_reason === 'refusal') return REFUSAL_REPLY
+    messages.push({ role: 'assistant', content: response.content })
+    if (response.stop_reason === 'pause_turn') continue
+    if (response.stop_reason !== 'tool_use') {
+      const text = textOf(response.content)
+      return text ? { text: text.slice(0, 4000), handoff } : null
+    }
+    const tools = await runTools(response.content)
+    handoff ||= tools.handoff
+    messages.push({ role: 'user', content: tools.results })
+  }
+  logger.warn({ event: 'chatbot.tool_rounds_exhausted' }, 'chatbot exceeded tool rounds')
+  return FALLBACK_REPLY
+}
+
 export async function generateReply(history: Message[]): Promise<BotReply | null> {
   if (!isChatbotConfigured()) return null
   const settings = await getPublicSettings()
   const messages = toHistory(history)
   if (messages.at(-1)?.role !== 'user') return null
-
-  const system = systemPrompt(settings.storeName, settings.chatbotInstructions)
-  let handoff = false
-
   try {
-    for (let round = 0; round <= MAX_TOOL_ROUNDS; round++) {
-      const response = await anthropic().beta.messages.create({
-        model: env.CHATBOT_MODEL ?? DEFAULT_MODEL,
-        max_tokens: 16000,
-        betas: ['server-side-fallback-2026-07-01'],
-        fallbacks: 'default',
-        thinking: { type: 'adaptive' },
-        output_config: { effort: 'low' },
-        system: [{ type: 'text', text: system, cache_control: { type: 'ephemeral' } }],
-        tools: TOOLS,
-        messages,
-      })
-
-      if (response.stop_reason === 'refusal') {
-        return {
-          text: 'Maaf, aku belum bisa bantu soal itu. Admin akan membalas di sini, ya.',
-          handoff: true,
-        }
-      }
-      if (response.stop_reason === 'pause_turn') {
-        messages.push({ role: 'assistant', content: response.content })
-        continue
-      }
-      if (response.stop_reason !== 'tool_use') {
-        const text = textOf(response.content)
-        return text ? { text: text.slice(0, 4000), handoff } : null
-      }
-
-      messages.push({ role: 'assistant', content: response.content })
-      const results: BetaToolResultBlockParam[] = []
-      for (const block of response.content) {
-        if (block.type !== 'tool_use') continue
-        const result = await runTool(block.name, block.input)
-        if (result.handoff) handoff = true
-        results.push({ type: 'tool_result', tool_use_id: block.id, content: result.content })
-      }
-      messages.push({ role: 'user', content: results })
-    }
-    logger.warn({ event: 'chatbot.tool_rounds_exhausted' }, 'chatbot exceeded tool rounds')
+    return await converse(systemPrompt(settings.storeName, settings.chatbotInstructions), messages)
   } catch (error) {
     const status = error instanceof Anthropic.APIError ? error.status : undefined
     logger.error({ event: 'chatbot.failed', status, err: error }, 'chatbot request failed')
-  }
-  return {
-    text: 'Maaf, aku lagi gangguan sebentar. Admin akan membalas pesanmu di sini, ya.',
-    handoff: true,
+    return FALLBACK_REPLY
   }
 }

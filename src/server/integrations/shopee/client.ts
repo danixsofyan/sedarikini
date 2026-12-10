@@ -127,7 +127,9 @@ export async function getShopName(accessToken: string, shopId: string) {
 
 export type ShopeeListing = { itemId: string; modelId: string; sku: string; name: string }
 
-export async function listListings(accessToken: string, shopId: string): Promise<ShopeeListing[]> {
+type BaseItem = { item_id: number; item_name: string; item_sku?: string; has_model?: boolean }
+
+async function listItemIds(accessToken: string, shopId: string) {
   const itemIds: string[] = []
   for (let offset = 0; ;) {
     const page = (
@@ -139,44 +141,42 @@ export async function listListings(accessToken: string, shopId: string): Promise
     ).response as
       { item?: { item_id: number }[]; has_next_page?: boolean; next_offset?: number } | undefined
     for (const item of page?.item ?? []) itemIds.push(String(item.item_id))
-    if (!page?.has_next_page) break
+    if (!page?.has_next_page) return itemIds
     offset = Number(page.next_offset ?? offset + 100)
   }
+}
 
+async function itemListings(
+  accessToken: string,
+  shopId: string,
+  item: BaseItem
+): Promise<ShopeeListing[]> {
+  const itemId = String(item.item_id)
+  if (!item.has_model) {
+    return [{ itemId, modelId: '', sku: item.item_sku ?? '', name: item.item_name }]
+  }
+  const models = (
+    await shopGet('/api/v2/product/get_model_list', accessToken, shopId, { item_id: itemId })
+  ).response as { model?: { model_id: number; model_sku?: string; model_name?: string }[] }
+  return (models?.model ?? []).map((model) => ({
+    itemId,
+    modelId: String(model.model_id),
+    sku: model.model_sku ?? '',
+    name: `${item.item_name} - ${model.model_name ?? model.model_id}`,
+  }))
+}
+
+export async function listListings(accessToken: string, shopId: string): Promise<ShopeeListing[]> {
+  const itemIds = await listItemIds(accessToken, shopId)
   const listings: ShopeeListing[] = []
   for (let i = 0; i < itemIds.length; i += 50) {
-    const batch = itemIds.slice(i, i + 50)
     const info = (
       await shopGet('/api/v2/product/get_item_base_info', accessToken, shopId, {
-        item_id_list: batch.join(','),
+        item_id_list: itemIds.slice(i, i + 50).join(','),
       })
-    ).response as {
-      item_list?: { item_id: number; item_name: string; item_sku?: string; has_model?: boolean }[]
-    }
-    for (const item of info?.item_list ?? []) {
-      if (!item.has_model) {
-        listings.push({
-          itemId: String(item.item_id),
-          modelId: '',
-          sku: item.item_sku ?? '',
-          name: item.item_name,
-        })
-        continue
-      }
-      const models = (
-        await shopGet('/api/v2/product/get_model_list', accessToken, shopId, {
-          item_id: String(item.item_id),
-        })
-      ).response as { model?: { model_id: number; model_sku?: string; model_name?: string }[] }
-      for (const model of models?.model ?? []) {
-        listings.push({
-          itemId: String(item.item_id),
-          modelId: String(model.model_id),
-          sku: model.model_sku ?? '',
-          name: `${item.item_name} - ${model.model_name ?? model.model_id}`,
-        })
-      }
-    }
+    ).response as { item_list?: BaseItem[] }
+    for (const item of info?.item_list ?? [])
+      listings.push(...(await itemListings(accessToken, shopId, item)))
   }
   return listings
 }
