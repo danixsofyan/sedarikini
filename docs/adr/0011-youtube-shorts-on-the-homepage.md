@@ -14,6 +14,7 @@ The owner wants the short videos made for Instagram, TikTok and YouTube to appea
 - Thumbnails use `next/image` with `unoptimized`. YouTube already serves them sized and compressed, so the optimizer adds a server round trip without saving bytes.
 - The CSP allows `img-src https://i.ytimg.com` and `frame-src https://www.youtube-nocookie.com`, nothing else from YouTube.
 - Videos that show children's faces are never listed.
+- `src/app/opengraph-image.tsx` renders the logo with a plain `<img>`, not `next/image`. The image is drawn by Satori (`next/og`), which only understands plain HTML elements.
 
 ## Consequences
 
