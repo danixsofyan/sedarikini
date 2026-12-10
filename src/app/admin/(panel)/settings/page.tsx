@@ -1,9 +1,12 @@
+import Image from 'next/image'
 import { getTranslations } from 'next-intl/server'
 import { ActionForm } from '@/components/admin/action-form'
+import { ImageUploadForm } from '@/components/admin/panel/image-upload-form'
+import { HOME_IMAGE_SLOTS } from '@/core/validators/settings'
 import { requireUser } from '@/server/auth/session'
-import { getSettings } from '@/server/services/settings.service'
+import { getHomeSettings, getSettings } from '@/server/services/settings.service'
 import { listOrigins } from '@/server/services/shipping.service'
-import { saveSettingsAction } from '../../settings-actions'
+import { saveSettingsAction, uploadHomeImageAction } from '../../settings-actions'
 
 type Settings = Awaited<ReturnType<typeof getSettings>>
 
@@ -111,6 +114,38 @@ async function AdsSection({ settings }: { settings: Settings }) {
   )
 }
 
+const SLOT_LABELS = { hero: 'heroImage', share: 'shareImage' } as const
+
+async function HomeImagesSection() {
+  const t = await getTranslations('settings')
+  const home = await getHomeSettings()
+  const current = { hero: home.heroMediaKey, share: home.shareMediaKey }
+  return (
+    <section className="space-y-6 rounded-xl border border-border bg-card p-5 shadow-sm">
+      <div>
+        <h2 className="font-semibold">{t('homeImages')}</h2>
+        <p className="mt-1 text-sm text-muted-foreground">{t('homeImagesHint')}</p>
+      </div>
+      {HOME_IMAGE_SLOTS.map((slot) => {
+        const key = current[slot]
+        return (
+          <div key={slot}>
+            <h3 className="text-sm font-semibold">{t(SLOT_LABELS[slot])}</h3>
+            {key ? (
+              <div className="relative mt-2 aspect-[1.91/1] max-w-sm overflow-hidden rounded-lg border border-border">
+                <Image src={`/media/${key}`} alt="" fill sizes="384px" className="object-cover" />
+              </div>
+            ) : (
+              <p className="mt-2 text-sm text-muted-foreground">{t('noImage')}</p>
+            )}
+            <ImageUploadForm action={uploadHomeImageAction} idName="slot" idValue={slot} />
+          </div>
+        )
+      })}
+    </section>
+  )
+}
+
 export default async function SettingsPage() {
   await requireUser('settings:manage')
   const t = await getTranslations('settings')
@@ -122,6 +157,9 @@ export default async function SettingsPage() {
         <StoreSection settings={settings} />
         <AdsSection settings={settings} />
       </ActionForm>
+      <div className="mt-6">
+        <HomeImagesSection />
+      </div>
     </div>
   )
 }

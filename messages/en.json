@@ -281,7 +281,14 @@
     "adsHint": "Pixels load in the browser. The Purchase event is also sent from the server (Meta Conversions API and TikTok Events API) when access tokens are set in the server environment variables.",
     "metaPixelId": "Meta Pixel ID",
     "tiktokPixelId": "TikTok Pixel ID",
-    "saved": "Settings saved."
+    "saved": "Settings saved.",
+    "homeImages": "Homepage and share images",
+    "homeImagesHint": "The hero photo shows on the homepage. The share image appears when a store link is shared on WhatsApp or social media; without one, the hero photo is used. The share image must be JPG or PNG.",
+    "heroImage": "Homepage hero photo",
+    "shareImage": "Share image (link preview)",
+    "noImage": "No image yet.",
+    "imageRequired": "Choose an image file.",
+    "imageSaved": "Image saved."
   },
   "users": {
     "title": "Users",

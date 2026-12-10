@@ -12,12 +12,13 @@ export const contentType = 'image/png'
 const logo = `data:image/png;base64,${await readFile(join(process.cwd(), 'public/logo.png'), 'base64')}`
 
 /** The home hero photo set for the site, as a data URL the OG renderer can embed. */
-async function heroPhoto(): Promise<string | null> {
+async function sharePhoto(): Promise<string | null> {
   'use cache'
   cacheLife('hours')
   cacheTag(SETTINGS_TAG)
-  const { hero } = await getPublicHome()
-  const image = hero ? await readImage(hero.key) : null
+  const { hero, share } = await getPublicHome()
+  const photo = share ?? hero
+  const image = photo ? await readImage(photo.key) : null
   // Satori draws PNG and JPEG only.
   if (!image || !/^image\/(png|jpeg)$/.test(image.mimeType)) return null
   const bytes = Buffer.from(await new Response(image.body).arrayBuffer())
@@ -53,7 +54,7 @@ function Photo({ src }: { src: string }) {
 }
 
 export default async function OpengraphImage() {
-  const [photo, settings] = await Promise.all([heroPhoto(), getPublicSettings()])
+  const [photo, settings] = await Promise.all([sharePhoto(), getPublicSettings()])
   return new ImageResponse(
     <div
       style={{

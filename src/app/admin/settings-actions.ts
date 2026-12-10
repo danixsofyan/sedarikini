@@ -5,8 +5,9 @@ import { revalidatePath } from 'next/cache'
 import { cookies } from 'next/headers'
 import { getTranslations } from 'next-intl/server'
 import { redirect } from 'next/navigation'
+import { z } from 'zod'
 import { uuid } from '@/core/validators/common'
-import { settingsSchema } from '@/core/validators/settings'
+import { HOME_IMAGE_SLOTS, settingsSchema } from '@/core/validators/settings'
 import { userCreateSchema, userUpdateSchema } from '@/core/validators/user'
 import { env } from '@/lib/env'
 import { requireUser } from '@/server/auth/session'
@@ -17,7 +18,7 @@ import {
   SHOPEE_STATE_COOKIE_PATH,
   shopeeConnectUrl,
 } from '@/server/services/channel-sync.service'
-import { saveSettings } from '@/server/services/settings.service'
+import { saveHomeImage, saveSettings } from '@/server/services/settings.service'
 import { createUser, updateUser } from '@/server/services/user.service'
 import { checked, text, toActionState, type ActionState } from './action-state'
 
@@ -40,6 +41,24 @@ export async function saveSettingsAction(
     })
     await saveSettings(user.id, value)
     return { message: (await getTranslations('settings'))('saved') }
+  } catch (error) {
+    return toActionState(error)
+  }
+}
+
+export async function uploadHomeImageAction(
+  _state: ActionState,
+  formData: FormData
+): Promise<ActionState> {
+  const user = await requireUser('settings:manage')
+  try {
+    const t = await getTranslations('settings')
+    const slot = z.enum(HOME_IMAGE_SLOTS).parse(text(formData, 'slot'))
+    const file = formData.get('file')
+    if (!(file instanceof File)) return { error: t('imageRequired') }
+    await saveHomeImage(user.id, slot, file, text(formData, 'alt').trim().slice(0, 200))
+    revalidatePath('/admin/settings')
+    return { message: t('imageSaved') }
   } catch (error) {
     return toActionState(error)
   }

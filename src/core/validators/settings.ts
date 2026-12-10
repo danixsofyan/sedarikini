@@ -47,9 +47,17 @@ export const DEFAULT_SETTINGS: StoreSettings = {
 
 export const homeSettingsSchema = z.object({
   heroMediaKey: z.string().min(1).nullable(),
+  shareMediaKey: z.string().min(1).nullable().default(null),
   partners: z.array(z.object({ name: z.string().trim().min(1), mediaKey: z.string().min(1) })),
 })
 
 export type HomeSettings = z.infer<typeof homeSettingsSchema>
 
-export const DEFAULT_HOME_SETTINGS: HomeSettings = { heroMediaKey: null, partners: [] }
+export const DEFAULT_HOME_SETTINGS: HomeSettings = {
+  heroMediaKey: null,
+  shareMediaKey: null,
+  partners: [],
+}
+
+export const HOME_IMAGE_SLOTS = ['hero', 'share'] as const
+export type HomeImageSlot = (typeof HOME_IMAGE_SLOTS)[number]

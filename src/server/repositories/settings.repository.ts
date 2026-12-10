@@ -26,6 +26,13 @@ export const settingsRepository = {
     return parsed.success ? parsed.data : DEFAULT_HOME_SETTINGS
   },
 
+  async saveHome(value: HomeSettings) {
+    await db
+      .insert(settings)
+      .values({ key: 'home', value })
+      .onConflictDoUpdate({ target: settings.key, set: { value, updatedAt: sql`now()` } })
+  },
+
   async save(value: StoreSettings) {
     await db
       .insert(settings)

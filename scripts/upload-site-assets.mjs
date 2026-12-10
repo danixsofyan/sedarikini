@@ -70,7 +70,7 @@ try {
   const value = { heroMediaKey, partners }
   await sql`
     insert into core.settings (key, value) values ('home', ${sql.json(value)})
-    on conflict (key) do update set value = excluded.value, updated_at = now()`
+    on conflict (key) do update set value = core.settings.value || excluded.value, updated_at = now()`
   process.stdout.write(`${JSON.stringify({ ...summary, partners: partners.length }, null, 2)}\n`)
 } finally {
   await sql.end()

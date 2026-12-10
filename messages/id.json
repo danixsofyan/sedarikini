@@ -281,7 +281,14 @@
     "adsHint": "Pixel dimuat di peramban. Event Purchase juga dikirim dari server (Meta Conversions API dan TikTok Events API) bila token akses diisi di variabel lingkungan server.",
     "metaPixelId": "Meta Pixel ID",
     "tiktokPixelId": "TikTok Pixel ID",
-    "saved": "Pengaturan tersimpan."
+    "saved": "Pengaturan tersimpan.",
+    "homeImages": "Gambar beranda dan bagikan",
+    "homeImagesHint": "Foto hero tampil di beranda. Gambar bagikan muncul saat tautan toko dibagikan di WhatsApp atau media sosial; tanpa gambar bagikan, foto hero yang dipakai. Gambar bagikan harus JPG atau PNG.",
+    "heroImage": "Foto hero beranda",
+    "shareImage": "Gambar bagikan (pratinjau tautan)",
+    "noImage": "Belum ada gambar.",
+    "imageRequired": "Pilih berkas gambar.",
+    "imageSaved": "Gambar tersimpan."
   },
   "users": {
     "title": "Pengguna",
