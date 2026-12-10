@@ -4,7 +4,7 @@ slug: 'cara-melipat-pembalut-kain-bekas-pakai'
 excerpt: 'Cara melipat pembalut kain bekas pakai: lipat menjadi tiga dengan sisi kotor di dalam, kancingkan sayapnya, lalu simpan di wet bag sampai bisa dibilas di rumah. Ini langkah dan batas waktunya.'
 meta_title: 'Cara Melipat Pembalut Kain Bekas Pakai agar Rapi di Tas'
 meta_description: 'Cara melipat pembalut kain bekas pakai agar rapi di tas: lipat tiga, kunci dengan kancing sayap, simpan di wet bag, dan bilas begitu sampai di rumah.'
-published_at: '2027-01-19T08:00:00+07:00'
+published_at: '2026-12-10T17:24:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

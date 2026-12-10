@@ -4,7 +4,7 @@ slug: 'kado-untuk-ibu-baru-melahirkan'
 excerpt: 'Kado untuk ibu baru melahirkan paling terasa bila meringankan minggu-minggu pertama: perlengkapan menyusui, popok kain, makanan siap santap, atau bantuan tenaga. Ini ide dan cara menanyakannya.'
 meta_title: 'Kado untuk Ibu Baru Melahirkan yang Benar-Benar Terpakai'
 meta_description: 'Ide kado untuk ibu baru melahirkan yang terpakai: perlengkapan menyusui, popok kain, wet bag, makanan siap santap, bantuan tenaga, dan cara bertanya.'
-published_at: '2027-01-19T08:00:00+07:00'
+published_at: '2026-12-10T17:15:00+07:00'
 products:
   - 'washable-breast-pad-bantalan-penyerap-asi'
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'

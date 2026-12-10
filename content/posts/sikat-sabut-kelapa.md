@@ -4,7 +4,7 @@ slug: 'sikat-sabut-kelapa'
 excerpt: 'Sikat sabut kelapa adalah sikat dari serat kulit kelapa yang kuat untuk menggosok panci, wajan besi, cobek, dan sayur berumbi. Ini cara memakai, mengeringkan, merawat, dan membuangnya.'
 meta_title: 'Sikat Sabut Kelapa: Cara Memakai dan Merawatnya'
 meta_description: 'Panduan sikat sabut kelapa: apa itu, peralatan yang cocok dicuci, cara mengeringkan, tanda perlu diganti, dan cara membuangnya tanpa menambah sampah.'
-published_at: '2027-01-31T08:00:00+07:00'
+published_at: '2026-12-10T22:39:00+07:00'
 products:
   - 'coconut-brush'
 faq:

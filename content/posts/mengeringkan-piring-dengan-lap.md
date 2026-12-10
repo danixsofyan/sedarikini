@@ -4,7 +4,7 @@ slug: 'mengeringkan-piring-dengan-lap'
 excerpt: 'Mengeringkan piring dengan lap cocok bila piring perlu segera disimpan atau dipakai, asalkan lapnya bersih dan kering. Bila tidak terburu-buru, tiriskan di rak sampai kering sendiri.'
 meta_title: 'Mengeringkan Piring: Lap Kain atau Dibiarkan Kering di Rak?'
 meta_description: 'Kapan mengeringkan piring dengan lap dan kapan cukup ditiriskan di rak, lap yang tidak meninggalkan serat, menjaga lap tetap bersih, dan menata rak piring.'
-published_at: '2027-01-24T08:00:00+07:00'
+published_at: '2026-12-10T19:39:00+07:00'
 products:
   - 'reusable-kitchen-towl-tisu-dapur-guna-ulang-kain-dapur'
 faq:

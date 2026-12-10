@@ -4,7 +4,7 @@ slug: 'belanja-daging-bawa-wadah-sendiri'
 excerpt: 'Belanja daging bawa wadah sendiri cukup dengan wadah bertutup rapat yang mudah dicuci, satu wadah untuk tiap jenis bahan, tas untuk membawanya, dan cara meminta penjual memakai wadahmu.'
 meta_title: 'Belanja Daging dan Ikan dengan Wadah Sendiri | Sedarikini'
 meta_description: 'Cara belanja daging dan ikan dengan wadah sendiri: wadah yang cocok, meminta penjual memakainya, menjaga kebersihan di jalan, menimbang, dan mencuci wadahnya.'
-published_at: '2027-01-30T08:00:00+07:00'
+published_at: '2026-12-10T22:30:00+07:00'
 products:
   - 'upcycle-totebag-totebag-tas-kain'
 faq:

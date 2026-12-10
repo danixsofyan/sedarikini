@@ -4,7 +4,7 @@ slug: 'menanam-kunyit'
 excerpt: 'Menanam kunyit cukup dengan rimpang sehat bermata tunas, tanah gembur, dan tempat yang agak teduh. Kunyit dipanen saat daunnya menguning dan mengering, biasanya berbulan-bulan setelah tanam.'
 meta_title: 'Menanam Kunyit di Pekarangan dan Cara Memanennya'
 meta_description: 'Cara menanam kunyit di pekarangan atau pot: memilih bibit rimpang, tempat tanam, perawatan, tanda siap panen, cara mencabut rimpang, dan cara menyimpannya.'
-published_at: '2027-01-27T08:00:00+07:00'
+published_at: '2026-12-10T21:09:00+07:00'
 faq:
   - question: 'Bisakah menanam kunyit dari rimpang yang dibeli di pasar?'
     answer: 'Bisa, asalkan rimpangnya segar, padat, tidak keriput, dan punya mata tunas. Pilih rimpang yang tidak busuk atau berjamur, lalu biarkan bertunas dulu sebelum ditanam.'

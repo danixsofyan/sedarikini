@@ -4,7 +4,7 @@ slug: 'kode-plastik-1-sampai-7'
 excerpt: 'Kode plastik 1 sampai 7 adalah angka di dalam segitiga yang menunjukkan jenis resin. Kode 1, 2, dan 5 paling sering diterima pengepul, sedangkan kode 3, 6, dan 7 jarang diterima. Ini cara memilahnya.'
 meta_title: 'Kode Plastik 1–7: Mana yang Bisa Didaur Ulang? | Sedarikini'
 meta_description: 'Arti kode plastik 1 sampai 7: jenis resin tiap angka, kode yang paling mudah didaur ulang, kode yang jarang diterima, dan cara memilah sampah plastik di rumah.'
-published_at: '2027-01-20T08:00:00+07:00'
+published_at: '2026-12-10T18:00:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

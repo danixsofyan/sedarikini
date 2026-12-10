@@ -4,7 +4,7 @@ slug: 'lap-dapur-bau-apek'
 excerpt: 'Lap dapur bau apek karena dibiarkan lembap terlalu lama sehingga mikroba berkembang. Cuci dengan air panas dan sabun, jemur sampai kering di bawah matahari, dan gilir beberapa lap setiap hari.'
 meta_title: 'Lap Dapur Bau Apek: Penyebab dan Cara Menghilangkannya'
 meta_description: 'Lap dapur bau apek? Kenali penyebabnya, cara menghilangkan bau dengan air panas dan matahari, cara menjemur, jumlah lap bergantian, dan kapan menggantinya.'
-published_at: '2027-01-19T08:00:00+07:00'
+published_at: '2026-12-10T17:33:00+07:00'
 products:
   - 'reusable-kitchen-towl-tisu-dapur-guna-ulang-kain-dapur'
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'

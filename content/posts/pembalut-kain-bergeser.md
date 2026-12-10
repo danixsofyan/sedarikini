@@ -4,7 +4,7 @@ slug: 'pembalut-kain-bergeser'
 excerpt: 'Pembalut kain bergeser biasanya karena celana dalam longgar, posisi pembalut tidak di tengah, kancing belum terkunci, atau ukuran pembalut tidak sesuai. Ini cara memperbaikinya satu per satu.'
 meta_title: 'Pembalut Kain Bergeser saat Dipakai: Penyebab dan Solusi'
 meta_description: 'Pembalut kain bergeser saat dipakai? Kenali penyebabnya, pilih celana dalam yang cocok, pasang kancing dengan benar, dan pilih ukuran yang pas.'
-published_at: '2027-01-30T08:00:00+07:00'
+published_at: '2026-12-10T22:12:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

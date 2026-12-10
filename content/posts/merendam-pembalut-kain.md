@@ -4,7 +4,7 @@ slug: 'merendam-pembalut-kain'
 excerpt: 'Merendam pembalut kain dilakukan setelah dibilas, dengan air dingin, cukup sampai noda mulai terangkat, lalu langsung dicuci. Jangan merendam berhari-hari dan ganti air bila sudah keruh.'
 meta_title: 'Merendam Pembalut Kain: Air Dingin, Berapa Lama?'
 meta_description: 'Cara merendam pembalut kain: alasan direndam, mengapa air dingin, berapa lama yang aman, perlu sabun atau tidak, dan langkah bila tidak sempat merendam.'
-published_at: '2027-01-21T08:00:00+07:00'
+published_at: '2026-12-10T18:18:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'sabun-batang-lerak-sabun-cuci-alami'

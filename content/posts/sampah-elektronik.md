@@ -4,7 +4,7 @@ slug: 'sampah-elektronik'
 excerpt: 'Sampah elektronik seperti ponsel, kabel, baterai, dan lampu tidak boleh dibuang bersama sampah biasa. Kumpulkan terpisah, lalu serahkan ke titik pengumpulan resmi, drop box, atau program tukar tambah.'
 meta_title: 'Sampah Elektronik: Di Mana Membuangnya di Indonesia?'
 meta_description: 'Panduan sampah elektronik: barang yang termasuk, alasan tidak dibuang sembarangan, mencari titik pengumpulan, menghapus data ponsel, dan merawat barang.'
-published_at: '2027-02-01T08:00:00+07:00'
+published_at: '2026-12-10T23:24:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

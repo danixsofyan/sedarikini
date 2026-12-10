@@ -4,7 +4,7 @@ slug: 'noda-darah-di-pembalut-kain'
 excerpt: 'Noda darah di pembalut kain paling mudah hilang bila segera dibilas air dingin. Untuk noda lama, rendam di air dingin, gosok sabun batang, lalu jemur di matahari. Noda samar tidak berarti kotor.'
 meta_title: 'Noda Darah Membandel di Pembalut Kain: Cara Menghilangkannya'
 meta_description: 'Cara menghilangkan noda darah di pembalut kain: penyebab noda membandel, menangani noda segar dan noda lama, bahan dapur yang membantu, dan soal noda samar.'
-published_at: '2027-01-24T08:00:00+07:00'
+published_at: '2026-12-10T19:30:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'sabun-batang-lerak-sabun-cuci-alami'

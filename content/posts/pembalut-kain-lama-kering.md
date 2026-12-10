@@ -4,7 +4,7 @@ slug: 'pembalut-kain-lama-kering'
 excerpt: 'Pembalut kain lama kering karena bagian tengahnya tebal dan berlapis. Saat musim hujan, peras dengan menekan atau menggulung handuk, jemur terbuka di tempat berangin, dan tambah cadangan.'
 meta_title: 'Pembalut Kain Lama Kering: Cara Menjemur di Musim Hujan'
 meta_description: 'Pembalut kain lama kering di musim hujan? Pelajari penyebabnya, cara memeras tanpa merusak lapisan, tempat menjemur, risiko setrika, dan jumlah cadangan.'
-published_at: '2027-02-04T08:00:00+07:00'
+published_at: '2026-12-11T00:36:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

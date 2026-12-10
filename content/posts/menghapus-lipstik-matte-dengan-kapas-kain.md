@@ -4,7 +4,7 @@ slug: 'menghapus-lipstik-matte-dengan-kapas-kain'
 excerpt: 'Menghapus lipstik matte dengan kapas kain paling mudah dengan pembersih berbahan minyak atau balm. Tempelkan kapas yang sudah dibasahi beberapa detik, lalu usap searah tanpa menggosok keras.'
 meta_title: 'Menghapus Lipstik Matte dengan Kapas Kain tanpa Menggosok'
 meta_description: 'Cara menghapus lipstik matte dengan kapas kain: pembersih yang cocok, langkah tempel lalu usap, noda lipstik di kapas, dan merawat bibir setelahnya.'
-published_at: '2027-01-21T08:00:00+07:00'
+published_at: '2026-12-10T18:09:00+07:00'
 products:
   - 'reusable-makeup-remover-remover-cotton-pads-eco-pads'
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'

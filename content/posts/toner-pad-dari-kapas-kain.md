@@ -4,7 +4,7 @@ slug: 'toner-pad-dari-kapas-kain'
 excerpt: 'Toner pad dari kapas kain dibuat dengan membasahi beberapa kapas kain bersih memakai toner di wadah kecil bertutup. Buat dalam jumlah sedikit untuk satu atau dua hari supaya tetap bersih.'
 meta_title: 'Membuat Toner Pad Sendiri dari Kapas Kain'
 meta_description: 'Cara membuat toner pad dari kapas kain: wadah yang cocok, takaran toner per kapas, berapa lama boleh disimpan, dan cara membersihkan wadahnya.'
-published_at: '2027-01-29T08:00:00+07:00'
+published_at: '2026-12-10T21:45:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'

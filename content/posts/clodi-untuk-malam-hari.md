@@ -4,7 +4,7 @@ slug: 'clodi-untuk-malam-hari'
 excerpt: 'Clodi untuk malam hari butuh kapasitas lebih: pakai dua insert, misalnya microfiber dengan bambu atau katun, pasang clodi pas di pinggang dan paha, dan lindungi kasur dengan alas antiair.'
 meta_title: 'Clodi untuk Malam Hari: Kombinasi Insert yang Tahan Lama'
 meta_description: 'Panduan clodi untuk malam hari: alasan butuh perlakuan khusus, kombinasi insert ganda, posisinya, cara melindungi kasur, dan kapan memakai popok sekali pakai.'
-published_at: '2027-01-30T08:00:00+07:00'
+published_at: '2026-12-10T22:21:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

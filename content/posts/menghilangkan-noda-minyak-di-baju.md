@@ -4,7 +4,7 @@ slug: 'menghilangkan-noda-minyak-di-baju'
 excerpt: 'Menghilangkan noda minyak di baju bisa dengan bahan dapur: taburi tepung maizena atau soda kue untuk menyerap minyak, gosok dengan sabun cuci piring, lalu cuci seperti biasa dan cek sebelum dijemur.'
 meta_title: 'Menghilangkan Noda Minyak di Baju dengan Bahan Dapur'
 meta_description: 'Cara menghilangkan noda minyak di baju dengan maizena, soda kue, dan sabun cuci piring: langkah untuk noda baru, noda lama, dan cara mencegahnya.'
-published_at: '2027-01-29T08:00:00+07:00'
+published_at: '2026-12-10T22:03:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
 faq:

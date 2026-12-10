@@ -4,7 +4,7 @@ slug: 'lotion-mask-dengan-kapas-kain'
 excerpt: 'Lotion mask dengan kapas kain dibuat dengan membasahi beberapa kapas kain memakai toner pelembap, menempelkannya di dahi, pipi, dan dagu beberapa menit, lalu melepasnya sebelum kering.'
 meta_title: 'Lotion Mask dengan Kapas Kain: Cara Membuatnya'
 meta_description: 'Cara membuat lotion mask dengan kapas kain: apa itu lotion mask, menyiapkan kapas, lama menempelkan, bila kapas cepat kering, dan langkah sesudahnya.'
-published_at: '2027-02-01T08:00:00+07:00'
+published_at: '2026-12-10T23:06:00+07:00'
 products:
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'
   - 'reusable-cotton-pads-material-cotton'

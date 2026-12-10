@@ -4,7 +4,7 @@ slug: 'menghilangkan-noda-kunyit-di-kain'
 excerpt: 'Menghilangkan noda kunyit di kain paling mudah saat noda masih segar: angkat sisa bumbu, bilas dari balik kain dengan air dingin, gosok sabun, lalu jemur di bawah matahari.'
 meta_title: 'Menghilangkan Noda Kunyit di Kain | Sedarikini'
 meta_description: 'Cara menghilangkan noda kunyit di kain: mengapa noda kunyit membandel, langkah untuk noda segar, bahan yang membantu, peran matahari, dan pencegahan.'
-published_at: '2027-01-23T08:00:00+07:00'
+published_at: '2026-12-10T19:12:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
 faq:

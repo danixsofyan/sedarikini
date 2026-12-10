@@ -4,7 +4,7 @@ slug: 'menanam-singkong'
 excerpt: 'Menanam singkong cukup dengan stek batang tua sepanjang sekitar sejengkal, tanah gembur, dan tempat terbuka. Singkong umumnya dipanen setelah berbulan-bulan, bergantung pada varietasnya.'
 meta_title: 'Menanam Singkong di Kebun Rumah: Kapan Bisa Dipanen?'
 meta_description: 'Cara menanam singkong di kebun rumah: memilih batang stek, jarak tanam, perawatan, tanda singkong siap dipanen, dan cara mengolah daun serta umbinya.'
-published_at: '2027-01-31T08:00:00+07:00'
+published_at: '2026-12-10T22:57:00+07:00'
 faq:
   - question: 'Berapa panjang stek singkong yang ditanam?'
     answer: 'Stek yang umum dipakai sekitar sejengkal atau 20–25 cm, diambil dari batang yang sudah tua dan berkayu, dengan beberapa mata tunas di sepanjang batangnya.'

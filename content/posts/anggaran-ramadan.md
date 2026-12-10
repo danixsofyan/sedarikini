@@ -4,7 +4,7 @@ slug: 'anggaran-ramadan'
 excerpt: 'Anggaran Ramadan lebih terkendali bila dipisah menjadi pos sahur, buka puasa, takjil, sedekah dan zakat, serta Lebaran. Susun menu mingguan, belanja dengan daftar, dan catat pengeluaran setiap hari.'
 meta_title: 'Anggaran Ramadan: Belanja Sahur dan Buka Puasa | Sedarikini'
 meta_description: 'Cara menyusun anggaran Ramadan: mengapa pengeluaran naik, menu sahur dan buka, menentukan anggaran takjil, mengurangi makanan terbuang, dan menyisihkan zakat.'
-published_at: '2027-01-25T08:00:00+07:00'
+published_at: '2026-12-10T20:06:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'

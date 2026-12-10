@@ -4,7 +4,7 @@ slug: 'menanam-kangkung'
 excerpt: 'Menanam kangkung bisa dari benih di bedeng atau dari stek batang di ember berisi tanah berlumpur. Siram rutin, panen saat batang cukup tinggi, dan sisakan pangkal supaya tunas baru tumbuh lagi.'
 meta_title: 'Menanam Kangkung di Bedeng atau Ember | Sedarikini'
 meta_description: 'Cara menanam kangkung di bedeng atau ember: pilih benih atau stek, media tanam, kebutuhan air, kapan dipanen, dan cara memanen agar tumbuh kembali.'
-published_at: '2027-01-24T08:00:00+07:00'
+published_at: '2026-12-10T19:48:00+07:00'
 faq:
   - question: 'Lebih mudah menanam kangkung dari benih atau stek?'
     answer: 'Benih cocok untuk bedeng karena tumbuh seragam dan mudah ditabur. Stek dari kangkung yang dibeli di pasar cocok untuk ember atau wadah kecil karena cepat berakar bila media cukup basah.'

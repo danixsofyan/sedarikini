@@ -4,7 +4,7 @@ slug: 'pembalut-kain-bocor'
 excerpt: 'Pembalut kain bocor biasanya karena ukurannya kurang panjang, sudah penuh, posisinya bergeser, atau lapisan antiairnya mulai aus. Pilih ukuran yang tepat, tambah insert, dan ganti lebih sering.'
 meta_title: 'Pembalut Kain Bocor: Penyebab dan Cara Mengatasinya'
 meta_description: 'Pembalut kain bocor? Kenali penyebabnya: ukuran kurang panjang, kapan perlu menambah insert, lapisan antiair yang aus, dan posisi pemakaian yang benar.'
-published_at: '2027-01-27T08:00:00+07:00'
+published_at: '2026-12-10T20:51:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'lapisan-tambahan-pembalut-kain-insert-menspad-kain-penyerap-sedarikini'

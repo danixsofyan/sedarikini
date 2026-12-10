@@ -4,7 +4,7 @@ slug: 'menghemat-gas-lpg'
 excerpt: 'Menghemat gas LPG dimulai dari kebiasaan kecil: menutup panci, memakai api sesuai ukuran panci, merendam bahan yang keras, memasak sekaligus, dan mencatat umur tiap tabung.'
 meta_title: 'Menghemat Gas LPG di Dapur: Teknik Memasak yang Membantu'
 meta_description: 'Cara menghemat gas LPG di dapur: kebiasaan yang memboroskan gas, memakai tutup panci, merendam bahan, alat masak hemat energi, dan menghitung umur satu tabung.'
-published_at: '2027-01-28T08:00:00+07:00'
+published_at: '2026-12-10T21:36:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

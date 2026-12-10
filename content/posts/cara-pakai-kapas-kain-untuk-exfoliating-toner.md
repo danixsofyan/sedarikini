@@ -4,7 +4,7 @@ slug: 'cara-pakai-kapas-kain-untuk-exfoliating-toner'
 excerpt: 'Cara pakai kapas kain untuk exfoliating toner: teteskan toner di sisi halus kapas, usap ringan sekali jalan tanpa menggosok, ikuti frekuensi di kemasan, lalu bilas kapas segera setelah dipakai.'
 meta_title: 'Cara Pakai Kapas Kain untuk Exfoliating Toner'
 meta_description: 'Cara pakai kapas kain untuk exfoliating toner: sisi kapas yang dipakai, tekanan usapan, seberapa sering, dan cara mencuci kapas setelah terkena toner asam.'
-published_at: '2027-01-28T08:00:00+07:00'
+published_at: '2026-12-10T21:18:00+07:00'
 products:
   - 'reusable-exfoliating-pads-reusable-cotton-pads-2-side-kapas-kain-guna-ulang'
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'

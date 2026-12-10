@@ -4,7 +4,7 @@ slug: 'sikat-sabut-kelapa-vs-spons'
 excerpt: 'Sikat sabut kelapa vs spons: sikat sabut lebih kuat untuk kerak, lebih cepat kering, dan bisa terurai, sedangkan spons busa lebih lembut untuk permukaan yang mudah tergores. Ini perbandingannya.'
 meta_title: 'Sikat Sabut Kelapa vs Spons Busa: Daya Tahan dan Kebersihan'
 meta_description: 'Perbandingan sikat sabut kelapa vs spons busa: daya bersih, kecepatan kering, keawetan, nasib setelah dibuang, dan kapan spons masih lebih cocok dipakai.'
-published_at: '2027-02-02T08:00:00+07:00'
+published_at: '2026-12-10T23:33:00+07:00'
 products:
   - 'coconut-brush'
 faq:

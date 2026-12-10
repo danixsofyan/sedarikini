@@ -4,7 +4,7 @@ slug: 'clodi-bocor'
 excerpt: 'Clodi bocor dari samping biasanya karena insert sudah jenuh, clodi kurang pas di paha, insert menyembul keluar, atau ada residu yang mengurangi daya serap. Ini cara mengecek dan mengatasinya.'
 meta_title: 'Clodi Bocor dari Samping: Penyebab dan Solusi | Sedarikini'
 meta_description: 'Clodi bocor dari samping? Cek insert yang jenuh, ukuran dan pemasangan di paha, residu deterjen, dan susunan insert untuk malam hari.'
-published_at: '2027-01-21T08:00:00+07:00'
+published_at: '2026-12-10T18:27:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
 faq:

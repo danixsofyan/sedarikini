@@ -4,7 +4,7 @@ slug: 'mencatat-pengeluaran-harian'
 excerpt: 'Mencatat pengeluaran harian bisa bertahan lama bila caranya sederhana: pilih satu alat, catat setiap hari pada jam yang sama, kelompokkan ke beberapa pos saja, dan baca hasilnya di akhir bulan.'
 meta_title: 'Mencatat Pengeluaran Harian: Cara yang Bertahan Lama'
 meta_description: 'Cara mencatat pengeluaran harian yang bertahan lama: alasan orang berhenti, alat yang mudah, apa yang dicatat, mengelompokkan pos, dan membaca catatan.'
-published_at: '2027-02-02T08:00:00+07:00'
+published_at: '2026-12-10T23:42:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

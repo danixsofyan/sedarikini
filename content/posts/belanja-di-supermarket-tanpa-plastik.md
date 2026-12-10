@@ -4,7 +4,7 @@ slug: 'belanja-di-supermarket-tanpa-plastik'
 excerpt: 'Belanja di supermarket tanpa plastik bisa dilakukan dengan membawa totebag, produce bag, dan wadah sendiri, memilih produk tanpa kemasan, dan menolak kantong plastik di kasir sejak awal.'
 meta_title: 'Belanja di Supermarket tanpa Plastik: Bisa, Asal Begini'
 meta_description: 'Cara belanja di supermarket tanpa plastik: bagian yang paling banyak plastik, membawa wadah sendiri, menimbang buah di kantong kain, dan menolak kantong.'
-published_at: '2027-01-26T08:00:00+07:00'
+published_at: '2026-12-10T20:33:00+07:00'
 products:
   - 'produce-bag'
   - 'reusable-cotton-mesh-product-tas-jaring-kantong-ramah-lingkungan-pengganti-sekal'

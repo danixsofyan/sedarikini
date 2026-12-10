@@ -4,7 +4,7 @@ slug: 'kode-warna-lap-dapur'
 excerpt: 'Kode warna lap dapur membantu memisahkan lap meja, lap piring, dan lap tangan supaya kotoran tidak berpindah. Pilih satu warna untuk setiap fungsi, simpan di tempat berbeda, dan cuci sesuai jadwal.'
 meta_title: 'Kode Warna Lap Dapur untuk Meja, Piring, dan Tangan'
 meta_description: 'Cara membuat kode warna lap dapur: alasan memisahkan lap, contoh warna untuk meja, piring, dan tangan, cara menyimpan, dan cara mengajarkannya.'
-published_at: '2027-01-22T08:00:00+07:00'
+published_at: '2026-12-10T18:45:00+07:00'
 products:
   - 'reusable-kitchen-towl-tisu-dapur-guna-ulang-kain-dapur'
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'

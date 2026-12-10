@@ -4,7 +4,7 @@ slug: 'mencuci-batik-dengan-lerak'
 excerpt: 'Mencuci batik dengan lerak: siapkan air lerak, celup dan tekan batik perlahan tanpa dikucek keras atau disikat, bilas dengan air bersih, lalu jemur terbalik di tempat teduh supaya warnanya awet.'
 meta_title: 'Mencuci Batik dengan Lerak agar Warnanya Awet | Sedarikini'
 meta_description: 'Cara mencuci batik dengan lerak agar warnanya awet: alasan memakai lerak, menyiapkan air lerak, teknik mencuci, cara menjemur, dan cara menyimpan batik.'
-published_at: '2027-02-03T08:00:00+07:00'
+published_at: '2026-12-11T00:18:00+07:00'
 products:
   - 'buah-lerak-tanpa-biji-sabun-cuci-alami-ramah-llingkungan'
   - 'sabun-lerak-cair-and-eco-enzyme'

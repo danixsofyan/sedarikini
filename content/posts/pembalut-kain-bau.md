@@ -4,7 +4,7 @@ slug: 'pembalut-kain-bau'
 excerpt: 'Pembalut kain bau setelah dicuci biasanya karena darah tidak dibilas air dingin dulu, sisa sabun tertinggal, pembalut belum kering sempurna, atau lama dibiarkan lembap. Ini cara mengatasinya.'
 meta_title: 'Pembalut Kain Berbau setelah Dicuci: Kenapa? | Sedarikini'
 meta_description: 'Pembalut kain bau setelah dicuci? Kenali penyebabnya, dari sisa sabun sampai pembalut belum kering, cara menghilangkan bau menetap, dan cara mencegahnya.'
-published_at: '2027-02-01T08:00:00+07:00'
+published_at: '2026-12-10T23:15:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'sabun-batang-lerak-sabun-cuci-alami'

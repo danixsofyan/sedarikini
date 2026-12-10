@@ -4,7 +4,7 @@ slug: 'eco-enzym-untuk-tanaman'
 excerpt: 'Eco enzym untuk tanaman selalu diencerkan dengan banyak air. Mulailah dari takaran kecil, siramkan ke media tanam secara berkala, amati tanamannya, dan jangan menganggapnya pengganti pupuk.'
 meta_title: 'Eco Enzym untuk Tanaman: Cara Mengencerkan dan Menyiram'
 meta_description: 'Cara memakai eco enzym untuk tanaman: mengencerkan dengan banyak air, seberapa sering disiram, beda dengan pupuk, dan risiko bila terlalu pekat.'
-published_at: '2027-01-20T08:00:00+07:00'
+published_at: '2026-12-10T17:42:00+07:00'
 products:
   - 'sabun-lerak-cair-and-eco-enzyme'
 faq:

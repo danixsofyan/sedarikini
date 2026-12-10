@@ -4,7 +4,7 @@ slug: 'micellar-water-dengan-kapas-kain'
 excerpt: 'Micellar water dengan kapas kain lebih hemat bila kapas dibasahi air dan diperas dulu, lalu ditetesi micellar water secukupnya. Tempelkan beberapa detik, usap lembut, dan pakai kedua sisi kapas.'
 meta_title: 'Micellar Water dengan Kapas Kain: Cara Pakai yang Hemat'
 meta_description: 'Cara memakai micellar water dengan kapas kain agar hemat: cara kerjanya, takaran untuk kapas kain, perlu dibilas atau tidak, dan tips menghemat isi botol.'
-published_at: '2027-01-23T08:00:00+07:00'
+published_at: '2026-12-10T19:03:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'reusable-makeup-remover-remover-cotton-pads-eco-pads'

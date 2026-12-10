@@ -4,7 +4,7 @@ slug: 'souvenir-pernikahan-berguna'
 excerpt: 'Souvenir pernikahan yang berguna adalah barang kecil yang masuk ke rutinitas harian tamu, seperti kapas wajah kain, tisu kain, atau totebag. Ini cara memilih, menghitung anggaran, dan waktu memesan.'
 meta_title: 'Souvenir Pernikahan yang Berguna dan Tidak Dibuang Tamu'
 meta_description: 'Ide souvenir pernikahan berguna yang benar-benar dipakai tamu: alasan suvenir terbuang, pilihan produk, cara menentukan anggaran, label nama, dan waktu memesan.'
-published_at: '2027-01-29T08:00:00+07:00'
+published_at: '2026-12-10T21:54:00+07:00'
 products:
   - 'eco-hampers-hampers-ramah-lingkungan-kado-souvenir'
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'

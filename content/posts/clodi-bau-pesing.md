@@ -4,7 +4,7 @@ slug: 'clodi-bau-pesing'
 excerpt: 'Clodi bau pesing setelah dicuci biasanya karena takaran deterjen kurang pas, bilasan kurang tuntas, atau residu menumpuk. Perbaiki rutinitas cuci, bilas lebih banyak, dan lakukan stripping bila perlu.'
 meta_title: 'Clodi Bau Pesing setelah Dicuci: Cara Mengatasinya'
 meta_description: 'Clodi bau pesing setelah dicuci? Kenali penyebabnya, takaran deterjen, cara membilas yang benar, kapan perlu stripping, dan cara mencegah bau kembali.'
-published_at: '2027-01-26T08:00:00+07:00'
+published_at: '2026-12-10T20:24:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
   - 'sabun-batang-lerak-sabun-cuci-alami'

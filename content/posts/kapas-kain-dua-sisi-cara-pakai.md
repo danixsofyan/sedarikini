@@ -4,7 +4,7 @@ slug: 'kapas-kain-dua-sisi-cara-pakai'
 excerpt: 'Kapas kain dua sisi punya sisi bertekstur untuk membersihkan wajah dengan pembersih dan sisi halus untuk toner, area sensitif, dan toner eksfoliasi. Ini cara pakai tiap sisi dan cara mencucinya.'
 meta_title: 'Kapas Kain Dua Sisi: Kapan Pakai Sisi Halus dan Kasar?'
 meta_description: 'Cara pakai kapas kain dua sisi: beda sisi bertekstur dan sisi halus, kegunaan masing-masing, apakah sisi bertekstur aman setiap hari, dan cara mencucinya.'
-published_at: '2027-02-04T08:00:00+07:00'
+published_at: '2026-12-11T00:27:00+07:00'
 products:
   - 'reusable-exfoliating-pads-reusable-cotton-pads-2-side-kapas-kain-guna-ulang'
 faq:

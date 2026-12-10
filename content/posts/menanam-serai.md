@@ -4,7 +4,7 @@ slug: 'menanam-serai'
 excerpt: 'Menanam serai bisa dimulai dari batang serai dapur: rendam pangkalnya di air sampai berakar, tanam di tempat yang terkena matahari, lalu panen batang luar tanpa mencabut seluruh rumpun.'
 meta_title: 'Menanam Serai: Tanaman Bumbu Paling Gampang | Sedarikini'
 meta_description: 'Cara menanam serai dari batang serai dapur: merendam sampai berakar, tempat tanam yang cocok, merawat rumpun, memanen tanpa mencabut semua, dan kegunaan serai.'
-published_at: '2027-02-02T08:00:00+07:00'
+published_at: '2026-12-10T23:51:00+07:00'
 faq:
   - question: 'Bisakah menanam serai dari batang yang dibeli di pasar?'
     answer: 'Bisa. Pilih batang yang masih segar dan pangkalnya utuh, potong daunnya, lalu rendam pangkalnya di air sampai muncul akar sebelum ditanam.'

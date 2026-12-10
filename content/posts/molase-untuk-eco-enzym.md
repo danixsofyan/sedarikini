@@ -4,7 +4,7 @@ slug: 'molase-untuk-eco-enzym'
 excerpt: 'Molase untuk eco enzym adalah cairan kental hasil samping pembuatan gula tebu. Molase, gula merah, dan gula aren sama-sama bisa dipakai dengan rasio 1:3:10; pilih yang paling mudah kamu dapat.'
 meta_title: 'Molase, Gula Merah, atau Gula Aren untuk Eco Enzym?'
 meta_description: 'Molase untuk eco enzym: apa itu molase, mengapa eco enzym butuh gula, beda hasil molase dan gula merah, gula yang sebaiknya dihindari, dan tempat membelinya.'
-published_at: '2027-01-31T08:00:00+07:00'
+published_at: '2026-12-10T22:48:00+07:00'
 products:
   - 'sabun-lerak-cair-and-eco-enzyme'
 faq:

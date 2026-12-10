@@ -4,7 +4,7 @@ slug: 'menghemat-air-di-rumah'
 excerpt: 'Menghemat air di rumah dimulai dari kamar mandi, mencuci baju, dan mencuci piring. Cuci dengan muatan penuh, pakai ulang air bilasan, siram tanaman pagi atau sore, dan rutin mengecek kebocoran.'
 meta_title: 'Menghemat Air di Rumah: Dari Mencuci sampai Menyiram Tanaman'
 meta_description: 'Cara menghemat air di rumah: tempat air paling banyak terpakai, mencuci baju hemat air, memakai ulang air bilasan, menyiram tanaman, dan mengecek kebocoran.'
-published_at: '2027-01-26T08:00:00+07:00'
+published_at: '2026-12-10T20:42:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
 faq:

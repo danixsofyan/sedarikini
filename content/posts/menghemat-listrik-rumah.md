@@ -4,7 +4,7 @@ slug: 'menghemat-listrik-rumah'
 excerpt: 'Menghemat listrik rumah dimulai dari alat yang paling boros: AC, setrika, pemanas air, rice cooker dalam mode hangat, dan kulkas yang menyala terus. Ini cara menghitung dan memangkasnya.'
 meta_title: 'Menghemat Listrik Rumah: Alat yang Paling Boros | Sedarikini'
 meta_description: 'Cara menghemat listrik rumah: alat yang paling boros, rumus pemakaian per alat, kebiasaan yang cepat menurunkan tagihan, dan cara memantau token.'
-published_at: '2027-01-22T08:00:00+07:00'
+published_at: '2026-12-10T18:54:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

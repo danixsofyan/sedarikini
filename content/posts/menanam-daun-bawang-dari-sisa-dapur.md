@@ -4,7 +4,7 @@ slug: 'menanam-daun-bawang-dari-sisa-dapur'
 excerpt: 'Menanam daun bawang dari sisa dapur cukup dengan pangkal berakar sepanjang beberapa sentimeter. Rendam di air sampai akar baru tumbuh, pindahkan ke pot, lalu potong daunnya berkali-kali.'
 meta_title: 'Menanam Daun Bawang dari Pangkal Sisa Dapur | Sedarikini'
 meta_description: 'Cara menanam daun bawang dari sisa dapur: pangkal yang dipakai, menumbuhkan akar di air, memindahkan ke pot, waktu tunggu, dan berapa kali bisa dipanen.'
-published_at: '2027-01-20T08:00:00+07:00'
+published_at: '2026-12-10T17:51:00+07:00'
 faq:
   - question: 'Bagian daun bawang mana yang bisa ditanam lagi?'
     answer: 'Bagian pangkal putih yang masih ada akarnya, kira-kira sepanjang tiga sampai lima sentimeter. Pilih pangkal yang masih padat dan tidak berlendir.'

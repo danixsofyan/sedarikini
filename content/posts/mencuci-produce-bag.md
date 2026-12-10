@@ -4,7 +4,7 @@ slug: 'mencuci-produce-bag'
 excerpt: 'Mencuci produce bag cukup dengan sabun dan air biasa setiap beberapa kali pakai, atau segera setelah membawa bahan basah. Kantong bekas daging dan ikan dicuci terpisah, lalu jemur sampai kering.'
 meta_title: 'Mencuci Produce Bag dan Totebag Belanja | Sedarikini'
 meta_description: 'Cara mencuci produce bag dan totebag belanja: seberapa sering dicuci, kantong bekas daging atau ikan, kantong jaring, cara menjemur, dan cara menyimpannya.'
-published_at: '2027-01-22T08:00:00+07:00'
+published_at: '2026-12-10T18:36:00+07:00'
 products:
   - 'produce-bag'
   - 'upcycle-totebag-totebag-tas-kain'

@@ -4,7 +4,7 @@ slug: 'sampah-kertas-dan-kardus'
 excerpt: 'Sampah kertas dan kardus disimpan dalam keadaan bersih dan kering, kardus dibuka lalu dipipihkan, dan kertas diikat atau dimasukkan ke kotak. Kertas berminyak, basah, atau berlapis plastik dipisahkan.'
 meta_title: 'Sampah Kertas dan Kardus: Cara Menyimpan sebelum Disetor'
 meta_description: 'Cara menyimpan sampah kertas dan kardus sebelum disetor: kertas yang diterima dan ditolak, memipihkan kardus, menjaga tetap kering, dan tempat menyetor.'
-published_at: '2027-01-25T08:00:00+07:00'
+published_at: '2026-12-10T20:15:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

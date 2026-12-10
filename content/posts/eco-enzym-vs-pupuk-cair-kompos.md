@@ -4,7 +4,7 @@ slug: 'eco-enzym-vs-pupuk-cair-kompos'
 excerpt: 'Eco enzym adalah cairan fermentasi kulit buah, gula, dan air selama sekitar tiga bulan, sedangkan pupuk cair kompos berasal dari proses pengomposan. Ini beda cara buat, kegunaan, dan waktunya.'
 meta_title: 'Eco Enzym vs Pupuk Cair Kompos: Bedanya Apa?'
 meta_description: 'Beda eco enzym dan pupuk cair kompos: cara membuat, kegunaan untuk rumah dan tanaman, lama prosesnya, dan cara memakai keduanya bersamaan di kebun rumah.'
-published_at: '2027-01-27T08:00:00+07:00'
+published_at: '2026-12-10T21:00:00+07:00'
 products:
   - 'sabun-lerak-cair-and-eco-enzyme'
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'

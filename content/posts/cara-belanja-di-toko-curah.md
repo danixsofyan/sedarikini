@@ -4,7 +4,7 @@ slug: 'cara-belanja-di-toko-curah'
 excerpt: 'Cara belanja di toko curah: bawa wadah atau kantong kain yang bersih dan kering, timbang wadah kosong lebih dulu, isi sesuai kebutuhan, timbang lagi, lalu bayar sesuai berat isinya.'
 meta_title: 'Cara Belanja di Toko Curah: Panduan untuk Pertama Kali'
 meta_description: 'Cara belanja di toko curah untuk pemula: apa itu toko curah, wadah yang dibawa, cara menimbang wadah kosong, produk yang biasa tersedia, dan apakah lebih hemat.'
-published_at: '2027-02-03T08:00:00+07:00'
+published_at: '2026-12-11T00:09:00+07:00'
 products:
   - 'produce-bag'
   - 'mini-produce-bag'

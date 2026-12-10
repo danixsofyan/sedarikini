@@ -4,7 +4,7 @@ slug: 'cleansing-oil-dan-kapas-kain'
 excerpt: 'Cleansing oil biasanya dipijatkan dengan tangan lalu diemulsi dengan air, jadi kapas kain tidak wajib. Kapas kain membantu mengangkat sisa minyak dan riasan mata tanpa menggosok keras.'
 meta_title: 'Cleansing Oil dan Kapas Kain: Perlu atau Tidak? | Sedarikini'
 meta_description: 'Perlukah kapas kain saat memakai cleansing oil? Cara pakai cleansing oil, kapan kapas kain membantu, cara mengemulsi, dan cara mencuci kapas yang berminyak.'
-published_at: '2027-01-25T08:00:00+07:00'
+published_at: '2026-12-10T19:57:00+07:00'
 products:
   - 'reusable-makeup-remover-remover-cotton-pads-eco-pads'
   - 'sabun-batang-lerak-sabun-cuci-alami'

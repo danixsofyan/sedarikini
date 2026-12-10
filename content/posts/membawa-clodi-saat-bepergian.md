@@ -4,7 +4,7 @@ slug: 'membawa-clodi-saat-bepergian'
 excerpt: 'Membawa clodi saat bepergian cukup dengan clodi sejumlah ganti biasa plus cadangan, wet bag besar untuk clodi kotor, alas ganti, dan tisu basah atau kain lap. Ini daftar isi tasnya.'
 meta_title: 'Membawa Clodi saat Bepergian: Isi Tas yang Perlu Disiapkan'
 meta_description: 'Panduan membawa clodi saat bepergian: jumlah clodi untuk setengah hari, menyimpan clodi kotor, ukuran wet bag, mengganti di tempat umum, dan urusan pup.'
-published_at: '2027-02-03T08:00:00+07:00'
+published_at: '2026-12-11T00:00:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

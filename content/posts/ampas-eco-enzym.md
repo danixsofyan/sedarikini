@@ -4,7 +4,7 @@ slug: 'ampas-eco-enzym'
 excerpt: 'Ampas eco enzym adalah sisa potongan buah dan sayur setelah cairan disaring. Ampas bisa dicampur ke pembuatan berikutnya, dimasukkan ke kompos atau biopori, atau dikubur di sekitar tanaman.'
 meta_title: 'Ampas Eco Enzym: Dimanfaatkan untuk Apa? | Sedarikini'
 meta_description: 'Cara memanfaatkan ampas eco enzym: untuk pembuatan berikutnya, dijadikan kompos, dikubur di kebun atau biopori, dan cara menyimpannya sementara.'
-published_at: '2027-01-23T08:00:00+07:00'
+published_at: '2026-12-10T19:21:00+07:00'
 products:
   - 'sabun-lerak-cair-and-eco-enzyme'
 faq:

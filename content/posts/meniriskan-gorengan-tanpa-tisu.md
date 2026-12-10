@@ -4,7 +4,7 @@ slug: 'meniriskan-gorengan-tanpa-tisu'
 excerpt: 'Meniriskan gorengan tanpa tisu bisa dengan peniris minyak di wajan, saringan kawat, rak kawat di atas nampan, atau lap kain dapur khusus gorengan. Ini cara memakai tiap alat dan merawatnya.'
 meta_title: 'Meniriskan Gorengan tanpa Tisu: Pilihan Alat dan Caranya'
 meta_description: 'Cara meniriskan gorengan tanpa tisu dapur: memakai peniris wajan, saringan kawat, rak kawat, atau lap kain dapur, serta cara mengurangi minyak sejak menggoreng.'
-published_at: '2027-01-28T08:00:00+07:00'
+published_at: '2026-12-10T21:27:00+07:00'
 products:
   - 'reusable-kitchen-towl-tisu-dapur-guna-ulang-kain-dapur'
 faq:
