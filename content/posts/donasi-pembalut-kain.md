@@ -18,6 +18,10 @@ faq:
   - question: 'Kepada siapa donasi pembalut kain sebaiknya disalurkan?'
     answer: 'Lewat lembaga yang dekat dengan penerima, misalnya sekolah, pesantren, posyandu, komunitas perempuan, atau lembaga kemanusiaan yang bisa membagikan sekaligus menjelaskan cara pemakaiannya.'
 cover_source: '02-Toko/Foto produk/foto/2025-07-17_1134_IMG_9613.JPG'
+cover: '4b3aaa47-b7c4-4ad5-af26-9a8503eace7b.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '100502'
 ---
 
 Donasi pembalut kain paling bermanfaat bila penerimanya punya akses air bersih dan sabun, paketnya lengkap, dan penyalurannya disertai penjelasan cara memakai serta mencuci. Isi paket idealnya beberapa pembalut dalam ukuran berbeda, _wet bag_, sabun batang, dan panduan tertulis yang sederhana. Salurkan lewat lembaga yang dekat dengan penerima, seperti sekolah, pesantren, posyandu, atau komunitas perempuan, supaya bantuan tepat sasaran dan benar-benar dipakai.

@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana kapas kain dibuang saat sudah tidak layak?'
     answer: 'Kapas yang sudah tipis bisa dipakai dulu untuk mengelap atau membersihkan sudut rumah. Setelah benar-benar rusak, buang sesuai aturan pemilahan di tempatmu.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_0000_WLOR7529.PNG'
+cover: '1602224e-11ba-49d9-b25b-66eb77494ed2.webp'
+cover_width: '1024'
+cover_height: '1024'
+cover_size: '52836'
 ---
 
 Apakah kapas kain ramah lingkungan? Bisa, tetapi tidak otomatis. Kapas kain mengurangi sampah karena satu lembar menggantikan banyak kapas sekali pakai, sedangkan air dan energi untuk mencucinya kecil bila kapas dicuci bersama cucian lain di dalam _laundry net_. Manfaatnya hilang bila kapas jarang dipakai, dicuci sendirian di mesin, atau selalu memakai air panas. Jadi, kebiasaan pemakainya sama pentingnya dengan produknya.

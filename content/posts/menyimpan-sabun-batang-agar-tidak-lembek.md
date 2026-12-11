@@ -18,6 +18,10 @@ faq:
   - question: 'Sabun batang yang sudah lembek masih bisa dipakai?'
     answer: 'Bisa. Angin-anginkan sampai mengeras lagi, atau masukkan ke kantong sabun untuk dipakai langsung. Sisa kecilnya bisa dikumpulkan dan dipakai bersama di kantong sabun.'
 cover_source: '01-Produk/Lerak/foto/2022-01-30_1009_IMG_3313.HEIC'
+cover: 'eaa2e7fd-7e01-4d18-ab6d-38089d9c85d8.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '171802'
 ---
 
 Cara menyimpan sabun batang agar tidak lembek adalah menjaganya tetap kering di antara pemakaian. Letakkan sabun di tempat sabun yang berlubang atau gantung di kantong sabun supaya air bisa menetes, jauhkan dari cipratan pancuran, dan potong sabun besar menjadi beberapa bagian. Stok sabun yang belum dipakai sebaiknya disimpan di luar kamar mandi, di tempat sejuk dan kering.

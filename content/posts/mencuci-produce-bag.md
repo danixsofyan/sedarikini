@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana menyimpan produce bag setelah dicuci?'
     answer: 'Pastikan benar-benar kering, lipat, lalu masukkan ke totebag atau tas yang selalu dibawa supaya tidak lupa saat belanja.'
 cover_source: '01-Produk/Lainnya/foto/2026-02-08_0724_IMG_7754.JPG'
+cover: '9043180a-b24c-431b-be39-c3f5c5c62e88.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '163022'
 ---
 
 Mencuci _produce bag_ cukup dengan sabun dan air biasa, setiap beberapa kali pakai untuk sayur dan buah kering, atau segera setelah belanja bila kantong dipakai untuk bahan basah dan berbau. Kantong bekas daging atau ikan dibilas dengan air dingin, digosok sabun, dan dicuci terpisah. Kantong jaring dicuci dengan lembut atau di dalam _laundry net_. Setelah itu, jemur sampai benar-benar kering, lipat, dan simpan di tas yang selalu kamu bawa.

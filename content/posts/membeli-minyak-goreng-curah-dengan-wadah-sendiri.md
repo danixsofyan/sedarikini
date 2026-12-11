@@ -17,6 +17,10 @@ faq:
   - question: 'Apakah minyak curah selalu lebih murah?'
     answer: 'Tidak selalu. Bandingkan harga per liter atau per kilogram di tempatmu dengan minyak kemasan, karena harga bisa berbeda di setiap toko dan waktu.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-10-24_1632_IMG_5621.JPG'
+cover: '79d20505-7626-4f29-ac8b-7cda734944f1.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '77142'
 ---
 
 Membeli minyak goreng curah dengan wadah sendiri cukup mudah: bawa botol atau toples kaca yang bersih, kering, dan bertutup rapat, minta penjual menimbang wadah kosong lebih dulu, lalu bayar hanya untuk berat minyaknya. Di rumah, simpan minyak di tempat gelap dan sejuk, jauh dari kompor. Cara ini mengurangi sampah botol dan kemasan plastik, dan selisih harganya bisa kamu hitung sendiri dengan rumus sederhana di bawah.

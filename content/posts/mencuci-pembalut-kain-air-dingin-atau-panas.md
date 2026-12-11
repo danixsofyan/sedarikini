@@ -17,6 +17,10 @@ faq:
   - question: 'Apakah pembalut kain tetap bersih bila hanya dicuci dengan air dingin?'
     answer: 'Ya, bila dibilas sampai air bening, direndam bila perlu, dicuci dengan sabun yang cukup, dibilas tuntas, lalu dijemur sampai benar-benar kering, sebaiknya di bawah sinar matahari.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1128_IMG_8007.JPG'
+cover: '78989f62-0d2e-433b-8b79-e2655f596783.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '81912'
 ---
 
 Untuk mencuci pembalut kain, mulailah selalu dengan air dingin. Darah mengandung protein yang bisa menggumpal dan menempel lebih kuat di serat bila langsung terkena air panas. Setelah darah dibilas sampai air hampir bening, air hangat suam-suam kuku boleh dipakai saat mencuci dengan sabun. Hindari air yang sangat panas atau merebus pembalut karena dapat merusak lapisan antiairnya. Bila hanya ada air dingin, pembalut tetap bisa bersih.

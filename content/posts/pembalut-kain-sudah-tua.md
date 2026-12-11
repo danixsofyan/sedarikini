@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana membuang pembalut kain yang sudah rusak?'
     answer: 'Cuci dan keringkan dulu, lalu buang ke sampah residu. Bagian kain yang masih baik bisa dipotong menjadi lap kecil.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1211_IMG_8024.JPG'
+cover: '2671f9ea-e675-4281-b9b7-f3948a479071.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '66538'
 ---
 
 Pembalut kain sudah tua perlu diganti bila darah mulai tembus padahal pembalut belum penuh, lapisan antiair retak atau mengelupas, kancing longgar, kain menipis, atau bau tidak hilang meski sudah dicuci dengan benar. Pembalut yang masih bersih tetapi daya serapnya berkurang bisa dialihkan menjadi _pantyliner_ untuk hari sangat ringan, lap kecil, atau alas. Yang sudah rusak dicuci, dikeringkan, lalu dibuang ke sampah residu.

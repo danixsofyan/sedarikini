@@ -16,7 +16,6 @@ faq:
     answer: 'Tanyakan ke bank sampah atau pengepul di sekitarmu apakah mereka menerima karton minuman. Beberapa produsen dan komunitas juga membuka titik pengumpulan karton bekas.'
   - question: 'Apakah sedotan dari karton susu ikut disetor?'
     answer: 'Pisahkan sedotan dan bungkus plastiknya dari karton. Sedotan kecil sulit didaur ulang sehingga biasanya masuk sampah residu.'
-cover_source: '06-Sampah/Pilah sampah/foto/2026-03-11_1239_IMG_8614.JPG'
 ---
 
 Kemasan karton susu perlu dibilas, dikeringkan, dan dipipihkan sebelum disetor, karena kemasan ini bukan kertas biasa. Karton susu tersusun dari beberapa lapisan: kertas sebagai badan kemasan, plastik tipis yang menahan cairan, dan pada susu UHT biasanya juga lapisan aluminium. Pisahkan karton susu dari kertas dan kardus, lalu setor ke bank sampah atau pengepul yang menerima karton minuman. Tanyakan dulu karena tidak semua tempat menerimanya.

@@ -17,6 +17,10 @@ faq:
   - question: 'Ke mana menyetor sampah kertas dan kardus?'
     answer: 'Ke bank sampah, pengepul barang bekas, atau pemulung di sekitar rumah. Tanyakan dulu jenis kertas yang diterima dan apakah perlu dipisahkan antara kardus dan kertas lain.'
 cover_source: '06-Sampah/Pilah sampah/foto/2026-03-11_1317_IMG_8626.JPG'
+cover: '1928f27d-afbe-45f8-bc07-a84b8393258b.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '125496'
 ---
 
 Sampah kertas dan kardus sebaiknya disimpan dalam keadaan **bersih dan kering** sebelum disetor. Buka lipatan dasar kardus lalu pipihkan, lepas selotip dan sisa _styrofoam_, kemudian tumpuk dan ikat. Kertas HVS, koran, dan majalah dikumpulkan di kotak atau diikat terpisah. Kertas berminyak, basah, tisu bekas, dan kertas berlapis plastik dipisahkan karena biasanya ditolak. Simpan di tempat yang terlindung dari hujan, lalu setor ke bank sampah atau pengepul secara rutin.

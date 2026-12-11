@@ -15,6 +15,10 @@ faq:
   - question: 'Tanaman apa yang cocok ditanam di musim hujan?'
     answer: 'Tanaman yang tahan basah dan butuh banyak air, misalnya kangkung, singkong, talas, serai, dan kunyit. Sayuran daun yang mudah busuk sebaiknya diberi naungan atau ditanam di pot.'
 cover_source: '03-Kebun/Suasana kebun/foto/2025-11-16_0759_IMG_5209.JPG'
+cover: '4e2ad1b3-690c-4da1-aa2a-480f504c9e28.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '344662'
 ---
 
 Kebun rumah di musim hujan perlu dijaga dari dua masalah utama: air yang menggenang dan kelembapan yang berlebihan. Tinggikan bedeng dan buat saluran air di antaranya, lindungi bibit dengan naungan sederhana, tutup tanah dengan mulsa, serta pastikan atap dan alas kandang tetap kering. Pilih juga tanaman yang tahan basah supaya kebun tetap produktif sampai musim kemarau tiba.

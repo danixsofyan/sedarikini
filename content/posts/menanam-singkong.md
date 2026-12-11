@@ -15,6 +15,10 @@ faq:
   - question: 'Apakah singkong boleh dimakan mentah?'
     answer: 'Tidak. Umbi dan daun singkong harus dikupas atau dicuci, lalu dimasak sampai matang. Singkong yang terasa sangat pahit sebaiknya tidak dimakan.'
 cover_source: '03-Kebun/Panen/foto/2026-11-09_0919_IMG_E6207.JPG'
+cover: 'c96c5a93-c612-457b-ae05-8bb327abf384.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '189196'
 ---
 
 Menanam singkong di kebun rumah cukup mudah: ambil stek dari batang singkong yang sudah tua dan berkayu sepanjang sekitar 20–25 cm, tancapkan sepertiga bagiannya ke tanah gembur dengan mata tunas menghadap ke atas, beri jarak sekitar satu meter antartanaman, lalu siram sampai tunas tumbuh. Singkong umumnya dipanen setelah berbulan-bulan, bergantung pada varietasnya. Daun mudanya bisa dipetik lebih dulu, asalkan tanaman tidak digunduli.

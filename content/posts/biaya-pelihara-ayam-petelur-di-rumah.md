@@ -16,7 +16,6 @@ faq:
     answer: 'Bergantung pada jenis, umur, pakan, dan kondisi ayam. Ayam ras petelur pada masa produktif bisa bertelur hampir setiap hari, sedangkan ayam kampung bertelur lebih jarang. Catat hasilmu sendiri setiap hari.'
   - question: 'Kapan memelihara ayam petelur tidak menguntungkan?'
     answer: 'Saat ayam sudah tua dan jarang bertelur, pakan sepenuhnya dibeli dengan harga tinggi, banyak ayam sakit, atau telur sering rusak dan hilang. Dalam kondisi itu, biaya per butir bisa lebih mahal daripada harga telur di warung.'
-cover_source: '04-Ternak/Telur/foto/2025-07-18_0722_IMG_9665.JPG'
 ---
 
 Biaya pelihara ayam petelur di rumah terdiri atas dua bagian: modal awal untuk kandang, perlengkapan, dan ayam, lalu biaya rutin yang sebagian besar berupa pakan. Untuk tahu apakah hasilnya sepadan, jumlahkan biaya rutin sebulan ditambah modal yang dibagi ke beberapa bulan, lalu bagi dengan jumlah telur bulan itu. Hasilnya adalah harga per butir telur hasil sendiri, yang bisa kamu bandingkan dengan harga telur di warung terdekat.

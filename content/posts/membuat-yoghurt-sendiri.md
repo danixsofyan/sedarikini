@@ -17,6 +17,10 @@ faq:
   - question: 'Bisakah yoghurt buatan sendiri dipakai sebagai biang lagi?'
     answer: 'Bisa. Sisihkan dua sampai tiga sendok makan dari yoghurt yang masih segar untuk adonan berikutnya. Bila hasilnya mulai encer atau rasanya berubah, ganti dengan biang baru.'
 cover_source: '05-Dapur/Masak/foto/2026-10-01_1647_IMG_E5163.JPG'
+cover: '909a6e35-93c5-4351-84e3-0327b4449817.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '37050'
 ---
 
 Membuat yoghurt sendiri di rumah cukup dengan dua bahan: susu cair dan yoghurt tawar yang mengandung kultur hidup sebagai biang. Panaskan susu sampai hampir mendidih, dinginkan sampai hangat suam-suam kuku, campurkan biang, lalu diamkan di tempat hangat selama enam sampai dua belas jam. Hasilnya disimpan di toples kaca di kulkas, jadi tidak ada lagi tumpukan cup plastik kecil di tempat sampah.

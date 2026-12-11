@@ -17,6 +17,10 @@ faq:
   - question: 'Bolehkah memakai pemutih untuk noda kunyit?'
     answer: 'Hanya untuk kain putih yang labelnya mengizinkan pemutih, dan sebagai langkah terakhir. Untuk kain berwarna, pemutih bisa merusak warna kain.'
 cover_source: '03-Kebun/Panen/foto/2026-02-26_1247_IMG_8281.JPG'
+cover: '9b9b3fb2-8bdd-4582-a658-c3b31a0b17db.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '269852'
 ---
 
 Menghilangkan noda kunyit di kain paling mudah saat noda masih segar. Angkat sisa bumbu dengan sendok, bilas bagian bernoda dari balik kain dengan air dingin, gosok dengan sabun batang, lalu cuci seperti biasa. Bila sisa kuningnya masih terlihat, jemur kain di bawah sinar matahari dengan bagian bernoda menghadap ke atas, karena cahaya matahari membantu memudarkan pigmen kunyit. Ulangi pencucian bila perlu sebelum kain disetrika.

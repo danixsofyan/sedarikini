@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana mengecek kebocoran air di rumah?'
     answer: 'Tutup semua keran, lalu perhatikan meteran air atau pompa. Bila meteran tetap berputar atau pompa sering menyala sendiri, kemungkinan ada kebocoran di pipa, keran, atau tangki toilet.'
 cover_source: '03-Kebun/Kompos/foto/2026-11-09_0832_IMG_6191.JPG'
+cover: '41583448-388d-47b2-9bc4-ad539ad2c861.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '357324'
 ---
 
 Menghemat air di rumah paling terasa bila dimulai dari tempat yang paling banyak memakai air, yaitu kamar mandi, mencuci baju, dan mencuci piring. Mandi lebih singkat, cuci baju dengan muatan penuh, matikan keran saat menyabuni piring, dan pakai ulang air bilasan untuk menyiram tanaman atau toilet. Siram tanaman pada pagi atau sore hari, lalu cek kebocoran secara rutin karena tetesan kecil yang terus-menerus bisa membuang banyak air tanpa terasa.

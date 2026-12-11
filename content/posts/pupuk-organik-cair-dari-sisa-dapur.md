@@ -15,6 +15,10 @@ faq:
   - question: 'Apa yang dilakukan dengan ampas POC?'
     answer: 'Ampas padat bisa dimasukkan ke komposter, lubang biopori, atau ditimbun di tanah sebagai bahan kompos. Jangan dibuang ke saluran air.'
 cover_source: '03-Kebun/Kompos/foto/2026-11-09_0832_IMG_E6191.JPG'
+cover: '63eafa69-686e-48cf-96eb-24bd77f07cef.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '354464'
 ---
 
 Pupuk organik cair (POC) dari sisa dapur dibuat dengan memfermentasi sisa sayur dan buah bersama air dan sedikit gula dalam wadah tertutup. Setelah sekitar dua sampai empat minggu, cairannya disaring, lalu diencerkan dengan air sebelum disiramkan ke tanah di sekitar tanaman. Kuncinya ada pada bahan yang tepat, wadah yang bisa melepas gas, dan pengenceran yang cukup agar akar tidak terganggu.

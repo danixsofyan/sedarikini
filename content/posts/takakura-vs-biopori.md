@@ -17,6 +17,10 @@ faq:
   - question: 'Bisakah memakai takakura dan biopori bersamaan?'
     answer: 'Bisa. Misalnya, takakura untuk sisa dapur harian di dekat dapur, dan biopori untuk daun kering, rumput, dan sisa dapur saat keranjang sudah penuh.'
 cover_source: '03-Kebun/Kompos/foto/2023-01-08_0929_IMG_5168.HEIC'
+cover: '072097c3-404d-4fe3-bf9d-508624acf664.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '327980'
 ---
 
 Takakura cocok untuk rumah tanpa halaman karena berupa keranjang berisi kompos awal yang bisa diletakkan di teras, balkon, atau dapur. Biopori cocok untuk rumah yang punya tanah terbuka karena berupa lubang di tanah yang diisi sampah organik. Takakura perlu diaduk dan dijaga kelembapannya, sedangkan biopori cukup diisi dan ditutup. Bila halamanmu memungkinkan, keduanya bisa dipakai bersamaan.

@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana membagi waktu antara bekerja dan merawat kebun?'
     answer: 'Jadwalkan pekerjaan kebun di jeda yang tetap, misalnya pagi sebelum kerja dan sore setelahnya. Selama jam kerja, cukup catat pekerjaan kebun yang terlihat untuk dikerjakan nanti.'
 cover_source: '03-Kebun/Suasana kebun/foto/2025-08-23_0716_IMG_2339.JPG'
+cover: 'd64f1007-dd75-4625-9608-ddb53c82bf01.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '297258'
 ---
 
 Bekerja dari kebun bisa menyegarkan selama sudut kerjanya ditata dengan benar. Pilih tempat yang teduh dan tidak silau, siapkan meja dan kursi yang stabil, lindungi perangkat dari debu, embun, dan hujan, dan pastikan sinyal internet cukup kuat. Yang tidak kalah penting adalah batas waktu: kerjakan urusan kebun di jeda yang sudah dijadwalkan, bukan setiap kali melihat daun layu, supaya pekerjaan dan tanaman sama-sama terurus.

@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana jika tetangga mengeluh soal bau kandang ayam?'
     answer: 'Dengarkan keluhannya tanpa membela diri, tanyakan kapan bau paling terasa, lalu sampaikan langkah perbaikan yang akan kamu lakukan beserta waktunya. Setelah itu, tanyakan lagi apakah ada perubahan.'
 cover_source: '04-Ternak/Ayam/foto/2025-09-22_0821_IMG_3214.JPG'
+cover: '8958ba35-a94c-4083-833c-9ec80f3fe89c.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '373264'
 ---
 
 Kandang ayam bau hampir selalu berasal dari kotoran yang basah dan menumpuk, yang melepaskan bau amonia menyengat. Cara mengurangi baunya: jaga alas kandang tetap kering, angkat kotoran secara rutin, perbaiki tempat minum yang bocor, pastikan udara bisa mengalir, dan jangan memelihara ayam melebihi daya tampung kandang. Bicarakan juga rencanamu dengan tetangga sejak awal supaya keluhan bisa ditangani sebelum menjadi masalah.

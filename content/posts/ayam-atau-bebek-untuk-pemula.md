@@ -13,6 +13,10 @@ faq:
   - question: 'Bolehkah ayam dan bebek dipelihara bersama?'
     answer: 'Boleh, asalkan tempat tidurnya dipisah dan air minum bebek diletakkan jauh dari alas kandang ayam. Ayam butuh kandang kering dan tempat bertengger, sedangkan bebek tidur di lantai dan membuat area di sekitarnya basah.'
 cover_source: '04-Ternak/Ayam/foto/2026-10-28_0725_IMG_5733.JPG'
+cover: 'a14986d1-d8a1-4256-a39b-d59703ce9989.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '579946'
 ---
 
 Untuk pemula dengan halaman sempit, ayam umumnya lebih mudah dipelihara daripada bebek karena kandangnya tetap kering, kebutuhan airnya sedikit, dan perlengkapannya mudah didapat. Bebek juga tidak sulit dan cenderung tahan banting, tetapi butuh air jauh lebih banyak dan membuat area di sekitarnya basah, sehingga cocok bila kamu punya halaman yang boleh becek dan saluran pembuangan yang baik. Jumlah telur bergantung pada jenis, bukan semata pada ayam atau bebek.

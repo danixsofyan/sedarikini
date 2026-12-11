@@ -17,6 +17,10 @@ faq:
   - question: 'Kapan harus ke tenaga kesehatan?'
     answer: 'Bila gatal tidak hilang setelah kebiasaan diperbaiki, muncul ruam, luka, keputihan yang berubah warna atau berbau, rasa perih, atau demam. Jangan mengobati sendiri tanpa saran tenaga kesehatan.'
 cover_source: '02-Toko/Foto produk/foto/2025-07-17_1134_IMG_9618.JPG'
+cover: 'ebafc6df-9ac0-4441-9acc-1c9be12abd98.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '99298'
 ---
 
 Pembalut kain terasa gerah atau gatal biasanya disebabkan oleh hal yang bisa diperbaiki sendiri: pembalut dipakai terlalu lama, ada sisa sabun di kain, celana dalam terlalu ketat, atau pembalut belum kering sempurna. Periksa keempat hal itu satu per satu dan ubah satu kebiasaan dalam satu siklus supaya penyebabnya terlihat. Bila gatal tetap muncul, disertai ruam, perih, atau keputihan yang tidak biasa, periksakan diri ke tenaga kesehatan.

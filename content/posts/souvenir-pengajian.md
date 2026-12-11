@@ -16,6 +16,10 @@ faq:
   - question: 'Kapan sebaiknya memesan souvenir pengajian?'
     answer: 'Pesan sejauh mungkin sebelum acara, terutama untuk jumlah banyak atau menjelang Ramadan dan musim syukuran. Tanyakan waktu produksi dan pengiriman ke penjual sebelum memesan.'
 cover_source: '01-Produk/Hampers/foto/2022-01-25_1106_IMG_3196.HEIC'
+cover: 'd4e610eb-0b4c-44ea-88af-651b5bc351e3.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '265750'
 ---
 
 Souvenir pengajian dan syukuran yang berkesan adalah barang yang dipakai lagi setelah acara selesai, bukan pajangan yang akhirnya disimpan di laci. Mukena _travel_ dan sajadah lipat cocok karena dekat dengan ibadah, ringkas dibawa, dan berguna saat bepergian. Agar persiapannya lancar, tentukan anggaran per tamu, pilih kemasan yang sederhana, dan pesan jauh sebelum hari acara.

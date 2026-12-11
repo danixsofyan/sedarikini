@@ -16,7 +16,6 @@ faq:
     answer: 'Setiap setoran dicatat di buku besar pengurus dan di buku tabungan nasabah: tanggal, jenis sampah, berat, harga per kilogram, dan nilai rupiah. Saldo ditambah setiap setoran dan dikurangi saat ditarik.'
   - question: 'Apakah bank sampah harus punya gudang?'
     answer: 'Tidak harus pada awalnya. Sudut pos ronda, garasi relawan, atau ruang kosong yang beratap dan kering sudah cukup, asalkan sampah segera diambil pengepul sebelum menumpuk.'
-cover_source: '06-Sampah/Pilah sampah/foto/2025-07-05_0907_IMG_8790.JPG'
 ---
 
 Mendirikan bank sampah di RT bisa dimulai dengan sederhana: bentuk pengurus kecil berisi tiga sampai lima relawan, minta dukungan ketua RT, tentukan jenis sampah yang diterima, cari pengepul yang mau membeli secara rutin, lalu siapkan timbangan, buku tabungan, dan tempat penyimpanan yang kering. Warga menyetor sampah yang sudah dipilah dan bersih, pengurus menimbang dan mencatat nilainya, lalu hasil penjualan ke pengepul menjadi tabungan warga.

@@ -19,6 +19,10 @@ faq:
   - question: 'Berapa harga Eco Hampers Sedarikini?'
     answer: 'Eco Hampers untuk hari raya tersedia dalam empat pilihan: Quba (Rp59.000), Aqsa (Rp74.000), Nabawi (Rp105.000), dan Al Haram (Rp135.000). Tanyakan isi dan ketersediaannya sebelum memesan.'
 cover_source: '01-Produk/Hampers/foto/2022-01-25_1104_IMG_3191.HEIC'
+cover: '69bbb4c5-fb4d-4ba1-8bd8-1f6bac963ee7.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '111392'
 ---
 
 _Hampers_ Lebaran ramah lingkungan berisi barang yang benar-benar dipakai penerima, seperti kapas wajah kain, tisu kain, penutup mangkuk kain, atau perlengkapan ibadah, ditambah makanan awet secukupnya. Kemasannya bisa dipakai lagi, misalnya keranjang anyaman, kaleng, stoples kaca, atau kain pembungkus, tanpa plastik mika dan pengisi plastik. Pesan sejak awal Ramadan supaya isi dan pengirimannya tidak terburu-buru menjelang hari raya.

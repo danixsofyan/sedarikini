@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana supaya pembalut kain tidak bergeser saat banyak bergerak?'
     answer: 'Pakai celana dalam yang paling pas, tambahkan celana ketat atau legging di luar celana dalam, cek posisi pembalut sebelum beraktivitas, dan bawa pembalut cadangan di wet bag.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1213_IMG_8026.JPG'
+cover: '9e32b77a-cc34-4988-9cb5-f0a034c17edc.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '115560'
 ---
 
 Pembalut kain bergeser saat dipakai biasanya disebabkan oleh celana dalam yang longgar atau berbahan licin, pembalut yang tidak diletakkan tepat di tengah, kancing sayap yang belum terkunci rapat, atau ukuran pembalut yang tidak cocok dengan bentuk celana dalam. Solusinya adalah memakai celana dalam katun yang pas di badan, memasang pembalut di tengah bagian selangkangan, memastikan kancing berbunyi klik, dan memilih ukuran yang sesuai dengan aliran haid serta aktivitasmu.

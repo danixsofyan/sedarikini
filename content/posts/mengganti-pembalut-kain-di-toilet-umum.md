@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana jika toilet tidak punya tempat menggantung tas?'
     answer: 'Gantung tas di leher atau bahu, atau pakai tas kecil berisi perlengkapan haid saja supaya tidak perlu meletakkan apa pun di lantai yang basah.'
 cover_source: '01-Produk/Wet bag/foto/2026-11-08_0800_IMG_E6073.JPG'
+cover: 'd3ffc59f-c663-4f39-9462-f0590293aa1b.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '287348'
 ---
 
 Mengganti pembalut kain di toilet umum cukup cepat bila perlengkapannya sudah siap dalam satu tas kecil: pembalut bersih, _wet bag_, dan tisu atau sapu tangan. Lepaskan pembalut bekas, lipat dengan sisi bernoda di dalam, kancingkan, lalu masukkan ke _wet bag_. Setelah itu, pasang pembalut baru dan kancingkan sayapnya. Pembalut bekas tidak perlu dibilas di toilet; cukup cuci setibanya di rumah.

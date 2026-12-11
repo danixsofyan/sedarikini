@@ -14,7 +14,6 @@ faq:
     answer: 'Tidak selalu. Gratis ongkir sering mensyaratkan belanja minimal tertentu. Bila kamu menambah barang yang tidak dibutuhkan demi syarat itu, total pengeluaranmu justru naik.'
   - question: 'Bagaimana tahu promo belanja online benar-benar untung?'
     answer: 'Bandingkan total akhir yang dibayar, termasuk ongkos kirim dan biaya layanan, dengan harga barang yang sama di tempat lain atau di hari biasa. Promo hanya untung bila barangnya memang akan kamu beli.'
-cover_source: '02-Toko/Packing/foto/2022-04-25_1235_IMG_6415.HEIC'
 ---
 
 Belanja online hemat bukan soal mencari diskon terbesar, melainkan menahan pembayaran yang tidak direncanakan. Caranya: beri jeda 48 jam untuk barang yang bukan kebutuhan mendesak, rapikan keranjang secara berkala, hitung total akhir termasuk ongkos kirim dan biaya layanan, lalu ambil promo hanya untuk barang yang memang sudah ada di daftar belanjamu. Dengan begitu, aplikasi belanja tetap memudahkan tanpa membuat anggaran bocor.

@@ -16,6 +16,10 @@ faq:
   - question: 'Kapas kain bentuk apa yang cocok untuk menghapus kuteks?'
     answer: 'Bentuk kotak sedikit lebih mudah karena sudutnya bisa dipakai untuk tepi kuku. Namun kapas bulat yang dilipat dua juga bisa. Pakai satu kapas khusus untuk kuteks agar tidak tercampur dengan kapas wajah.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1237_IMG_8030.JPG'
+cover: 'fd0e0f50-e474-4559-8402-8db06e963f46.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '92750'
 ---
 
 Kapas kain bulat atau kotak sama-sama bisa dipakai untuk mengaplikasikan _toner_ dan membersihkan riasan, jadi bentuk tidak menentukan bersih atau tidaknya wajah. Perbedaannya ada pada hal kecil: kapas bulat pas di telapak tangan dan tepinya rata tanpa sudut, sedangkan kapas kotak punya sudut untuk area kecil dan mudah dilipat rapi. Yang lebih penting daripada bentuk adalah bahan, ketebalan, dan kerapian jahitan tepinya.

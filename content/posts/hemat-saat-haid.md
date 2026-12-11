@@ -15,6 +15,10 @@ faq:
   - question: 'Pengeluaran haid apa yang sebaiknya tidak dipangkas?'
     answer: 'Obat yang memang dibutuhkan, pemeriksaan ke dokter bila nyeri sangat berat atau haid sangat banyak, makanan bergizi, dan jumlah pembalut yang cukup supaya bisa mengganti tepat waktu.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1129_IMG_8008.JPG'
+cover: 'd7aac5f0-dc23-4c86-adec-c2bd28855fee.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '82846'
 ---
 
 Hemat saat haid dimulai dari mencatat semua pengeluaran yang muncul setiap siklus, lalu mengganti barang sekali pakai yang paling sering dibeli, seperti pembalut dan _pantyliner_, dengan versi kain yang bisa dicuci. Dengan asumsi pembalut sekali pakai sekitar Rp25.000 per siklus, pengeluarannya sekitar Rp300.000 per tahun, sedangkan pembalut kain dibeli sekali. Obat yang dibutuhkan, makanan bergizi, dan pemeriksaan ke dokter bila perlu sebaiknya tidak ikut dipangkas.

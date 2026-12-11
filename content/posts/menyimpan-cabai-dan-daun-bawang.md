@@ -16,6 +16,10 @@ faq:
   - question: 'Bisakah cabai dibekukan?'
     answer: 'Bisa. Cabai utuh atau yang sudah dihaluskan bisa disimpan di freezer dalam wadah tertutup. Teksturnya menjadi lebih lembek setelah dicairkan, tetapi tetap cocok untuk sambal dan tumisan.'
 cover_source: '03-Kebun/Panen/foto/2026-08-01_1023_IMG_3454.JPG'
+cover: 'ce254603-f64b-4c4f-a6de-c536b5332968.webp'
+cover_width: '1600'
+cover_height: '1200'
+cover_size: '96340'
 ---
 
 Cara menyimpan cabai dan daun bawang agar tidak cepat busuk adalah menjaganya tetap kering dan berudara. Pilah cabai lebih dulu, buang yang busuk, cabut tangkainya, lalu simpan tanpa dicuci di wadah beralas kain atau kantong kain di kulkas. Daun bawang dibungkus kain yang sedikit lembap, lalu disimpan di laci sayur. Cabai berlebih bisa dibekukan, sedangkan yang mulai layu bisa langsung diolah menjadi sambal.

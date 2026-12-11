@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana membuat kartu ucapan yang tidak menambah sampah?'
     answer: 'Pakai kertas polos tanpa laminasi atau lapisan plastik, ukuran kecil, dan desain sederhana. Kartu juga bisa dibuat dua fungsi, misalnya sebagai pembatas buku atau label isi hampers.'
 cover_source: '01-Produk/Hampers/foto/2022-02-10_1149_IMG_3681.HEIC'
+cover: '1a54e917-e76e-4303-86d5-084c973558ed.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '310506'
 ---
 
 Kata-kata kartu ucapan _hampers_ yang baik itu singkat dan personal: sapa penerima dengan namanya, sampaikan terima kasih atau ucapan sesuai momen dengan menyebut hal yang spesifik, lalu tutup dengan doa atau harapan dan nama pengirim. Dua sampai empat kalimat sudah cukup. Untuk klien, hindari bahasa promosi. Untuk rekan kerja dan keluarga, nada boleh lebih santai. Cetak kartu di kertas polos tanpa laminasi supaya tidak menambah sampah.

@@ -16,6 +16,10 @@ faq:
   - question: 'Lebih hemat beli paket atau satuan?'
     answer: 'Per lembar, isi 12 paling hemat, yaitu sekitar Rp5.000 per lembar termasuk pouch. Satuan cocok untuk menambah stok atau mengganti kapas yang hilang.'
 cover_source: '01-Produk/Hampers/foto/2022-01-25_1104_IMG_3192.HEIC'
+cover: '6468a804-bd02-4118-9c95-a70d3fc1adf4.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '145930'
 ---
 
 Paket kapas kain untuk pemula sebaiknya dipilih berdasarkan berapa kali kamu memakai kapas setiap hari. Isi 6 cocok bila kamu memakai kapas sekali atau dua kali sehari dan mencucinya setiap hari atau dua hari sekali. Isi 12 cocok bila kamu memakai kapas tiga kali sehari, malas mencuci terlalu sering, atau memakainya berdua. Di Sedarikini, isi 6 + _pouch_ seharga Rp35.000 dan isi 12 + _pouch_ Rp60.000.

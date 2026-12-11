@@ -17,6 +17,10 @@ faq:
   - question: 'Kapan perlu ke tenaga kesehatan soal siklus haid?'
     answer: 'Periksakan diri bila jarak antarhaid sering berubah jauh, haid berlangsung jauh lebih lama dari biasanya, sangat deras, terlambat lama padahal biasanya teratur, atau disertai nyeri hebat.'
 cover_source: '02-Toko/Foto produk/foto/2025-04-29_0840_IMG_5800.JPG'
+cover: '1b9e823c-8619-4256-96e3-10ab6c6ccf54.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '244928'
 ---
 
 Cara mencatat siklus haid cukup sederhana: tandai hari pertama haid, catat sampai hari keberapa haid berlangsung dan seberapa deras alirannya, lalu hitung jarak dari hari pertama haid ke hari pertama haid berikutnya. Setelah tiga sampai enam bulan, kamu akan melihat polanya sehingga bisa memperkirakan kapan haid berikutnya datang dan menyiapkan pembalut bersih beberapa hari sebelumnya.

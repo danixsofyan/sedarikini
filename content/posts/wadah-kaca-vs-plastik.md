@@ -17,6 +17,10 @@ faq:
   - question: 'Bolehkah wadah kaca dimasukkan ke freezer?'
     answer: 'Boleh bila wadahnya tahan suhu dingin. Sisakan ruang di atas karena makanan mengembang saat beku, dan jangan memindahkannya langsung dari freezer ke air panas atau oven panas.'
 cover_source: '05-Dapur/Masak/foto/2025-05-02_0932_IMG_5957.JPG'
+cover: '41954781-aab1-41fa-a15c-71bc684b2356.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '77042'
 ---
 
 Wadah kaca dan wadah plastik sama-sama bisa dipakai untuk menyimpan makanan, tetapi keunggulannya berbeda. Wadah kaca tidak menyerap bau dan noda, mudah dibersihkan, dan cocok untuk memanaskan ulang bila tahan panas. Wadah plastik lebih ringan, tidak mudah pecah, dan praktis dibawa bepergian. Pilih sesuai kebutuhan, panaskan makanan hanya di wadah yang diberi tanda aman, dan pakai wadah lama sampai benar-benar rusak sebelum membeli yang baru.

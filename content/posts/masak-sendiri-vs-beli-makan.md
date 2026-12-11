@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana memadukan masak sendiri dan beli makan?'
     answer: 'Masak lauk utama dalam jumlah besar dua sampai tiga kali seminggu, lalu beli lauk pelengkap atau makan di luar pada hari yang paling sibuk. Tetapkan batas anggaran untuk beli makan.'
 cover_source: '05-Dapur/Masak/foto/2026-08-27_1155_IMG_8210.HEIC'
+cover: '79c26aa0-ff39-48fd-8851-fdcdaa3eae25.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '192244'
 ---
 
 Masak sendiri biasanya lebih murah per porsi daripada beli makan, terutama untuk keluarga yang makan bersama setiap hari. Namun, selisihnya baru terlihat jujur setelah kamu menghitung semua komponen: bahan yang benar-benar terpakai, bumbu, gas, waktu, dan sisa makanan yang terbuang. Cara paling tepat adalah mencatat satu minggu, lalu membandingkan biaya per porsi dengan angka keluargamu sendiri, bukan angka orang lain.

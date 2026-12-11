@@ -18,6 +18,10 @@ faq:
   - question: 'Toner apa yang cocok dijadikan toner pad?'
     answer: 'Toner yang sudah cocok di kulitmu dan biasa dipakai dengan kapas. Hindari menjadikan toner asam sebagai toner pad buatan sendiri kecuali kemasannya menyatakan boleh, karena takarannya lebih sulit dikendalikan.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1244_IMG_8035.JPG'
+cover: 'f4c57e4e-0f84-4d29-a8a4-ee78738cbd6f.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '100712'
 ---
 
 Membuat _toner pad_ sendiri dari kapas kain cukup mudah: siapkan dua sampai empat kapas kain yang bersih dan kering, lembapkan dengan sedikit air lalu peras, susun di wadah kecil bertutup, dan teteskan _toner_ sampai kapas lembap merata tanpa menetes. Buat untuk pemakaian satu atau dua hari saja, ambil kapas dengan tangan bersih, lalu cuci wadahnya setiap kali isinya habis supaya tetap higienis.

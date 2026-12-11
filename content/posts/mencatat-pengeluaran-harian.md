@@ -16,7 +16,6 @@ faq:
     answer: 'Perlu, terutama di bulan-bulan pertama. Pengeluaran kecil seperti jajan, parkir, dan ongkos kirim sering menjadi bagian yang paling tidak terasa, padahal jumlahnya bisa besar bila dijumlahkan sebulan.'
   - question: 'Berapa banyak pos pengeluaran yang ideal?'
     answer: 'Cukup lima sampai delapan pos untuk awal, misalnya makan, transportasi, tagihan, kebutuhan rumah, anak, kesehatan, dan lain-lain. Pos yang terlalu banyak membuat mencatat terasa berat.'
-cover_source: '03-Kebun/Suasana kebun/foto/2025-08-11_0858_IMG_0736.JPG'
 ---
 
 Mencatat pengeluaran harian bisa bertahan lama bila caranya dibuat sesederhana mungkin: pilih satu alat yang selalu kamu bawa, catat setiap hari pada jam yang sama, tulis hanya tanggal, jumlah, dan pos pengeluaran, lalu kelompokkan ke lima sampai delapan pos saja. Di akhir bulan, jumlahkan tiap pos dan bandingkan dengan rencana. Catatan yang singkat tetapi rutin jauh lebih berguna daripada catatan lengkap yang berhenti di minggu kedua.

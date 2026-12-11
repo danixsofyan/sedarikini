@@ -15,6 +15,10 @@ faq:
   - question: 'Berapa telur per minggu yang wajar?'
     answer: 'Bergantung pada jenis dan umur ayam. Ayam ras petelur pada masa produktif bisa bertelur hampir setiap hari, sedangkan ayam kampung lebih jarang dan berhenti saat mengeram. Catat hasilmu sendiri.'
 cover_source: '04-Ternak/Ayam/foto/2026-03-17_0738_IMG_8857.JPG'
+cover: 'bb0b6595-abf2-4c62-a93c-08653c388970.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '321874'
 ---
 
 Ayam umumnya mulai bertelur sekitar umur lima sampai enam bulan. Ayam ras petelur biasanya lebih cepat, sekitar umur empat setengah sampai lima bulan, sedangkan ayam kampung bisa lebih lambat bergantung pada pakan, kesehatan, dan musim. Tanda ayam siap bertelur antara lain jengger yang membesar dan memerah, sering berjongkok, dan sering memeriksa sarang. Siapkan sarang sebelum telur pertama muncul.

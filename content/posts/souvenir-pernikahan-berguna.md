@@ -19,6 +19,10 @@ faq:
   - question: 'Kapan sebaiknya memesan souvenir pernikahan?'
     answer: 'Sejauh mungkin sebelum hari pernikahan, terutama untuk pesanan dalam jumlah besar. Lama produksi bergantung pada produk dan jumlahnya, jadi tanyakan jadwalnya saat konsultasi.'
 cover_source: '01-Produk/Lainnya/foto/2025-03-15_0000_055aed97-f032-44db-92f8-15262cb30742.JPG'
+cover: '0fd1307d-7f21-4c3e-9a13-b2ded00beda1.webp'
+cover_width: '1179'
+cover_height: '1153'
+cover_size: '190178'
 ---
 
 Souvenir pernikahan yang berguna adalah barang kecil yang benar-benar dipakai tamu dalam rutinitas hariannya, bukan pajangan yang akhirnya disimpan di laci lalu dibuang. Pilihan yang aman untuk banyak orang antara lain kapas wajah kain dengan _pouch_, tisu kain, _totebag_, dan tas kecil antiair. Tentukan anggaran per tamu dari total dana suvenir, tambahkan nama pengantin lewat kartu atau label, dan pesan jauh-jauh hari supaya produksinya tidak terburu-buru.

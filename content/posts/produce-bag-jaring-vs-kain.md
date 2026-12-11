@@ -19,6 +19,10 @@ faq:
   - question: 'Perlukah memiliki produce bag jaring dan kain sekaligus?'
     answer: 'Kalau kamu rutin belanja sayur sekaligus bahan curah, memiliki keduanya memudahkan. Mulai dari dua atau tiga kantong jaring dan satu atau dua kantong kain, lalu tambah sesuai kebutuhan.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-09-27_0000_IMG_4967.JPG'
+cover: '7ca0da6b-3515-4ff8-b072-176f9850abd0.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '194934'
 ---
 
 _Produce bag_ jaring vs kain bukan soal mana yang lebih baik, melainkan mana untuk apa. Kantong jaring cocok untuk sayur dan buah utuh yang perlu udara, misalnya tomat, jeruk, wortel, dan bawang, karena isinya terlihat dan cepat kering setelah dicuci. Kantong kain yang rapat cocok untuk bahan kecil dan curah, misalnya beras, kacang-kacangan, cabai, dan roti, karena butirannya tidak lolos. Kalau kamu sering belanja keduanya, memiliki dua jenis kantong paling praktis.

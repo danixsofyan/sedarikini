@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana membawa daging atau ikan tanpa kantong plastik?'
     answer: 'Bawa wadah bertutup rapat, misalnya wadah stainless atau kotak makan, lalu minta penjual memasukkan daging atau ikan langsung ke wadah. Letakkan wadah di bagian bawah tas supaya tetap tegak.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-09-26_2336_IMG_4965.JPG'
+cover: 'cc3950fb-3c28-4728-bd46-c15e249f4ab0.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '70044'
 ---
 
 Isi tas belanja ke pasar yang minim sampah cukup sederhana: satu _totebag_ atau keranjang besar, empat sampai enam kantong jaring untuk sayur dan buah, _produce bag_ kain untuk beras atau bahan kering, _mini produce bag_ untuk bumbu, wadah bertutup untuk daging dan ikan, serta wadah kecil untuk jajanan pasar. Susun dari daftar belanja, letakkan wadah berat di bawah, dan simpan semua bawaan di satu tempat dekat pintu supaya tidak terlupa.

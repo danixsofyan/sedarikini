@@ -15,6 +15,10 @@ faq:
   - question: 'Amankah berbagi akun langganan digital?'
     answer: 'Pakai fitur paket keluarga atau akun bersama yang resmi disediakan layanan. Jangan membagikan kata sandi utama ke banyak orang, dan aktifkan verifikasi dua langkah.'
 cover_source: '03-Kebun/Suasana kebun/foto/2025-09-22_0755_IMG_3208.JPG'
+cover: '56475fa3-ceed-4f5b-b747-8bba9ee2621a.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '355678'
 ---
 
 Langganan digital bulanan mudah menumpuk tanpa terasa karena nominalnya kecil dan dibayar otomatis. Cara merapikannya: data semua langganan yang aktif, catat kapan terakhir kali dipakai, lalu putus yang jarang dipakai atau fungsinya tumpang tindih. Langganan yang tetap dibutuhkan bisa dibagi lewat paket keluarga resmi, dan perpanjangan otomatis perlu dipantau supaya tidak ada tagihan yang lolos dari perhatian.

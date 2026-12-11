@@ -17,6 +17,10 @@ faq:
   - question: 'Apa alternatif beeswax wrap yang lebih mudah dicuci?'
     answer: 'Penutup mangkuk kain dengan karet di tepinya bisa dicuci biasa bersama cucian lain. Wadah bertutup dan piring yang ditelungkupkan di atas mangkuk juga bisa dipakai.'
 cover_source: '05-Dapur/Sisa dapur/foto/2026-11-10_1024_IMG_6229.JPG'
+cover: '0f36709e-599a-438a-8b2e-236e76988765.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '86588'
 ---
 
 _Beeswax wrap_ adalah lembaran kain katun yang dilapisi campuran lilin lebah, resin, dan minyak. Cara kerjanya sederhana: kehangatan tanganmu melunakkan lapisan lilin sehingga kain bisa ditekan dan menempel menutup mangkuk atau membungkus makanan, lalu mengeras kembali saat dingin. Kain ini bisa dipakai berulang, tetapi tidak tahan panas dan tidak bisa dicuci dengan air panas. Kalau kamu ingin penutup yang lebih mudah dicuci, penutup mangkuk kain bisa menjadi alternatif.

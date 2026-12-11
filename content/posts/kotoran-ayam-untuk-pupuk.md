@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana memakai pupuk kotoran ayam di bedeng?'
     answer: 'Taburkan lapisan tipis kompos matang di permukaan bedeng lalu campur dengan tanah, atau masukkan sedikit ke lubang tanam dan aduk dengan tanah. Mulailah dengan jumlah kecil karena pupuk kotoran ayam lebih pekat daripada kompos biasa.'
 cover_source: '03-Kebun/Kompos/foto/2026-03-11_1316_IMG_8618.JPG'
+cover: '7665d10e-b3e0-4815-a099-9882bf12b532.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '590436'
 ---
 
 Kotoran ayam untuk pupuk harus dikomposkan dulu sebelum dipakai. Campur kotoran ayam dengan bahan cokelat seperti sekam, serbuk gergaji, atau daun kering, jaga tumpukan tetap lembap, aduk secara berkala, lalu tunggu beberapa minggu sampai beberapa bulan sampai kompos berwarna gelap, remah, tidak panas lagi, dan berbau seperti tanah. Kotoran segar terlalu pekat sehingga bisa membakar akar tanaman, dan bisa membawa kuman serta biji gulma.

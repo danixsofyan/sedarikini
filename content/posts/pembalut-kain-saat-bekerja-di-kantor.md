@@ -18,6 +18,10 @@ faq:
   - question: 'Pembalut kain ukuran apa yang cocok untuk jam kantor?'
     answer: 'Ukuran day use 27 cm cocok untuk siang hari dengan aliran sedang. Untuk hari yang lebih deras atau rapat panjang, pakai ukuran 35 cm atau tambahkan insert.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1127_IMG_8005.JPG'
+cover: 'dbae2fce-c621-4ac2-954d-3cd0c93cc3ee.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '73076'
 ---
 
 Memakai pembalut kain saat bekerja di kantor ternyata praktis asalkan kamu menyiapkan tiga hal: dua sampai tiga pembalut cadangan, satu _wet bag_ untuk pembalut bekas, dan kebiasaan mengganti sebelum pembalut terlalu penuh. Di toilet, pembalut bekas tidak perlu dibilas; cukup dilipat, dikancingkan, lalu dimasukkan ke _wet bag_. Semua pembalut bekas dibilas dan dicuci begitu kamu sampai di rumah.

@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana menyesuaikan budget makan saat harga naik?'
     answer: 'Ganti bahan yang sedang mahal dengan pilihan setara, misalnya tempe, tahu, atau telur sebagai lauk, pilih sayur musiman, kurangi bahan terbuang, dan kurangi jajan sebelum mengurangi gizi.'
 cover_source: '05-Dapur/Masak/foto/2026-11-08_1613_IMG_E6171.JPG'
+cover: '7dae05fe-91f5-417e-95b1-1abb423baf78.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '135914'
 ---
 
 _Budget_ makan keluarga sebulan paling realistis dihitung dari catatan belanjamu sendiri, bukan dari angka rata-rata orang lain. Catat semua pengeluaran makan selama dua minggu, pisahkan belanja dapur, jajan, dan makan di luar, lalu jumlahkan dan kalikan kira-kira dua. Dari situ, hitung biaya per orang per hari, tambahkan cadangan kecil untuk kenaikan harga, dan pantau setiap minggu supaya anggaran tidak jebol di akhir bulan.

@@ -20,6 +20,10 @@ faq:
   - question: 'Bagaimana menyimpan kapas kain di kamar mandi yang lembap?'
     answer: 'Simpan kapas yang bersih dan kering di wadah tertutup di luar area yang terkena cipratan air. Kapas bekas pakai dibilas dan dijemur atau dimasukkan ke laundry net sampai jadwal mencuci.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_0000_HROZ8560.PNG'
+cover: '227e3558-08e9-4c65-a4b4-cb68e09c6aa2.webp'
+cover_width: '1024'
+cover_height: '1536'
+cover_size: '53248'
 ---
 
 Perlengkapan _skincare_ minim sampah tidak perlu dibeli sekaligus. Daftar awal yang realistis cukup berisi tiga barang: kapas wajah kain untuk _toner_ dan pembersih, _laundry net_ untuk mencucinya, dan kantong sabun bila kamu memakai sabun batang. Ganti barang lain, seperti kemasan isi ulang atau penghapus riasan khusus, saat stok lamamu habis. Dengan begitu, modal awalnya kecil dan tidak ada produk yang terbuang sia-sia.

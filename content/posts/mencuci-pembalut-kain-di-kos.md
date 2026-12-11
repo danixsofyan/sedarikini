@@ -16,6 +16,10 @@ faq:
   - question: 'Berapa pembalut kain yang cukup untuk anak kos?'
     answer: 'Bila mengganti tiga sampai empat kali sehari dan mencuci setiap hari, lima sampai tujuh pembalut biasanya cukup. Tambahkan cadangan bila kamar kos sulit mendapat angin atau sering hujan.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1128_IMG_8006.JPG'
+cover: '54a19fa7-483a-4790-82e6-47e7cc910423.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '79798'
 ---
 
 Mencuci pembalut kain di kos tidak harus repot. Bilas pembalut dengan air dingin di kamar mandi, rendam di wadah bertutup milikmu sendiri, cuci dengan sabun batang, lalu bilas sampai bersih. Jemur di kamar dekat jendela atau di gantungan berjepit kecil, dan simpan pembalut kotor di _wet bag_ bila belum sempat mencuci. Dengan perlengkapan sederhana, rutinitas ini hanya butuh beberapa menit sehari.

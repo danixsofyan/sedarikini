@@ -17,6 +17,10 @@ faq:
   - question: 'Kapan kapas kain yang kusam perlu diganti?'
     answer: 'Ganti bila kapas sudah tipis, berbulu berat, kaku meski sudah dibilas, berbau setelah dicuci, atau jahitan tepinya terlepas. Warna kusam saja belum tentu alasan untuk mengganti.'
 cover_source: '01-Produk/Hampers/foto/2022-01-25_1105_IMG_3195.HEIC'
+cover: 'a18f2103-777c-4557-a03e-4e7feae4a7c3.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '157448'
 ---
 
 Kapas kain menguning atau kusam biasanya bukan karena kotor dalam arti berbahaya, melainkan karena sisa minyak wajah, riasan, tabir surya, dan sabun yang menumpuk di serat. Cara mencerahkannya cukup sederhana: rendam di air sabun, cuci ulang dengan teliti, bilas sampai air bening, lalu jemur di bawah sinar matahari pagi. Bila kapas tetap berbau atau seratnya sudah rusak, saatnya diganti.

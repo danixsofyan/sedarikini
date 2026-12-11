@@ -16,6 +16,10 @@ faq:
   - question: 'Bisakah air bilasan piring dipakai lagi?'
     answer: 'Air bilasan terakhir yang hanya sedikit bersabun bisa dipakai untuk merendam panci berikutnya, membersihkan lantai teras, atau menggelontor toilet. Jangan pakai untuk menyiram sayur yang akan dimakan mentah.'
 cover_source: '05-Dapur/Masak/foto/2026-09-30_0946_IMG_5110.JPG'
+cover: 'eb5bb104-5bf0-427a-a931-17e7ede2db59.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '125424'
 ---
 
 Mencuci piring hemat air bergantung pada urutan. Buang sisa makanan lebih dulu, rendam alat yang lengket, lalu cuci dengan dua baskom: satu berisi air sabun untuk menggosok dan satu berisi air bersih untuk bilasan pertama. Mulai dari gelas dan sendok, lanjut ke piring dan mangkuk, terakhir panci dan wajan. Keran hanya dibuka untuk bilasan akhir, bukan dibiarkan mengalir selama menggosok.

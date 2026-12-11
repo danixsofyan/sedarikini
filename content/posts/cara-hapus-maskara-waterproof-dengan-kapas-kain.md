@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana menghilangkan noda hitam maskara di kapas kain?'
     answer: 'Bilas dengan air hangat, gosok dengan sabun batang sampai berbusa, kucek perlahan, lalu bilas dan jemur di bawah matahari. Noda samar yang tersisa tidak memengaruhi fungsi kapas.'
 cover_source: '02-Toko/Foto produk/foto/2025-07-10_0933_IMG_9120.jpg'
+cover: 'b3d15446-732c-4195-a708-700a546cb2b0.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '68852'
 ---
 
 Cara hapus maskara _waterproof_ dengan kapas kain adalah membasahi kapas dengan pembersih berbasis minyak atau pembersih mata dua fase, menempelkannya di kelopak mata yang terpejam selama beberapa saat sampai maskara larut, lalu mengusapnya perlahan ke bawah searah tumbuhnya bulu mata. Jangan menggosok. Sisa maskara di bulu mata bawah bisa diangkat dengan ujung kapas yang dilipat. Setelah itu, lanjutkan membersihkan wajah seperti biasa.

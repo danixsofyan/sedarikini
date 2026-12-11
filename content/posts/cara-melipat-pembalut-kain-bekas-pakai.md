@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana jika pembalut kain tidak punya kancing?'
     answer: 'Lipat tiga seperti biasa, lalu gulung dan masukkan ke kantong kecil di dalam wet bag supaya lipatannya tidak terbuka.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1212_IMG_8025.JPG'
+cover: '52c80bad-fb9f-43fc-8780-fa369ff7d537.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '53826'
 ---
 
 Cara melipat pembalut kain bekas pakai cukup sederhana: buka kancing sayap, lipat bagian depan dan belakang ke tengah sehingga sisi yang kotor berada di dalam, lalu kancingkan lagi sayapnya mengelilingi lipatan. Simpan lipatan itu di _wet bag_ yang tertutup rapat, kemudian bilas dengan air dingin begitu kamu sampai di rumah, sebaiknya pada hari yang sama.

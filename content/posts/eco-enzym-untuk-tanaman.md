@@ -17,6 +17,10 @@ faq:
   - question: 'Apa yang terjadi jika eco enzym terlalu pekat?'
     answer: 'Eco enzym bersifat asam. Larutan yang terlalu pekat bisa membuat daun atau akar tanaman muda tampak layu atau terbakar di tepinya. Bila itu terjadi, siram media dengan air biasa dan encerkan lebih banyak di pemakaian berikutnya.'
 cover_source: '03-Kebun/Kompos/foto/2026-11-09_0833_IMG_6197.JPG'
+cover: '37f3eaeb-e50e-4154-9f80-d35f489275d3.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '311438'
 ---
 
 Eco enzym untuk tanaman selalu dipakai dalam bentuk **encer**. Tidak ada takaran baku yang disepakati, jadi mulailah dari jumlah kecil, misalnya sekitar satu sendok makan eco enzym untuk satu ember air, lalu siramkan ke media tanam, bukan ke daun yang sedang terik. Pakai sesekali sebagai pengganti satu kali siram air biasa, amati reaksi tanaman, dan tetap beri pupuk atau kompos karena eco enzym bukan pengganti pupuk.

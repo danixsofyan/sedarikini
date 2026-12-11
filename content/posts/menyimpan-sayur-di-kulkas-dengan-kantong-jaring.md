@@ -18,6 +18,10 @@ faq:
   - question: 'Di rak mana sayur sebaiknya disimpan?'
     answer: 'Laci sayur di bagian bawah kulkas paling cocok karena suhunya stabil dan lebih lembap. Jauhkan sayur dari buah yang cepat matang seperti pisang dan apel.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-07-18_0816_IMG_E3100.JPG'
+cover: 'fab6fba9-ccf8-4658-8364-43cfbb0ac9f1.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '251154'
 ---
 
 Menyimpan sayur di kulkas dengan kantong jaring paling cocok untuk sayur yang butuh aliran udara, seperti wortel, buncis, kacang panjang, kol, dan brokoli. Simpan sayur dalam keadaan kering tanpa dicuci, buang tanah dan daun yang rusak, lalu letakkan kantong di laci sayur di bagian bawah kulkas. Untuk sayur daun yang mudah layu, bungkus dulu dengan kain bersih yang sedikit lembap sebelum dimasukkan ke kantong jaring.

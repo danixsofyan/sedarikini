@@ -15,6 +15,10 @@ faq:
   - question: 'Mengapa daun pakcoy berlubang?'
     answer: 'Daun berlubang biasanya karena ulat atau kumbang kecil yang memakan daun. Periksa bagian bawah daun setiap pagi, ambil ulat dengan tangan, dan tutup tanaman dengan kain kasa bila serangan sering terjadi.'
 cover_source: '03-Kebun/Panen/foto/2023-02-12_1224_IMG_6002.HEIC'
+cover: '19cb1faf-af8a-4281-bf49-0ac120d45496.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '205828'
 ---
 
 Menanam pakcoy di pot cocok untuk pemula karena tanamannya cepat tumbuh dan tidak butuh lahan luas. Siapkan pot berdiameter sekitar 20–25 cm yang berlubang di bawah, isi dengan media gembur dari campuran tanah, kompos, dan sekam, tanam satu bibit per pot, siram pagi atau sore, dan lindungi daunnya dari ulat. Pakcoy umumnya bisa dipanen sekitar satu bulan setelah pindah tanam, bergantung pada varietas dan cuaca.

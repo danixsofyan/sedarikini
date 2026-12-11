@@ -16,6 +16,10 @@ faq:
   - question: 'Bolehkah beras disimpan terus di kantong kain?'
     answer: 'Untuk beberapa hari boleh, asalkan di tempat kering. Untuk penyimpanan lebih lama, pindahkan ke wadah tertutup rapat supaya terlindung dari kutu, semut, dan udara lembap.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-02-08_0725_IMG_7757.JPG'
+cover: 'e9e18ce4-42a0-4419-85c7-205170941e3f.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '155140'
 ---
 
 Membeli beras dengan kantong kain sendiri bisa dilakukan di toko beras, kios beras di pasar, atau toko curah. Bawa kantong kain bertenun rapat dengan tali penutup, minta penjual menimbang kantong kosong lebih dulu, lalu isi beras sesuai kebutuhan. Sesampainya di rumah, pindahkan beras ke wadah tertutup rapat dan cuci kantongnya sesekali. Cara ini mengurangi karung atau kantong plastik yang menumpuk setiap kali membeli beras.

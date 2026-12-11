@@ -15,6 +15,10 @@ faq:
   - question: 'Apakah telur dari air kapur bisa dimasak seperti biasa?'
     answer: 'Bisa. Bilas cangkangnya, pecahkan satu per satu di mangkuk terpisah, dan pastikan tidak berbau sebelum dicampur ke masakan. Masak telur sampai matang.'
 cover_source: '04-Ternak/Telur/foto/2026-03-06_1044_IMG_8489.JPG'
+cover: 'b31417ab-4763-4087-8b83-d41ba5ffb22a.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '89290'
 ---
 
 Mengawetkan telur dengan air kapur dilakukan dengan merendam telur utuh yang bersih, tidak retak, dan tidak dicuci di dalam larutan kapur sirih (kalsium hidroksida) dalam wadah tertutup. Larutan ini membantu menutup pori-pori cangkang sehingga udara dan kuman sulit masuk. Cara ini berguna saat ayam di rumah sedang rajin bertelur dan hasilnya lebih banyak dari kebutuhan harian. Sebelum dipakai, telur dibilas, dipecahkan satu per satu, dan dicek baunya.

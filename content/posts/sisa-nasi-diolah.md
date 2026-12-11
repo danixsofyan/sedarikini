@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana tahu nasi sudah basi?'
     answer: 'Nasi basi biasanya berbau asam, berlendir, berair, atau berubah warna. Bila ada salah satu tanda itu, jangan diolah untuk dimakan. Masukkan ke kompos atau berikan ke ternak bila memungkinkan.'
 cover_source: '05-Dapur/Masak/foto/2026-11-08_1613_IMG_6171.JPG'
+cover: '3ac22d13-9464-452f-986a-c5ce9aae2618.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '169856'
 ---
 
 Sisa nasi tidak perlu dibuang selama disimpan dengan benar. Dinginkan nasi secepatnya, simpan di wadah tertutup di kulkas, lalu habiskan dalam satu sampai dua hari sebagai nasi goreng, bubur, nasi tim, atau nasi bakar. Kalau tidak akan dimakan dalam waktu dekat, bekukan per porsi. Nasi yang sudah berbau asam atau berlendir jangan diolah lagi, tetapi masih bisa masuk kompos.

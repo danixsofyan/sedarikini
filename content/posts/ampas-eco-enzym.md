@@ -17,6 +17,10 @@ faq:
   - question: 'Berapa lama ampas eco enzym bisa disimpan?'
     answer: 'Sebaiknya dipakai dalam beberapa hari. Simpan di wadah bertutup di tempat teduh, lalu segera masukkan ke kompos, biopori, atau fermentasi baru.'
 cover_source: '03-Kebun/Kompos/foto/2026-11-09_0831_IMG_E6188.JPG'
+cover: '3cedf9c1-78e8-4ed0-8eb7-ab2acb96336f.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '422996'
 ---
 
 Ampas eco enzym adalah sisa potongan kulit buah dan sayur yang tertinggal setelah cairan eco enzym disaring saat panen. Ampas ini masih berguna: sebagian bisa dicampur ke pembuatan eco enzym berikutnya, dimasukkan ke tumpukan kompos atau lubang biopori, atau dikubur di tanah kebun, tidak ditaruh di permukaan pot. Simpan sementara di wadah bertutup dan pakai dalam beberapa hari supaya tidak berbau atau mengundang lalat.

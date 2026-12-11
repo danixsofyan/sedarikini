@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana supaya tumbler tidak bau?'
     answer: 'Cuci setiap hari dengan sabun dan sikat botol, bersihkan karet tutupnya, lalu keringkan dalam keadaan terbuka. Jangan menyimpan minuman manis atau susu terlalu lama di dalamnya.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-10-02_1011_IMG_E5177.JPG'
+cover: 'b9712be9-f67c-4d70-97fc-b4f1522cc1e0.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '151978'
 ---
 
 Membawa tumbler setiap hari bisa menghemat uang yang biasanya habis untuk air dan minuman kemasan, tetapi besarnya hemat bergantung pada kebiasaanmu. Cara menghitungnya sederhana: catat pengeluaran minuman selama satu minggu, kalikan empat untuk mendapat angka sebulan, lalu kurangi biaya mengisi ulang di rumah. Bagi harga tumbler dengan selisih per hari untuk mengetahui kapan tumbler balik modal. Setelah itu, setiap hari berikutnya adalah hemat bersih.

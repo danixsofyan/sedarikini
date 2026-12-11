@@ -14,7 +14,6 @@ faq:
     answer: 'Tidak perlu. Wadah yang tertutup tetapi masih ada sirkulasi udara, seperti pouch kain atau toples dengan tutup longgar, lebih baik karena sisa kelembapan tidak terperangkap.'
   - question: 'Berapa lama kapas kain bersih bisa disimpan?'
     answer: 'Selama benar-benar kering dan disimpan di tempat kering, kapas kain bisa disimpan berbulan-bulan. Bila tercium bau apak atau terasa lembap, cuci dan jemur ulang sebelum dipakai.'
-cover_source: '02-Toko/Foto produk/foto/2021-08-23_2135_99d5af7a-3912-4367-8301-0f8a4cfd8202.JPG'
 ---
 
 Cara menyimpan kapas kain bersih agar tetap higienis cukup sederhana: pastikan kapas benar-benar kering setelah dijemur, simpan di wadah tertutup yang masih punya sirkulasi udara, letakkan di tempat kering seperti meja rias atau laci, dan pisahkan wadah kapas bersih dari wadah kapas kotor. Kapas yang lembap saat disimpan adalah penyebab utama bau apak, jadi langkah kering inilah yang paling penting.

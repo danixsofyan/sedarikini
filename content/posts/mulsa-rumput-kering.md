@@ -17,6 +17,10 @@ faq:
   - question: 'Apa kekurangan mulsa organik?'
     answer: 'Mulsa organik perlu ditambah secara berkala karena terurai, bisa menjadi tempat bersembunyi siput atau serangga, dan bisa membawa biji gulma bila rumputnya sudah berbunga.'
 cover_source: '03-Kebun/Suasana kebun/foto/2025-07-04_1006_IMG_8741.JPG'
+cover: 'af966b01-20fe-4733-a020-3199003ccdcc.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '671692'
 ---
 
 Mulsa rumput kering adalah lapisan rumput, jerami, atau daun kering yang ditebar di atas bedeng untuk menutup permukaan tanah. Lapisan ini menahan air agar tanah tidak cepat kering, menekan gulma, menjaga suhu tanah lebih stabil, dan perlahan terurai menjadi bahan organik. Pasang setebal beberapa sentimeter, sisakan jarak di sekitar pangkal batang, lalu tambah lagi setiap kali lapisannya menipis.

@@ -17,6 +17,10 @@ faq:
   - question: 'Bolehkah sambal dibekukan?'
     answer: 'Boleh. Bagi sambal matang ke dalam porsi kecil di wadah tahan beku, lalu ambil satu porsi setiap kali dibutuhkan. Cara ini membuat stok bertahan lebih lama.'
 cover_source: '05-Dapur/Masak/foto/2025-05-09_0816_IMG_6202.JPG'
+cover: '32c68d43-e8a4-4333-8cec-de52af65e093.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '115820'
 ---
 
 Membuat stok sambal sendiri paling awet bila sambalnya dimasak sampai matang dengan minyak, lalu disimpan di toples kaca yang sudah disterilkan. Tuang sambal selagi hangat sampai hampir penuh, tutup rapat, dan simpan di kulkas setelah dingin. Ambil selalu dengan sendok yang bersih dan kering. Dengan cara ini, sambal matang umumnya tahan sekitar satu sampai dua minggu, sedangkan porsi yang dibekukan bisa bertahan lebih lama.

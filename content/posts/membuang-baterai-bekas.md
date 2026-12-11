@@ -16,7 +16,6 @@ faq:
     answer: 'Hentikan pemakaian dan jangan mengisi dayanya. Jangan ditusuk, ditekan, atau dipotong. Letakkan di wadah tahan api seperti kaleng atau wadah keramik berisi pasir, jauh dari benda mudah terbakar, lalu segera serahkan ke titik pengumpulan atau pusat servis.'
   - question: 'Apakah baterai isi ulang lebih ramah lingkungan?'
     answer: 'Untuk barang yang sering dipakai, baterai isi ulang biasanya menghasilkan jauh lebih sedikit sampah karena satu baterai bisa diisi berkali-kali. Pada akhirnya baterai isi ulang tetap harus dibuang di titik pengumpulan.'
-cover_source: '06-Sampah/Pilah sampah/foto/2026-10-03_1824_IMG_8659.HEIC'
 ---
 
 Cara membuang baterai bekas dengan aman: jangan campurkan dengan sampah dapur atau plastik. Tutup kedua kutubnya dengan selotip, simpan di wadah kering yang tidak terbuat dari logam, lalu serahkan ke titik pengumpulan sampah elektronik, _drop box_ baterai di gerai tertentu, atau program pengumpulan dari pemerintah daerah. Baterai yang menggembung perlu ditangani lebih hati-hati karena bisa panas dan terbakar.

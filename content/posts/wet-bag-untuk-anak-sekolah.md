@@ -18,6 +18,10 @@ faq:
   - question: 'Berapa lama baju basah boleh disimpan di wet bag?'
     answer: 'Sebaiknya dikeluarkan dan dicuci begitu anak sampai di rumah. Baju basah yang tertutup berhari-hari mudah berbau apek.'
 cover_source: '01-Produk/Wet bag/foto/2026-07-16_1029_IWHI2853.JPG'
+cover: '80fa26f4-3e13-4631-baa3-8d1c64aec9c8.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '192524'
 ---
 
 _Wet bag_ untuk anak sekolah berguna untuk dua hal: membawa baju ganti yang bersih, lalu menyimpan baju basah atau kotor supaya buku dan isi tas tetap kering. Kantong ini terpakai saat pelajaran olahraga, berenang, bermain air, hujan, atau ketika anak yang lebih kecil mengompol. Pilih ukuran yang muat di tas sekolah, beri nama yang jelas, dan ajari anak memasukkan baju kotor lalu menutup ritsletingnya sampai rapat.

@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana menyimpan kulit buah sebelum diolah?'
     answer: 'Simpan di wadah tertutup di kulkas bila akan diolah dalam satu sampai dua hari. Untuk eco enzym atau kaldu, kulit bisa dikumpulkan di freezer sampai cukup banyak.'
 cover_source: '04-Ternak/Ayam/foto/2026-09-30_1532_IMG_E5133.JPG'
+cover: 'd34b9aed-6756-40df-973d-9a6704ed8430.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '467370'
 ---
 
 Memanfaatkan kulit buah bisa dilakukan dengan enam cara sederhana di rumah: menjadikannya pengharum ruangan, bahan eco enzym, pakan tambahan ternak, kompos, bahan masakan, dan pembersih alami. Kulit jeruk cocok untuk pengharum dan pembersih, kulit nanas untuk eco enzym, kulit mangga dan semangka untuk ayam, sedangkan sisanya bisa dikompos. Dengan begitu, hampir tidak ada kulit buah yang perlu berakhir di tempat sampah.

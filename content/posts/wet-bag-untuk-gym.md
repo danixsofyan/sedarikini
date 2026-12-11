@@ -16,6 +16,10 @@ faq:
   - question: 'Bagaimana mencuci wet bag bekas baju gym?'
     answer: 'Balik bagian dalamnya, cuci dengan sabun dan air dingin atau suam-suam kuku, kucek perlahan, lalu jemur di tempat teduh sampai kering. Jangan disetrika dan jangan dikucek terlalu keras agar lapisan antiairnya awet.'
 cover_source: '01-Produk/Wet bag/foto/2026-11-08_0801_IMG_E6076.JPG'
+cover: '8d530811-baab-41de-9d52-8d2d6a1d91ef.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '233428'
 ---
 
 _Wet bag_ untuk _gym_ adalah tas berlapis antiair untuk menampung baju keringat, handuk, dan baju renang setelah olahraga, sehingga isi tas lain seperti dompet, ponsel, dan baju ganti tetap kering. Gunakan satu sekat untuk barang bersih dan satu sekat untuk barang kotor, lalu kosongkan begitu sampai di rumah. Ukuran _large_ cocok untuk satu set baju olahraga dan handuk kecil, sedangkan ukuran _small_ untuk pakaian dalam dan kaus kaki.

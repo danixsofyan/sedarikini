@@ -17,6 +17,10 @@ faq:
   - question: 'Apa pengganti sekam untuk alas kandang?'
     answer: 'Jerami kering, daun kering yang dicacah, rumput kering, atau serbuk gergaji dari kayu yang tidak dicat atau diawetkan bisa dipakai. Pilih yang kering dan tidak berjamur.'
 cover_source: '04-Ternak/Ayam/foto/2026-11-08_1119_IMG_9506.JPG'
+cover: '27495efd-9407-42f7-ba05-87cc36948be0.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '357386'
 ---
 
 Sekam padi cocok untuk alas kandang ayam karena murah, ringan, menyerap kelembapan, dan mudah diolah menjadi kompos. Tabur sekam beberapa sentimeter di lantai kandang, ambil bagian yang basah atau menggumpal secepatnya, lalu ganti seluruhnya saat bau amonia mulai menyengat. Sekam bekas yang bercampur kotoran bisa dikomposkan dan menjadi pupuk yang baik untuk kebun rumah.

@@ -15,7 +15,6 @@ faq:
     answer: 'Lipat setiap kantong menjadi segitiga atau gulungan kecil, lalu simpan di satu wadah atau kotak tisu bekas. Batasi jumlahnya sesuai ukuran wadah.'
   - question: 'Kapan kantong plastik bekas sebaiknya tidak dipakai lagi?'
     answer: 'Bila sudah sobek, berlubang, lengket, berbau, atau pernah dipakai untuk daging mentah dan bahan kimia. Kantong seperti ini lebih baik dipilah sebagai sampah.'
-cover_source: '06-Sampah/Pilah sampah/foto/2025-07-05_0905_IMG_8784.JPG'
 ---
 
 Kantong plastik bekas di rumah sebaiknya dipakai ulang sampai benar-benar tidak layak, lalu disetor ke tempat yang menerimanya. Pakai lagi untuk melapisi tempat sampah, membungkus barang basah, atau belanja berikutnya. Simpan dengan dilipat kecil di satu wadah supaya tidak menumpuk. Bila sudah sobek atau kotor, bersihkan yang masih bisa dibersihkan dan tanyakan ke bank sampah terdekat apakah mereka menerima kantong plastik.

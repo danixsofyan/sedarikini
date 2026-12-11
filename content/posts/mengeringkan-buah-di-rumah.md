@@ -17,6 +17,10 @@ faq:
   - question: 'Berapa lama buah kering bisa disimpan?'
     answer: 'Buah yang benar-benar kering dan disimpan di wadah kedap udara di tempat sejuk bisa bertahan beberapa minggu. Buang bila muncul jamur, bau asam, atau tekstur kembali lembek.'
 cover_source: '05-Dapur/Masak/foto/2026-09-27_1119_IMG_E4979.JPG'
+cover: 'e6bd0a73-b7ec-492e-bd60-8b6706963715.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '217114'
 ---
 
 Mengeringkan buah di rumah bisa dilakukan tanpa alat khusus, cukup dengan sinar matahari atau oven bersuhu rendah. Pilih buah yang matang tetapi masih padat, cuci dan potong tipis dengan ketebalan seragam, tata di atas alas bersih tanpa saling menumpuk, lalu tutup dengan kain kasa agar aman dari lalat. Jemur beberapa hari cerah sampai buah terasa liat, lalu simpan di wadah kedap udara.

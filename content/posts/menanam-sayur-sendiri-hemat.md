@@ -17,6 +17,10 @@ faq:
   - question: 'Apa manfaat berkebun selain hemat uang?'
     answer: 'Sayur lebih segar, kamu tahu cara menanamnya, sisa dapur bisa diolah menjadi kompos, dan berkebun bisa menjadi kegiatan bersama keluarga.'
 cover_source: '03-Kebun/Panen/foto/2026-07-31_0717_IMG_3399.JPG'
+cover: 'b1ee65ae-5844-405e-9013-762819d32b5d.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '247304'
 ---
 
 Menanam sayur sendiri bisa benar-benar hemat, tetapi tidak otomatis. Kebun rumah menguntungkan bila modal awal dibuat sederhana, sayur yang ditanam adalah sayur yang memang sering kamu masak, dan tanaman dirawat rutin sampai panen. Sebaliknya, pot mahal, benih yang tidak tumbuh, dan sayur yang jarang dimakan membuat biaya kebun mudah melebihi harga sayur di pasar. Cara paling jujur untuk tahu adalah mencatat biaya dan hasil panen.

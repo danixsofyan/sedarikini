@@ -16,7 +16,6 @@ faq:
     answer: 'Cari titik pengumpulan dari pemerintah daerah atau dinas lingkungan hidup di kotamu, drop box sampah elektronik di toko atau gerai tertentu, program tukar tambah, atau komunitas dan bank sampah yang menerima elektronik. Tanyakan dulu jenis barang yang diterima.'
   - question: 'Bagaimana menghapus data sebelum menyerahkan ponsel bekas?'
     answer: 'Cadangkan data, keluar dari semua akun, cabut kartu SIM dan kartu memori, lalu lakukan pengaturan ulang pabrik. Pastikan ponsel tidak lagi terhubung ke akunmu sebelum diserahkan.'
-cover_source: '06-Sampah/Pilah sampah/foto/2026-10-03_1824_IMG_8656.HEIC'
 ---
 
 Sampah elektronik, seperti ponsel, kabel, pengisi daya, baterai, lampu, dan peralatan listrik rusak, tidak boleh dibuang bersama sampah rumah tangga biasa. Kumpulkan terpisah di satu wadah di rumah, lalu serahkan ke titik pengumpulan resmi dari pemerintah daerah, _drop box_ sampah elektronik di toko atau gerai tertentu, program tukar tambah, atau komunitas yang menerima elektronik. Sebelum menyerahkan ponsel atau laptop, cadangkan dan hapus datamu lebih dulu.

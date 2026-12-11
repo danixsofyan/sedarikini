@@ -17,6 +17,10 @@ faq:
   - question: 'Apakah tisu wajah kain cocok saat pilek?'
     answer: 'Bisa, tetapi siapkan lebih banyak lembar dan cuci setiap hari. Saat flu berat, sebagian orang tetap memilih tisu sekali pakai agar kain tidak menumpuk dengan kotoran.'
 cover_source: '01-Produk/Tisu kain/foto/2026-02-21_1128_IMG_8168.JPG'
+cover: '2eefebe3-cca9-4bea-b9eb-8bcd2df9d62d.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '445358'
 ---
 
 Tisu wajah kain adalah lembaran kain lembut yang dipakai berulang sebagai pengganti tisu untuk mengelap wajah, tangan, keringat, atau mulut setelah makan. Cara pakainya sederhana: pakai satu lembar, taruh yang sudah kotor di wadah terpisah, cuci bersama pakaian lain, lalu jemur sampai benar-benar kering sebelum disimpan lagi. Untuk satu orang, enam lembar biasanya cukup untuk bergantian. Dengan kebiasaan ini, pembelian tisu sekali pakai bisa berkurang banyak.

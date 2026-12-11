@@ -17,6 +17,10 @@ faq:
   - question: 'Berapa lama no buy challenge sebaiknya dilakukan?'
     answer: 'Untuk pertama kali, sebulan adalah durasi yang cukup terasa tetapi masih realistis. Setelah berhasil, sebagian orang memperpanjangnya menjadi tiga bulan atau menerapkannya hanya untuk kategori tertentu.'
 cover_source: '05-Dapur/Belanja pasar/foto/2025-04-14_0715_IMG_5024.JPG'
+cover: 'b42d076c-5b6e-43e4-acd8-451581a63c97.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '153024'
 ---
 
 _No buy challenge_ adalah tantangan untuk tidak membeli barang selain kebutuhan pokok selama periode tertentu, biasanya sebulan. Makanan, tagihan, transportasi, obat, dan perlengkapan mandi yang habis tetap dibeli, sedangkan pakaian baru, dekorasi, gawai, dan barang keinginan lain ditunda. Kunci keberhasilannya adalah aturan tertulis yang kamu susun sendiri sebelum mulai, cara menghadapi godaan diskon, dan evaluasi jujur di akhir bulan.

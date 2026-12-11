@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana mengukur kapas kain yang sudah dimiliki?'
     answer: 'Letakkan kapas datar di meja, lalu ukur garis tengahnya dengan penggaris dari tepi ke tepi. Untuk kapas kotak, ukur sisi terpanjangnya.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1237_IMG_8031.JPG'
+cover: 'e09599bf-e3d1-422f-ac14-f43b67dbe022.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '85800'
 ---
 
 Ukuran kapas kain ideal untuk wajah ada di kisaran 7–8 cm. Kapas sebesar ini pas dipegang dengan tiga jari, cukup untuk seluruh wajah bila kedua sisinya dipakai, dan tidak boros _toner_. Jadi, 7 cm cukup untuk rutinitas harian seperti _toner_ dan pembersih ringan. Kapas yang lebih besar, sekitar 10 cm, lebih nyaman untuk menghapus riasan tebal atau tabir surya yang lengket karena satu kapas bisa menjangkau area yang lebih luas.

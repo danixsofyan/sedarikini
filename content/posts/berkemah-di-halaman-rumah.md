@@ -17,6 +17,10 @@ faq:
   - question: 'Apa yang dilakukan bila hujan turun?'
     answer: 'Pindahkan tenda ke teras atau bawah atap bila memungkinkan, atau lanjutkan kemah di dalam rumah dengan tenda atau selimut di ruang keluarga. Simpan barang elektronik di tempat kering.'
 cover_source: '03-Kebun/Suasana kebun/foto/2025-08-23_1135_IMG_2364.JPG'
+cover: 'a6e58380-586b-473c-aa70-7d2271e4f593.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '330302'
 ---
 
 Berkemah di halaman rumah adalah cara liburan hemat yang tetap terasa seperti petualangan. Kamu tidak perlu biaya perjalanan atau tiket masuk; cukup siapkan tenda atau terpal, alas tidur, lampu, dan makanan dari dapur sendiri. Pilih malam yang diperkirakan cerah, siapkan perlindungan dari nyamuk dan hujan, lalu isi waktunya dengan kegiatan sederhana seperti memasak bersama, melihat bintang, dan bercerita.

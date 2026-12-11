@@ -18,6 +18,10 @@ faq:
   - question: 'Apa yang perlu dilakukan setelah menghapus lipstik matte?'
     answer: 'Bilas sisa pembersih dengan air atau sabun wajah, keringkan dengan lembut, lalu oleskan pelembap bibir supaya bibir tidak kering.'
 cover_source: '02-Toko/Foto produk/foto/2025-07-10_0928_IMG_9110.JPG'
+cover: '28facbd7-f69a-4d7e-8c7b-d9a9a854273d.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '106748'
 ---
 
 Menghapus lipstik matte dengan kapas kain paling mudah bila memakai pembersih berbahan minyak, _cleansing balm_, atau pembersih bifase. Basahi kapas dengan pembersih, tempelkan ke bibir selama beberapa detik supaya lipstik luruh, lalu usap searah tanpa menggosok keras. Ulangi dengan sisi kapas yang bersih, bilas sisa pembersih, dan oleskan pelembap bibir. Kapas yang terkena noda lipstik segera dibilas dan dicuci dengan sabun.

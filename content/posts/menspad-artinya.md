@@ -19,6 +19,10 @@ faq:
   - question: 'Apakah wet bag wajib dimiliki?'
     answer: 'Tidak wajib, tetapi sangat membantu bila kamu mengganti pembalut di luar rumah. Wet bag menahan lembap dan bau sampai pembalut bekas pakai bisa dibilas di rumah.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1233_IMG_8027.JPG'
+cover: 'a7a11e40-5aee-4dce-93c7-0d6ce9e9b89d.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '164586'
 ---
 
 Menspad artinya pembalut kain yang bisa dicuci dan dipakai ulang. Kata ini berasal dari singkatan bahasa Inggris _menstrual pad_, yaitu pembalut haid, lalu populer di toko daring dan media sosial sebagai sebutan untuk pembalut kain. Saat mulai mencari, kamu akan bertemu istilah lain seperti _day use_, _night use_, _pantyliner_, _insert_, PUL, dan _wet bag_. Artikel ini menjelaskan arti setiap istilah itu dengan bahasa sederhana.

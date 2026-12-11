@@ -17,6 +17,10 @@ faq:
   - question: 'Bolehkah sisa daging dan tulang dimasukkan ke wadah yang sama?'
     answer: 'Boleh bila sisa organik akan dibuang biasa, tetapi sisa daging dan tulang lebih cepat berbau dan mengundang lalat. Bila kamu membuat kompos rumahan, sebagian metode tidak menganjurkan daging, jadi pisahkan sesuai metodenya.'
 cover_source: '05-Dapur/Sisa dapur/foto/2026-11-10_1024_IMG_6227.JPG'
+cover: '6591d4c0-0c67-44aa-ac85-efd6b54e4e55.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '61916'
 ---
 
 Wadah sisa organik di dapur sebaiknya bertutup rapat, mudah dicuci, dan cukup kecil sehingga kamu terdorong mengosongkannya setiap satu sampai dua hari. Letakkan dekat talenan atau wastafel supaya kulit sayur langsung masuk, tetapi jauh dari sinar matahari dan kompor. Bau dan lalat biasanya muncul karena tiga hal: tutup yang tidak rapat, cairan yang menggenang di dasar wadah, dan sisa yang dibiarkan terlalu lama.

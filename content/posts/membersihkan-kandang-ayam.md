@@ -15,6 +15,10 @@ faq:
   - question: 'Perlukah mencuci tangan setelah membersihkan kandang ayam?'
     answer: 'Perlu. Cuci tangan dengan sabun dan air mengalir setelah membersihkan kandang atau memegang ayam, telur, dan peralatan kandang, terutama sebelum makan atau menyiapkan makanan.'
 cover_source: '04-Ternak/Ayam/foto/2026-11-08_0925_IMG_9485.JPG'
+cover: '7cae51cf-b79a-4bae-9a91-0630b74abd97.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '345152'
 ---
 
 Membersihkan kandang ayam paling ringan bila dijadwalkan bertingkat. Setiap hari, bersihkan tempat minum dan isi air baru. Beberapa kali seminggu, angkat kotoran di bawah tenggeran. Ganti alas kandang saat mulai basah atau berbau, lalu lakukan pembersihan total secara berkala. Siapkan alat khusus kandang, pakai sarung tangan dan masker, dan cuci tangan dengan sabun setelah selesai.

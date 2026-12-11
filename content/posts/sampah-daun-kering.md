@@ -17,6 +17,10 @@ faq:
   - question: 'Apakah semua daun kering aman untuk alas kandang ayam?'
     answer: 'Pakai daun yang kering, bersih dari jamur, dan tidak berasal dari tanaman yang disemprot pestisida. Ganti alas bila sudah basah atau berbau.'
 cover_source: '04-Ternak/Ayam/foto/2025-09-06_1701_IMG_2811.JPG'
+cover: '374a294d-e3c7-4c61-b411-9c192be57cbd.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '385738'
 ---
 
 Sampah daun kering di halaman lebih berguna bila diolah daripada dibakar atau dibuang ke TPS. Daun yang rontok bisa dikompos bersama sisa dapur, ditebar langsung sebagai mulsa di bedeng dan pot, disimpan kering dalam karung sebagai cadangan, atau dipakai sebagai alas kandang ayam. Pilih cara sesuai jumlah daun dan kebutuhan kebunmu; kebanyakan rumah memakai dua atau tiga cara sekaligus.

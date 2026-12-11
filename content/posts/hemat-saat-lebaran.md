@@ -18,6 +18,10 @@ faq:
   - question: 'Apakah angpau Lebaran harus besar?'
     answer: 'Tidak. Angpau adalah bentuk berbagi kebahagiaan, bukan kewajiban dengan nominal tertentu. Tetapkan nominal yang sama untuk kelompok usia tertentu dan siapkan jumlah amplop sesuai anggaran.'
 cover_source: '05-Dapur/Masak/foto/2026-09-29_1749_IMG_5085.JPG'
+cover: '8ad7c801-b99f-49e0-a5f1-27b78e257240.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '51128'
 ---
 
 Hemat saat Lebaran bisa dicapai bila THR dibagi ke pos yang jelas sebelum uangnya terpakai. Tulis semua kebutuhan, yaitu zakat, kebutuhan pokok, kue dan hidangan, mudik, angpau, serta hadiah, lalu sisihkan cadangan untuk bulan setelah Lebaran lebih dulu. Tetapkan batas untuk setiap pos, catat pengeluarannya, dan pilih belanja yang benar-benar dipakai. Dengan cara ini, Lebaran tetap meriah tanpa membuat keuangan kosong di bulan berikutnya.

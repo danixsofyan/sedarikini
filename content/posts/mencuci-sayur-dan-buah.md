@@ -17,6 +17,10 @@ faq:
   - question: 'Lebih baik mencuci sayur sebelum disimpan atau sebelum dimasak?'
     answer: 'Sebaiknya sebelum dimasak atau dimakan. Sayur yang dicuci lalu disimpan dalam keadaan lembap lebih cepat layu dan busuk.'
 cover_source: '03-Kebun/Panen/foto/2025-07-04_0825_IMG_8731.JPG'
+cover: '37f792cc-2548-4d21-aea5-438d3c6068d5.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '261890'
 ---
 
 Mencuci sayur dan buah umumnya cukup dengan air bersih mengalir sambil digosok dengan tangan atau sikat lembut, tanpa sabun cuci piring. Sabun dibuat untuk peralatan, bukan untuk makanan, dan sisanya bisa tertinggal di permukaan sayur. Untuk sayur daun, rendam sebentar agar tanah turun, lalu bilas. Cuci sesaat sebelum dimasak atau dimakan, bukan sebelum disimpan, supaya sayur dan buah tidak cepat busuk.

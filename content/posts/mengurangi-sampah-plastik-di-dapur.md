@@ -20,6 +20,10 @@ faq:
   - question: 'Apa pengganti spons cuci piring?'
     answer: 'Sikat sabut kelapa cocok untuk wajan dan panci, sedangkan lap kain atau sabut alami bisa dipakai untuk piring dan gelas.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-10-04_2038_IMG_E5284.JPG'
+cover: '7a5da8b2-4847-40a3-8c77-39d10828a508.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '249108'
 ---
 
 Mengurangi sampah plastik di dapur paling mudah dimulai dari lima barang yang paling sering dibuang: plastik pembungkus makanan, kantong kresek, spons cuci piring, tisu dapur, dan kemasan belanja. Ganti satu barang dulu sampai menjadi kebiasaan, misalnya menutup makanan dengan penutup mangkuk kain, lalu lanjut ke barang berikutnya. Jangan membuang stok plastik yang masih ada; pakai sampai habis, lalu ganti dengan alat pakai ulang.

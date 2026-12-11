@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana mencegah cairan lerak berjamur?'
     answer: 'Rebus cairan, tambahkan garam sebagai pengawet, simpan di botol yang bersih dan kering, tutup rapat, simpan di tempat sejuk, dan buat dalam jumlah yang habis dalam waktu wajar.'
 cover_source: '01-Produk/Lerak/foto/2023-01-03_1014_IMG_4946.HEIC'
+cover: '481f75b1-752b-4fb9-a2d9-9c8e6d68f8cc.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '106840'
 ---
 
 Cairan lerak berjamur sebaiknya tidak dipakai lagi. Jamur yang terlihat di permukaan biasanya sudah menyebar ke seluruh cairan, dan cairan seperti itu bisa meninggalkan bau atau noda pada cucian. Bau asam yang tajam dan berbeda dari aroma lerak biasanya juga tanda cairan mulai rusak, terutama bila disertai lendir, gelembung, atau lapisan di permukaan. Buang cairannya ke saluran pembuangan, cuci dan sterilkan botolnya, lalu buat cairan baru dengan cara penyimpanan yang lebih baik.

@@ -13,6 +13,10 @@ faq:
   - question: 'Di mana sebaiknya rak semai diletakkan?'
     answer: 'Letakkan di tempat yang mendapat cahaya pagi dan tidak terkena terik siang terlalu lama, misalnya di teras atau halaman yang sedikit teduh di sore hari. Pastikan lantainya rata dan tidak tergenang saat hujan.'
 cover_source: '03-Kebun/Bibit dan tanam/foto/2026-10-15_1435_IMG_5457.JPG'
+cover: '034bc906-4dcf-40cf-a1ae-3d9f67bd566d.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '147508'
 ---
 
 Rak semai sederhana bisa dibuat dari rak bertingkat yang ditutup lembaran polikarbonat bening di bagian atas dan sisi-sisinya. Rumah semai kecil ini melindungi bibit dari hujan deras, angin, dan hewan seperti ayam atau kucing, tetapi tetap meneruskan cahaya. Kuncinya ada pada ventilasi: sisakan bagian yang bisa dibuka supaya suhu di dalam tidak terlalu panas dan udara tidak terlalu lembap.

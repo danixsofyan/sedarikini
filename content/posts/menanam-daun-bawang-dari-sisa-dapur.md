@@ -15,6 +15,10 @@ faq:
   - question: 'Berapa kali daun bawang bisa dipanen?'
     answer: 'Daun bawang bisa dipotong berulang kali selama pangkalnya sehat. Bila daun baru makin kurus dan pucat, beri kompos atau ganti dengan pangkal baru.'
 cover_source: '03-Kebun/Bibit dan tanam/foto/2026-02-15_0835_IMG_7911.JPG'
+cover: 'ac17fc2e-4c55-4ce4-9d34-c9522d26f21f.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '567172'
 ---
 
 Menanam daun bawang dari sisa dapur cukup memakai pangkal putih yang masih berakar, sepanjang sekitar tiga sampai lima sentimeter. Rendam pangkal itu di gelas berisi sedikit air sampai akar baru tumbuh, lalu pindahkan ke pot berisi tanah gembur dan kompos. Setelah daun cukup panjang, potong secukupnya dan sisakan pangkalnya supaya tumbuh lagi. Satu pangkal bisa dipanen berkali-kali selama dirawat dengan baik.

@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana supaya tanggal tua tidak terasa berat bulan depan?'
     answer: 'Catat pengeluaran bulan ini, sisihkan anggaran makan per minggu sejak awal bulan, belanja stok pokok saat gajian, dan simpan sedikit cadangan untuk minggu terakhir.'
 cover_source: '04-Ternak/Telur/foto/2026-07-26_0719_IMG_3278.JPG'
+cover: '7bae1ee2-0382-4b81-9876-519ececf7d2f.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '195416'
 ---
 
 Bertahan di tanggal tua paling mudah dimulai dengan mengecek semua stok di dapur, lalu menghitung sisa uang dibagi sisa hari sampai gajian. Masak menu sederhana dari bahan yang sudah ada, seperti telur, tempe, tahu, dan sayur, olah sisa makanan menjadi menu baru, dan tunda pengeluaran yang bisa menunggu. Setelah melewatinya, catat penyebabnya supaya bulan depan anggaran untuk minggu terakhir sudah disiapkan sejak awal.

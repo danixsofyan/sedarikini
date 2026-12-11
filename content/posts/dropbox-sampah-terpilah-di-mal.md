@@ -17,6 +17,10 @@ faq:
   - question: 'Ke mana sampah dari dropbox dibawa?'
     answer: 'Sampah biasanya diangkut oleh pengelola dropbox ke tempat pemilahan, bank sampah, atau mitra daur ulang. Informasi tentang tujuan akhirnya bisa dicek di label kotak atau kanal informasi pengelolanya.'
 cover_source: '06-Sampah/Pilah sampah/foto/2026-03-13_1703_IMG_8749.JPG'
+cover: 'b12ee857-8859-492c-a6b7-fc8250bbff33.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '176410'
 ---
 
 Dropbox sampah terpilah di mal adalah kotak pengumpulan untuk sampah kering yang sudah dipisah menurut jenisnya, seperti botol plastik, kertas, kardus, dan kaleng. Jenis sampah yang diterima berbeda di tiap kotak, jadi selalu baca labelnya. Sebelum dibawa, bilas sampah dari sisa makanan, keringkan, lalu kelompokkan sesuai jenis. Sampah yang bersih dan terpilah jauh lebih mudah diolah daripada sampah yang tercampur.

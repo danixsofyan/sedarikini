@@ -18,6 +18,10 @@ faq:
   - question: 'Jam berapa waktu terbaik menjemur?'
     answer: 'Pagi sampai menjelang siang, sekitar pukul 08.00 sampai 11.00, cukup untuk sebagian besar cucian. Kain gelap bisa dijemur pagi dan diangkat sebelum terik siang.'
 cover_source: '01-Produk/Menspad/foto/2025-04-29_0830_IMG_5791.JPG'
+cover: '62184ab6-bee2-4197-9d3a-5270f1f955c4.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '138794'
 ---
 
 Menjemur di bawah matahari paling cocok untuk kain yang perlu kering sempurna dan tidak mudah pudar, seperti katun putih, handuk, seprai, lap dapur, kapas kain, dan pembalut kain. Kain gelap atau berwarna cerah sebaiknya dibalik dan diangkat begitu kering, sedangkan sutra, wol, dan pakaian berbahan elastis lebih aman dijemur di tempat teduh yang berangin. Pagi hari adalah waktu menjemur yang paling bersahabat untuk sebagian besar kain.

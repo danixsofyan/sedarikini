@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana cara mengecek telur masih segar?'
     answer: 'Masukkan telur ke mangkuk berisi air. Telur segar tenggelam dan berbaring, telur yang lebih lama mulai berdiri, dan telur yang mengapung sebaiknya tidak dimakan. Setelah dicek, keringkan telur lalu segera pakai.'
 cover_source: '04-Ternak/Telur/foto/2025-06-26_1247_IMG_8382.JPG'
+cover: 'a7e4824f-2263-48d2-98b6-0b02f8b70b54.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '47128'
 ---
 
 Telur ayam kampung dan telur ayam negeri sama-sama telur ayam dengan kandungan gizi yang mirip. Bedanya terutama pada ukuran, warna cangkang, harga, dan ketersediaan: telur ayam kampung umumnya lebih kecil, cangkangnya lebih pucat, dan harganya lebih tinggi per butir, sedangkan telur ayam negeri lebih besar, seragam, dan mudah dibeli di warung. Untuk kebutuhan sehari-hari, yang paling penting adalah memilih telur yang segar, bukan jenisnya.

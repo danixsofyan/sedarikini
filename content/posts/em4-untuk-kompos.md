@@ -14,7 +14,6 @@ faq:
     answer: 'Ikuti petunjuk di label kemasan. Sebagai gambaran, banyak orang mencampur sekitar satu tutup botol EM4 dan satu sendok makan gula ke dalam satu liter air, lalu memercikkannya ke bahan kompos sampai lembap.'
   - question: 'Apakah kompos bisa jadi tanpa EM4?'
     answer: 'Bisa. Mikroba alami dari tanah, kompos lama, atau sisa dapur juga akan menguraikan bahan organik. EM4 hanya membantu mempercepat dan mengurangi bau bila takaran dan kelembapannya tepat.'
-cover_source: '03-Kebun/Kompos/foto/2023-01-31_1028_IMG_5648.HEIC'
 ---
 
 EM4 untuk kompos adalah cairan berisi mikroorganisme yang membantu menguraikan sisa organik lebih cepat dan mengurangi bau busuk. Cara pakainya: larutkan sedikit EM4 dan gula di air sesuai petunjuk label, lalu percikkan ke tumpukan bahan kompos sampai lembap, bukan becek. EM4 bukan syarat wajib, karena kompos tetap bisa jadi dengan mikroba alami dari tanah atau kompos lama, hanya waktunya bisa lebih lama.

@@ -15,6 +15,10 @@ faq:
   - question: 'Bolehkah styrofoam dibakar?'
     answer: 'Jangan. Membakar styrofoam dan plastik lain menghasilkan asap yang mengganggu pernapasan dan mencemari udara. Buang ke tempat sampah residu atau serahkan ke tempat yang menerimanya.'
 cover_source: '06-Sampah/Pilah sampah/foto/2025-10-29_0908_IMG_4391.JPG'
+cover: '30572c7d-a5b3-4ca3-bfbe-fa4b5195c2d4.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '261082'
 ---
 
 Sampah _styrofoam_ secara teknis bisa didaur ulang karena terbuat dari polistirena, plastik berkode 6. Namun, di banyak tempat _styrofoam_ jarang diterima pengepul atau bank sampah karena sangat ringan, makan tempat, dan sering kotor oleh sisa makanan. Karena itu, di rumah _styrofoam_ biasanya diperlakukan sebagai sampah residu: kosongkan sisa makanannya, remukkan atau tumpuk, lalu buang ke tempat sampah residu. Cara paling efektif tetap mengurangi dari sumbernya.

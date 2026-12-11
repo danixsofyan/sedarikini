@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana tahu penghematan belanja dapur berhasil?'
     answer: 'Catat total belanja dapur setiap minggu selama satu sampai dua bulan, lalu bandingkan dengan bulan sebelumnya. Catat juga bahan yang terbuang supaya kamu tahu bagian mana yang masih bocor.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-07-18_1043_IMG_3114.JPG'
+cover: 'b26ea765-8f3e-4638-8ac9-1be31170eb3c.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '327642'
 ---
 
 Cara menghemat belanja dapur bulanan yang paling terasa adalah belanja dengan rencana: susun menu mingguan, cek isi kulkas, tulis daftar belanja, lalu beli sesuai daftar. Setelah itu, pilih tempat belanja yang cocok untuk tiap jenis bahan, beli bahan kering secara curah seperlunya, simpan bahan dengan benar agar tidak terbuang, dan catat hasilnya setiap minggu. Sepuluh cara di bawah ini bisa dicoba satu per satu tanpa mengubah semua kebiasaan sekaligus.

@@ -15,6 +15,10 @@ faq:
   - question: 'Berapa banyak azolla yang boleh diberikan ke ayam dan bebek?'
     answer: 'Azolla sebaiknya menjadi pakan tambahan, bukan pengganti seluruh pakan. Mulai dari porsi kecil dicampur pakan biasa, amati ternak, lalu sesuaikan. Bebek biasanya lebih cepat menyukai azolla segar daripada ayam.'
 cover_source: '03-Kebun/Azolla/foto/2025-07-18_0831_IMG_9674.JPG'
+cover: '36a922c1-efbc-4245-8373-56aa2f2e6ab7.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '547048'
 ---
 
 Budidaya azolla di bak cukup sederhana: siapkan bak dengan air dangkal, beri sedikit tanah dan pupuk organik seperti kotoran ternak yang sudah matang, masukkan bibit azolla, lalu letakkan di tempat yang terang tetapi tidak terkena terik penuh sepanjang hari. Azolla berkembang cepat bila airnya cukup hara. Panen sebagian secara rutin, bilas, lalu berikan sebagai pakan tambahan bebek dan ayam yang dicampur dengan pakan biasa.

@@ -16,7 +16,6 @@ faq:
     answer: 'Idealnya setiap hari atau paling tidak setiap minggu. Pencatatan mingguan sudah cukup untuk melihat pos mana yang mulai melewati batas sebelum akhir bulan.'
   - question: 'Bagaimana jika satu pos selalu melewati batas?'
     answer: 'Lihat catatan dua sampai tiga bulan terakhir. Bila pos itu memang kebutuhan, naikkan batasnya dan kurangi pos lain yang lebih longgar. Bila karena kebiasaan, cari pengeluaran kecil yang bisa dikurangi.'
-cover_source: '03-Kebun/Suasana kebun/foto/2025-08-28_0913_IMG_2578.JPG'
 ---
 
 Template anggaran rumah tangga adalah tabel berisi pemasukan, pos pengeluaran, batas tiap pos, realisasi, dan selisih. Cara mengisinya: tulis pemasukan bersih bulan ini, bagi ke pos-pos pengeluaran mulai dari kebutuhan pokok, catat jumlah yang benar-benar terpakai setiap minggu, lalu bandingkan dengan batasnya di akhir bulan. Dari selisih itu, kamu tahu pos mana yang perlu disesuaikan bulan depan.

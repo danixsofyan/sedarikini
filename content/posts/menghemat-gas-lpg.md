@@ -17,6 +17,10 @@ faq:
   - question: 'Apakah api besar membuat masakan lebih cepat matang?'
     answer: 'Tidak selalu. Api yang melebar keluar dari dasar panci hanya memanaskan udara di sekitarnya. Api secukupnya yang menyentuh dasar panci biasanya lebih efisien.'
 cover_source: '05-Dapur/Masak/foto/2026-09-28_1926_IMG_5025.JPG'
+cover: '1af9bac2-0ea3-4858-a0b9-3966e618d0c4.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '105152'
 ---
 
 Menghemat gas LPG di dapur bisa dimulai dari kebiasaan memasak sehari-hari: selalu menutup panci, memakai api yang tidak melewati dasar panci, merendam bahan keras sebelum dimasak, memasak beberapa menu sekaligus, dan tidak memanaskan ulang makanan berkali-kali. Untuk melihat hasilnya, catat tanggal setiap tabung dipasang dan habis, lalu bandingkan umur tabung sebelum dan sesudah kebiasaan itu diubah.

@@ -16,6 +16,10 @@ faq:
   - question: 'Bolehkah memakai pemutih untuk pembalut kain?'
     answer: 'Hindari pemutih berbahan klorin karena bisa merusak serat, warna, dan lapisan antiair. Untuk noda, bilas dengan air dingin, gosok sabun, lalu jemur di bawah matahari.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1246_IMG_8040.JPG'
+cover: 'd20432fe-98f8-4c1a-88e4-ebf655c7e1d4.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '153092'
 ---
 
 Sabun untuk mencuci pembalut kain sebaiknya lembut, mudah dibilas, dan tanpa pelembut pakaian. Sabun batang paling praktis untuk menggosok noda darah, lerak cocok bila kamu ingin bahan nabati dengan busa ringan, dan sabun atau deterjen cair mudah ditakar bila mencuci di mesin. Jenis mana pun yang dipilih, kuncinya sama: bilas pembalut dengan air dingin dulu, pakai sabun secukupnya, dan bilas sampai tidak berbusa.

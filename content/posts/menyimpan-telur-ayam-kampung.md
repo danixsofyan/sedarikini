@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana cara mengecek telur masih segar?'
     answer: 'Masukkan telur ke mangkuk berisi air. Telur segar tenggelam dan berbaring, telur yang lebih lama berdiri di dasar, dan telur yang mengapung sebaiknya tidak dimakan.'
 cover_source: '04-Ternak/Telur/foto/2025-05-13_1113_IMG_6569.JPG'
+cover: '3a738127-aaf9-4843-a7d6-defaab3ed010.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '173626'
 ---
 
 Menyimpan telur ayam kampung sebaiknya dilakukan tanpa mencucinya lebih dulu. Cangkang telur punya lapisan pelindung alami yang menutup pori-pori, dan air bisa mengikis lapisan itu sehingga kuman lebih mudah masuk. Bersihkan kotoran secara kering dengan lap atau sikat halus, simpan telur di tempat sejuk dengan ujung tumpul di atas, lalu cuci sesaat sebelum dipecahkan. Dengan cara ini, telur dari kandang sendiri lebih tahan lama.

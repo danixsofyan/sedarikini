@@ -17,6 +17,10 @@ faq:
   - question: 'Siapa yang sebaiknya tidak keramas dengan lerak?'
     answer: 'Orang dengan kulit kepala yang sedang luka, iritasi, atau punya riwayat alergi sebaiknya tidak mencoba dulu. Untuk keluhan kulit kepala yang menetap, konsultasikan dengan dokter.'
 cover_source: '01-Produk/Lerak/foto/2023-01-03_1008_IMG_4942.HEIC'
+cover: 'fc397845-6867-4422-9ffa-98e93f574ecf.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '104740'
 ---
 
 Lerak bisa dipakai untuk keramas karena buahnya menghasilkan busa saat direndam atau direbus dalam air. Caranya: rendam atau rebus beberapa buah lerak, dinginkan, saring airnya, lalu pijatkan ke rambut dan kulit kepala sebelum dibilas sampai bersih. Busanya lebih sedikit daripada sampo, jadi rambut mungkin terasa berbeda. Jaga agar air lerak tidak masuk ke mata, dan coba di sebagian kecil kulit lebih dulu.

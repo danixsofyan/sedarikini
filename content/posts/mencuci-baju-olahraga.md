@@ -17,7 +17,6 @@ faq:
     answer: 'Balik bagian dalam ke luar, cuci dengan air dingin atau suam-suam kuku dan sabun secukupnya, hindari pelembut, lalu bilas sampai bersih. Untuk bau membandel, rendam dulu sekitar 30 menit.'
   - question: 'Bolehkah baju olahraga dijemur di bawah matahari langsung?'
     answer: 'Boleh untuk sebentar, tetapi matahari terik yang lama bisa memudarkan warna dan mengurangi kelenturan bahan elastis. Jemur di tempat berangin dan teduh, atau balik bagian dalam ke luar.'
-cover_source: '01-Produk/Wet bag/foto/2026-11-08_0759_IMG_6071.JPG'
 ---
 
 Cara mencuci baju olahraga agar tidak bau keringat dimulai sejak baju dilepas: bilas atau angin-anginkan segera, jangan biarkan basah di tas tertutup berjam-jam. Saat mencuci, balik bagian dalam ke luar, pakai air dingin dan sabun secukupnya, hindari pelembut pakaian, lalu bilas tuntas. Jemur di tempat berangin sampai benar-benar kering. Untuk bau yang membandel, rendam dulu sebelum dicuci.

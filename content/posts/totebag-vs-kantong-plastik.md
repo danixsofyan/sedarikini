@@ -18,6 +18,10 @@ faq:
   - question: 'Berapa totebag yang cukup untuk satu rumah?'
     answer: 'Untuk kebanyakan keluarga, dua sampai empat totebag untuk belanja besar dan satu totebag lipat kecil di setiap tas harian sudah cukup. Sisanya bisa diberikan kepada orang lain yang membutuhkan.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-09-29_0700_IMG_E5040.JPG'
+cover: 'c4ceb82f-0b84-471c-8743-c74e7c753c32.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '190584'
 ---
 
 Totebag vs kantong plastik tidak bisa dimenangkan hanya dengan membeli totebag. Membuat satu totebag kain membutuhkan lebih banyak bahan, air, dan energi daripada membuat satu kantong plastik tipis. Karena itu, totebag baru lebih ramah lingkungan bila dipakai berkali-kali dalam waktu lama sehingga menggantikan banyak kantong plastik. Tidak ada satu angka pasti, tetapi pegangannya jelas: pakai totebag yang sama selama bertahun-tahun dan jangan menimbun totebag baru.

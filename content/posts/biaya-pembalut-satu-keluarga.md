@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana mengenalkan pembalut kain kepada anak remaja?'
     answer: 'Mulai dari satu atau dua pembalut untuk hari yang ringan atau saat di rumah, tunjukkan cara memasang dan mencucinya, lalu biarkan anak memilih kapan ingin memakainya lebih sering.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1121_IMG_7998.JPG'
+cover: '32fcea58-c9a3-44aa-8423-ae8a7a708ec9.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '128012'
 ---
 
 Biaya pembalut satu keluarga dengan ibu dan satu anak remaja sekitar **Rp600.000 per tahun** bila masing-masing menghabiskan kira-kira Rp25.000 per siklus dan haid datang sebulan sekali. Angka ini bisa berbeda menurut lama haid, seberapa sering mengganti, dan merek yang dipakai. Kalau keduanya beralih penuh ke pembalut kain, modalnya sekitar Rp436.000 untuk dua orang dan modal itu kembali sekitar siklus kesembilan.

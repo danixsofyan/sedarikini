@@ -15,6 +15,10 @@ faq:
   - question: 'Berapa lama pembalut kain kering?'
     answer: 'Di bawah matahari, pembalut biasanya kering dalam setengah sampai satu hari. Di dalam rumah atau saat musim hujan, waktunya bisa lebih lama. Yang penting, pembalut benar-benar kering sebelum disimpan.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1211_IMG_8023.JPG'
+cover: '91ea2b05-4720-432a-b005-1ff30732e123.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '75492'
 ---
 
 Menjemur pembalut kain paling baik dilakukan di luar rumah, di bawah sinar matahari, karena kain lebih cepat kering dan noda yang tersisa ikut memudar. Hadapkan sisi yang menyentuh kulit ke arah matahari dan buka kantongnya bila ada. Bila ingin tidak mencolok, jemur di antara pakaian lain atau di gantungan berpenjepit. Di apartemen atau saat hujan, jemur di dalam rumah dekat jendela yang berangin sampai benar-benar kering.

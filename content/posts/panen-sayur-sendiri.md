@@ -18,6 +18,10 @@ faq:
   - question: 'Apa yang dilakukan dengan sisa batang dan daun rusak?'
     answer: 'Masukkan ke komposter atau lubang biopori di kebun supaya kembali menjadi pupuk untuk tanaman berikutnya.'
 cover_source: '03-Kebun/Panen/foto/2025-08-22_1723_IMG_2331.JPG'
+cover: 'bb398ae4-9aaf-4c97-a60d-48b9fc4d7317.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '113882'
 ---
 
 Panen sayur sendiri paling baik dilakukan pagi hari, setelah embun mengering tetapi sebelum matahari terik, karena daun masih segar dan berisi air. Untuk sayur daun, petik daun bagian luar atau potong batang di atas titik tumbuh supaya tanaman bertunas lagi. Setelah dipanen, buang tanah dan daun rusak, jangan dicuci dulu, lalu simpan dalam kantong kain atau jaring di kulkas. Cuci sayur tepat sebelum dimasak.

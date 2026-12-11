@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana cara mencuci makeup remover cloth?'
     answer: 'Bilas sisa riasan segera setelah dipakai, gosok dengan sabun, lalu jemur. Hindari pelembut pakaian karena bisa mengurangi kemampuan serat menangkap kotoran.'
 cover_source: '01-Produk/Hampers/foto/2022-02-10_1151_IMG_3683.HEIC'
+cover: 'b2e5c275-d066-4ebb-ab17-7f7960757886.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '401450'
 ---
 
 _Makeup remover cloth_ dan kapas kain sama-sama bisa dicuci dan dipakai ulang, tetapi cara kerjanya berbeda. _Makeup remover cloth_ berbahan _microfiber_ cukup dibasahi air untuk mengangkat riasan, terutama riasan ringan. Kapas kain lebih praktis untuk produk cair seperti toner, _micellar water_, dan minyak pembersih. Bila rutinitasmu memakai keduanya, tidak perlu memilih salah satu.

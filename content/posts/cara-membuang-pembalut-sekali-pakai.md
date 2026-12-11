@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana jika toilet umum tidak menyediakan tempat sampah?'
     answer: 'Bungkus pembalut rapat, masukkan ke kantong kecil yang kamu bawa, lalu buang di tempat sampah berikutnya yang kamu temui. Jangan meninggalkannya di lantai atau di kloset.'
 cover_source: '02-Toko/Foto produk/foto/2025-07-17_1138_IMG_9625.JPG'
+cover: 'b69febb4-165c-42c8-a5b6-abaf5747033b.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '176506'
 ---
 
 Cara membuang pembalut sekali pakai dengan benar adalah melipatnya dengan sisi kotor di dalam, membungkusnya rapat dengan bungkus pembalut baru atau kertas bekas, lalu memasukkannya ke tempat sampah residu yang bertutup. Pembalut tidak boleh dibuang ke kloset karena bisa menyumbat saluran. Membilas sebelum dibuang tidak wajib, tetapi membantu mengurangi bau.

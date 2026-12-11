@@ -18,6 +18,10 @@ faq:
   - question: 'Perlukah pembalut kain baru dicuci sebelum dipakai?'
     answer: 'Sebaiknya dicuci dulu sekali sebelum pemakaian pertama untuk menghilangkan sisa debu dari proses produksi dan pengemasan.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1206_IMG_8021.JPG'
+cover: '4c24b014-cee3-4843-8cd8-d0c21916c16d.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '70168'
 ---
 
 Cara memakai pembalut kain hampir sama dengan pembalut bersayap biasa, hanya saja sayapnya dikunci dengan kancing, bukan perekat. Letakkan pembalut di tengah celana dalam dengan sisi kain yang lembut menghadap tubuh, lipat kedua sayap ke bawah bagian selangkangan celana, lalu kunci kancingnya. Saat mengganti, buka kancing, lipat pembalut dengan sisi kotor di dalam, kancingkan lagi, dan simpan di _wet bag_ sampai dicuci.

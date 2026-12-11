@@ -15,7 +15,6 @@ faq:
     answer: 'Barang habis pakai pendukung, seperti kapas wajah, tisu pembersih, dan sheet mask, serta produk yang dibeli karena tren tetapi tidak cocok atau jarang dipakai.'
   - question: 'Apakah memangkas biaya skincare berarti mengurangi perawatan?'
     answer: 'Tidak harus. Banyak penghematan datang dari berhenti membeli produk yang tumpang tindih dan mengganti barang sekali pakai dengan versi pakai ulang, sementara produk inti tetap dipakai.'
-cover_source: '02-Toko/Foto produk/foto/2021-01-27_1838_IMG_2918.jpeg'
 ---
 
 Biaya _skincare_ bulanan dihitung dengan membagi harga tiap produk dengan lama habisnya, lalu menjumlahkan semuanya. Angkanya sangat berbeda antarorang, bergantung pada jumlah langkah dan produk yang dipakai. Pos yang paling mudah dipangkas tanpa mengurangi perawatan biasanya barang habis pakai, seperti kapas wajah, tisu pembersih, dan _sheet mask_, serta produk yang dibeli tetapi jarang dipakai. Produk inti yang cocok untuk kulitmu tetap dipertahankan.

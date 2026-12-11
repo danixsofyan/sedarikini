@@ -16,6 +16,10 @@ faq:
   - question: 'Dari mana memulai frugal living?'
     answer: 'Mulai dari satu kebiasaan yang paling sering terjadi, misalnya membawa bekal tiga kali seminggu atau mencatat pengeluaran harian. Setelah kebiasaan itu berjalan, tambahkan kebiasaan berikutnya.'
 cover_source: '05-Dapur/Belanja pasar/foto/2025-04-14_0716_IMG_5025.JPG'
+cover: '35a7b20d-0a09-47c8-9ab0-91131cc96569.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '101878'
 ---
 
 _Frugal living_ ala Indonesia berarti memakai uang dengan sadar: mengeluarkan uang untuk hal yang benar-benar penting bagi keluargamu, lalu memangkas pengeluaran yang tidak terlalu berarti. Ini bukan soal menolak semua belanja atau menghindari kondangan. Bedanya dengan pelit jelas: orang yang hidup hemat tetap adil kepada orang lain, sedangkan orang pelit menghemat dengan cara merugikan orang lain atau menghindari kewajiban.

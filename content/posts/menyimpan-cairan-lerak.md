@@ -18,6 +18,10 @@ faq:
   - question: 'Berapa lama cairan lerak bisa bertahan?'
     answer: 'Air rendaman tanpa direbus sebaiknya dipakai dalam beberapa hari. Cairan yang direbus dan diberi garam lebih awet. Lama tepatnya bergantung pada kebersihan alat, suhu ruang, dan seberapa sering botol dibuka, jadi selalu periksa bau dan tampilannya sebelum dipakai.'
 cover_source: '01-Produk/Lerak/foto/2025-04-17_1031_IMG_5102.JPG'
+cover: '0d27018c-541d-4b78-bcad-8eb054bc9147.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '185908'
 ---
 
 Menyimpan cairan lerak agar tidak cepat basi dimulai sejak cara membuatnya. Rebus cairan lerak, tambahkan garam sebagai pengawet, lalu tuang ke botol bersih yang sudah kering selagi alatnya bersih. Tutup rapat, beri label tanggal, simpan di tempat sejuk yang tidak terkena matahari, dan buat dalam jumlah yang habis dalam waktu wajar. Air rendaman lerak yang tidak direbus jauh lebih cepat basi, jadi simpan di kulkas dan pakai dalam beberapa hari.

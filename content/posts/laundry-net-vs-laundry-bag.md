@@ -16,6 +16,10 @@ faq:
   - question: 'Ukuran laundry net apa yang perlu dimiliki?'
     answer: 'Kantong kecil untuk barang mungil seperti kapas kain dan breast pad, kantong sedang untuk kaus kaki dan pakaian dalam, serta kantong khusus untuk bra. Mulailah dari ukuran yang paling sering kamu butuhkan.'
 cover_source: '01-Produk/Laundry bag/foto/2025-07-02_0643_IMG_8590.JPG'
+cover: '3625386a-96dc-4b04-88e5-3ce8bee5c626.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '92866'
 ---
 
 _Laundry net_ dan _laundry bag_ sama-sama kantong untuk cucian, tetapi fungsinya berbeda. _Laundry net_ adalah kantong jaring yang ikut masuk mesin cuci untuk melindungi barang kecil atau halus supaya tidak tercecer, tersangkut, atau rusak. _Laundry bag_ adalah kantong besar untuk menampung pakaian kotor di rumah dan membawanya ke tempat mencuci, tetapi biasanya tidak ikut dicuci bersama isinya. Banyak rumah memakai keduanya sekaligus.

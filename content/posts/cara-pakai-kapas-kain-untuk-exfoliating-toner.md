@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana jika kulit perih setelah memakai exfoliating toner?'
     answer: 'Hentikan pemakaian, bilas wajah dengan air, dan beri pelembap yang lembut. Bila perih atau kemerahan tidak hilang, konsultasikan dengan dokter kulit.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1244_IMG_8034.JPG'
+cover: 'a902366b-9e03-41d2-81fd-99777372d196.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '112392'
 ---
 
 Cara pakai kapas kain untuk _exfoliating toner_ adalah meneteskan _toner_ secukupnya di sisi kapas yang halus, mengusapkannya sekali jalan dari tengah wajah ke arah luar tanpa menekan atau menggosok, lalu membiarkan _toner_ meresap. Ikuti frekuensi di kemasan, mulai dari jarang untuk pemula, dan hindari area mata. Setelah dipakai, bilas kapas dengan air segera, lalu cuci dengan sabun bersama kapas lain.

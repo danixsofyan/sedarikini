@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana jika pembalut kain terasa tidak cocok?'
     answer: 'Catat masalahnya, misalnya bergeser, bocor, atau lama kering. Sering kali penyebabnya ukuran atau cara memasang. Bila muncul gatal atau iritasi yang tidak hilang, hentikan dan konsultasikan ke dokter.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1121_IMG_7997.JPG'
+cover: '7a9c3a05-1cb2-4658-bc42-9582a606566a.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '123170'
 ---
 
 Beralih ke pembalut kain paling mudah dilakukan bertahap. Mulailah dengan satu _pantyliner_ kain untuk hari-hari ringan, lalu coba pembalut kain di rumah, baru pakai di luar rumah setelah kamu yakin. Tambah jumlahnya sedikit demi sedikit sesuai ukuran yang paling sering kamu butuhkan. Setelah tiga siklus, evaluasi kenyamanan, kebiasaan mencuci, dan berapa lembar yang benar-benar perlu.

@@ -15,6 +15,10 @@ faq:
   - question: 'Apakah benih perlu direndam sebelum disemai?'
     answer: 'Sebagian benih berkulit keras, seperti pare atau labu, sering direndam beberapa jam agar lebih cepat berkecambah. Benih kecil seperti selada atau sawi biasanya langsung disemai.'
 cover_source: '03-Kebun/Bibit dan tanam/foto/2025-08-04_0936_IMG_0761.HEIC'
+cover: 'bbe7c85c-aed9-4545-b439-21506c25215b.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '459370'
 ---
 
 Menyemai benih sayur berarti menumbuhkan benih di wadah kecil sampai menjadi bibit yang cukup kuat untuk dipindah ke bedeng atau pot. Kuncinya ada empat: media yang gembur, wadah berlubang, kelembapan yang stabil, dan cahaya yang cukup. Bibit umumnya siap dipindah setelah punya tiga sampai empat daun sejati. Pindahkan pada sore hari dan bawa tanah di sekitar akarnya supaya bibit tidak layu.

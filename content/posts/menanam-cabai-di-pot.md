@@ -15,6 +15,10 @@ faq:
   - question: 'Kapan cabai di pot bisa dipetik?'
     answer: 'Cabai umumnya mulai bisa dipetik beberapa bulan setelah pindah tanam, bergantung pada varietas. Petik buah yang sudah berwarna penuh bersama tangkainya supaya tanaman terus berbuah.'
 cover_source: '03-Kebun/Suasana kebun/foto/2025-10-05_0812_IMG_3644.JPG'
+cover: '641117a5-5ff9-4e8e-a0bb-68738e16d35d.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '317482'
 ---
 
 Menanam cabai di pot agar rajin berbuah bergantung pada empat hal: pot yang cukup besar, sinar matahari penuh, penyiraman yang teratur, dan pupuk rutin saat tanaman mulai berbunga. Pilih varietas yang tidak terlalu tinggi seperti cabai rawit, pakai pot berdiameter sekitar 30 cm atau lebih untuk satu tanaman, dan letakkan di tempat yang mendapat matahari sebagian besar hari. Bunga yang sering rontok biasanya tanda tanaman kekurangan air, kepanasan, atau kekurangan hara.

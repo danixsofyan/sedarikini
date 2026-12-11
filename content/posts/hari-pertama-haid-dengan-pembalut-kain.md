@@ -18,6 +18,10 @@ faq:
   - question: 'Kapan haid yang deras perlu diperiksakan?'
     answer: 'Bila pembalut penuh dalam waktu sangat singkat berulang kali, haid deras berlangsung lebih lama dari biasanya, atau disertai pusing dan lemas, sebaiknya periksakan ke dokter atau bidan.'
 cover_source: '02-Toko/Foto produk/foto/2025-07-17_1135_IMG_9620.JPG'
+cover: '530e6bdd-91ce-41c5-ae80-53d1879b7972.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '115504'
 ---
 
 Hari pertama haid dengan pembalut kain akan terasa lebih tenang bila kamu sudah menyiapkan kombinasi ukurannya. Untuk banyak orang, hari pertama atau kedua adalah hari dengan aliran paling banyak. Pakai _day use_ di siang hari bila aliranmu sedang, _night use_ atau _day use_ ditambah _insert_ bila deras, dan _pantyliner_ untuk jam-jam awal yang masih ringan. Bawa cadangan dan _wet bag_, lalu ganti setiap kali pembalut terasa penuh.

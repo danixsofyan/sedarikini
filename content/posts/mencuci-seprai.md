@@ -18,6 +18,10 @@ faq:
   - question: 'Berapa set seprai yang ideal untuk satu kasur?'
     answer: 'Dua sampai tiga set per kasur sudah cukup: satu dipakai, satu dicuci atau dijemur, dan satu cadangan untuk musim hujan atau keadaan darurat.'
 cover_source: '01-Produk/Laundry bag/foto/2025-07-02_0643_IMG_8589.JPG'
+cover: 'e2490331-e06f-42f6-b654-c51fe4f5e763.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '108048'
 ---
 
 Mencuci seprai dan sarung bantal idealnya dilakukan seminggu sekali. Sarung bantal bisa diganti lebih sering karena bersentuhan langsung dengan wajah, rambut, dan air liur. Ganti lebih cepat bila kamu banyak berkeringat, sedang sakit, ada noda, atau ada anak kecil dan hewan peliharaan yang ikut tidur di kasur. Cuci satu set per putaran agar bersih merata, lalu jemur terbentang supaya cepat kering.

@@ -16,6 +16,10 @@ faq:
   - question: 'Bagaimana tahu jumlah belanja yang pas untuk seminggu?'
     answer: 'Hitung dari menu dan jumlah orang yang makan di rumah. Setelah dua sampai tiga minggu, bandingkan daftar dengan bahan yang tersisa atau terbuang, lalu sesuaikan jumlahnya.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-03-06_0819_IMG_8465.JPG'
+cover: '4d7fa0bb-ee69-413f-abfb-3b33d4425f78.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '176442'
 ---
 
 Daftar belanja mingguan yang membuat bahan tidak terbuang disusun dari dua hal: stok yang sudah ada di rumah dan menu tujuh hari ke depan. Cek kulkas dan lemari lebih dulu, tulis menu seminggu, catat bahan yang dibutuhkan setiap menu, lalu coret yang sudah tersedia. Beli bahan segar untuk seminggu, bahan kering untuk sebulan, dan catat bahan yang sering terbuang supaya daftar minggu berikutnya makin pas.

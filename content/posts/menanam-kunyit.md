@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana menyimpan kunyit hasil panen?'
     answer: 'Bersihkan tanah tanpa mencuci terlalu lama, angin-anginkan sampai permukaannya kering, lalu simpan di tempat sejuk dan kering. Sisihkan beberapa rimpang terbaik sebagai bibit musim tanam berikutnya.'
 cover_source: '03-Kebun/Panen/foto/2025-07-04_0825_IMG_8732.JPG'
+cover: 'ccb55fe6-66c0-447f-a958-b004768bebcb.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '383270'
 ---
 
 Menanam kunyit di pekarangan cukup mudah: pilih rimpang segar yang punya mata tunas, tanam sedalam beberapa sentimeter di tanah gembur yang tidak tergenang, letakkan di tempat yang mendapat cahaya pagi atau teduh sebagian, lalu siram secukupnya. Kunyit tumbuh lambat dan biasanya dipanen setelah berbulan-bulan, saat daun dan batangnya menguning lalu mengering. Rimpangnya dicabut dengan menggali tanah di sekeliling rumpun.

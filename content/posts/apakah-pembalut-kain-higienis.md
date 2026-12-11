@@ -17,6 +17,10 @@ faq:
   - question: 'Kapan harus ke dokter terkait pemakaian pembalut?'
     answer: 'Temui dokter bila muncul gatal, ruam, nyeri, atau keputihan yang tidak biasa dan tidak membaik, apa pun jenis pembalut yang kamu pakai.'
 cover_source: '02-Toko/Foto produk/foto/2025-04-29_0854_IMG_5818.JPG'
+cover: '03d76e4a-2936-482f-bc5c-10a4789d5e1d.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '359926'
 ---
 
 Pembalut kain bisa higienis asalkan dirawat dengan benar. Kuncinya ada pada empat kebiasaan: ganti pembalut secara rutin, bilas dengan air dingin lalu cuci dengan sabun, jemur sampai benar-benar kering, dan simpan di tempat yang kering serta terpisah dari pembalut kotor. Pembalut kain yang disimpan dalam keadaan lembap justru bisa berbau dan berjamur, jadi kebersihannya lebih ditentukan oleh perawatan daripada bahannya.

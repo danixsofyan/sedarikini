@@ -18,6 +18,10 @@ faq:
   - question: 'Apa yang bisa dibuat dari stroberi yang mulai lembek?'
     answer: 'Stroberi yang lembek tetapi tidak berjamur bisa dijadikan selai, saus, jus, atau campuran yoghurt. Buang buah yang sudah berjamur atau berbau tidak sedap.'
 cover_source: '05-Dapur/Masak/foto/2026-10-03_1054_IMG_E5237.JPG'
+cover: '54e89570-3425-4b6f-b36a-69fc750f05ba.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '82086'
 ---
 
 Menyimpan stroberi segar agar tahan lebih lama dimulai dari satu aturan: jangan cuci sebelum disimpan. Pilah dulu buah yang lembek atau berjamur, alasi wadah dengan kain atau tisu kain kering, susun stroberi dalam satu lapis, lalu tutup longgar dan simpan di kulkas. Cuci stroberi sesaat sebelum dimakan. Bila stroberi tidak akan habis dalam beberapa hari, bekukan selagi masih segar.

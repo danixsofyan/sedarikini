@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana agar kenikir tidak terlalu tinggi?'
     answer: 'Petik pucuknya secara rutin sejak tanaman masih muda. Pemetikan membuat tanaman bercabang ke samping sehingga lebih rimbun dan tidak menjulang.'
 cover_source: '03-Kebun/Suasana kebun/foto/2025-04-18_1555_IMG_5148.JPG'
+cover: 'ad8f37ea-89aa-4d70-b909-b5fe9b9e004d.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '457264'
 ---
 
 Menanam kenikir termasuk paling mudah di antara sayur lalap. Semai biji kenikir di media lembap di tempat yang terang, pindahkan bibit ke bedeng atau pot setelah punya beberapa helai daun, lalu siram secukupnya tanpa membuat tanah becek. Petik pucuknya secara rutin sejak tanaman masih muda supaya bercabang, rimbun, dan tidak menjulang. Daun muda kenikir bisa dimakan sebagai lalap, urap, atau pecel.

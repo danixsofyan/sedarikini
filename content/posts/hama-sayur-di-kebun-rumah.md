@@ -13,6 +13,10 @@ faq:
   - question: 'Kapan tanaman sayur yang terserang hama sebaiknya dicabut?'
     answer: 'Cabut bila sebagian besar daun sudah rusak, tanaman layu walau tanahnya lembap, atau ada tanda penyakit yang menyebar ke tanaman lain. Buang bagian yang sakit, jangan dimasukkan ke kompos rumah.'
 cover_source: '03-Kebun/Suasana kebun/foto/2025-08-10_0918_IMG_0687.JPG'
+cover: 'bd551681-0abc-4d88-a304-141946086234.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '433182'
 ---
 
 Hama sayur di kebun rumah, seperti ulat daun, kutu daun, siput, dan belalang, bisa dikendalikan tanpa racun keras bila serangannya ketahuan sejak awal. Kuncinya adalah memeriksa tanaman setiap pagi atau sore, mengambil hama dengan tangan, menyemprot kutu dengan air atau air sabun encer, memasang penghalang seperti jaring, dan menanam tanaman pendamping. Tanaman yang sudah rusak parah sebaiknya dicabut supaya hama tidak menyebar.

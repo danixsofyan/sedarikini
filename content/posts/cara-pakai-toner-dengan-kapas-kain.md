@@ -18,6 +18,10 @@ faq:
   - question: 'Satu kapas kain cukup untuk berapa area wajah?'
     answer: 'Satu kapas berdiameter 7 cm biasanya cukup untuk seluruh wajah bila kedua sisinya dipakai: satu sisi untuk dahi dan hidung, sisi lain untuk pipi dan dagu.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-24_1712_IMG_8239.JPG'
+cover: '0e9bb37f-0b1e-479a-86c5-2f0c48e8db01.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '178850'
 ---
 
 Cara pakai _toner_ dengan kapas kain supaya tidak boros adalah melembapkan kapas dengan sedikit air lalu memerasnya, meneteskan _toner_ secukupnya di bagian tengah, mengusapkannya perlahan dari tengah wajah ke arah luar, dan memakai kedua sisi kapas untuk seluruh wajah. Kapas kain, terutama yang bertekstur _terry_, menyerap cairan cukup banyak, jadi kapas kering yang langsung dituangi _toner_ akan menghabiskan lebih banyak produk.

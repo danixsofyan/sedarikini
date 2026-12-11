@@ -16,6 +16,10 @@ faq:
   - question: 'Bagaimana cara mengurangi sampah residu?'
     answer: 'Ganti barang sekali pakai yang sering menjadi residu dengan versi pakai ulang, seperti kapas kain, pembalut kain, clodi, dan lap kain. Pilih juga produk isi ulang atau curah untuk mengurangi kemasan sachet.'
 cover_source: '06-Sampah/Pilah sampah/foto/2025-10-29_0847_IMG_4389.JPG'
+cover: 'b6869739-a4a3-494b-bd88-19a9bbec9a60.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '371960'
 ---
 
 Sampah residu adalah sampah yang tersisa setelah sampah organik, sampah yang bisa didaur ulang, dan sampah B3 dipisahkan. Contohnya popok dan pembalut sekali pakai, tisu dan kapas bekas, kemasan _sachet_ berlapis, dan plastik kotor. Sampah ini sulit diolah sehingga biasanya berakhir di tempat pemrosesan akhir. Cara menguranginya: ganti barang sekali pakai dengan versi pakai ulang, lalu buang sisanya dalam keadaan kering dan terbungkus rapat.

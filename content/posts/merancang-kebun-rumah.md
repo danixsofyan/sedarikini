@@ -15,6 +15,10 @@ faq:
   - question: 'Di mana sebaiknya kandang ayam diletakkan?'
     answer: 'Letakkan kandang di area yang kering, tidak tergenang saat hujan, dan agak jauh dari jendela rumah tetangga. Dekatkan dengan tempat kompos supaya kotoran ayam mudah diolah.'
 cover_source: '03-Kebun/Suasana kebun/foto/2025-06-24_0000_5eca441a-4789-4ac2-8d38-ebff158b841d.JPG'
+cover: '9f35f261-9fe0-4c39-b7a9-853bc8122b56.webp'
+cover_width: '1600'
+cover_height: '862'
+cover_size: '54210'
 ---
 
 Merancang kebun rumah sebaiknya dilakukan di atas kertas sebelum kamu mencangkul. Ukur lahan, amati bagian yang terkena matahari paling lama, lalu gambar denah yang membagi area bedeng sayur, kandang, tempat kompos, dan jalan setapak. Denah yang jelas mencegah bongkar pasang, membuat biaya lebih terkendali, dan memudahkan kamu membangun kebun sedikit demi sedikit sesuai waktu dan dana.

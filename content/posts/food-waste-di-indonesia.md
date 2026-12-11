@@ -17,6 +17,10 @@ faq:
   - question: 'Apa langkah pertama mengurangi food waste di rumah?'
     answer: 'Mulailah dengan mencatat makanan yang dibuang selama satu minggu. Dari catatan itu, kamu bisa melihat bahan mana yang paling sering terbuang dan mengubah cara membeli, menyimpan, atau memasaknya.'
 cover_source: '05-Dapur/Sisa dapur/foto/2026-01-18_1100_IMG_7254.JPG'
+cover: '4431d89b-0284-4a69-aa42-3499d3802ccf.webp'
+cover_width: '1600'
+cover_height: '1200'
+cover_size: '310140'
 ---
 
 _Food waste_ di Indonesia tergolong besar. Kajian Bappenas yang terbit pada 2021 memperkirakan _food loss and waste_ mencapai sekitar 23–48 juta ton per tahun selama 2000–2019, atau sekitar 115–184 kg per orang per tahun. Angka itu mencakup pangan yang hilang sejak panen sampai yang terbuang di piring. Di rumah tangga, sumbernya biasanya masakan berlebih, sisa di piring, dan bahan segar yang busuk sebelum sempat dimasak.

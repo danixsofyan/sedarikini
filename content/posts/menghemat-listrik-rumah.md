@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana memantau pemakaian listrik prabayar?'
     answer: 'Catat angka sisa kWh di meteran pada jam yang sama setiap hari atau setiap minggu. Selisihnya menunjukkan pemakaian, sehingga kamu bisa melihat dampak setiap perubahan kebiasaan.'
 cover_source: '05-Dapur/Masak/foto/2025-05-02_0801_IMG_5944.JPG'
+cover: 'a2e3c6be-dd95-48f1-93c3-027da172e413.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '144152'
 ---
 
 Menghemat listrik rumah paling efektif bila dimulai dari alat yang paling boros, yaitu alat yang memanaskan atau mendinginkan, seperti AC, setrika, pemanas air, dan rice cooker dalam mode menghangatkan, serta alat yang menyala sepanjang hari, seperti kulkas dan pompa air. Hitung pemakaian tiap alat dengan rumus watt × jam ÷ 1.000 untuk mendapatkan kWh, lalu pangkas kebiasaan yang paling besar dampaknya sebelum mengurusi lampu kecil.

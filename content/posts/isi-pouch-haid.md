@@ -17,6 +17,10 @@ faq:
   - question: 'Apakah pouch haid perlu dibawa walaupun belum jadwal haid?'
     answer: 'Sebaiknya ya, minimal versi kecilnya. Satu pantyliner atau pembalut, celana dalam cadangan, dan kantong kecil sudah membantu bila haid datang lebih cepat dari perkiraan.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1158_IMG_8012.JPG'
+cover: '7bf0382d-b039-4245-87a2-51e8fe1c4db7.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '136070'
 ---
 
 Isi _pouch_ haid harian yang praktis cukup lima hal: pembalut cadangan sesuai lama kamu di luar rumah, _wet bag_ kecil atau kantong tertutup untuk pembalut bekas, celana dalam cadangan, tisu, dan sedikit perlengkapan darurat. Dengan isi yang tetap, kamu tidak perlu berpikir ulang setiap kali haid datang. Cukup periksa jumlah pembalut dan pastikan kantong pembalut bekas sudah kosong dan bersih.

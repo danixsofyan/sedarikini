@@ -17,6 +17,10 @@ faq:
   - question: 'Barang bekas apa yang bisa dipakai sebagai alat berkebun?'
     answer: 'Botol plastik bekas bisa dilubangi tutupnya menjadi penyiram, gelas bekas menjadi wadah semai, sendok makan tua untuk memindahkan bibit, dan ember bekas untuk mengangkut kompos.'
 cover_source: '03-Kebun/Suasana kebun/foto/2025-05-25_0958_IMG_7021.JPG'
+cover: '000e73c9-5dda-4671-83aa-7069c9aaef28.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '481438'
 ---
 
 Alat berkebun untuk pemula cukup lima: sekop tangan kecil, cangkul atau garpu tanah, gembor atau selang dengan ujung semprot, gunting tanaman, dan sarung tangan. Dengan lima alat itu kamu sudah bisa menggemburkan tanah, menanam, menyiram, merapikan, dan memanen. Alat lain seperti gerobak, semprotan bertekanan, atau alat ukur tanah bisa ditunda sampai kebunmu berjalan dan kamu tahu apa yang benar-benar kurang.

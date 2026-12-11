@@ -18,6 +18,10 @@ faq:
   - question: 'Apakah sampah sisa makanan boleh dibuang ke TPS saat darurat sampah?'
     answer: 'Sebaiknya dikurangi sebisa mungkin. Sisa makanan cepat membusuk dan berbau saat tertahan di TPS. Kompos di rumah, misalnya dengan lubang biopori atau komposter, membantu menahan sampah ini di rumah.'
 cover_source: '06-Sampah/Aksi bersih/foto/2025-10-23_1323_IMG_4202.JPG'
+cover: 'c0b1f52a-1d5f-4fa3-8d29-42ff83df9d09.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '278828'
 ---
 
 Darurat sampah di TPS terjadi saat sampah yang masuk ke tempat penampungan sementara lebih banyak daripada yang bisa diangkut ke tempat pembuangan akhir. Sampah lalu menumpuk di TPS, tepi jalan, dan sekitar permukiman. Rumah tangga tidak bisa menyelesaikan masalah ini sendirian, tetapi bisa ikut meringankannya: memilah sampah, mengompos sisa dapur di rumah, menyetor sampah kering ke bank sampah, dan mengurangi kemasan sekali pakai sejak belanja.

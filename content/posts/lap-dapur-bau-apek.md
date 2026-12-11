@@ -18,6 +18,10 @@ faq:
   - question: 'Kapan lap dapur harus diganti?'
     answer: 'Ganti lap bila bau apek tidak hilang setelah beberapa kali dicuci dan dijemur, bila kainnya menipis atau berlubang, atau bila daya serapnya sudah jauh berkurang.'
 cover_source: '05-Dapur/Masak/foto/2026-09-27_1119_IMG_4979.JPG'
+cover: '2c4ea04c-7a09-44ac-9097-7d2b584b4b77.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '250834'
 ---
 
 Lap dapur bau apek biasanya karena lap dibiarkan lembap terlalu lama, misalnya digulung di samping wastafel atau dijemur di tempat yang tidak terkena matahari, sehingga mikroba berkembang di seratnya. Cara menghilangkannya: cuci dengan air panas dan sabun, kucek bagian yang paling kotor, bilas, lalu jemur sampai benar-benar kering di bawah matahari. Supaya tidak terulang, gilir beberapa lap dan ganti setiap hari.

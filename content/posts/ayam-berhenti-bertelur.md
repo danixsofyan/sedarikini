@@ -13,6 +13,10 @@ faq:
   - question: 'Pakan apa yang membantu ayam kembali bertelur?'
     answer: 'Pakan dengan protein yang cukup dan sumber kalsium, misalnya pakan khusus ayam petelur ditambah cangkang telur yang sudah dikeringkan dan dihaluskan atau grit kerang. Pastikan juga air minum bersih selalu tersedia.'
 cover_source: '04-Ternak/Ayam/foto/2025-07-08_0807_IMG_0257.HEIC'
+cover: 'd1666ef7-468c-4294-b91f-e20bc6a3c898.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '334416'
 ---
 
 Ayam berhenti bertelur biasanya karena salah satu dari enam hal: sedang mengeram, sedang rontok bulu, pakan kurang protein atau kalsium, kandang terlalu panas atau gelap, stres karena gangguan, atau faktor usia. Sebagian besar penyebab ini sementara dan akan pulih bila kondisinya diperbaiki. Periksa satu per satu mulai dari yang paling mudah dilihat, dan tanyakan ke dokter hewan bila ayam tampak lesu, kurus, atau sakit.

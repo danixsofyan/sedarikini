@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana membandingkan harga di pasar yang tidak punya label?'
     answer: 'Tanyakan harga per kilogram atau per ikat, lalu perkirakan berat yang kamu butuhkan. Untuk barang yang dijual per ikat atau per tumpuk, bandingkan berapa porsi masak yang bisa dihasilkan.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-10-24_1632_IMG_E5621.JPG'
+cover: 'df6225d0-d686-4c01-8fe3-9e6c016c1a91.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '76476'
 ---
 
 Membandingkan harga per satuan berarti membagi harga barang dengan isinya, misalnya per 100 gram, per liter, atau per lembar, supaya produk dengan ukuran berbeda bisa dibandingkan secara adil. Rumusnya: harga ÷ isi. Dengan cara ini, kamu tahu apakah kemasan besar benar-benar lebih murah, apakah promo memang menguntungkan, dan pilihan mana yang paling hemat untuk kebutuhanmu.

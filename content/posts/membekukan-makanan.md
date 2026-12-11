@@ -17,6 +17,10 @@ faq:
   - question: 'Bolehkah makanan yang sudah dicairkan dibekukan lagi?'
     answer: 'Bahan mentah yang sudah dicairkan sebaiknya dimasak dulu sebelum dibekukan kembali. Membekukan ulang tanpa dimasak menurunkan mutu dan meningkatkan risiko makanan rusak.'
 cover_source: '05-Dapur/Masak/foto/2026-09-30_1029_IMG_5117.JPG'
+cover: '4d72ad2a-3874-4c59-b080-485d59b58d3b.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '100572'
 ---
 
 Membekukan makanan dengan benar dimulai dari memilih bahan yang memang cocok dibekukan, lalu menyimpannya dalam wadah rapat yang tahan dingin dengan sedikit ruang kosong di atasnya. Beri label nama dan tanggal pada setiap wadah, susun yang lama di depan, dan usahakan habis dalam beberapa bulan. Saat akan dipakai, cairkan di kulkas sejak malam sebelumnya atau langsung masak dari keadaan beku, bukan dibiarkan lama di suhu ruang.

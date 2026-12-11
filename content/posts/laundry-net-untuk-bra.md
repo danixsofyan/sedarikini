@@ -13,6 +13,10 @@ faq:
   - question: 'Bolehkah bra dikeringkan dengan pengering mesin?'
     answer: 'Sebaiknya tidak dengan putaran pengering yang kencang dan lama, karena busa dan karet bisa cepat rusak. Pilih putaran peras ringan, lalu jemur mendatar atau digantung di bagian tengahnya.'
 cover_source: '01-Produk/Laundry bag/foto/2026-02-16_1110_IMG_7992.JPG'
+cover: 'c76f102a-3287-4fd5-8ab8-c4f53bc5f41d.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '296598'
 ---
 
 _Laundry net_ untuk bra melindungi kawat, kait, dan busa bra saat dicuci di mesin. Caranya: kaitkan pengait bra, masukkan ke kantong jaring yang cukup besar supaya cup tidak tertekuk, tutup rapat ritsleting atau talinya, lalu cuci dengan putaran lembut dan air dingin. Setelah selesai, rapikan bentuk cup dan jemur mendatar atau gantung di bagian tengah, bukan pada talinya.

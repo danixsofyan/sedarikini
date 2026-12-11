@@ -17,6 +17,10 @@ faq:
   - question: 'Seberapa sering kompos perlu diaduk?'
     answer: 'Untuk kompos rumahan, mengaduk sekitar seminggu sekali sudah membantu. Keranjang takakura biasanya diaduk setiap kali sisa baru dimasukkan.'
 cover_source: '03-Kebun/Kompos/foto/2023-01-08_0923_IMG_5161.HEIC'
+cover: '14aeccee-bb18-4c3f-a890-03f62dc31766.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '241438'
 ---
 
 Kompos bau busuk hampir selalu disebabkan oleh tiga hal: bahan terlalu basah, kompos kurang udara karena padat, atau terlalu banyak sisa hijau dibanding bahan cokelat kering. Sisa daging, ikan, dan susu juga sering menjadi sumber bau. Cara memperbaikinya adalah menambahkan bahan cokelat seperti daun kering atau kardus polos, mengaduk supaya udara masuk, dan membuang sisa hewani. Dalam beberapa hari, bau busuk biasanya berganti menjadi bau tanah.

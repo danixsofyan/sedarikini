@@ -17,6 +17,10 @@ faq:
   - question: 'Apakah kancing pembalut kain harus dibuka saat dicuci?'
     answer: 'Ya. Buka kancing saat mencuci dan menjemur supaya kain di sekitar kancing ikut bersih dan cepat kering, serta kancing tidak tertekan dalam posisi terkunci.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1207_IMG_8022.JPG'
+cover: 'caa84923-aca0-42c8-adbb-6cc6ea856652.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '42762'
 ---
 
 Kancing pembalut kain yang lepas atau longgar bukan alasan untuk membuang pembalutnya. Kancing jepret bisa diganti dengan yang baru memakai tang pemasang kancing, atau dibawa ke penjahit untuk dipasangkan. Sambil menunggu, pembalut tetap bisa dipakai dengan menyatukan sayapnya memakai peniti kecil. Agar kancing awet, cek sebelum dipakai, buka kancing saat mencuci, dan hindari menarik atau memelintir bagian sayap terlalu keras.

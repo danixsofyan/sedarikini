@@ -18,6 +18,10 @@ faq:
   - question: 'Kapan kantong plastik zip masih berguna?'
     answer: 'Untuk barang yang perlu terlihat isinya, seperti cairan di pemeriksaan bandara, obat, atau dokumen, dan untuk pemakaian sangat jarang. Cuci dan pakai ulang kantong zip selama masih layak.'
 cover_source: '02-Toko/Foto produk/foto/2023-01-20_1209_IMG_5382.HEIC'
+cover: 'a069852e-c29e-457f-a637-0eb841f60b47.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '140198'
 ---
 
 _Wet bag_ lebih hemat daripada kantong plastik zip bila kamu memakainya rutin, misalnya untuk baju renang, popok kain, pembalut kain, atau baju kotor anak. Satu _wet bag_ dipakai berulang kali, sedangkan kantong zip terus dibeli dan dibuang. Cara membandingkannya mudah: hitung berapa kantong zip yang kamu pakai sebulan, kalikan harganya selama setahun, lalu bandingkan dengan harga _wet bag_. Kantong zip masih berguna untuk pemakaian sesekali atau barang yang isinya harus terlihat.

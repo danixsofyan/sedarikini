@@ -18,6 +18,10 @@ faq:
   - question: 'Bolehkah eco enzym dan pupuk cair kompos dipakai bersamaan?'
     answer: 'Boleh, asalkan keduanya diencerkan dan tidak disiramkan pada hari yang sama dalam takaran pekat. Selang beberapa hari dan amati respons tanaman.'
 cover_source: '03-Kebun/Kompos/foto/2026-11-09_0833_IMG_6196.JPG'
+cover: '08157581-5516-48ab-bbe1-a048fbbc3d89.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '293966'
 ---
 
 Eco enzym dan pupuk cair kompos sama-sama berasal dari sampah dapur organik, tetapi cara membuat dan kegunaannya berbeda. Eco enzym adalah cairan fermentasi kulit buah segar, gula, dan air dengan rasio 1:3:10 yang dipanen setelah sekitar tiga bulan dan dipakai untuk bersih-bersih maupun tanaman. Pupuk cair kompos adalah cairan dari proses pengomposan dan dipakai khusus untuk menyuburkan tanaman. Keduanya selalu diencerkan sebelum dipakai.

@@ -15,6 +15,10 @@ faq:
   - question: 'Apakah meal prep harus memasak semua makanan sekaligus?'
     answer: 'Tidak. Banyak keluarga hanya menyiapkan bahan, seperti mencuci dan memotong sayur, membuat bumbu dasar, atau mengungkep lauk, lalu memasaknya hari itu juga.'
 cover_source: '05-Dapur/Masak/foto/2026-09-27_1359_IMG_E4982.JPG'
+cover: '9aa723c8-fa78-4c1e-96b8-a687886c6e8c.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '165484'
 ---
 
 _Meal prep_ mingguan adalah kebiasaan merencanakan menu seminggu, berbelanja sekali, lalu menyiapkan bahan dan sebagian masakan di awal minggu. Caranya: susun menu yang memakai bahan serupa, belanja sesuai daftar, olah lebih dulu bahan yang cepat layu, dan simpan masakan di wadah tertutup di kulkas. Habiskan masakan matang dalam tiga sampai empat hari, lalu masak ulang atau bekukan sebagian untuk sisa minggu.

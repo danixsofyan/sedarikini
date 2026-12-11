@@ -14,7 +14,6 @@ faq:
     answer: 'Pakan khusus anak ayam (starter) berbentuk butiran halus. Hindari memberi beras utuh, jagung utuh, atau nasi basi sebagai pakan utama karena kebutuhan gizinya berbeda.'
   - question: 'Kapan anak ayam boleh dipindah ke kandang besar?'
     answer: 'Setelah bulunya lengkap dan anak ayam tidak lagi mencari lampu, biasanya sekitar umur empat sampai enam minggu. Pindahkan saat cuaca hangat dan pisahkan dulu dari ayam dewasa.'
-cover_source: '04-Ternak/Ayam/foto/2025-10-26_1058_IMG_4261.JPG'
 ---
 
 Merawat anak ayam membutuhkan empat hal utama: kotak hangat dengan lampu penghangat, alas yang kering, pakan khusus anak ayam, dan tempat minum dangkal yang aman. Anak ayam belum bisa mengatur suhu tubuhnya sendiri, jadi lampu dibutuhkan sampai bulunya tumbuh lengkap, umumnya sekitar empat sampai enam minggu. Perilaku anak ayam adalah petunjuk terbaik apakah suhunya sudah pas.

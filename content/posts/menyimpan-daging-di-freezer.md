@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana cara mencairkan daging beku yang aman?'
     answer: 'Pindahkan ke kulkas sejak malam sebelumnya. Bila mendesak, rendam wadah tertutup di air dingin dan ganti airnya berkala. Jangan mencairkan daging di suhu ruang berjam-jam.'
 cover_source: '05-Dapur/Masak/foto/2026-03-06_0943_IMG_8466.JPG'
+cover: '3341a07d-2c17-4b2c-95eb-79b2f14a6f96.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '162708'
 ---
 
 Cara menyimpan daging di _freezer_ yang paling praktis adalah membaginya per porsi masak sejak baru dibeli, memasukkannya ke wadah bertutup rapat yang bisa dipakai ulang, lalu memberi label tanggal. Daging yang tetap beku keras aman disimpan cukup lama, tetapi rasanya menurun seiring waktu, jadi pakai stok lama lebih dulu. Cairkan daging di kulkas sejak malam sebelumnya, bukan di suhu ruang, dan jangan membekukan ulang daging mentah yang sudah cair.

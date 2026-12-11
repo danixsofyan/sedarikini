@@ -18,6 +18,10 @@ faq:
   - question: 'Mengapa sabun batang cepat lembek?'
     answer: 'Sabun batang cepat lembek bila terus terendam air atau diletakkan di tatakan tanpa lubang. Pakai tatakan berlubang atau kantong sabun yang digantung supaya sabun cepat kering.'
 cover_source: '01-Produk/Lerak/foto/2022-01-30_1126_IMG_3318.HEIC'
+cover: 'a96efb91-3f1b-42f4-93a4-81759f3cb983.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '268492'
 ---
 
 Sisa sabun batang yang sudah kecil tidak perlu dibuang. Ada tiga cara memakainya sampai habis: tempelkan ke sabun baru saat keduanya basah, kumpulkan di kantong sabun berjaring untuk dipakai menggosok, atau serut dan larutkan dalam air panas menjadi sabun cair sederhana. Pilih cara yang paling sesuai dengan kebiasaanmu, lalu cegah sabun cepat lembek dengan tatakan berlubang supaya sisa kecil tidak lagi terbuang.

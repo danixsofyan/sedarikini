@@ -18,6 +18,10 @@ faq:
   - question: 'Seberapa sering handuk wajah perlu diganti?'
     answer: 'Banyak orang mengganti handuk wajah setiap satu sampai dua hari, atau setiap hari bila kulit berjerawat atau handuk tidak sempat kering. Kapas kain dicuci setiap kali dipakai.'
 cover_source: '01-Produk/Hampers/foto/2022-01-25_1108_IMG_3201.HEIC'
+cover: 'ff764cab-c593-4bd4-a1b7-c3edf296c1cd.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '294352'
 ---
 
 Kapas kain dan handuk wajah punya tugas yang berbeda. Kapas kain dipakai untuk mengusap toner, _micellar water_, dan sisa riasan di bagian kecil wajah karena ukurannya kecil dan menahan cairan. Handuk wajah dipakai untuk mengeringkan seluruh wajah setelah dibilas dengan cara ditepuk-tepuk. Keduanya saling melengkapi: kapas kain untuk membersihkan dan merawat, handuk wajah untuk mengeringkan. Kapas kain juga lebih cepat kering karena ukurannya kecil.

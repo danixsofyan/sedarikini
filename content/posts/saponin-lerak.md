@@ -18,6 +18,10 @@ faq:
   - question: 'Apakah saponin aman untuk ikan dan kolam?'
     answer: 'Saponin bisa berbahaya bagi ikan dan hewan air. Jangan membuang air lerak pekat langsung ke kolam atau sungai; buang ke saluran pembuangan rumah atau encerkan dengan banyak air.'
 cover_source: '01-Produk/Lerak/foto/2023-01-03_1014_IMG_4945.HEIC'
+cover: 'ee1f776f-ed92-42a9-92bc-6b1433e608fa.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '56526'
 ---
 
 Saponin lerak adalah senyawa alami di daging dan kulit buah lerak yang bekerja seperti sabun. Saat buah lerak direndam dan diremas di dalam air, saponin larut, menurunkan tegangan permukaan air, lalu membentuk busa. Molekulnya punya sisi yang menyukai air dan sisi yang menyukai minyak, sehingga kotoran berminyak bisa terlepas dari kain dan terbawa air bilasan. Itulah sebabnya lerak sejak dulu dipakai untuk mencuci batik dan kain halus.

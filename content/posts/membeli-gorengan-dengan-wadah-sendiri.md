@@ -15,7 +15,6 @@ faq:
     answer: 'Alasi wadah dengan kain atau sapu tangan untuk menyerap minyak, jangan tumpuk gorengan terlalu padat, dan biarkan tutup sedikit terbuka selama gorengan masih panas supaya uap tidak mengembun.'
   - question: 'Bagaimana membeli jajanan berkuah dengan wadah sendiri?'
     answer: 'Pakai wadah bertutup rapat yang tahan panas, seperti rantang stainless atau kotak dengan karet di tutupnya. Bawa di dalam tas dengan posisi tegak supaya kuah tidak tumpah.'
-cover_source: '05-Dapur/Belanja pasar/foto/2026-07-28_1122_IMG_E3335.JPG'
 ---
 
 Membeli gorengan dengan wadah sendiri cukup mudah: bawa kotak bertutup atau rantang yang dialasi kain bersih, serahkan wadahnya ke penjual sebelum memesan, lalu biarkan tutupnya sedikit terbuka selama gorengan masih panas supaya tetap renyah. Untuk jajanan berkuah, pakai wadah tahan panas yang tutupnya rapat. Kebiasaan ini mengganti kertas minyak, kantong plastik, dan kertas bekas yang biasanya langsung dibuang.

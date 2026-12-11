@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana menyiapkan bekal kalau pagi sangat sibuk?'
     answer: 'Masak lauk utama di akhir pekan atau malam hari, potong sayur sebelumnya, lalu pagi hari tinggal memanaskan dan menata ke wadah. Siapkan juga alat makan dan botol minum sejak malam.'
 cover_source: '05-Dapur/Masak/foto/2026-09-24_1215_XPUQ7381.JPG'
+cover: '60015be5-559a-4e6a-bd5b-4bb42479ab93.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '203068'
 ---
 
 Bekal kerja hemat bisa disiapkan dengan pola sederhana: belanja sekali seminggu, pilih dua sampai tiga lauk utama yang diputar sepanjang minggu, tambahkan sayur yang cepat dimasak, lalu simpan dalam wadah yang praktis dibawa. Masak lauk utama di akhir pekan atau malam hari, sehingga pagi hari kamu tinggal memanaskan dan menata. Dengan cara ini, bekal tetap bervariasi tanpa harus memasak dari nol setiap pagi.

@@ -16,7 +16,6 @@ faq:
     answer: 'Mulailah dari dua kelompok: sampah organik dan sampah anorganik yang bisa dijual, seperti botol plastik, kardus, dan kaleng. Pemilahan yang lebih rinci bisa ditambah setelah kebiasaannya terbentuk.'
   - question: 'Bagaimana jika tetangga tidak tertarik?'
     answer: 'Tidak apa-apa. Tetap jalankan di rumahmu dan bersama warga yang mau. Hasil yang terlihat, misalnya uang tabungan sampah atau kompos untuk tanaman, sering lebih meyakinkan daripada ajakan berulang.'
-cover_source: '06-Sampah/Pilah sampah/foto/2025-10-29_0946_IMG_4412.JPG'
 ---
 
 Mengajak tetangga memilah sampah paling mudah dimulai dari obrolan santai dan contoh nyata, bukan dari aturan. Pilah dulu sampah di rumahmu sendiri, ceritakan hasilnya kepada satu atau dua tetangga terdekat, lalu bawa gagasannya ke pengurus RT. Setelah beberapa warga tertarik, sepakati dua jenis pilahan yang sederhana, tempat dan jadwal pengumpulan, serta siapa yang menyalurkannya ke bank sampah atau pengepul.

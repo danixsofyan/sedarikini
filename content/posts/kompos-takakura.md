@@ -17,6 +17,10 @@ faq:
   - question: 'Kapan kompos takakura bisa dipanen?'
     answer: 'Saat keranjang hampir penuh, hentikan penambahan sisa baru dan diamkan beberapa minggu sambil sesekali diaduk. Kompos siap dipakai bila sudah gelap, gembur, dan berbau tanah.'
 cover_source: '03-Kebun/Kompos/foto/2023-02-20_0911_IMG_6139.HEIC'
+cover: 'b94b1eea-23d6-46f8-acf3-8436bf4af851.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '338910'
 ---
 
 Kompos takakura adalah cara mengompos sisa dapur di dalam keranjang berlubang yang dilapisi kardus, dengan bantal sekam di bagian bawah dan atas serta kompos jadi sebagai starter. Setiap hari, sisa sayur dan buah dicacah kecil, dibenamkan ke dalam kompos, diaduk, lalu keranjang ditutup bantal sekam dan kain. Metode ini muat di teras atau sudut dapur, sehingga cocok untuk rumah sempit tanpa halaman.

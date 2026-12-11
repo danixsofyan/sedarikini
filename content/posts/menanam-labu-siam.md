@@ -13,6 +13,10 @@ faq:
   - question: 'Berapa lama labu siam mulai berbuah?'
     answer: 'Labu siam biasanya mulai berbuah setelah beberapa bulan, bergantung pada iklim, ketinggian tempat, dan perawatan. Setelah mulai berbuah, tanaman bisa dipanen berulang kali dalam waktu lama.'
 cover_source: '03-Kebun/Panen/foto/2026-07-31_0718_IMG_3402.JPG'
+cover: 'c36fcb45-8893-4823-b8ad-c96761deed07.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '278114'
 ---
 
 Menanam labu siam cukup dari buah tua yang sudah bertunas: tanam miring dengan ujung bertunas di atas, sebagian buah tetap terlihat di permukaan tanah. Tanaman ini merambat sangat lebat, jadi siapkan rambatan yang kokoh, misalnya para-para bambu setinggi kepala orang dewasa atau pagar berjaring yang kuat. Labu siam biasanya mulai berbuah setelah beberapa bulan, lalu pucuk dan buahnya bisa dipanen berulang kali.

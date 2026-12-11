@@ -17,6 +17,10 @@ faq:
   - question: 'Kapan haid banyak perlu diperiksakan ke dokter?'
     answer: 'Bila kamu harus mengganti pembalut sangat sering selama berjam-jam, ada gumpalan besar, haid berlangsung jauh lebih lama dari biasanya, atau kamu merasa lemas dan pusing, periksakan ke dokter atau bidan.'
 cover_source: '02-Toko/Foto produk/foto/2025-07-17_1132_IMG_9610.JPG'
+cover: '6ed7e956-306d-4b1a-a92d-b7c23dc4bd70.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '136786'
 ---
 
 Pembalut kain untuk haid banyak sebaiknya berukuran _night use_ 35 cm, atau _day use_ 27 cm yang ditambah _insert_ penyerap pada siang hari. Pada hari-hari paling deras, ganti lebih sering daripada biasanya, misalnya setiap tiga sampai empat jam, dan siapkan stok lebih banyak untuk hari pertama sampai ketiga. Bila haidmu terasa jauh lebih banyak atau lebih lama dari biasanya, periksakan ke dokter atau bidan.

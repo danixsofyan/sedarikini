@@ -17,6 +17,10 @@ faq:
   - question: 'Berapa harga setor minyak jelantah?'
     answer: 'Harganya berbeda di setiap tempat dan bisa berubah. Tanyakan langsung ke bank sampah atau pengepul, termasuk syarat seperti jumlah minimal dan kebersihan minyak.'
 cover_source: '05-Dapur/Masak/foto/2026-10-25_1006_IMG_5652.JPG'
+cover: '804e4a59-3185-46a9-87b8-a1587b9716ce.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '92360'
 ---
 
 Minyak jelantah, yaitu minyak goreng bekas pakai, sebaiknya tidak dibuang ke wastafel, kloset, atau selokan karena bisa membuat pipa mampet dan mencemari air. Cara yang lebih baik: biarkan minyak dingin, saring sisa remah gorengan, tuang ke botol atau jeriken bertutup, lalu simpan di tempat sejuk. Setelah terkumpul, setor ke bank sampah atau pengepul yang menerima jelantah.

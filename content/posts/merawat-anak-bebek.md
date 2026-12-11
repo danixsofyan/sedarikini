@@ -13,6 +13,10 @@ faq:
   - question: 'Bolehkah anak bebek berenang di minggu pertama?'
     answer: 'Sebaiknya belum. Anak bebek tanpa induk belum punya lapisan minyak bulu yang cukup sehingga mudah basah kuyup, kedinginan, bahkan tenggelam. Tunggu beberapa minggu dan mulai dengan berenang singkat di air dangkal sambil diawasi.'
 cover_source: '04-Ternak/Bebek/foto/2025-06-23_0926_IMG_8188.JPG'
+cover: '22d2f0a0-4587-4812-946f-1f2e586c557f.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '248576'
 ---
 
 Merawat anak bebek minggu pertama berfokus pada tiga hal: hangat, kering, dan cukup makan-minum. Siapkan kotak beralas kering dengan lampu penghangat di satu sisi, beri pakan khusus anak unggas yang dibasahi sedikit air, dan sediakan tempat minum yang cukup dalam untuk mencelupkan paruh tetapi terlalu dangkal untuk tenggelam. Anak bebek tanpa induk belum boleh berenang bebas karena bulunya belum tahan air.

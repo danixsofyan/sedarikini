@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana jika plastik tidak punya kode?'
     answer: 'Kenali dari bentuk dan kelenturannya, atau tanyakan langsung ke bank sampah. Bila ragu, pisahkan di wadah tersendiri dan bawa saat menyetor supaya petugas bisa memilahnya.'
 cover_source: '06-Sampah/Pilah sampah/foto/2026-03-11_1317_IMG_8625.JPG'
+cover: '30669240-0afe-49de-b69f-6eed884a52c6.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '133906'
 ---
 
 Kode plastik 1 sampai 7 adalah angka di dalam segitiga panah yang menunjukkan jenis resin atau bahan dasar plastik, bukan jaminan bahwa plastik itu pasti didaur ulang. Secara umum, kode 1 (PET), 2 (HDPE), dan 5 (PP) paling sering diterima pengepul dan bank sampah, kode 4 (LDPE) kadang diterima, sedangkan kode 3 (PVC), 6 (PS), dan 7 (lainnya) jarang diterima. Tanyakan daftar yang diterima di bank sampah dekat rumahmu, lalu pilah sesuai kode.

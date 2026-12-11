@@ -14,7 +14,6 @@ faq:
     answer: 'Satu sarang biasanya cukup untuk tiga sampai empat ayam karena mereka bergantian bertelur. Untuk lima ekor, dua sarang sudah memadai.'
   - question: 'Apakah kandang ayam harus berlantai semen?'
     answer: 'Tidak harus. Lantai tanah yang ditinggikan dan diberi alas sekam juga bisa, asalkan tidak tergenang saat hujan. Lantai semen lebih mudah dibersihkan, tetapi tetap perlu alas.'
-cover_source: '03-Kebun/Suasana kebun/foto/2025-06-14_1725_IMG_7717.JPG'
 ---
 
 Kandang ayam sederhana untuk halaman rumah cukup terdiri atas rangka kayu atau bambu, atap yang tidak bocor, dinding kawat yang rapat, tempat bertengger, dan sarang bertelur di sudut yang agak gelap. Letakkan kandang di tanah yang tidak tergenang, buat ventilasi di bagian atas, dan tambahkan area umbaran berpagar supaya ayam bisa mengais. Untuk lima ekor ayam, kandang tidak perlu besar, asalkan kering, aman dari pemangsa, dan mudah dibersihkan.

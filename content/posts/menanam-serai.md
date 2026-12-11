@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana memanen serai tanpa mematikan tanaman?'
     answer: 'Ambil batang yang paling luar dan besar dengan memotongnya di dekat pangkal atau mematahkannya ke samping. Sisakan batang-batang muda di tengah supaya rumpun terus tumbuh.'
 cover_source: '03-Kebun/Panen/foto/2025-05-02_0918_IMG_5950.JPG'
+cover: 'df693022-7def-4383-9479-236d0ac5919e.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '255442'
 ---
 
 Menanam serai bisa dimulai dari batang serai yang dibeli untuk bumbu dapur. Pilih batang segar dengan pangkal utuh, potong daunnya, rendam pangkalnya di segelas air sampai muncul akar, lalu tanam di tanah gembur yang terkena matahari penuh. Setelah rumpunnya rimbun, panen batang paling luar dengan memotong atau mematahkannya di dekat pangkal, dan sisakan batang muda di tengah supaya serai terus tumbuh tanpa perlu ditanam ulang.

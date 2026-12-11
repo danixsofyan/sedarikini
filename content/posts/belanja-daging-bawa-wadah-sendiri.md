@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana menjaga daging tetap segar dalam perjalanan pulang?'
     answer: 'Belanja daging dan ikan di bagian akhir, letakkan wadah di bagian bawah tas, jauhkan dari sayur siap makan, dan langsung masukkan ke kulkas begitu sampai di rumah.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-09-26_2336_IMG_4963.JPG'
+cover: '14275a42-8c0c-4f50-b0f2-4f3a0b4ebfbc.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '129338'
 ---
 
 Belanja daging dan ikan dengan wadah sendiri bisa dilakukan dengan persiapan sederhana: bawa wadah bertutup rapat yang mudah dicuci, satu wadah untuk tiap jenis bahan, dan tas untuk membawanya. Serahkan wadah dalam keadaan bersih dengan tutup terbuka, minta penjual menimbang lebih dulu di timbangannya lalu memindahkan daging ke wadahmu, dan belanja daging di bagian akhir supaya cepat sampai ke kulkas. Setibanya di rumah, cuci wadah dengan sabun dan air panas.

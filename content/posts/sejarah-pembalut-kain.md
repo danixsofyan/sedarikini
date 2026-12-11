@@ -17,6 +17,10 @@ faq:
   - question: 'Mengapa pembalut kain kembali dipakai?'
     answer: 'Banyak orang ingin mengurangi sampah pembalut, menghemat pengeluaran bulanan, dan mencari pilihan yang terasa nyaman di kulit. Desain modern juga membuat pembalut kain lebih praktis dipakai.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1205_IMG_8019.JPG'
+cover: '329c628f-2dbf-41b2-b0c6-d11a8a0cf85c.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '96358'
 ---
 
 Sejarah pembalut kain sebenarnya adalah sejarah sebagian besar perempuan sebelum abad ke-20. Di banyak tempat, perempuan memakai potongan kain yang dilipat, dipakai, lalu dicuci dan dipakai lagi. Pembalut sekali pakai buatan pabrik mulai populer pada awal abad ke-20 dan perlahan menggeser kebiasaan itu. Kini pembalut kain kembali dipakai dalam bentuk yang jauh lebih praktis: berlapis, antiair, berkancing, dan tersedia dalam beberapa ukuran.

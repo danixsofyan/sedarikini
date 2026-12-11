@@ -17,6 +17,10 @@ faq:
   - question: 'Bolehkah memakai air panas untuk noda minyak?'
     answer: 'Air hangat membantu melarutkan minyak, tetapi cek label perawatan baju lebih dulu. Kain tertentu bisa menyusut atau luntur bila terkena air panas.'
 cover_source: '05-Dapur/Masak/foto/2025-05-21_1818_IMG_6941.JPG'
+cover: 'c2795ccc-45ca-4723-9fb5-f9c2b2d2de51.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '101740'
 ---
 
 Menghilangkan noda minyak di baju bisa memakai bahan yang ada di dapur. Segera tekan noda dengan kain bersih untuk mengangkat minyak yang tersisa, taburi tepung maizena atau soda kue dan diamkan sampai minyaknya terserap, sikat bubuknya, lalu gosok area noda dengan sedikit sabun cuci piring. Setelah itu, cuci seperti biasa dengan air hangat bila label baju mengizinkan, dan pastikan noda sudah hilang sebelum baju dijemur.

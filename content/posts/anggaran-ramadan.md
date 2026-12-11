@@ -18,6 +18,10 @@ faq:
   - question: 'Kapan sebaiknya menyisihkan uang untuk zakat?'
     answer: 'Sisihkan di awal bulan, bersamaan dengan menyusun anggaran, supaya tidak terpakai untuk kebutuhan lain. Besaran zakat fitrah ditetapkan oleh lembaga amil setempat.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-07-19_0842_IMG_3116.JPG'
+cover: '722a1a2e-4a63-44eb-8b07-7266f45a10a7.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '284716'
 ---
 
 Anggaran Ramadan lebih mudah dikendalikan bila pengeluaran dipisah menjadi beberapa pos sejak awal bulan: sahur, buka puasa, takjil, sedekah dan zakat, serta persiapan Lebaran. Susun menu sahur dan buka untuk satu minggu, belanja dengan daftar, masak secukupnya, dan simpan sisa buka untuk sahur. Sisihkan dana zakat dan sedekah lebih dulu supaya tidak terpakai, lalu catat pengeluaran setiap hari agar kenaikan biaya cepat terlihat.

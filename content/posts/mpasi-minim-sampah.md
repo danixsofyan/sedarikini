@@ -18,6 +18,10 @@ faq:
   - question: 'Bolehkah sisa MPASI yang sudah disuapkan disimpan lagi?'
     answer: 'Makanan yang sudah terkena sendok dari mulut bayi sebaiknya tidak disimpan untuk disajikan lagi kepada bayi. Karena itu, ambil porsi kecil dari stok dan biarkan sisanya tetap bersih.'
 cover_source: '05-Dapur/Masak/foto/2026-10-01_1648_IMG_E5164.JPG'
+cover: '912765a9-b734-4400-891e-663fdfa03268.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '40848'
 ---
 
 MPASI minim sampah bisa dimulai dari peralatan yang sudah ada di dapur. Pakai mangkuk, sendok, dan wadah yang bisa dicuci, bekukan stok dalam cetakan bertutup alih-alih kantong plastik sekali pakai, sajikan porsi kecil agar sisa sedikit, dan ganti tisu basah dengan lap kain untuk membersihkan meja serta tangan. Sisa bahan yang belum disentuh bisa diolah menjadi masakan keluarga, sedangkan sisa organik lain dikompos.

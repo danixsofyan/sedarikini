@@ -18,6 +18,10 @@ faq:
   - question: 'Kapan perlu ke dokter terkait haid pertama?'
     answer: 'Periksakan ke dokter bila haid datang sangat dini atau belum datang padahal tanda pubertas lain sudah lama muncul, atau bila haid sangat deras, sangat nyeri, atau berlangsung sangat lama.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1202_IMG_8017.JPG'
+cover: 'f44f180a-202d-45c4-a8c4-da1cabd7cc1c.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '141808'
 ---
 
 Persiapan haid pertama anak perempuan sebaiknya dimulai sebelum haid datang, biasanya saat tanda pubertas lain mulai terlihat. Siapkan tiga hal: obrolan yang tenang tentang apa yang akan terjadi, perlengkapan di rumah dan di tas sekolah, serta latihan memakai pembalut. Dengan persiapan ini, anak tidak kaget ketika haid pertama datang, tahu apa yang harus dilakukan, dan tahu kepada siapa ia bisa bertanya.

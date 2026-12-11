@@ -18,6 +18,10 @@ faq:
   - question: 'Apakah belanja di toko curah lebih hemat?'
     answer: 'Tidak selalu lebih murah per gram, tetapi kamu bisa membeli sesuai kebutuhan sehingga bahan tidak terbuang. Bandingkan harga per gram dengan produk kemasan sebelum memutuskan.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-10-24_1626_IMG_E5612.JPG'
+cover: '501096a6-f107-474a-8634-4ab5a0892058.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '65482'
 ---
 
 Cara belanja di toko curah untuk pertama kali cukup sederhana: bawa wadah atau kantong kain yang bersih dan kering, minta petugas menimbang wadah kosong lebih dulu, isi dengan jumlah yang kamu butuhkan, lalu timbang lagi dan bayar sesuai berat isinya. Untuk bahan kering seperti beras dan kacang, kantong kain sudah cukup; untuk bahan halus dan cairan, bawa toples atau botol bertutup. Mulailah dari daftar belanja kecil supaya tidak kerepotan.

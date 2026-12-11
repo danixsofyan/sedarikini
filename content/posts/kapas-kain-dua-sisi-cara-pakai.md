@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana mencuci kapas kain dua sisi?'
     answer: 'Bilas segera setelah dipakai, cuci dengan sabun setiap dua atau tiga hari, gunakan laundry net bila dicuci dengan mesin, hindari pelembut pakaian, dan jemur sampai benar-benar kering.'
 cover_source: '01-Produk/Hampers/foto/2022-01-25_1107_IMG_3198.HEIC'
+cover: 'c4838a83-e922-480b-b57a-306c60605ddd.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '177798'
 ---
 
 Kapas kain dua sisi dipakai sesuai tugasnya: sisi bertekstur untuk membersihkan wajah bersama sabun cuci muka atau pembersih, dan sisi halus untuk _toner_, area sensitif, serta _toner_ eksfoliasi. Usap sisi bertekstur dengan gerakan ringan memutar tanpa menekan, lalu balik ke sisi halus bila ingin melanjutkan langkah berikutnya dengan kapas yang sama. Setelah dipakai, bilas kapas, cuci dengan sabun setiap dua atau tiga hari, dan jemur sampai benar-benar kering.

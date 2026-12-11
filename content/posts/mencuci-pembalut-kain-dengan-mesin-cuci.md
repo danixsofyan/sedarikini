@@ -19,6 +19,10 @@ faq:
   - question: 'Bolehkah pembalut kain dikeringkan dengan pengering mesin?'
     answer: 'Putaran pengering biasa boleh untuk mengurangi air. Hindari pengering bersuhu panas karena bisa merusak lapisan anti air. Lanjutkan dengan menjemur sampai kering.'
 cover_source: '02-Toko/Foto produk/foto/2025-07-17_1133_IMG_9611.JPG'
+cover: '3cab4e59-2c4e-4203-8b8e-8804477d210f.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '99874'
 ---
 
 Pembalut kain boleh dicuci dengan mesin cuci, asalkan dibilas atau direndam dulu dengan air dingin sampai airnya hampir jernih. Masukkan ke _laundry net_, cuci dengan putaran normal atau lembut memakai air dingin atau suam-suam kuku, pakai deterjen biasa tanpa pelembut dan tanpa pemutih, lalu jemur sampai kering. Pembalut yang sudah dibilas boleh dicampur dengan cucian gelap atau handuk.

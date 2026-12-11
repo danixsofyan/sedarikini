@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana kalau tidak sempat mengompos sendiri?'
     answer: 'Pisahkan sisa organik dari sampah lain, lalu cari layanan atau komunitas yang menerima sisa organik. Kamu juga bisa mengurangi sisa sejak awal dengan belanja sesuai kebutuhan.'
 cover_source: '03-Kebun/Kompos/foto/2023-01-24_0910_IMG_5482.HEIC'
+cover: '8ba73e2d-40d7-4d19-ace9-826ee12218c1.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '412470'
 ---
 
 Kompos di apartemen atau kos tetap bisa dibuat walaupun tanpa halaman. Pilihan yang paling praktis adalah keranjang takakura, ember fermentasi bokashi, atau kotak cacing, karena ketiganya ringkas dan tertutup. Agar tidak berbau, cacah sisa dapur kecil-kecil, jangan memasukkan daging dan susu, jaga bahan tetap lembap tetapi tidak becek, dan selalu tutup wadahnya. Kompos jadi bisa dipakai untuk pot atau diberikan ke tetangga yang berkebun.

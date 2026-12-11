@@ -18,6 +18,10 @@ faq:
   - question: 'Apakah semua pengeluaran kecil harus dihentikan?'
     answer: 'Tidak. Tujuannya bukan melarang semua kesenangan kecil, melainkan memilih mana yang benar-benar berarti dan mengganti sisanya dengan pilihan yang lebih hemat.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-11-08_0756_IMG_E6064.JPG'
+cover: 'ce2e2c62-9f92-42ff-99e6-2a13629040d1.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '230564'
 ---
 
 Pengeluaran kecil yang bikin boros biasanya berupa jajan minuman dan camilan, ongkos kirim dan biaya layanan pesan antar, biaya admin, langganan aplikasi yang lupa dihentikan, serta barang sekali pakai seperti tisu, kapas, dan air minum kemasan. Nominalnya kecil per transaksi, tetapi terjadi hampir setiap hari. Cara mengatasinya: catat selama dua minggu, hitung totalnya sebulan, lalu ganti satu per satu dengan pilihan yang lebih hemat.

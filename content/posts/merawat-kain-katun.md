@@ -16,6 +16,10 @@ faq:
   - question: 'Apakah kain katun yang sudah menyusut bisa kembali?'
     answer: 'Kadang bisa sedikit melonggar bila direndam di air suam-suam kuku dengan sedikit sampo atau kondisioner rambut, lalu diregangkan perlahan dan dijemur mendatar. Hasilnya tidak selalu kembali seperti semula.'
 cover_source: '02-Toko/Belanja bahan/foto/2026-11-08_0756_IMG_6065.JPG'
+cover: '0d78ecb0-160c-4202-9e7e-19f5bd5bc243.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '232122'
 ---
 
 Merawat kain katun agar tidak cepat menyusut berarti mengurangi tiga pemicunya: panas, gesekan berlebihan, dan pengeringan yang terlalu cepat. Cuci dengan air dingin atau suam-suam kuku, kucek seperlunya tanpa memeras terlalu kuat, jemur di tempat teduh yang berangin, setrika dengan suhu sedang saat kain masih sedikit lembap, lalu simpan di lemari yang kering. Langkah kecil ini membuat ukuran dan warna pakaian katun lebih awet.

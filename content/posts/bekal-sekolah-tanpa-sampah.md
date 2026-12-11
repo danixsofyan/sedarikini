@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana supaya wadah bekal tidak hilang di sekolah?'
     answer: 'Tulis nama anak dengan label tahan air, stiker nama, atau tali kain berwarna khas pada setiap wadah, tutup, dan botol minum.'
 cover_source: '05-Dapur/Masak/foto/2026-09-29_1037_IMG_E5062.JPG'
+cover: '37282127-b794-4a33-8a2f-fba6fe67b664.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '112652'
 ---
 
 Bekal sekolah tanpa sampah bisa disiapkan dengan empat perlengkapan utama: kotak bekal yang mudah dibuka sendiri oleh anak, botol minum, alat makan dalam kantong kain, dan serbet kain. Camilan dibeli dalam kemasan besar lalu dipindah ke wadah kecil, atau diganti dengan buah dan kue buatan rumah. Beri nama di setiap wadah supaya tidak tertukar, lalu jadikan mencuci wadah bekal sebagai rutinitas sore setiap hari.

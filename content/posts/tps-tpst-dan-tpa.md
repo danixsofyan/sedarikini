@@ -16,7 +16,6 @@ faq:
     answer: 'Bisa terjadi bila sistem angkut di daerahmu belum memisahkan sampah. Meski begitu, pemilahan di rumah tetap berguna karena sampah kering yang bersih bisa disetor ke bank sampah dan sampah organik bisa dikompos sendiri, sehingga yang diangkut berkurang.'
   - question: 'Di mana pemilahan sampah paling membantu?'
     answer: 'Di rumah, sebelum sampah tercampur. Sampah yang dipilah sejak awal lebih bersih, lebih mudah didaur ulang, dan lebih sedikit yang akhirnya dikirim ke TPA.'
-cover_source: '06-Sampah/Pilah sampah/foto/2026-02-10_1705_IMG_7805.JPG'
 ---
 
 TPS, TPST, dan TPA adalah tiga titik dalam perjalanan sampah dari rumahmu. TPS (tempat penampungan sementara) adalah tempat sampah dikumpulkan di dekat permukiman sebelum diangkut. TPST (tempat pengolahan sampah terpadu) adalah tempat sampah dipilah dan diolah, misalnya dikomposkan atau dipisahkan untuk didaur ulang. TPA (tempat pemrosesan akhir) adalah tujuan terakhir sampah yang tidak bisa diolah lagi. Semakin banyak sampah yang dipilah di rumah, semakin sedikit yang berakhir di TPA.

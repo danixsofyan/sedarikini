@@ -18,6 +18,10 @@ faq:
   - question: 'Berapa insert pembalut kain yang perlu dimiliki?'
     answer: 'Hitung jumlah ganti pada hari-hari dengan aliran banyak, lalu tambah satu atau dua sebagai cadangan. Untuk banyak orang, tiga sampai enam insert sudah cukup.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1157_IMG_8010.JPG'
+cover: 'd9b182d2-507e-4277-b352-846239894bcd.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '162466'
 ---
 
 _Insert_ pembalut kain adalah lembaran kain penyerap yang dimasukkan ke kantong pembalut kain untuk menambah daya tampung. _Insert_ dipakai saat darah haid sedang banyak, untuk pemakaian malam, atau saat kamu tidak bisa sering mengganti pembalut. Cara memasangnya mudah: masukkan _insert_ lurus ke celah kantong sampai ujung, ratakan, lalu pasang pembalut seperti biasa. Saat mencuci, keluarkan _insert_ supaya keduanya bersih dan cepat kering.

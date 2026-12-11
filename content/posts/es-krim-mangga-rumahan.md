@@ -17,6 +17,10 @@ faq:
   - question: 'Apakah es krim mangga rumahan lebih hemat?'
     answer: 'Bergantung pada harga mangga dan bahan lain di tempatmu. Hitung total bahan, bagi dengan jumlah porsi, lalu bandingkan dengan harga es krim kemasan yang biasa kamu beli.'
 cover_source: '05-Dapur/Masak/foto/2026-10-01_1647_IMG_5163.JPG'
+cover: 'a19cb9c1-b18d-421d-8b61-886d19a11673.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '42310'
 ---
 
 Es krim mangga rumahan bisa dibuat tanpa mesin es krim dan tanpa cup plastik sekali pakai. Cara paling sederhana adalah membekukan potongan mangga matang, lalu memblendernya dengan sedikit susu atau yoghurt sampai lembut seperti es krim. Simpan sisanya di wadah kaca atau _stainless_ bertutup, habiskan dalam beberapa hari, dan hitung sendiri biayanya per porsi untuk dibandingkan dengan es krim kemasan.

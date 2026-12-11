@@ -15,6 +15,10 @@ faq:
   - question: 'Perlukah anak laki-laki tahu tentang menstruasi?'
     answer: 'Perlu, dengan penjelasan sederhana yang sesuai usia. Anak laki-laki yang memahami menstruasi cenderung lebih menghargai saudara dan teman perempuannya, dan tidak menjadikannya bahan ejekan.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1202_IMG_8016.JPG'
+cover: '18954719-b06a-4a74-b6bb-38fea1428193.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '141042'
 ---
 
 Bicara soal menstruasi dengan anak sebaiknya dimulai sebelum haid pertama datang, dengan kata-kata sederhana, suasana santai, dan pesan utama bahwa menstruasi adalah bagian normal dari tumbuh besar. Kamu tidak perlu menjelaskan semuanya sekaligus. Mulai dari hal dasar, jawab pertanyaan dengan jujur, dan buat anak tahu bahwa ia boleh bertanya kapan saja, kepada ibu maupun ayah.

@@ -18,6 +18,10 @@ faq:
   - question: 'Apakah air bilasan sabun lerak boleh dibuang ke tanaman?'
     answer: 'Air bilasan terakhir yang sudah hampir jernih umumnya bisa dipakai untuk menyiram tanaman hias atau halaman. Hindari menyiramkan air cucian pertama yang masih pekat ke tanaman yang sedang disemai.'
 cover_source: '01-Produk/Lerak/foto/2022-01-30_1013_IMG_3314.HEIC'
+cover: '3ffb1cf8-280d-40f0-a94a-7cd40ad155c3.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '273616'
 ---
 
 Sabun lerak dan deterjen sama-sama membersihkan kain, tetapi kekuatannya berbeda. Sabun lerak lebih lembut dan cocok untuk cucian harian, kain halus seperti batik, serta kain penyerap seperti kapas wajah dan pembalut kain. Deterjen biasanya lebih cepat mengangkat noda berat, misalnya minyak dan lumpur. Untuk harga, bandingkan biaya per cucian, bukan per kemasan. Banyak keluarga memakai keduanya: lerak untuk sehari-hari, deterjen untuk noda yang membandel.

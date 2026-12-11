@@ -16,6 +16,10 @@ faq:
   - question: 'Bagaimana mencuci totebag upcycle?'
     answer: 'Kosongkan tas, kibaskan remahnya, lalu cuci dengan tangan atau mesin dengan putaran lembut. Jemur dalam keadaan terbalik di tempat teduh berangin supaya warna tidak cepat pudar.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-02-08_0725_IMG_7755.JPG'
+cover: 'c4488ec6-97b3-4fe3-a6ea-8004b8901d05.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '265864'
 ---
 
 _Totebag upcycle_ adalah tas belanja yang dibuat dari bahan yang sudah ada, misalnya kain bekas, pakaian lama, atau spanduk yang masih kuat. Bahan itu tidak dihancurkan atau didaur ulang, tetapi dipotong dan dijahit ulang sehingga mendapat fungsi baru. Hasilnya adalah tas yang bisa dipakai berulang kali untuk belanja, sekaligus mengurangi bahan yang berakhir di tempat sampah. Kuncinya ada pada pemilihan kain yang tebal dan jahitan yang kuat.

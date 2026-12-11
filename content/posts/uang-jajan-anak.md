@@ -17,6 +17,10 @@ faq:
   - question: 'Apa yang dilakukan bila uang jajan habis sebelum waktunya?'
     answer: 'Jangan langsung menambah. Ajak anak melihat catatannya, cari tahu ke mana uangnya pergi, dan sepakati perbaikan untuk periode berikutnya.'
 cover_source: '05-Dapur/Jajan bawa wadah/foto/2025-04-27_1900_IMG_5746.JPG'
+cover: 'de231545-5555-41c1-b12f-a84755dabbad.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '137788'
 ---
 
 Besar uang jajan anak tidak punya angka baku. Cara paling masuk akal adalah menghitung dari kebutuhan nyata: harga jajanan yang wajar di sekitar sekolah, berapa kali anak jajan, apa saja yang ditanggung uang itu, lalu ditambah sedikit untuk ditabung. Mulailah dengan jumlah kecil, beri secara harian untuk anak yang lebih kecil dan mingguan untuk yang lebih besar, lalu ajari anak mencatat ke mana uangnya pergi.

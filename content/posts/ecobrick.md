@@ -17,6 +17,10 @@ faq:
   - question: 'Apakah ecobrick menyelesaikan masalah sampah plastik?'
     answer: 'Tidak sepenuhnya. Ecobrick menahan plastik agar tidak tercecer, tetapi plastiknya tetap ada. Langkah yang lebih berdampak adalah mengurangi plastik sejak belanja, lalu menyetorkan plastik yang bisa didaur ulang ke bank sampah.'
 cover_source: '06-Sampah/Pilah sampah/foto/2026-03-11_1316_IMG_8623.JPG'
+cover: 'ba36182b-fe7a-48f9-a622-d02162cefdfd.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '99098'
 ---
 
 _Ecobrick_ adalah botol plastik bekas yang diisi padat dengan sampah plastik yang bersih dan kering sampai keras seperti bata. Cara membuatnya mudah: kumpulkan plastik lunak seperti bungkus _sachet_ dan kresek, potong kecil-kecil, lalu tekan ke dalam botol dengan tongkat sampai tidak bisa ditekan lagi. _Ecobrick_ bisa dirangkai menjadi kursi atau pembatas taman. Namun, ia hanya menahan plastik, bukan menghilangkannya, jadi tetap utamakan mengurangi plastik sejak awal.

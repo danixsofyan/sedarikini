@@ -18,6 +18,10 @@ faq:
   - question: 'Ke mana sampah anorganik dibawa bila tidak dibakar?'
     answer: 'Pilah dan bersihkan sampah yang bisa didaur ulang, lalu setor ke bank sampah atau pengepul. Sisanya yang benar-benar residu dibuang lewat petugas kebersihan atau TPS.'
 cover_source: '03-Kebun/Suasana kebun/foto/2025-07-03_1255_7DA59C84-C2AA-4AE6-A4EE-7C98EFA5E390.JPG'
+cover: 'cbc9f07c-89ba-47ef-9ac1-1adfad8cbade.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '523438'
 ---
 
 Membakar sampah di halaman sebaiknya dihindari karena asapnya mengandung partikel halus dan gas yang mengganggu pernapasan, terutama bila yang dibakar plastik atau sampah campuran. Asap itu tidak hanya dihirup keluarga sendiri, tetapi juga tetangga. Alternatifnya cukup sederhana: sampah organik dan daun kering dikompos atau dijadikan mulsa, sedangkan sampah anorganik dipilah untuk disetor ke bank sampah dan sisanya dibuang lewat petugas kebersihan.

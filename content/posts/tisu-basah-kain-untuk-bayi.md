@@ -17,6 +17,10 @@ faq:
   - question: 'Apakah tisu kain bayi boleh dicuci bersama popok kain?'
     answer: 'Boleh. Tisu bekas membersihkan bokong bisa dicuci bersama clodi dengan rutinitas yang sama. Tisu untuk wajah dan tangan sebaiknya dipisahkan.'
 cover_source: '01-Produk/Tisu kain/foto/2026-02-21_1128_IMG_8170.JPG'
+cover: 'a759ac5b-f4eb-44d9-9368-1c03744ded7e.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '264878'
 ---
 
 Tisu basah kain untuk bayi adalah potongan kain lembut yang dibasahi air bersih saat akan dipakai, lalu dicuci dan dipakai lagi. Cara ini bisa menggantikan tisu basah sekali pakai untuk membersihkan bokong saat ganti popok, serta wajah dan tangan setelah makan. Siapkan beberapa lembar kain kering, sebotol air hangat matang, dan _wet bag_ untuk tisu kotor. Bila bayi sudah memakai popok kain, tisu bekas bisa langsung dicuci bersama popoknya.

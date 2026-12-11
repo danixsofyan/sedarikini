@@ -18,6 +18,10 @@ faq:
   - question: 'Apa contoh upcycle sederhana di rumah?'
     answer: 'Kaus lama menjadi lap, toples selai menjadi wadah bumbu, atau kain bekas menjadi tas belanja. Yang penting barang hasil upcycle benar-benar dipakai.'
 cover_source: '06-Sampah/Pilah sampah/foto/2025-10-29_0909_IMG_4392.JPG'
+cover: 'b01bdaa6-2fcb-4e5f-8c1c-a6997d042ab1.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '287244'
 ---
 
 _Reuse_ berarti memakai lagi barang tanpa mengubah bentuknya, seperti mengisi ulang botol kaca. Daur ulang berarti menghancurkan atau melebur bahan menjadi bahan baku baru, seperti botol plastik yang dicacah menjadi biji plastik. _Upcycle_ berarti mengubah barang bekas menjadi barang lain yang berguna tanpa menghancurkan bahannya, seperti kain bekas yang dijahit menjadi tas. Ketiganya mengurangi sampah, tetapi _reuse_ biasanya paling hemat energi.

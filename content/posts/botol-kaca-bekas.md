@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana membuang kaca pecah dengan aman?'
     answer: 'Kumpulkan pecahan dengan sapu dan pengki, bungkus dengan kertas tebal atau kardus, rekatkan, lalu tulisi "kaca pecah" supaya petugas sampah tidak terluka.'
 cover_source: '05-Dapur/Masak/foto/2025-10-26_1019_IMG_4257.JPG'
+cover: '939ad5b2-20a8-48a3-8730-d6740f11fb48.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '96230'
 ---
 
 Botol kaca bekas yang utuh dan bertutup rapat sebaiknya dipakai ulang lebih dulu, karena kaca awet, tidak menyerap bau, dan aman untuk makanan setelah dicuci serta disterilkan. Pakai untuk bumbu, minuman, sambal, atau stok dapur. Botol yang retak, bekas bahan kimia, atau sudah terlalu banyak di rumah bisa disetor ke bank sampah atau pengepul yang menerima kaca. Pecahan kaca dibungkus kertas tebal dan diberi tulisan sebelum dibuang.

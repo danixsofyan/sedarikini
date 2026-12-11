@@ -15,6 +15,10 @@ faq:
   - question: 'Mengapa ubi jalar berdaun lebat tetapi umbinya kecil?'
     answer: 'Penyebab yang sering terjadi adalah pupuk terlalu banyak nitrogen, tanah terlalu padat, atau sulur dibiarkan berakar di banyak titik. Kurangi pupuk kandang segar, gemburkan tanah, dan angkat sulur sesekali.'
 cover_source: '03-Kebun/Suasana kebun/foto/2026-02-25_0845_IMG_8251.JPG'
+cover: '3dea5084-7432-4125-9d28-414014f6eced.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '536788'
 ---
 
 Menanam ubi jalar di rumah cukup dimulai dari stek batang sepanjang sekitar 25–30 cm yang dibenamkan dua sampai tiga ruasnya ke tanah gembur. Tanaman ini tahan panas, tidak rewel, dan hasilnya dua kali: daun mudanya bisa dipetik sebagai sayur sejak tanaman merambat lebat, sedangkan umbinya umumnya siap dipanen sekitar tiga sampai lima bulan setelah tanam, bergantung pada varietasnya.

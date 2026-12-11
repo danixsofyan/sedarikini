@@ -19,6 +19,10 @@ faq:
   - question: 'Bagaimana menjemur batik agar tidak pudar?'
     answer: 'Jemur dengan sisi dalam menghadap ke luar di tempat teduh yang berangin, bukan di bawah terik matahari langsung. Jangan diperas kuat; cukup tiriskan sampai tidak banyak menetes.'
 cover_source: '01-Produk/Lerak/foto/2025-04-17_1026_IMG_5098.JPG'
+cover: '94721be3-819f-4c94-b729-ea9a4c77a04e.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '110748'
 ---
 
 Mencuci batik dengan lerak dilakukan dengan cara yang lembut: siapkan air lerak dengan merendam dan meremas beberapa buah lerak sampai berbusa, lalu saring. Celup dan tekan batik perlahan di air lerak tanpa dikucek keras atau disikat, bilas dengan air bersih sampai busanya hilang, tiriskan tanpa dipelintir, lalu jemur dengan sisi dalam menghadap ke luar di tempat teduh. Cara ini membantu warna batik tetap awet dan kainnya tidak cepat rusak.

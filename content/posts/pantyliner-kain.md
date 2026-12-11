@@ -18,6 +18,10 @@ faq:
   - question: 'Berapa pantyliner kain yang perlu dimiliki?'
     answer: 'Untuk pemakaian harian, tiga sampai lima lembar biasanya cukup bila kamu mencuci setiap hari. Tambah satu atau dua lembar bila cuaca sering hujan dan kain lebih lama kering.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1200_IMG_8015.JPG'
+cover: '125f5b67-8d08-4b50-a293-62512002208b.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '139286'
 ---
 
 _Pantyliner_ kain adalah pembalut kain berukuran pendek dan tipis yang dipakai untuk cairan sedikit: flek, hari pertama dan terakhir haid, keputihan harian, atau cadangan saat memakai _menstrual cup_. Ganti _pantyliner_ kain setiap empat sampai enam jam atau begitu terasa lembap. Setelah dipakai, bilas dengan air dingin, cuci dengan sabun, lalu jemur sampai benar-benar kering sebelum disimpan.

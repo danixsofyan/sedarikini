@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana menghilangkan bau di wadah stainless?'
     answer: 'Cuci dengan sabun, lalu rendam dengan air hangat yang dicampur sedikit soda kue atau cuka. Bilas, lalu keringkan dengan tutup terbuka.'
 cover_source: '05-Dapur/Masak/foto/2026-10-04_2116_IMG_5292.JPG'
+cover: '575fdf98-df1e-40d6-b752-446e78f2802e.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '65598'
 ---
 
 Wadah stainless vs kaca tidak perlu dipilih salah satu, karena keduanya unggul di tempat yang berbeda. Wadah stainless ringan, tidak pecah, dan tahan banting, sehingga paling cocok untuk bekal yang dibawa ke kantor atau sekolah. Wadah kaca bening, tidak menyerap bau, bisa dipanaskan di _microwave_, dan aman untuk makanan asam, sehingga lebih cocok untuk stok lauk di kulkas. Banyak keluarga memakai keduanya: kaca di rumah, stainless di tas.

@@ -19,6 +19,10 @@ faq:
   - question: 'Kapan tetap lebih baik memakai tisu?'
     answer: 'Tisu sekali pakai tetap lebih praktis untuk kotoran yang tidak ingin kamu cuci, misalnya saat sedang flu berat, membersihkan muntahan, atau di tempat tanpa kesempatan mencuci.'
 cover_source: '01-Produk/Tisu kain/foto/2026-02-21_1128_IMG_8169.JPG'
+cover: 'cf435ada-397b-4e6d-8e9c-709a63d0e4ea.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '355276'
 ---
 
 Untuk membandingkan biaya sapu tangan vs tisu setahun, hitung dulu berapa bungkus tisu yang kamu pakai per bulan, kalikan harga per bungkus, lalu kalikan 12. Bandingkan angka itu dengan modal sapu tangan ditambah biaya mencucinya yang sangat kecil. Untuk pemakaian rutin seperti mengelap tangan, keringat, atau wajah, sapu tangan umumnya lebih hemat karena dibeli sekali dan bisa dipakai berulang kali bila dirawat. Tisu tetap berguna untuk kotoran yang tidak ingin dicuci.

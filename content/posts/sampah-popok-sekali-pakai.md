@@ -15,6 +15,10 @@ faq:
   - question: 'Bolehkah popok bekas dibakar atau dibuang ke sungai?'
     answer: 'Jangan. Membakar popok menghasilkan asap yang mengganggu pernapasan, sedangkan membuangnya ke sungai mencemari air dan menyumbat saluran. Buang ke tempat sampah residu yang diangkut petugas.'
 cover_source: '06-Sampah/Pilah sampah/foto/2025-10-29_0920_IMG_4405.JPG'
+cover: '678b11c3-aedd-405d-93b6-0d0ea2ffa750.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '398372'
 ---
 
 Sampah popok sekali pakai sebaiknya dibuang dengan cara yang lebih bertanggung jawab: buang kotoran padat ke kloset lebih dulu, gulung popok dengan sisi kotor di dalam, rekatkan, lalu masukkan ke tempat sampah residu yang tertutup. Jangan membuang popok ke kloset, sungai, atau membakarnya. Popok bekas tidak bisa dikompos atau didaur ulang di rumah, jadi langkah terbaik berikutnya adalah mengurangi jumlahnya, misalnya dengan memakai popok kain di sebagian waktu.

@@ -17,6 +17,10 @@ faq:
   - question: 'Suvenir apa yang berguna untuk acara minim sampah?'
     answer: 'Pilih barang yang terpakai sehari-hari, seperti pouch alat makan, totebag lipat, sapu tangan kain, bibit tanaman, atau makanan rumahan dalam wadah yang bisa dipakai ulang.'
 cover_source: '06-Sampah/Pilah sampah/foto/2026-03-13_1703_IMG_8751.JPG'
+cover: 'abf28e77-34f6-417c-a5e2-743142d5001b.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '174420'
 ---
 
 Acara minim sampah bisa dimulai dari tiga sumber sampah terbesar: kemasan makanan, gelas dan botol plastik, serta suvenir dan pembungkusnya. Sajikan makanan secara prasmanan dengan piring yang bisa dicuci, sediakan galon dan gelas cuci ulang, siapkan tempat sampah terpilah yang diberi label jelas, dan pilih suvenir yang benar-benar terpakai. Cara ini cocok untuk arisan, ulang tahun anak, maupun pengajian di rumah, dan tidak harus lebih mahal.

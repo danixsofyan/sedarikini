@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana jika toilet sekolah tidak punya air yang cukup?'
     answer: 'Pembalut bekas tidak perlu dibilas di sekolah. Cukup dilipat dan dimasukkan ke wet bag, lalu dibilas dan dicuci di rumah. Bawa tisu atau tisu basah untuk membersihkan tangan bila air terbatas.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1157_IMG_8011.JPG'
+cover: 'b575a89b-d253-4325-9110-164656e04e78.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '143444'
 ---
 
 Pembalut kain untuk remaja di sekolah bisa dipakai dengan nyaman asalkan persiapannya matang. Bawa pembalut cadangan sesuai lama di sekolah, satu _wet bag_ kecil untuk pembalut bekas, dan cadangan celana dalam. Pembalut bekas cukup dilipat dan dimasukkan ke _wet bag_, tanpa perlu dibilas di toilet sekolah, lalu dicuci di rumah. Latih cara memasang dan melepas di rumah lebih dulu supaya remaja merasa percaya diri.

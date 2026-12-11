@@ -15,6 +15,10 @@ faq:
   - question: 'Kapan kembang kol dan brokoli siap dipanen?'
     answer: 'Panen saat bunga sudah penuh, padat, dan rapat, sebelum mulai merenggang atau kuncup brokoli menguning. Lama tanamnya bergantung pada varietas; lihat keterangan di kemasan benih.'
 cover_source: '03-Kebun/Suasana kebun/foto/2025-08-28_0920_IMG_2579.JPG'
+cover: '262d92a3-1f16-4618-a3f6-532ebeadc4c4.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '299780'
 ---
 
 Menanam kembang kol dan brokoli paling mudah di dataran tinggi karena kedua sayur ini menyukai udara sejuk. Semai benih di wadah, pindahkan bibit ke bedeng setelah punya beberapa daun sejati, beri kompos dan air yang cukup, lalu lindungi dari ulat sejak awal. Saat bunga mulai terbentuk, tutupi kembang kol dengan daunnya sendiri supaya tetap putih. Panen ketika bunga masih padat dan rapat, sebelum merenggang atau mulai menguning.

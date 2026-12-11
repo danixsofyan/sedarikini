@@ -18,6 +18,10 @@ faq:
   - question: 'Tikar apa yang cocok untuk piknik?'
     answer: 'Tikar atau kain yang bisa dicuci dan dipakai berkali-kali, seperti tikar pandan, kain sarung tebal, atau alas piknik berbahan kain. Hindari alas sekali pakai dari plastik tipis.'
 cover_source: '05-Dapur/Masak/foto/2025-07-27_0747_IMG_0581.HEIC'
+cover: 'e09462d8-47d3-4ea1-974d-d9ab1cad6aef.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '380528'
 ---
 
 Piknik minim sampah cukup dengan lima persiapan: bekal buatan rumah dalam wadah bertutup, alat makan sendiri, botol minum isi ulang untuk setiap orang, tikar atau kain yang bisa dicuci, dan satu kantong untuk membawa pulang sampah. Pilih makanan yang tahan beberapa jam di suhu ruang dan mudah dimakan di luar. Dengan persiapan ini, kamu tidak perlu membeli makanan berkemasan atau air botolan di lokasi piknik.

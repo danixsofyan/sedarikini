@@ -13,6 +13,10 @@ faq:
   - question: 'Kapan timun siap dipetik?'
     answer: 'Banyak varietas timun siap dipetik sekitar satu bulan lebih setelah tanam, saat buah masih muda, kulitnya mengilap, dan ukurannya sesuai keterangan kemasan benih. Timun yang terlalu tua cenderung menguning dan bijinya keras.'
 cover_source: '03-Kebun/Panen/foto/2026-09-15_1141_IMG_4653.JPG'
+cover: 'd6d3feed-2b30-4e7e-90e3-095a74ad3c87.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '163956'
 ---
 
 Menanam timun dengan ajir membuat buahnya menggantung sehingga lebih lurus, bersih, dan jarang busuk karena tidak menyentuh tanah. Pasang ajir bambu setinggi sekitar dua meter saat menanam, arahkan sulur ke ajir setiap beberapa hari, siram secara rutin agar tanah tetap lembap, dan beri kompos selama masa tumbuh. Petik timun saat buah masih muda dan kulitnya mengilap supaya tanaman terus berbuah.

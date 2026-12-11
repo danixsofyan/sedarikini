@@ -18,6 +18,10 @@ faq:
   - question: 'Berapa sapu tangan yang perlu dibawa?'
     answer: 'Untuk keluar rumah sehari, dua sapu tangan biasanya cukup: satu untuk membungkus jajanan dan satu untuk tangan atau wajah. Di rumah, siapkan beberapa cadangan supaya ada yang bersih saat yang lain dicuci.'
 cover_source: '01-Produk/Sapu tangan/foto/2022-04-17_1729_IMG_6157.HEIC'
+cover: '925d9ea9-d63b-4bee-b2cf-5c32632563a1.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '156650'
 ---
 
 Sapu tangan untuk membungkus jajanan adalah kebiasaan lama yang tetap praktis. Kain ini cocok untuk roti, kue basah, gorengan, kerupuk, dan buah. Caranya mudah: bentangkan sapu tangan, letakkan jajanan di tengah, lipat sisi-sisinya, lalu ikat atau selipkan ujungnya. Setelah dipakai, kibaskan remahnya dan cuci bersama lap dapur. Untuk jajanan berkuah atau bersaus, tetap pakai wadah tertutup.

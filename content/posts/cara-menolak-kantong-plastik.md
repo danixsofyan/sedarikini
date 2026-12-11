@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana supaya tidak lupa membawa tas belanja?'
     answer: 'Simpan tas lipat kecil di tas harian, di jok motor, atau di mobil. Setelah belanja, langsung kembalikan tas ke tempat semula supaya selalu siap.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-09-29_0659_IMG_E5037.JPG'
+cover: '6996e999-5d2a-4bae-9ae6-a49e3eb39e3c.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '163342'
 ---
 
 Cara menolak kantong plastik tanpa canggung adalah menyiapkan tas sendiri di tangan dan mengatakannya lebih awal, sebelum barang dibungkus. Pakai kalimat singkat yang ramah, misalnya "Nggak usah plastik, Bu, saya bawa tas," sambil menunjukkan tasmu. Bila penjual terlanjur memberi plastik, terima atau kembalikan dengan tenang tanpa berdebat. Rasa canggung biasanya hilang setelah beberapa kali mencoba.

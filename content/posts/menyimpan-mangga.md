@@ -17,6 +17,10 @@ faq:
   - question: 'Apakah mangga mentah boleh dimasukkan kulkas?'
     answer: 'Sebaiknya tidak, karena suhu dingin bisa menghambat pematangan dan membuat rasanya kurang manis. Peram dulu sampai matang, baru simpan di kulkas.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-09-29_0822_IMG_E5042.JPG'
+cover: '93b4ad03-c5c3-4b4f-bf21-05d76637bdfa.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '101454'
 ---
 
 Cara menyimpan mangga bergantung pada tingkat kematangannya. Mangga mentah sebaiknya diperam di suhu ruang, jauh dari matahari langsung, sampai harum dan sedikit empuk saat ditekan. Mangga yang sudah matang dimasukkan ke kulkas supaya tidak cepat busuk. Bila mangga terlalu banyak, kupas, potong dadu, bekukan terpisah di nampan, lalu simpan di wadah tertutup di _freezer_. Mangga yang terlalu matang masih bisa diolah menjadi jus atau selai.

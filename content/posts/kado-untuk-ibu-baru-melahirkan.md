@@ -19,6 +19,10 @@ faq:
   - question: 'Kapan waktu yang tepat memberi kado untuk ibu baru melahirkan?'
     answer: 'Kado bisa dikirim sejak kabar kelahiran, tetapi bantuan makanan dan tenaga sering paling terasa pada minggu kedua sampai keempat, saat tamu mulai berkurang dan ibu masih memulihkan diri.'
 cover_source: '01-Produk/Hampers/foto/2022-02-10_1152_IMG_3684.HEIC'
+cover: '26b38b64-bde5-4c03-9280-335ac589d21a.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '174904'
 ---
 
 Kado untuk ibu baru melahirkan paling terasa bila meringankan minggu-minggu pertama setelah persalinan. Pilih barang yang dipakai setiap hari, seperti bantalan menyusui yang bisa dicuci, popok kain, dan _wet bag_, atau beri bantuan nyata berupa makanan siap santap dan tenaga untuk pekerjaan rumah. Baju bayi ukuran baru lahir biasanya sudah menumpuk, jadi tanyakan dulu kebutuhannya dengan pilihan yang konkret.

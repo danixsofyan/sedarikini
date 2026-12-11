@@ -18,6 +18,10 @@ faq:
   - question: 'Kapan pembalut kain perlu diganti?'
     answer: 'Bila bau tetap ada setelah beberapa kali dicuci ulang dan dijemur di bawah matahari, atau bila lapisan antiair sudah bocor dan jahitannya rusak, saatnya mengganti pembalut tersebut.'
 cover_source: '01-Produk/Menspad/foto/2025-04-29_0833_IMG_5796.JPG'
+cover: '25acec81-e9c3-45ad-8881-f9c2c608fc61.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '66988'
 ---
 
 Pembalut kain bau setelah dicuci biasanya disebabkan oleh empat hal: darah tidak dibilas dengan air dingin sebelum dicuci, sisa sabun atau deterjen tertinggal di serat, pembalut belum kering sempurna saat disimpan, atau pembalut kotor dibiarkan lembap terlalu lama sebelum dicuci. Cara mengatasinya adalah mencuci ulang dengan urutan yang benar, membilas sampai tidak ada busa, lalu menjemur di bawah matahari sampai benar-benar kering.

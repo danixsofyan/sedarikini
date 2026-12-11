@@ -15,6 +15,10 @@ faq:
   - question: 'Masakan apa yang tidak cocok untuk slow cooker?'
     answer: 'Masakan yang butuh api besar dan cepat, seperti tumisan renyah atau gorengan, tidak cocok. Sayur daun juga sebaiknya dimasukkan menjelang akhir supaya tidak terlalu lembek.'
 cover_source: '05-Dapur/Masak/foto/2026-09-27_1400_IMG_4988.JPG'
+cover: 'a9c67e37-3c13-460c-a919-7c63f3bc9c6c.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '177250'
 ---
 
 Masak dengan _slow cooker_ menghemat waktu menunggu di dapur karena masakan matang sendiri dalam beberapa jam tanpa perlu diaduk dan diawasi terus-menerus. Untuk gas, alat ini bisa mengurangi pemakaian elpiji pada masakan yang biasanya direbus lama, seperti semur, rendang, atau kaldu. Namun, _slow cooker_ memakai listrik, jadi hemat atau tidaknya perlu dihitung dari daya alat, lama memasak, dan tarif listrik di rumahmu.

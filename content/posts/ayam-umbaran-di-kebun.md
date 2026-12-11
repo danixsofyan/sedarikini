@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana supaya ayam mau kembali ke kandang?'
     answer: 'Biasakan memberi pakan di kandang pada jam yang sama setiap sore. Ayam akan belajar bahwa kandang adalah tempat makan dan tidur, sehingga lebih mudah digiring.'
 cover_source: '04-Ternak/Ayam/foto/2025-07-07_0854_IMG_8905.JPG'
+cover: 'bda2ee32-fcc0-4d0d-ba84-08c6966c1736.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '300146'
 ---
 
 Ayam umbaran di kebun membawa untung dan rugi sekaligus. Untungnya, ayam memakan serangga dan biji gulma, menggemburkan permukaan tanah, dan meninggalkan kotoran yang bisa menjadi pupuk. Ruginya, ayam suka mengais bedeng baru, mematuk sayur daun, dan memakan buah yang rendah. Supaya untungnya lebih besar, lindungi bedeng yang rawan, lepas ayam pada waktu tertentu saja, dan biasakan ayam kembali ke kandang setiap sore.

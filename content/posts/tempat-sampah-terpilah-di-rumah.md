@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana membuat keluarga ikut memilah sampah?'
     answer: 'Beri label besar berisi contoh barang, letakkan wadah di tempat sampah itu muncul, dan mulai dengan sedikit kategori. Sistem yang sederhana lebih mudah diikuti semua orang.'
 cover_source: '06-Sampah/Pilah sampah/foto/2026-03-11_1316_IMG_8621.JPG'
+cover: '204ecd41-4b64-4c08-adc8-72055b669a31.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '190188'
 ---
 
 Tempat sampah terpilah di rumah cukup terdiri atas **tiga wadah utama**: sisa dapur atau organik, sampah yang bisa disetor seperti plastik, kertas, dan logam yang bersih, serta residu yang benar-benar dibuang. Tambahkan satu wadah kecil untuk sampah berbahaya seperti baterai dan lampu bekas. Wadahnya tidak harus baru; ember, kardus, atau kantong kain bekas bisa dipakai, asalkan diberi label dan diletakkan di tempat sampah itu muncul.

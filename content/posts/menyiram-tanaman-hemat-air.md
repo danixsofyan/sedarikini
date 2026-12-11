@@ -14,7 +14,6 @@ faq:
     answer: 'Boleh, selama air itu tidak mengandung sabun atau deterjen. Air bekas mencuci sayur, buah, atau beras bisa langsung disiramkan ke tanah di sekitar tanaman.'
   - question: 'Apakah air bekas cucian piring boleh untuk menyiram?'
     answer: 'Sebaiknya tidak, karena biasanya mengandung sabun dan sisa minyak. Pakai hanya air bekas yang tidak bercampur sabun.'
-cover_source: '03-Kebun/Suasana kebun/foto/2025-07-05_0649_IMG_8759.JPG'
 ---
 
 Menyiram tanaman hemat air dimulai dari waktu yang tepat: siram pagi sebelum matahari terik atau sore menjelang petang, supaya air sempat meresap dan tidak cepat menguap. Arahkan air langsung ke pangkal tanaman, siram hanya saat tanah di kedalaman satu ruas jari mulai kering, lalu tutup permukaan tanah dengan mulsa. Air bekas mencuci sayur dan beras yang tidak bercampur sabun juga bisa dipakai, sehingga air bersih tidak terbuang.

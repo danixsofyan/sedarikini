@@ -19,6 +19,10 @@ faq:
   - question: 'Kapan harus segera menghubungi tenaga kesehatan?'
     answer: 'Segera hubungi bidan atau dokter bila perdarahan tiba-tiba sangat banyak, keluar gumpalan besar, cairan berbau tidak biasa, muncul demam, atau nyeri yang makin berat.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1246_IMG_8039.JPG'
+cover: '5f578dd3-088c-4bfe-9346-9b3d630bb898.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '153620'
 ---
 
 Pembalut kain untuk masa nifas bisa dipakai, tetapi paling nyaman setelah perdarahan awal berkurang dan bidan atau dokter tidak memberi larangan. Siapkan ukuran panjang untuk malam, beberapa ukuran yang lebih kecil untuk minggu-minggu berikutnya, cadangan yang cukup karena sebagian pembalut sedang direndam atau dijemur, dan cara cuci yang ringkas. Pada hari-hari pertama setelah melahirkan, pembalut nifas sekali pakai dari rumah sakit tetap pilihan yang wajar.

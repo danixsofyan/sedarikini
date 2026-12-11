@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana memanen kangkung agar tumbuh lagi?'
     answer: 'Potong batang beberapa sentimeter di atas pangkal dan sisakan beberapa ruas berdaun. Tunas baru akan tumbuh dari ruas yang tersisa sehingga kangkung bisa dipanen lagi.'
 cover_source: '03-Kebun/Panen/foto/2026-10-26_0720_IMG_5676.JPG'
+cover: '4d100567-5ac5-4a4a-8e12-d82183adbe81.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '556262'
 ---
 
 Menanam kangkung bisa dilakukan dari **benih** di bedeng atau dari **stek batang** di ember. Benih ditabur atau ditanam di tanah gembur yang dicampur kompos, sedangkan stek dari kangkung yang dibeli di pasar ditancapkan ke tanah yang dijaga tetap basah. Kangkung menyukai media lembap dan sinar matahari. Panen saat batangnya sudah cukup tinggi, potong beberapa sentimeter di atas pangkal, dan sisakan beberapa ruas supaya tunas baru tumbuh lagi.

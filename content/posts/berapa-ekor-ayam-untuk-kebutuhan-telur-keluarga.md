@@ -15,6 +15,10 @@ faq:
   - question: 'Apakah perlu ayam jantan supaya ayam betina bertelur?'
     answer: 'Tidak. Ayam betina tetap bertelur tanpa ayam jantan. Ayam jantan hanya dibutuhkan bila kamu ingin menetaskan telur menjadi anak ayam.'
 cover_source: '04-Ternak/Telur/foto/2026-09-29_0949_IMG_E5056.JPG'
+cover: '4dd03830-75ea-4363-a963-a1899c0ce2bb.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '127436'
 ---
 
 Berapa ekor ayam untuk kebutuhan telur keluarga bisa dihitung dengan rumus sederhana: jumlah telur yang dimakan keluarga per minggu dibagi rata-rata telur yang dihasilkan satu ayam per minggu, lalu ditambah cadangan untuk ayam yang sedang tidak bertelur. Hasilnya dibulatkan ke atas. Angka produksi sebaiknya diambil dari catatan kandangmu sendiri, karena jenis ayam, umur, pakan, dan kondisi kandang sangat memengaruhi jumlah telur.

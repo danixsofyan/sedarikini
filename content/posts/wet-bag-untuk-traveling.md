@@ -16,6 +16,10 @@ faq:
   - question: 'Apakah baju basah boleh disimpan lama di wet bag?'
     answer: 'Sebaiknya tidak lebih dari sehari. Peras baju basah dulu, lalu jemur di kamar penginapan begitu ada kesempatan. Wet bag menahan rembesan, bukan mengeringkan.'
 cover_source: '01-Produk/Wet bag/foto/2026-11-08_0801_IMG_6076.JPG'
+cover: '962173e5-01b8-4be1-920e-ce10f4cc33fa.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '235980'
 ---
 
 _Wet bag_ untuk _traveling_ adalah tas berlapis antiair yang menampung baju kotor, baju renang basah, dan perlengkapan mandi supaya isi koper tetap kering dan tidak tercampur bau. Gunakan satu sekat untuk barang bersih, seperti pakaian dalam cadangan, dan satu sekat untuk barang kotor atau basah. Bawa satu ukuran _large_ untuk baju dan satu ukuran _small_ untuk barang kecil, lalu kosongkan dan angin-anginkan setiap malam di penginapan.

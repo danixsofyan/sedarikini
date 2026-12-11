@@ -19,6 +19,10 @@ faq:
   - question: 'Bagaimana memulihkan kain yang daya serapnya turun karena pelembut?'
     answer: 'Cuci ulang tanpa pelembut, lalu bilas beberapa kali dengan air bersih sampai tidak berbusa. Ulangi bila perlu. Untuk ke depan, pisahkan kain penyerap dari cucian yang diberi pelembut.'
 cover_source: '02-Toko/Foto produk/foto/2025-07-10_0933_IMG_9120 2.JPG'
+cover: '8ac9f103-36d8-4848-add4-d5bc98e66a3e.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '158352'
 ---
 
 Pelembut pakaian tidak wajib dipakai. Fungsinya hanya membuat kain terasa halus, tidak kaku, dan wangi. Masalahnya, pelembut bekerja dengan melapisi serat, sehingga daya serap kain berkurang. Karena itu, hindari pelembut pada kain yang tugasnya menyerap, seperti kapas wajah kain, pembalut kain, clodi, handuk, dan lap. Untuk pakaian biasa, pelembut boleh dipakai secukupnya, asalkan kain penyerap dicuci terpisah.

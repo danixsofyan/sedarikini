@@ -18,6 +18,10 @@ faq:
   - question: 'Berapa cadangan pembalut kain di musim hujan?'
     answer: 'Tambahkan beberapa pembalut dari jumlah biasanya, karena pembalut yang dicuci hari ini bisa baru kering lebih lama. Bila biasanya lima sampai tujuh pembalut cukup, siapkan sekitar delapan sampai sepuluh saat musim hujan.'
 cover_source: '01-Produk/Menspad/foto/2025-04-29_0832_IMG_5794.JPG'
+cover: '2922336d-ed4c-4a70-b7d7-b54b50722bde.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '182366'
 ---
 
 Pembalut kain lama kering karena bagian tengahnya tebal dan berlapis, sedangkan lapisan luarnya antiair sehingga udara hanya bisa masuk dengan leluasa dari satu sisi. Saat musim hujan, peras pembalut dengan menekan atau menggulungnya di dalam handuk kering, jemur dengan kancing terbuka di tempat yang berangin, dan manfaatkan kipas angin atau matahari pagi bila ada. Hindari menyetrika sisi antiair, dan siapkan cadangan lebih banyak daripada biasanya.

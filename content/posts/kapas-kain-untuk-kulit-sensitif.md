@@ -16,6 +16,10 @@ faq:
   - question: 'Kapan sebaiknya berhenti memakai kapas kain?'
     answer: 'Hentikan pemakaian bila kulit menjadi kemerahan, perih, gatal, atau muncul ruam setelah memakai kapas. Bila keluhan tidak membaik setelah berhenti, periksakan ke dokter kulit.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1235_IMG_8028.JPG'
+cover: 'ef628da1-6809-42ff-b7f5-445eb9dc6f15.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '123996'
 ---
 
 Kapas kain untuk kulit sensitif bisa menjadi pilihan selama tiga hal dijaga: bahannya lembut di kulit, kapas dicuci dan dibilas tuntas tanpa sisa sabun maupun pewangi, dan wajah diusap dengan gerakan ringan, bukan digosok. Kulit setiap orang berbeda, jadi coba dulu satu lembar dengan produk perawatan yang biasa kamu pakai. Bila kulit menjadi kemerahan, perih, atau gatal, hentikan pemakaian dan konsultasikan ke dokter kulit.

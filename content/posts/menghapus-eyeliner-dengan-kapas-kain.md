@@ -18,6 +18,10 @@ faq:
   - question: 'Apakah noda hitam eyeliner bisa hilang dari kapas kain?'
     answer: 'Sebagian besar bisa memudar bila dicuci segera dengan sabun batang. Bekas noda samar yang tersisa tidak mengurangi fungsi kapas selama kapas sudah bersih.'
 cover_source: '02-Toko/Foto produk/foto/2025-07-10_0933_IMG_9119 2.JPG'
+cover: '8cdb6fb9-ee38-4ba4-8ded-d1321a108d85.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '153130'
 ---
 
 Menghapus _eyeliner_ dengan kapas kain paling aman dengan cara ditempel, bukan digosok. Basahi kapas dengan pembersih riasan mata, tempelkan di kelopak mata selama beberapa detik supaya riasan larut, lalu usap pelan ke arah luar. Lipat kapas dan pakai sisi yang bersih untuk sisa di garis bulu mata. Cara yang sama berlaku untuk _eyeshadow_. Setelah dipakai, gosok noda hitam di kapas dengan sabun batang dan cuci di hari yang sama.

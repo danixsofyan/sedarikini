@@ -18,6 +18,10 @@ faq:
   - question: 'Perlukah kulkas dimatikan saat dibersihkan?'
     answer: 'Untuk pembersihan menyeluruh, sebaiknya cabut steker supaya aman dan hemat listrik. Untuk mengelap tumpahan kecil, tidak perlu.'
 cover_source: '05-Dapur/Masak/foto/2026-09-30_1029_IMG_E5117.JPG'
+cover: '27f6705a-a302-4c04-92cb-fafdb4fb612a.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '81908'
 ---
 
 Untuk membersihkan kulkas, cabut steker, keluarkan semua isi ke kotak pendingin atau wadah berisi es, lalu lepas rak dan laci untuk dicuci dengan air sabun hangat. Lap bagian dalam dengan larutan soda kue dalam air hangat, bersihkan karet pintu, keringkan, dan susun kembali isinya. Untuk menghilangkan bau, buang sumbernya lalu letakkan wadah terbuka berisi soda kue di salah satu rak.

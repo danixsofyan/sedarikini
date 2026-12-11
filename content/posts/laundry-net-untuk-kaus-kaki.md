@@ -15,6 +15,10 @@ faq:
   - question: 'Apakah laundry net kapas bisa dipakai untuk kaus kaki?'
     answer: 'Laundry net Sedarikini berukuran 14 × 16 cm dibuat untuk barang kecil seperti kapas kain dan breast pad. Untuk kaus kaki orang dewasa, pakai kantong jaring berukuran lebih besar supaya tidak terlalu padat.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1110_IMG_7993.JPG'
+cover: 'ac08f68d-33d2-4c29-aa59-c9d110eecc6a.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '206450'
 ---
 
 _Laundry net_ untuk kaus kaki adalah cara paling sederhana supaya kaus kaki tidak hilang sebelah di mesin cuci. Masukkan pasangan kaus kaki dan pakaian kecil lain ke kantong jaring, tutup ritsletingnya atau tarik talinya, lalu cuci bersama cucian lain. Pakai satu kantong untuk setiap anggota keluarga supaya memilah setelah dicuci lebih cepat, dan jemur kaus kaki langsung dari kantongnya bila ingin lebih praktis.

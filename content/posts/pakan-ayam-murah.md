@@ -15,6 +15,10 @@ faq:
   - question: 'Apakah ayam bisa hanya diberi sisa dapur?'
     answer: 'Sebaiknya tidak. Sisa dapur tidak memberi gizi yang seimbang sehingga ayam bisa jarang bertelur atau mudah sakit. Jadikan sisa dapur sebagai tambahan di samping pakan jadi atau campuran pakan yang seimbang.'
 cover_source: '04-Ternak/Ayam/foto/2025-11-16_1738_IMG_5240.JPG'
+cover: '103dcf25-91ac-4e71-a884-7f1f6b2b3a51.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '274692'
 ---
 
 Pakan ayam murah bisa dibuat dengan menjadikan pakan jadi sebagai dasar, lalu menambahkan sisa dapur dan hasil kebun, seperti sisa sayur segar, nasi sisa yang belum basi, dedak, dan hijauan. Sisa dapur hanya tambahan, bukan pengganti, karena gizinya tidak seimbang. Hindari makanan basi, berjamur, sangat asin, berminyak, cokelat, dan alpukat. Dengan campuran yang tepat, biaya pakan bisa ditekan tanpa membuat ayam jarang bertelur.

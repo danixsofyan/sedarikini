@@ -15,6 +15,10 @@ faq:
   - question: 'Bagaimana mengurangi bau di area bebek?'
     answer: 'Jaga alas kandang tetap kering, ganti air minum secara rutin, buang genangan, dan letakkan tempat air di atas alas yang mudah dibersihkan atau di atas saluran pembuangan. Kotoran bebek bisa dikomposkan.'
 cover_source: '04-Ternak/Bebek/foto/2025-08-27_0723_IMG_2542.JPG'
+cover: '68530d53-044d-4e30-84a4-cbbcf9db184f.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '364150'
 ---
 
 Memelihara bebek di rumah butuh empat hal: kandang kering dan aman untuk malam hari, air minum yang cukup dalam agar bebek bisa mencelupkan kepala, pakan yang dicampur air ditambah hijauan, serta cara mengatur air supaya halaman tidak becek dan berbau. Bebek tidak wajib punya kolam, tetapi kebutuhan airnya jauh lebih besar daripada ayam. Karena itu, letak tempat air dan saluran pembuangan perlu direncanakan sejak awal.

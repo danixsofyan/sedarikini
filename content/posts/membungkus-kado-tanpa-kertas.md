@@ -18,6 +18,10 @@ faq:
   - question: 'Bagaimana supaya penerima tahu kainnya boleh dipakai?'
     answer: 'Selipkan kartu kecil yang menyebutkan kain itu bagian dari kado, misalnya bisa dipakai sebagai sapu tangan, taplak kecil, syal, atau pembungkus bekal.'
 cover_source: '01-Produk/Hampers/foto/2022-02-10_1154_IMG_3687.HEIC'
+cover: 'fdeb08c7-cda6-4f4f-92ae-eada427c95c2.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '221834'
 ---
 
 Membungkus kado tanpa kertas kado bisa dilakukan dengan teknik _furoshiki_, yaitu membungkus dengan selembar kain persegi. Caranya: letakkan kado di tengah kain secara diagonal, lipat dua sudut yang berseberangan menutupi kado, lalu ikat dua sudut lainnya di bagian atas dengan simpul mati. Tidak perlu selotip atau gunting, dan kainnya bisa dipakai lagi oleh penerima sebagai sapu tangan, syal, taplak kecil, atau pembungkus bekal.

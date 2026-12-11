@@ -17,6 +17,10 @@ faq:
   - question: 'Bagaimana mencegah lalat bertelur di kompos?'
     answer: 'Tutup wadah rapat, timbun sisa dapur segar di bawah lapisan kompos atau bahan kering, dan jangan masukkan daging, ikan, tulang, atau minyak.'
 cover_source: '03-Kebun/Kompos/foto/2023-02-20_0923_IMG_6143.HEIC'
+cover: '8721123e-f6a0-446f-9837-a28f4e095d98.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '384668'
 ---
 
 Kompos berbelatung umumnya tidak berbahaya bagi komposnya. Belatung adalah larva lalat yang ikut memakan dan mengurai sisa dapur, dan sebagian jenisnya justru membantu proses pengomposan. Namun, belatung yang sangat banyak menandakan ada yang perlu dibenahi: kompos terlalu basah, ada sisa daging atau minyak, atau wadahnya terbuka sehingga lalat leluasa bertelur.

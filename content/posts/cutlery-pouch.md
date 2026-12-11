@@ -19,6 +19,10 @@ faq:
   - question: 'Seberapa sering cutlery pouch perlu dicuci?'
     answer: 'Cuci setiap kali terkena kuah atau minyak, dan setidaknya seminggu sekali bila dipakai setiap hari. Jemur sampai kering sebelum diisi lagi.'
 cover_source: '05-Dapur/Jajan bawa wadah/foto/2025-04-30_0936_IMG_5886.JPG'
+cover: '42b4f74e-ca33-4f00-bb13-115baa185063.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '220726'
 ---
 
 _Cutlery pouch_ adalah kantong kain untuk membawa alat makan sendiri. Isinya cukup sendok, garpu, dan sumpit, ditambah sedotan beserta sikatnya bila perlu, serta lap kecil untuk mengelap alat makan setelah dipakai. Pilih alat makan yang ringan, bungkus alat makan kotor dengan lap sebelum dimasukkan lagi, cuci _pouch_-nya secara rutin, dan simpan di bagian tas yang selalu kamu bawa.

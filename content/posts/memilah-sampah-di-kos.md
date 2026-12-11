@@ -15,6 +15,10 @@ faq:
   - question: 'Ke mana sampah terpilah dari kos disetor?'
     answer: 'Pilihannya antara lain bank sampah di sekitar tempat tinggal, pengepul barang bekas, titik setor di toko atau pusat perbelanjaan bila ada, atau layanan penjemputan sampah terpilah. Tanyakan juga kepada pengelola kos atau apartemen.'
 cover_source: '06-Sampah/Pilah sampah/foto/2026-10-24_1639_IMG_E5634.JPG'
+cover: '0da2f064-4074-4364-9a8c-3e3e2ec4e15b.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '88210'
 ---
 
 Memilah sampah di kos atau apartemen tidak butuh banyak tempat. Cukup dua atau tiga wadah kecil: satu untuk sisa makanan, satu untuk sampah anorganik yang sudah dibilas dan kering, serta satu untuk residu. Sampah anorganik yang bersih bisa disimpan berminggu-minggu tanpa bau, sedangkan sisa makanan perlu dibuang atau diolah setiap hari. Setelah terkumpul, setorkan ke bank sampah, pengepul, atau titik setor terdekat.

@@ -15,6 +15,10 @@ faq:
   - question: 'Mengapa daging dan tulang tidak boleh masuk kompos rumahan?'
     answer: 'Daging dan tulang cepat berbau busuk, mengundang lalat, tikus, dan hewan lain, serta butuh waktu lama untuk terurai di kompos rumahan yang suhunya tidak terlalu tinggi.'
 cover_source: '05-Dapur/Sisa dapur/foto/2026-03-11_1240_IMG_8616.JPG'
+cover: '28738563-c178-4782-bc6b-c65b7809b9c0.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '74192'
 ---
 
 Sampah organik yang bisa dikompos di rumah antara lain sisa sayur, kulit buah, ampas kopi dan teh, kulit telur, daun kering, serta kertas atau kardus tanpa lapisan plastik. Bahan yang sebaiknya tidak dimasukkan ke kompos rumahan adalah daging, ikan, tulang, minyak, susu dan olahannya, makanan bersantan, serta tisu berminyak atau bekas ingus. Memotong bahan kecil-kecil dan menyeimbangkan bahan basah dengan bahan kering membuat kompos cepat terurai dan tidak berbau.

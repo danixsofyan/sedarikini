@@ -13,6 +13,10 @@ faq:
   - question: 'Mengapa ayam bertelur di luar sarang?'
     answer: 'Biasanya karena sarang terlalu terang, kotor, terlalu tinggi, berkutu, atau jumlahnya kurang. Bisa juga karena ayam muda belum terbiasa. Letakkan telur palsu atau telur kayu di sarang sebagai contoh.'
 cover_source: '04-Ternak/Telur/foto/2025-11-07_0814_IMG_4893.JPG'
+cover: '1965d7ae-bbdb-4f48-986a-2a9d116a6b8e.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '155880'
 ---
 
 Sarang bertelur ayam yang disukai berupa kotak berukuran kira-kira 30 × 30 cm dengan tinggi sekitar 30–35 cm, diletakkan di sudut kandang yang agak gelap, kering, dan tenang, lalu diberi alas jerami, sekam, atau serutan kayu yang empuk. Satu sarang biasanya cukup untuk tiga sampai empat ayam karena mereka bergantian bertelur. Ganti alas secara rutin supaya telur tetap bersih dan sarang tidak menjadi tempat kutu.

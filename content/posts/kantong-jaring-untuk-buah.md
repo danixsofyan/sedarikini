@@ -16,6 +16,10 @@ faq:
   - question: 'Berapa lama bawang awet di kantong jaring?'
     answer: 'Bawang yang kering, utuh, dan disimpan di tempat sejuk berventilasi bisa bertahan beberapa minggu. Lamanya bergantung pada kondisi bawang saat dibeli dan kelembapan dapur. Cek seminggu sekali dan pisahkan yang mulai lembek.'
 cover_source: '05-Dapur/Belanja pasar/foto/2026-07-18_0816_IMG_3100.JPG'
+cover: '06f4a4a2-16a1-4fdf-96b8-4dcfb1d31952.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '254654'
 ---
 
 Kantong jaring untuk buah paling cocok dipakai untuk bawang merah, bawang putih, bawang bombai, jeruk, mangga yang belum matang, serta umbi seperti jahe dan kunyit. Semuanya butuh udara yang mengalir supaya tidak berembun, berjamur, atau cepat busuk. Gantung kantong jaring di tempat yang sejuk, kering, dan tidak terkena sinar matahari langsung, pisahkan bawang dari kentang, lalu cek isinya seminggu sekali.

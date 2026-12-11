@@ -15,6 +15,10 @@ faq:
   - question: 'Apa yang dilakukan bila bank sampah sedang tutup?'
     answer: 'Simpan dulu sampah yang sudah bersih dan kering, cari dropbox atau pengepul lain di sekitar rumah, atau gabungkan setoran dengan tetangga. Jangan dicampur kembali dengan sampah residu.'
 cover_source: '06-Sampah/Pilah sampah/foto/2025-10-29_0936_IMG_4409.JPG'
+cover: '84172978-e607-419d-9d43-d3738d1d84b8.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '165130'
 ---
 
 Jadwal setor sampah terpilah paling mudah dijalankan bila dibagi menjadi dua ritme: setoran mingguan untuk sampah yang cepat menumpuk, seperti botol plastik, kardus, dan kertas, serta setoran bulanan untuk sampah yang jarang muncul, seperti kaca, logam, minyak jelantah, dan sampah elektronik. Tunjuk satu penanggung jawab untuk setiap jenis, sesuaikan harinya dengan jadwal bank sampah terdekat, lalu catat hasilnya di satu lembar sederhana.

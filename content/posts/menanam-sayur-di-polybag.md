@@ -15,6 +15,10 @@ faq:
   - question: 'Berapa kali polybag bisa dipakai ulang?'
     answer: 'Polybag yang tebal dan tidak terkena matahari terus-menerus bisa dipakai beberapa musim tanam. Ganti bila plastiknya mulai getas, sobek besar, atau hancur saat ditekuk.'
 cover_source: '03-Kebun/Bibit dan tanam/foto/2025-07-15_0733_IMG_9427.JPG'
+cover: '0d25fa85-7af2-43b1-8010-8090328ff586.webp'
+cover_width: '1600'
+cover_height: '1200'
+cover_size: '579484'
 ---
 
 Menanam sayur di _polybag_ cocok untuk rumah dengan halaman sempit atau tanah yang keras. Pilih ukuran sesuai sayurnya: kecil untuk sayur daun, besar untuk cabai dan tomat. Isi dengan campuran tanah gembur, kompos, dan sekam, pastikan lubang di dasar tidak tersumbat, lalu letakkan di tempat yang mendapat matahari pagi. Siram saat permukaan media mulai kering dan beri kompos tambahan setiap beberapa minggu.

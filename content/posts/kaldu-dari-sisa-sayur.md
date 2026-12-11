@@ -15,6 +15,10 @@ faq:
   - question: 'Perlukah kaldu diberi garam saat direbus?'
     answer: 'Tidak perlu. Kaldu tanpa garam lebih fleksibel karena rasa asinnya bisa diatur saat dipakai memasak.'
 cover_source: '05-Dapur/Masak/foto/2026-10-25_1006_IMG_E5652.JPG'
+cover: 'e60d6dbe-da6c-4f8e-bb42-c86f39845f94.webp'
+cover_width: '900'
+cover_height: '1600'
+cover_size: '72616'
 ---
 
 Kaldu dari sisa sayur dibuat dari potongan sayur yang bersih tetapi biasanya dibuang, seperti pangkal daun bawang, kulit wortel, batang seledri, dan ujung bawang bombai. Kumpulkan sisa ini di wadah tertutup di _freezer_ sampai cukup banyak, lalu rebus dengan air dan api kecil selama sekitar satu jam. Bila ingin rasa lebih gurih, tambahkan tulang ayam atau sapi dan rebus lebih lama. Saring, dinginkan, lalu simpan di kulkas atau bekukan dalam porsi kecil.

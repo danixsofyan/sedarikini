@@ -18,6 +18,10 @@ faq:
   - question: 'Pembalut kain mana yang cocok untuk pemula?'
     answer: 'Keduanya bisa. Pemula yang khawatir dengan bekas noda biasanya lebih nyaman dengan motif atau warna gelap, sedangkan yang ingin mudah memantau kebersihan bisa memilih polos.'
 cover_source: '02-Toko/Foto produk/foto/2026-02-16_1205_IMG_8018.JPG'
+cover: '0b707e74-ce7f-4fbc-8440-e08c16347141.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '82636'
 ---
 
 Pembalut kain motif dan polos umumnya berbeda di tampilan kainnya, bukan di cara pakai atau cara mencucinya. Pembalut bermotif membuat bekas noda yang tersisa setelah dicuci lebih samar, sehingga tetap tampak rapi meskipun sudah lama dipakai. Pembalut polos memudahkanmu melihat apakah pembalut sudah benar-benar bersih. Bahan dan daya serap bergantung pada produknya, jadi selalu cek keterangan ukuran dan lapisan di halaman produk sebelum membeli.

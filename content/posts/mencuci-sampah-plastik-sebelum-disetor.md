@@ -17,6 +17,10 @@ faq:
   - question: 'Berapa lama sampah plastik bisa disimpan sebelum disetor?'
     answer: 'Selama sudah bersih dan benar-benar kering, plastik bisa disimpan sampai jadwal setor berikutnya. Plastik yang disimpan dalam keadaan basah atau kotor akan berbau dan berjamur.'
 cover_source: '06-Sampah/Pilah sampah/foto/2026-03-11_1239_IMG_8613.JPG'
+cover: '7a9fa574-998d-4230-a16e-a5efebb6f3b3.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '61748'
 ---
 
 Mencuci sampah plastik sebelum disetor **perlu** bila plastik itu bekas makanan atau minuman. Plastik yang masih berisi sisa makanan akan berbau, mengundang semut dan tikus, dan bisa membuat sampah lain di wadah yang sama ikut kotor. Cukup bilas singkat dengan air bekas cucian, kerok sisa makanan dengan sendok, keringkan sampai benar-benar kering, lalu simpan di wadah kering sampai jadwal setor. Plastik yang sejak awal bersih tidak perlu dicuci.

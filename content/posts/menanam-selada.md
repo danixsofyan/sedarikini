@@ -15,6 +15,10 @@ faq:
   - question: 'Kapan selada siap dipanen?'
     answer: 'Selada daun umumnya siap dipanen sekitar satu bulan atau lebih setelah pindah tanam, saat daunnya sudah lebat dan renyah. Panen sebelum tanaman memanjang dan mulai berbunga karena daunnya bisa terasa pahit.'
 cover_source: '03-Kebun/Bibit dan tanam/foto/2025-08-04_1001_IMG_0497.JPG'
+cover: 'a06e3e4b-6575-4a2e-9ffa-7f330f41c85a.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '524682'
 ---
 
 Menanam selada di rumah cukup mudah: semai benih di wadah kecil berisi media halus, pindahkan bibit ke bedeng atau pot setelah punya tiga sampai empat daun sejati, beri jarak sekitar 20–25 cm, siram setiap pagi atau sore agar tanah tetap lembap, lalu panen saat daun sudah lebat. Selada daun umumnya siap dipetik sekitar satu bulan atau lebih setelah pindah tanam, bergantung pada varietasnya.

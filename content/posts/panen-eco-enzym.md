@@ -17,6 +17,10 @@ faq:
   - question: 'Ampas eco enzym bisa dipakai untuk apa?'
     answer: 'Ampas bisa dicampurkan ke pembuatan eco enzym berikutnya, dimasukkan ke kompos atau lubang biopori, atau dikubur di sekitar tanaman.'
 cover_source: '02-Toko/Foto produk/foto/2025-04-17_0812_IMG_5091.JPG'
+cover: '9ef54ddb-dac4-4d18-b7d1-42d8508252c5.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '135410'
 ---
 
 Panen eco enzym dilakukan setelah fermentasi sekitar **tiga bulan**. Cek dulu tandanya: cairan berwarna cokelat dan beraroma asam segar seperti cuka buah. Setelah itu, saring cairan dengan kain bersih atau saringan halus, tuang ke botol yang bisa ditutup, beri label tanggal, dan simpan di tempat sejuk. Ampasnya jangan dibuang; ampas bisa dipakai lagi untuk fermentasi berikutnya atau dimasukkan ke kompos.

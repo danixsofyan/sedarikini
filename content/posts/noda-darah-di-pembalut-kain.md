@@ -18,6 +18,10 @@ faq:
   - question: 'Apakah noda samar di pembalut kain berarti belum bersih?'
     answer: 'Tidak selalu. Bila pembalut sudah dibilas, dicuci dengan sabun, dijemur sampai kering, dan tidak berbau, noda samar hanyalah sisa warna. Pembalut tetap bisa dipakai.'
 cover_source: '02-Toko/Foto produk/foto/2025-07-17_1139_IMG_9626.JPG'
+cover: 'e44ecb17-c6aa-4ff8-b015-9f6844b7f74d.webp'
+cover_width: '1200'
+cover_height: '1600'
+cover_size: '106828'
 ---
 
 Noda darah di pembalut kain paling mudah hilang bila segera dibilas dengan **air dingin** setelah dilepas. Untuk noda yang sudah lama dan membandel, rendam pembalut di air dingin sampai nodanya melunak, gosok dengan sabun batang, kucek perlahan, cuci seperti biasa, lalu jemur di bawah sinar matahari. Hindari air panas dan pemutih. Noda samar yang tersisa setelah pembalut bersih dan kering bukan tanda kotor.
