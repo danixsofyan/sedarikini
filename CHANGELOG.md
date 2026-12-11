@@ -4,6 +4,16 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.17.0] - 2026-12-11
+
+### Added
+
+- Cover photos for 212 more blog articles, each checked by eye first.
+
+### Removed
+
+- The planned covers of 19 articles, because the photos showed faces, other brands' labels, shop signs, shipping labels or a number plate.
+
 ## [0.16.1] - 2026-12-11
 
 ### Fixed
