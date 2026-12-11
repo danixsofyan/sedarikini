@@ -107,13 +107,8 @@ const listColumns = {
 }
 
 export const postRepository = {
-  listPublic(limit = 50) {
-    return db
-      .select(listColumns)
-      .from(posts)
-      .where(isPublic)
-      .orderBy(desc(posts.publishedAt))
-      .limit(limit)
+  listPublic() {
+    return db.select(listColumns).from(posts).where(isPublic).orderBy(desc(posts.publishedAt))
   },
 
   async findPublicBySlug(slug: string) {
