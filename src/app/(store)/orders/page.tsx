@@ -2,7 +2,9 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { connection } from 'next/server'
 import { Suspense } from 'react'
+import { GoogleButton } from '@/components/storefront/google-sign-in'
 import { StoreHeader } from '@/components/storefront/store-header'
+import { TabBar } from '@/components/storefront/tab-bar'
 import { TrackOrder } from '@/components/storefront/track-order'
 import { ORDER_STATUS_LABELS } from '@/core/order-status'
 import { formatDateTime, formatRupiah } from '@/lib/format'
@@ -21,12 +23,7 @@ function SignInPrompt() {
         Masuk dengan akun Google yang emailnya kamu pakai saat memesan untuk melihat semua
         pesananmu.
       </p>
-      <a
-        href="/api/v1/auth/google/start?next=/orders"
-        className="mt-4 flex h-12 items-center justify-center rounded-xl bg-[var(--sf-primary)] text-sm font-semibold text-[var(--sf-fg)]"
-      >
-        Masuk dengan Google
-      </a>
+      <GoogleButton next="/orders" className="mt-4" />
     </>
   )
 }
@@ -69,7 +66,7 @@ export default async function OrdersPage() {
   return (
     <>
       <StoreHeader storeName={settings.storeName} title="Pesanan saya" />
-      <div className="p-4">
+      <div className="p-4 pb-24">
         <h1 className="text-xl font-bold">Pesanan saya</h1>
         <Suspense fallback={<p className="mt-4 text-sm text-neutral-600">Memuat pesanan…</p>}>
           <OrderList />
@@ -82,6 +79,7 @@ export default async function OrdersPage() {
           Belanja lagi
         </Link>
       </div>
+      <TabBar />
     </>
   )
 }
