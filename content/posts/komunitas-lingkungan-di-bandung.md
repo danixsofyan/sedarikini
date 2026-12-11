@@ -90,4 +90,4 @@ Hal paling berharga dari kegiatan komunitas adalah kebiasaan yang kamu lanjutkan
 - **Membawa botol minum dan wadah sendiri** saat keluar rumah.
 - **Mengajak tetangga** memulai hal yang sama. Langkahnya dibahas di [mengajak tetangga memilah sampah](/blog/mengajak-tetangga-memilah-sampah).
 
-Untuk memilah sampah di rumah tanpa memakan banyak tempat, kamu bisa memakai [kantong pemilah sampah Sedarikini](/products/tempat-sampah-terpilah-portable-kantong-pemilah-sampah). Cek produknya di halaman produk.
+Untuk memilah sampah di rumah tanpa memakan banyak tempat, kamu bisa memakai [tempat sampah terpilah _portable_](/products/tempat-sampah-terpilah-portable-kantong-pemilah-sampah) dari Sedarikini. Cek produknya di halaman produk.
