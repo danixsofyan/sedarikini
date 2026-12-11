@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.16.0] - 2026-12-11
+
+### Added
+
+- The last 25 blog articles of the 500-article plan (numbers 476–500, 508 in total): cloth pads (what "menspad" means, the first day of a period, a washing kit), cotton pads (are they eco-friendly, Sedarikini's cotton pads, microfiber vs. terry, essence), clodi covers vs. pocket clodi, low-waste baby food, cleaning stainless straws, carpets and mattresses, family laundry schedules, laundromat vs. washing at home, sachet waste, sorting waste at the office, kitchen waste audits, dry leaves, eco-enzyme dish washing, zero-waste kits, gardening (polybags, lawn care), drying fruit, camping in the yard, gifts for teachers, and getting through the end of the month. Covers follow once the photos are uploaded.
+
 ## [0.15.0] - 2026-12-11
 
 ### Added
@@ -341,7 +347,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.15.0...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.16.0...HEAD
+[0.16.0]: https://github.com/danixsofyan/sedarikini/compare/v0.15.0...v0.16.0
 [0.15.0]: https://github.com/danixsofyan/sedarikini/compare/v0.14.0...v0.15.0
 [0.14.0]: https://github.com/danixsofyan/sedarikini/compare/v0.13.0...v0.14.0
 [0.13.0]: https://github.com/danixsofyan/sedarikini/compare/v0.12.0...v0.13.0
