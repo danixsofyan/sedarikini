@@ -2,16 +2,15 @@
 
 import {
   ChevronRight,
-  Leaf,
   Loader2,
   PackageSearch,
   ReceiptText,
   ShieldCheck,
   UserRoundCheck,
 } from 'lucide-react'
-import Image from 'next/image'
 import Link from 'next/link'
 import { useCallback, useEffect, useState } from 'react'
+import { BrandHero } from './brand-hero'
 import { TabBar } from './tab-bar'
 
 export type Buyer = { name: string; email: string }
@@ -93,41 +92,6 @@ const BENEFITS = [
   { Icon: ShieldCheck, text: 'Tanpa kata sandi baru, cukup akun Google' },
 ] as const
 
-function GateHero() {
-  return (
-    <div className="relative overflow-hidden rounded-b-[2rem] bg-[var(--sf-primary)] px-6 pt-10 pb-14 text-center text-white">
-      <span
-        className="absolute -top-10 -left-10 size-36 rounded-full bg-[var(--sf-fg)]/15"
-        aria-hidden
-      />
-      <span
-        className="absolute top-6 -right-8 size-24 rounded-full border-[10px] border-[var(--sf-fg)]/25"
-        aria-hidden
-      />
-      <span className="absolute -bottom-12 left-1/3 size-28 rounded-full bg-white/5" aria-hidden />
-      <Leaf
-        className="absolute right-10 bottom-6 size-6 rotate-12 text-[var(--sf-fg)]/60"
-        aria-hidden
-      />
-      <Leaf
-        className="absolute top-10 left-8 size-4 -rotate-45 text-[var(--sf-fg)]/50"
-        aria-hidden
-      />
-      <Image
-        src="/icon.png"
-        alt=""
-        width={64}
-        height={64}
-        className="relative mx-auto size-16 rounded-2xl shadow-lg ring-2 ring-[var(--sf-fg)]/40"
-      />
-      <h2 className="relative mt-4 text-xl font-bold">Masuk dulu untuk memesan</h2>
-      <p className="relative mt-1 text-sm text-white/75">
-        Sekali masuk, belanja berikutnya lebih cepat.
-      </p>
-    </div>
-  )
-}
-
 function TrackLink() {
   return (
     <Link
@@ -159,7 +123,10 @@ export function SignInGate({ me }: { me: Me | null }) {
     )
   return (
     <div className="pb-24">
-      <GateHero />
+      <BrandHero
+        title="Masuk dulu untuk memesan"
+        subtitle="Sekali masuk, belanja berikutnya lebih cepat."
+      />
       <div className="relative -mt-8 space-y-4 px-4">
         <div className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-black/5">
           {me.googleEnabled ? (

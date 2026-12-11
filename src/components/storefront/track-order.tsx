@@ -1,5 +1,6 @@
 'use client'
 
+import { PackageSearch } from 'lucide-react'
 import { useRouter } from 'next/navigation'
 import { useState } from 'react'
 
@@ -12,7 +13,7 @@ export function TrackOrder() {
   const [invalid, setInvalid] = useState(false)
   return (
     <form
-      className="mt-6 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-neutral-100"
+      className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-black/5"
       onSubmit={(event) => {
         event.preventDefault()
         const value = code.trim().toUpperCase()
@@ -20,10 +21,13 @@ export function TrackOrder() {
         router.push(`/orders/${value}`)
       }}
     >
-      <label htmlFor="order-code" className="block text-sm font-semibold">
+      <label htmlFor="order-code" className="flex items-center gap-3 text-sm font-semibold">
+        <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-neutral-100 text-neutral-700">
+          <PackageSearch className="size-4" aria-hidden />
+        </span>
         Lacak dengan kode pesanan
       </label>
-      <div className="mt-2 flex gap-2">
+      <div className="mt-3 flex gap-2">
         <input
           id="order-code"
           value={code}
