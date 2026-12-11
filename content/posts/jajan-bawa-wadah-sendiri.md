@@ -7,7 +7,7 @@ meta_description: 'Cara jajan bawa wadah sendiri: wadah yang praktis dibawa, kal
 published_at: '2026-12-11T09:19:00+07:00'
 products:
   - 'cutlery-pouch'
-  - 'reusable-tissue-sapu-tangan'
+  - 'reusable-facial-tissue-tisu-wajah-guna-ulang-tisu-kain-sapu-tangan'
 faq:
   - question: 'Bagaimana cara meminta penjual memakai wadah sendiri?'
     answer: 'Siapkan wadah dalam keadaan terbuka sebelum memesan, lalu katakan singkat, misalnya "Bu, pakai wadah ini saja, ya, nggak usah plastik." Ucapkan di awal, sebelum penjual mulai membungkus.'
@@ -15,7 +15,6 @@ faq:
     answer: 'Kotak makan bertutup rapat untuk makanan berkuah atau bersaus, kantong kain untuk gorengan dan roti, serta gelas bertutup untuk minuman. Bawa satu atau dua saja sesuai jajanan yang paling sering kamu beli.'
   - question: 'Bagaimana jika penjual menolak memakai wadah sendiri?'
     answer: 'Terima dengan sopan. Penjual bisa punya alasan, misalnya takaran porsi atau aturan kebersihan. Kamu tetap bisa menolak kantong plastik tambahan, sedotan, atau sendok plastik.'
-cover_source: '05-Dapur/Belanja pasar/foto/2026-09-24_1937_IMG_4864.JPG'
 ---
 
 Jajan bawa wadah sendiri paling lancar bila wadah sudah dalam keadaan terbuka di tanganmu sebelum memesan, lalu permintaannya disampaikan singkat dan ramah di awal, misalnya "Pakai wadah ini saja, ya, Bu." Mulailah dari penjual langganan dan jajanan yang mudah dipindahkan, seperti gorengan, bakso, atau nasi uduk. Simpan satu set wadah di tas atau motor supaya kebiasaan ini tidak bergantung pada ingatan.
@@ -88,4 +87,4 @@ Kebiasaan jajan bawa wadah sendiri biasanya gagal karena wadah tertinggal di rum
 - **Bawa sapu tangan kain** untuk mengelap tangan, mulut, atau tetesan kuah di wadah.
 - **Siapkan cadangan** bila keluarga sering jajan bersama.
 
-[_Pouch_ alat makan](/products/cutlery-pouch) dari Sedarikini bisa dipakai menyimpan sendok, garpu, dan sumpit di dalam tas, sedangkan [sapu tangan kain](/products/reusable-tissue-sapu-tangan) tersedia isi 6 (Rp30.000) dan isi 12 (Rp59.000). Cek produknya di halaman produk.
+[_Pouch_ alat makan](/products/cutlery-pouch) dari Sedarikini bisa dipakai menyimpan sendok, garpu, dan sumpit di dalam tas, sedangkan [sapu tangan kain](/products/reusable-facial-tissue-tisu-wajah-guna-ulang-tisu-kain-sapu-tangan) tersedia isi 6 (Rp30.000) dan isi 12 (Rp59.000). Cek produknya di halaman produk.

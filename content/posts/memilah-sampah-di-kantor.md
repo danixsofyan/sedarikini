@@ -17,7 +17,6 @@ faq:
     answer: 'Libatkan petugas kebersihan sejak awal. Jelaskan alurnya, ke mana setiap jenis sampah dibawa, dan pastikan ada tempat penampungan terpisah di luar ruangan.'
   - question: 'Bagaimana mengurangi gelas dan alat makan sekali pakai di kantor?'
     answer: 'Sediakan gelas dan sendok yang bisa dicuci di pantry, ajak rekan membawa tumbler dan alat makan sendiri, dan minta pesan antar tanpa alat makan plastik.'
-cover_source: '06-Sampah/Pilah sampah/foto/2026-10-24_1639_IMG_E5635.JPG'
 ---
 
 Memilah sampah di kantor paling mudah dimulai dari pantry, tempat sisa makanan, botol minuman, dan gelas sekali pakai paling banyak terkumpul. Siapkan tiga wadah berlabel jelas untuk sisa organik, sampah yang bisa didaur ulang, dan residu. Ajak rekan kerja dan petugas kebersihan sejak awal, cari penyalur untuk setiap jenis sampah, lalu kurangi gelas dan alat makan sekali pakai. Setelah pantry berjalan, perluas ke ruangan lain.

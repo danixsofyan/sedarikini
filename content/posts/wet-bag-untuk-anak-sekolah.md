@@ -95,7 +95,7 @@ Di kelas, banyak anak membawa barang yang mirip. Beberapa cara memberi tanda:
 - **Tulis nama dengan spidol permanen** di jahitan atau label bagian dalam.
 - **Jahitkan label nama kain** di bagian luar.
 - **Pasang gantungan kunci** yang unik di kepala ritsleting, sekaligus memudahkan anak menarik ritsleting.
-- **Pilih motif yang disukai anak.** Anak lebih mudah mengenali barangnya sendiri. [_Wet bag_ motif Sedarikini](/products/motif-wet-bag-water-resistant-tas-clodi-tas-menstrual-pads) tersedia dalam ukuran _small_ (Rp25.000) dan _large_ (Rp49.000).
+- **Pilih motif yang disukai anak.** Anak lebih mudah mengenali barangnya sendiri. [_Wet bag_ motif Sedarikini](/products/motif-wet-bag-water-resistant-tas-clodi-tas-menstrual-pads) tersedia dalam ukuran _small_ (Rp25.000) dan _large_ (Rp49.500).
 
 Begitu anak pulang, keluarkan baju basah dan cuci hari itu juga. Bilas bagian dalam _wet bag_, balik sisi dalamnya ke luar, lalu jemur di tempat teduh berangin. Cara merawat _wet bag_ setelah dipakai untuk baju renang juga dibahas di [_wet bag_ untuk baju renang](/blog/wet-bag-untuk-baju-renang).
 

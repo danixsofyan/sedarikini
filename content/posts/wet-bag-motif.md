@@ -15,7 +15,6 @@ faq:
     answer: 'Ukuran small cocok untuk pembalut kain, kapas kain, dan barang kecil di tas harian. Ukuran large cocok untuk clodi, baju renang, atau baju ganti. Bila hanya membeli satu, pilih sesuai barang yang paling sering kamu bawa.'
   - question: 'Berapa harga wet bag motif Sedarikini?'
     answer: 'Wet bag motif Sedarikini dijual Rp25.000 untuk ukuran small dan Rp49.500 untuk ukuran large. Harga bisa berubah, jadi cek harga terbaru di halaman produk.'
-cover_source: '01-Produk/Wet bag/foto/2026-08-15_1323_IMG_E3916.JPG'
 ---
 
 _Wet bag_ motif bekerja sama seperti _wet bag_ polos, yaitu menyimpan barang basah atau lembap supaya tidak merembes ke isi tas lain. Bedanya, motif membantu menyamarkan noda kecil dan memudahkan membedakan _wet bag_ milik setiap anggota keluarga. Untuk memilihnya, tentukan dulu ukuran sesuai barang yang paling sering dibawa, lalu cek ritsleting, jahitan, dan lapisan antiairnya sebelum melihat motif.

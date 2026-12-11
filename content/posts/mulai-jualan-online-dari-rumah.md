@@ -16,7 +16,6 @@ faq:
     answer: 'Jumlahkan modal produk, kemasan, biaya platform atau pembayaran, dan biaya lain per unit, lalu tambahkan keuntungan yang kamu inginkan. Cek harga ini dengan harga produk sejenis supaya tetap masuk akal bagi pembeli.'
   - question: 'Kesalahan apa yang paling sering terjadi di awal jualan online?'
     answer: 'Yang sering terjadi adalah harga yang lupa menghitung potongan platform dan kemasan, stok terlalu banyak sebelum tahu produk mana yang laku, serta uang usaha yang tercampur dengan uang rumah tangga.'
-cover_source: '02-Toko/Packing/foto/2022-04-04_1119_IMG_5778.jpeg'
 ---
 
 Mulai jualan _online_ dari rumah paling aman dilakukan dengan langkah kecil: pilih produk yang kamu pahami dan mudah dikirim, mulai dari satu atau dua tempat berjualan, hitung harga jual dari semua biaya termasuk potongan platform dan kemasan, lalu buat alur kemas dan kirim yang rapi sejak pesanan pertama. Pelajaran yang paling sering dialami toko kecil, termasuk kami, adalah bahwa keuntungan ditentukan oleh hitungan yang teliti, bukan hanya oleh banyaknya pesanan.

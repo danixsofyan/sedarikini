@@ -16,7 +16,6 @@ faq:
     answer: 'Pakai benang rangkap, sisakan sedikit jarak antara kancing dan kain, lilitkan benang di bawah kancing beberapa kali, lalu kunci dengan simpul di bagian dalam.'
   - question: 'Kapan sebaiknya baju dibawa ke penjahit?'
     answer: 'Saat ritsleting perlu diganti, ukuran perlu diubah, bahannya sulit seperti kulit atau kain sangat tipis, atau sobekan besar di bagian yang terlihat.'
-cover_source: '02-Toko/Jahit/foto/2021-08-14_1455_IMG_8420.heic'
 ---
 
 Menambal baju sobek dan memasang kancing lepas bisa dilakukan sendiri dengan jarum, benang sewarna, gunting, dan potongan kain. Sobekan kecil di jahitan cukup dijahit ulang dengan tusuk tikam jejak, sobekan di tengah kain ditutup tusuk sembunyi atau tambalan dari dalam, dan kancing dipasang dengan benang rangkap lalu dililit di bawahnya. Untuk ritsleting atau sobekan besar, bawa ke penjahit.

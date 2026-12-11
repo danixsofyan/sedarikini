@@ -16,7 +16,6 @@ faq:
     answer: 'Bisa. Tiriskan, potong sesuai kebutuhan, lalu bekukan di wadah tertutup. Setelah dicairkan, teksturnya lebih berpori dan kenyal, cocok untuk ditumis, dibacem, atau dimasak berkuah.'
   - question: 'Bagaimana tanda tahu yang sudah tidak layak dimakan?'
     answer: 'Bau asam yang tajam, permukaan berlendir, warna kekuningan atau berbintik, dan air rendaman yang keruh. Bila ragu, jangan dimakan.'
-cover_source: '05-Dapur/Belanja pasar/foto/2026-02-24_1102_IMG_8209.JPG'
 ---
 
 Cara menyimpan tahu agar awet dan tidak cepat asam adalah menjaganya tetap dingin dan terendam air bersih. Masukkan tahu ke wadah tertutup, rendam dengan air matang dingin, simpan di kulkas, lalu ganti airnya setiap hari. Dengan cara ini, tahu segar biasanya tahan beberapa hari. Bila ingin lebih lama, tahu bisa dibekukan, meski teksturnya berubah menjadi lebih berpori.

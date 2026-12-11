@@ -7,7 +7,7 @@ meta_description: 'Cara memakai sapu tangan untuk membungkus jajanan: jajanan ya
 published_at: '2026-12-11T10:07:00+07:00'
 products:
   - 'reusable-tissues-sapu-tangan'
-  - 'reusable-tissue-sapu-tangan'
+  - 'reusable-facial-tissue-tisu-wajah-guna-ulang-tisu-kain-sapu-tangan'
 faq:
   - question: 'Jajanan apa yang bisa dibungkus sapu tangan?'
     answer: 'Jajanan kering atau berminyak sedikit seperti roti, kue basah, gorengan, kerupuk, onde-onde, dan buah. Jajanan berkuah atau bersaus tetap butuh wadah tertutup.'
@@ -99,4 +99,4 @@ Jumlahnya bergantung pada seberapa sering kamu jajan di luar rumah:
 
 Simpan sapu tangan yang terlipat di tas bersama kantong belanja. Dengan begitu, kamu tidak perlu ingat membawanya setiap kali pergi.
 
-Sedarikini punya [sapu tangan kain](/products/reusable-tissue-sapu-tangan) isi 6 (Rp30.000) dan isi 12 (Rp59.000), serta pilihan [sapu tangan](/products/reusable-tissues-sapu-tangan) lainnya. Cek produknya di halaman produk, lalu simpan satu di setiap tas yang sering kamu bawa.
+Sedarikini punya [sapu tangan kain](/products/reusable-facial-tissue-tisu-wajah-guna-ulang-tisu-kain-sapu-tangan) isi 6 (Rp30.000) dan isi 12 (Rp59.000), serta pilihan [sapu tangan](/products/reusable-tissues-sapu-tangan) lainnya. Cek produknya di halaman produk, lalu simpan satu di setiap tas yang sering kamu bawa.

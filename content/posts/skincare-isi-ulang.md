@@ -14,7 +14,6 @@ faq:
     answer: 'Bisa aman bila toko menjaga kebersihan dispenser, wadahmu bersih dan kering, dan asal produknya jelas. Tanyakan nama produk, tanggal kedaluwarsa, dan nomor notifikasi BPOM produk asalnya sebelum membeli.'
   - question: 'Produk skincare apa yang cocok dibeli isi ulang?'
     answer: 'Produk yang dipakai dalam jumlah banyak dan cepat habis, seperti sabun mandi, sabun cuci muka, sampo, dan micellar water. Produk dengan bahan aktif yang mudah rusak oleh udara atau cahaya lebih aman dibeli dalam kemasan aslinya.'
-cover_source: '05-Dapur/Belanja pasar/foto/2026-10-24_1639_IMG_E5633.JPG'
 ---
 
 _Skincare_ isi ulang adalah cara membeli produk perawatan tanpa wadah baru: kamu membeli kemasan isi ulang dari merek yang sama, atau membawa wadah sendiri ke toko curah lalu mengisinya dari dispenser. Keuntungannya, sampah kemasan berkurang dan harga per mililiter sering lebih rendah. Risikonya ada pada kebersihan wadah dan kejelasan asal produk, jadi pastikan wadah bersih dan kering, serta tanyakan nama produk, tanggal kedaluwarsa, dan nomor notifikasi BPOM produk asalnya.

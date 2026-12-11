@@ -14,7 +14,6 @@ faq:
     answer: 'Tidak selalu. Menaikkan kualitas hidup secara sadar, misalnya membeli makanan lebih bergizi atau tempat tinggal yang lebih layak, adalah hal wajar. Masalahnya muncul bila semua kenaikan habis tanpa rencana dan tujuan keuangan tidak bergerak.'
   - question: 'Berapa bagian kenaikan gaji yang sebaiknya ditabung?'
     answer: 'Tidak ada angka yang sama untuk semua keluarga. Cara yang mudah adalah menetapkan porsi tetap sebelum gaji baru diterima, misalnya separuh kenaikan untuk tabungan dan tujuan keuangan, lalu sisanya untuk kebutuhan dan kesenangan.'
-cover_source: '03-Kebun/Suasana kebun/foto/2025-12-13_2113_IMG_5929.JPG'
 ---
 
 _Lifestyle inflation_ adalah keadaan ketika pengeluaran gaya hidup ikut naik setiap kali penghasilan bertambah, sehingga tabungan tidak berubah walaupun gaji sudah naik. Biasanya terjadi perlahan: makan di luar lebih sering, langganan bertambah, dan barang diganti sebelum rusak. Cara mencegahnya adalah memutuskan pembagian kenaikan penghasilan sebelum uangnya diterima, lalu menaikkan gaya hidup secara sadar, bukan otomatis.

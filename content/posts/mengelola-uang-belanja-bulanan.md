@@ -17,7 +17,6 @@ faq:
     answer: 'Simpan struk atau tulis pengeluaran di buku kecil setiap pulang belanja, lalu jumlahkan per minggu. Yang penting bukan alatnya, melainkan kebiasaan mencatat setiap hari.'
   - question: 'Bagaimana jika uang belanja selalu kurang?'
     answer: 'Lihat catatan dua sampai tiga bulan terakhir untuk mencari pos yang paling membengkak. Setelah itu, bicarakan angka yang realistis dengan pasangan berdasarkan catatan, bukan perkiraan.'
-cover_source: '05-Dapur/Belanja pasar/foto/2026-09-26_2334_IMG_E4959.JPG'
 ---
 
 Mengelola uang belanja bulanan paling mudah dengan tiga langkah: pisahkan belanja bulanan seperti beras dan sabun di awal bulan, bagi sisa uangnya per minggu, lalu catat setiap pengeluaran dengan cara yang sederhana. Dengan jatah mingguan, kamu langsung tahu bila belanja mulai berlebih sebelum akhir bulan. Sisihkan juga cadangan kecil untuk kebutuhan mendadak, dan bicarakan angka uang belanja dengan pasangan berdasarkan catatan, bukan perkiraan.
