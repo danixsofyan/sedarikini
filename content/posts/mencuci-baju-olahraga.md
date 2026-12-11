@@ -4,7 +4,7 @@ slug: 'mencuci-baju-olahraga'
 excerpt: 'Baju olahraga tidak bau bila dibilas atau diangin-anginkan segera setelah dipakai, dicuci dengan air dingin dan sabun secukupnya tanpa pelembut, lalu dijemur sampai benar-benar kering.'
 meta_title: 'Mencuci Baju Olahraga agar Tidak Bau Keringat | Sedarikini'
 meta_description: 'Cara mencuci baju olahraga agar tidak bau keringat: penyebab bau, membilas setelah dipakai, mencuci bahan sintetis, mengeringkan, dan menyimpannya di tas.'
-published_at: '2027-05-29T08:00:00+07:00'
+published_at: '2026-12-11T10:41:00+07:00'
 products:
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'
   - 'loundry-net-kantong-pencuci-kapas'

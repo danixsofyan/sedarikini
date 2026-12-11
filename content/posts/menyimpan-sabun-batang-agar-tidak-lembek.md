@@ -4,7 +4,7 @@ slug: 'menyimpan-sabun-batang-agar-tidak-lembek'
 excerpt: 'Sabun batang lembek karena terus terkena air. Simpan di tempat sabun yang airnya bisa menetes, jauhkan dari pancuran, potong menjadi beberapa bagian, dan simpan stok di tempat kering.'
 meta_title: 'Sabun Batang Alami: Cara Menyimpan agar Tidak Lembek'
 meta_description: 'Cara menyimpan sabun batang agar tidak lembek: penyebabnya, tempat sabun yang baik, memotong sabun, menyimpan stok, dan memakai sabun yang sudah lembek.'
-published_at: '2027-05-24T08:00:00+07:00'
+published_at: '2026-12-11T10:27:00+07:00'
 products:
   - 'natural-soap-bar-sabun-batang-alami-sabun-handmade'
   - 'soap-saver-foaming-net-kantong-sabun'

@@ -4,7 +4,7 @@ slug: 'pembalut-kain-terasa-gerah'
 excerpt: 'Pembalut kain terasa gerah atau gatal biasanya karena terlalu lama dipakai, sisa sabun di kain, celana dalam yang terlalu ketat, atau pembalut yang belum kering sempurna. Periksa empat hal ini dulu.'
 meta_title: 'Pembalut Kain Terasa Gerah atau Gatal: Cek Hal Ini'
 meta_description: 'Pembalut kain terasa gerah atau gatal? Cek frekuensi ganti, sisa sabun, celana dalam, dan kekeringan pembalut, serta kapan perlu ke tenaga kesehatan.'
-published_at: '2027-05-20T08:00:00+07:00'
+published_at: '2026-12-11T10:14:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

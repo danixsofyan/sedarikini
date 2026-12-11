@@ -4,7 +4,7 @@ slug: 'kebun-rumah-di-musim-hujan'
 excerpt: 'Kebun rumah di musim hujan perlu saluran air di antara bedeng, naungan untuk bibit, mulsa, dan kandang yang atap serta alasnya kering. Pilih juga tanaman yang tahan basah.'
 meta_title: 'Kebun Rumah di Musim Hujan: Melindungi Bedeng dan Kandang'
 meta_description: 'Panduan kebun rumah di musim hujan: risiko bagi tanaman, membuat saluran air, melindungi bibit, menjaga kandang tetap kering, dan tanaman yang cocok ditanam.'
-published_at: '2027-05-26T08:00:00+07:00'
+published_at: '2026-12-11T10:34:00+07:00'
 faq:
   - question: 'Apa risiko terbesar kebun rumah saat musim hujan?'
     answer: 'Genangan yang membuat akar busuk, tanah bedeng terkikis, bibit rebah terkena hujan deras, jamur pada daun, serta hama seperti siput dan bekicot yang lebih aktif.'

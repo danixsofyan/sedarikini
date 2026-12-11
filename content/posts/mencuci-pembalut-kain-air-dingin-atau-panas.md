@@ -4,7 +4,7 @@ slug: 'mencuci-pembalut-kain-air-dingin-atau-panas'
 excerpt: 'Mencuci pembalut kain dimulai dengan air dingin supaya darah tidak menempel di serat. Air hangat boleh dipakai saat mencuci dengan sabun, tetapi air panas dapat merusak lapisan antiair.'
 meta_title: 'Air Dingin atau Panas untuk Mencuci Pembalut Kain?'
 meta_description: 'Mencuci pembalut kain dengan air dingin atau panas? Alasan air dingin di awal, kapan air hangat boleh, risiko air panas, dan urutan suhu yang tepat.'
-published_at: '2027-05-31T08:00:00+07:00'
+published_at: '2026-12-11T10:47:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

@@ -4,7 +4,7 @@ slug: 'sikat-gigi-bambu-vs-plastik'
 excerpt: 'Sikat gigi bambu dan plastik sama-sama perlu diganti kira-kira setiap tiga bulan karena bulunya, yang umumnya nilon. Bedanya ada di gagang: bambu bisa dikompos, plastik menjadi sampah residu.'
 meta_title: 'Sikat Gigi Bambu vs Plastik: Daya Tahan dan Sampahnya'
 meta_description: 'Perbandingan sikat gigi bambu vs plastik: beda gagang, bulu sikat, lama pemakaian, nasib keduanya setelah dibuang, dan cara menghitung selisih harganya.'
-published_at: '2027-05-20T08:00:00+07:00'
+published_at: '2026-12-11T10:16:00+07:00'
 products:
   - 'sikat-gigi-bambu'
 faq:

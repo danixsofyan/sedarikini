@@ -4,7 +4,7 @@ slug: 'clodi-bekas'
 excerpt: 'Clodi bekas layak dibeli bila lapisan antiair masih utuh, karet masih lentur, kancing atau perekat masih kuat, dan insert tidak berbau. Cuci bersih dan keringkan sebelum dipakai bayi.'
 meta_title: 'Clodi Bekas: Layak Dibeli? Cara Memeriksa Kondisinya'
 meta_description: 'Panduan membeli clodi bekas: kelebihannya, bagian yang perlu diperiksa, mengecek lapisan antiair, membersihkan sebelum dipakai, dan menilai harga yang wajar.'
-published_at: '2027-05-21T08:00:00+07:00'
+published_at: '2026-12-11T10:17:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
 faq:

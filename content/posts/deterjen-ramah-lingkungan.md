@@ -4,7 +4,7 @@ slug: 'deterjen-ramah-lingkungan'
 excerpt: 'Deterjen ramah lingkungan dinilai dari daftar bahan, keterangan mudah terurai, kemasan, dan takarannya. Klaim "ramah lingkungan" saja belum cukup tanpa keterangan yang jelas di label.'
 meta_title: 'Deterjen Ramah Lingkungan: Apa yang Dicek di Labelnya?'
 meta_description: 'Cara menilai deterjen ramah lingkungan dari labelnya: arti klaim, kandungan yang dicek, arti mudah terurai, kemasan, dan cara menakar agar tidak boros.'
-published_at: '2027-05-27T08:00:00+07:00'
+published_at: '2026-12-11T10:35:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
 faq:

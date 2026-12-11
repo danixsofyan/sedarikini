@@ -4,7 +4,7 @@ slug: 'panen-sayur-sendiri'
 excerpt: 'Panen sayur sendiri paling baik pagi hari saat daun masih segar. Petik daun luar atau potong di atas titik tumbuh agar tanaman tumbuh lagi, lalu simpan di kantong kain atau jaring di kulkas.'
 meta_title: 'Panen Sayur Sendiri: Waktu Terbaik dan Cara Menyimpannya'
 meta_description: 'Panduan panen sayur sendiri: jam terbaik memanen, cara memetik agar tanaman tumbuh lagi, wadah panen, menyimpan hasil panen, dan berbagi panen yang berlebih.'
-published_at: '2027-05-19T08:00:00+07:00'
+published_at: '2026-12-11T10:13:00+07:00'
 products:
   - 'reusable-cotton-mesh-product-tas-jaring-kantong-ramah-lingkungan-pengganti-sekal'
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'

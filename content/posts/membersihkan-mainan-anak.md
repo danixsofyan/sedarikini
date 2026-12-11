@@ -4,7 +4,7 @@ slug: 'membersihkan-mainan-anak'
 excerpt: 'Mainan anak cukup dibersihkan dengan air dan sabun lembut, dibilas bersih, lalu dikeringkan sempurna. Mainan yang sering masuk mulut perlu dibersihkan lebih sering daripada mainan lain.'
 meta_title: 'Membersihkan Mainan Anak dengan Bahan Aman | Sedarikini'
 meta_description: 'Cara membersihkan mainan anak dengan bahan aman: seberapa sering, bahan yang dipakai, mainan plastik, boneka kain, dan cara mengeringkannya agar tidak berjamur.'
-published_at: '2027-05-31T08:00:00+07:00'
+published_at: '2026-12-11T10:49:00+07:00'
 products:
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'
   - 'sabun-batang-lerak-sabun-cuci-alami'

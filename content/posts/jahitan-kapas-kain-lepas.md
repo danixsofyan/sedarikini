@@ -4,7 +4,7 @@ slug: 'jahitan-kapas-kain-lepas'
 excerpt: 'Jahitan kapas kain yang lepas sedikit bisa dijahit ulang dengan jarum dan benang katun. Bila jahitan lepas panjang dan serat mulai terurai, lebih baik kapas diganti.'
 meta_title: 'Jahitan Tepi Kapas Kain Lepas: Diperbaiki atau Diganti?'
 meta_description: 'Jahitan kapas kain lepas? Kenali penyebabnya, cara menjahit ulang tepi kapas, kapan tidak layak diperbaiki, cara mencuci agar awet, dan nasib kapas rusak.'
-published_at: '2027-05-26T08:00:00+07:00'
+published_at: '2026-12-11T10:32:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'reject-reusable-cotton-pads'

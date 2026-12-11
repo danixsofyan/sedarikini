@@ -4,7 +4,7 @@ slug: 'sampah-kamar-mandi'
 excerpt: 'Sampah kamar mandi kebanyakan berupa botol sabun dan sampo, kapas, sikat gigi, tisu, dan kemasan kecil. Sebagian bisa diganti versi pakai ulang, sebagian versi isi ulang, sisanya dipilah.'
 meta_title: 'Sampah Kamar Mandi: Daftar yang Bisa Dikurangi | Sedarikini'
 meta_description: 'Daftar sampah kamar mandi yang bisa dikurangi: sampah yang paling banyak, pengganti pakai ulang, pilihan isi ulang, cara memilah, dan langkah awal yang mudah.'
-published_at: '2027-05-23T08:00:00+07:00'
+published_at: '2026-12-11T10:25:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'sikat-gigi-bambu'

@@ -4,7 +4,7 @@ slug: 'sapu-tangan-untuk-membungkus-jajanan'
 excerpt: 'Sapu tangan untuk membungkus jajanan cocok untuk kue, roti, gorengan, dan buah. Bentangkan kain, letakkan jajanan di tengah, lipat sisi-sisinya, lalu ikat atau selipkan ujungnya.'
 meta_title: 'Sapu Tangan untuk Membungkus Jajanan | Sedarikini'
 meta_description: 'Cara memakai sapu tangan untuk membungkus jajanan: jajanan yang cocok, cara melipat, bahan kain yang pas, mencuci noda minyak, dan jumlah yang dibawa.'
-published_at: '2027-05-17T08:00:00+07:00'
+published_at: '2026-12-11T10:07:00+07:00'
 products:
   - 'reusable-tissues-sapu-tangan'
   - 'reusable-tissue-sapu-tangan'

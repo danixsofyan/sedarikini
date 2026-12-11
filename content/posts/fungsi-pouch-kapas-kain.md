@@ -4,7 +4,7 @@ slug: 'fungsi-pouch-kapas-kain'
 excerpt: 'Pouch dalam paket kapas kain paling cocok untuk menyimpan dan membawa kapas bersih. Kapas kotor sebaiknya disimpan terpisah di wadah berventilasi atau kantong cuci sampai dicuci.'
 meta_title: 'Fungsi Pouch Kapas Kain: Tempat Kapas Bersih atau Kotor?'
 meta_description: 'Fungsi pouch kapas kain: menyimpan dan membawa kapas bersih, apakah boleh untuk kapas kotor, cara mencucinya, bahannya, dan kegunaan lain pouch di rumah.'
-published_at: '2027-05-28T08:00:00+07:00'
+published_at: '2026-12-11T10:38:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
 faq:

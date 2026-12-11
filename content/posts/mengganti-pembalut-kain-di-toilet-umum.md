@@ -4,7 +4,7 @@ slug: 'mengganti-pembalut-kain-di-toilet-umum'
 excerpt: 'Mengganti pembalut kain di toilet umum cukup cepat bila perlengkapannya siap: pembalut bersih, wet bag, dan tisu atau sapu tangan. Lipat pembalut bekas, masukkan ke wet bag, lalu pasang yang baru.'
 meta_title: 'Mengganti Pembalut Kain di Toilet Umum: Langkahnya'
 meta_description: 'Langkah mengganti pembalut kain di toilet umum: perlengkapan, melipat pembalut bekas, memasang yang baru, toilet yang kotor, dan mencuci tangan.'
-published_at: '2027-05-17T08:00:00+07:00'
+published_at: '2026-12-11T10:05:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

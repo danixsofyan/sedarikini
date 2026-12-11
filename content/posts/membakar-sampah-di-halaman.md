@@ -4,7 +4,7 @@ slug: 'membakar-sampah-di-halaman'
 excerpt: 'Membakar sampah di halaman menghasilkan asap yang mengganggu pernapasan keluarga dan tetangga, terutama bila ada plastik. Sampah organik bisa dikompos dan anorganik dipilah untuk disetor.'
 meta_title: 'Membakar Sampah di Halaman: Mengapa Sebaiknya Dihindari'
 meta_description: 'Mengapa membakar sampah di halaman sebaiknya dihindari: dampak asap, sampah yang paling berbahaya dibakar, serta alternatif untuk sampah organik dan anorganik.'
-published_at: '2027-05-27T08:00:00+07:00'
+published_at: '2026-12-11T10:37:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'

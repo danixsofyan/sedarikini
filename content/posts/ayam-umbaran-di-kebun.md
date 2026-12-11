@@ -4,7 +4,7 @@ slug: 'ayam-umbaran-di-kebun'
 excerpt: 'Ayam umbaran di kebun membantu memakan serangga dan gulma serta menyumbang kotoran untuk pupuk, tetapi juga suka mengais bedeng dan mematuk sayur. Kuncinya membatasi waktu dan area lepasnya.'
 meta_title: 'Ayam Umbaran di Kebun: Untung Ruginya untuk Tanaman'
 meta_description: 'Untung rugi ayam umbaran di kebun: manfaatnya, tanaman yang sering dirusak, cara melindungi bedeng, waktu aman melepas ayam, dan cara menggiringnya ke kandang.'
-published_at: '2027-05-16T08:00:00+07:00'
+published_at: '2026-12-11T10:04:00+07:00'
 faq:
   - question: 'Apa manfaat ayam dilepas di kebun?'
     answer: 'Ayam memakan serangga, ulat, dan biji gulma, menggemburkan permukaan tanah, dan meninggalkan kotoran yang bisa menjadi pupuk. Ayam juga lebih banyak bergerak dan mendapat pakan tambahan.'

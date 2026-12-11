@@ -4,7 +4,7 @@ slug: 'menghapus-eyeliner-dengan-kapas-kain'
 excerpt: 'Menghapus eyeliner dengan kapas kain paling aman dengan cara menempelkan kapas berisi pembersih di kelopak mata selama beberapa detik, lalu mengusap pelan ke arah luar tanpa menggosok.'
 meta_title: 'Menghapus Eyeliner dan Eyeshadow dengan Kapas Kain'
 meta_description: 'Cara menghapus eyeliner dan eyeshadow dengan kapas kain: merawat area mata, melipat kapas, lama mendiamkan pembersih, glitter, dan mencuci noda hitam di kapas.'
-published_at: '2027-05-22T08:00:00+07:00'
+published_at: '2026-12-11T10:20:00+07:00'
 products:
   - 'reusable-makeup-remover-remover-cotton-pads-eco-pads'
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'

@@ -4,7 +4,7 @@ slug: 'bekerja-dari-kebun'
 excerpt: 'Bekerja dari kebun nyaman bila sudut kerjanya teduh, perangkat terlindung dari debu dan hujan, sinyal cukup kuat, dan ada batas jelas antara jam kerja dan waktu merawat tanaman.'
 meta_title: 'Bekerja dari Kebun: Menata Sudut Kerja Outdoor'
 meta_description: 'Panduan bekerja dari kebun: perlengkapan, mengatasi silau dan panas, melindungi perangkat dari debu dan hujan, mengatur sinyal, dan membagi waktu kerja.'
-published_at: '2027-05-22T08:00:00+07:00'
+published_at: '2026-12-11T10:22:00+07:00'
 faq:
   - question: 'Apa yang dibutuhkan untuk bekerja di kebun?'
     answer: 'Meja dan kursi yang stabil, peneduh, sumber listrik yang aman atau baterai cadangan, sinyal internet yang cukup, dan wadah untuk melindungi perangkat dari debu dan hujan.'

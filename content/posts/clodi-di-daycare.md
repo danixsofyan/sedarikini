@@ -4,7 +4,7 @@ slug: 'clodi-di-daycare'
 excerpt: 'Clodi di daycare atau saat dititipkan nenek lebih mudah bila clodi sudah siap pakai, ada wet bag untuk clodi kotor, dan pengasuh mendapat panduan singkat tertulis.'
 meta_title: 'Clodi di Daycare atau Dititipkan Nenek: Cara Menjelaskannya'
 meta_description: 'Panduan clodi di daycare atau saat dititipkan nenek: hal yang dijelaskan ke pengasuh, clodi siap pakai, tempat clodi kotor, dan contoh panduan singkat.'
-published_at: '2027-05-25T08:00:00+07:00'
+published_at: '2026-12-11T10:30:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

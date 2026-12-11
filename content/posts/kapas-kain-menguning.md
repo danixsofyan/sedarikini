@@ -4,7 +4,7 @@ slug: 'kapas-kain-menguning'
 excerpt: 'Kapas kain menguning biasanya karena sisa minyak, riasan, dan sabun yang menumpuk. Rendam, cuci ulang, bilas sampai bersih, lalu jemur di bawah matahari pagi untuk mencerahkannya.'
 meta_title: 'Kapas Kain Menguning atau Kusam: Cara Mencerahkannya'
 meta_description: 'Kapas kain menguning atau kusam? Kenali penyebabnya, apakah masih aman dipakai, cara mencerahkan dengan sinar matahari, cara mencegah, dan kapan perlu diganti.'
-published_at: '2027-05-24T08:00:00+07:00'
+published_at: '2026-12-11T10:26:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
 faq:

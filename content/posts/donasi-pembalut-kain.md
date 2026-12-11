@@ -4,7 +4,7 @@ slug: 'donasi-pembalut-kain'
 excerpt: 'Donasi pembalut kain lebih bermanfaat bila penerimanya punya akses air dan sabun, paketnya lengkap dengan wet bag dan panduan mencuci, serta disalurkan bersama lembaga yang dekat dengan penerima.'
 meta_title: 'Donasi Pembalut Kain: Cara Menyalurkan dan Isi Paketnya'
 meta_description: 'Panduan donasi pembalut kain: mengapa cocok untuk donasi, siapa yang membutuhkan, isi paket, panduan mencuci, dan lembaga yang bisa diajak bekerja sama.'
-published_at: '2027-05-28T08:00:00+07:00'
+published_at: '2026-12-11T10:39:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

@@ -4,7 +4,7 @@ slug: 'memperbaiki-barang-rusak'
 excerpt: 'Sebelum membeli baru, cek apakah barang rusak masih bisa diperbaiki sendiri atau di tukang servis. Bandingkan biaya perbaikan dengan harga barang baru dan sisa umur pakainya.'
 meta_title: 'Memperbaiki Barang Rusak Dulu sebelum Membeli Baru'
 meta_description: 'Panduan memperbaiki barang rusak: barang yang masih bisa diperbaiki, perbaikan sendiri, kapan ke tukang servis, hitungan biaya, dan alat dasar di rumah.'
-published_at: '2027-05-27T08:00:00+07:00'
+published_at: '2026-12-11T10:36:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

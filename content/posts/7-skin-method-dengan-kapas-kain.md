@@ -4,7 +4,7 @@ slug: '7-skin-method-dengan-kapas-kain'
 excerpt: '7 skin method biasanya dilakukan dengan telapak tangan, bukan kapas. Kapas kain bisa dipakai untuk lapisan pertama yang membersihkan, sedangkan lapisan berikutnya lebih hemat ditepuk dengan tangan.'
 meta_title: '7 Skin Method dengan Kapas Kain: Hemat Toner atau Tidak?'
 meta_description: '7 skin method dengan kapas kain: apa itu, apakah perlu kapas, cara memakainya, cara mengukur toner yang habis, dan memilih cara paling hemat untuk kulitmu.'
-published_at: '2027-05-19T08:00:00+07:00'
+published_at: '2026-12-11T10:11:00+07:00'
 products:
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'

@@ -4,7 +4,7 @@ slug: 'menyimpan-mangga'
 excerpt: 'Menyimpan mangga dimulai dari tingkat kematangannya: mangga mentah diperam di suhu ruang, mangga matang masuk kulkas, dan mangga yang berlebih dipotong lalu dibekukan.'
 meta_title: 'Menyimpan Mangga agar Tidak Cepat Busuk dan Membekukannya'
 meta_description: 'Cara menyimpan mangga: memeram mangga mentah, menyimpan yang matang, memotong dan membekukan, memanfaatkan mangga terlalu matang, serta kulit dan bijinya.'
-published_at: '2027-05-23T08:00:00+07:00'
+published_at: '2026-12-11T10:24:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

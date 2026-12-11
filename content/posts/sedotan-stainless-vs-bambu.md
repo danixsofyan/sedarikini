@@ -4,7 +4,7 @@ slug: 'sedotan-stainless-vs-bambu'
 excerpt: 'Sedotan stainless lebih awet dan mudah dibersihkan, sedangkan sedotan bambu lebih ringan, tidak menghantarkan dingin, dan bisa dikompos. Keduanya perlu sikat sedotan dan dikeringkan dengan baik.'
 meta_title: 'Sedotan Stainless vs Bambu: Perawatan dan Daya Tahan'
 meta_description: 'Sedotan stainless vs bambu: kelebihan masing-masing, mana yang lebih awet, mana yang lebih mudah dibersihkan, dan siapa yang cocok dengan tiap pilihan.'
-published_at: '2027-05-30T08:00:00+07:00'
+published_at: '2026-12-11T10:46:00+07:00'
 products:
   - 'stainless-straw'
   - 'bamboo-straw'

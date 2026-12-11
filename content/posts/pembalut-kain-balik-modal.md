@@ -4,7 +4,7 @@ slug: 'pembalut-kain-balik-modal'
 excerpt: 'Pembalut kain balik modal saat uang pembalut sekali pakai yang tidak lagi dibeli menyamai modal awalnya. Dengan asumsi Rp25.000 per siklus, modal beralih penuh kembali sekitar siklus kesembilan.'
 meta_title: 'Pembalut Kain Balik Modal di Bulan Keberapa? | Sedarikini'
 meta_description: 'Hitung kapan pembalut kain balik modal: modal awal, pengeluaran pembalut sekali pakai per bulan, rumus titik balik modal, biaya tambahan, dan siklus panjang.'
-published_at: '2027-05-25T08:00:00+07:00'
+published_at: '2026-12-11T10:29:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

@@ -4,7 +4,7 @@ slug: 'biaya-hidup-naik-gaji-tetap'
 excerpt: 'Saat biaya hidup naik dan gaji tetap, kenali pos yang paling terdampak, pisahkan pos tetap dari pos yang masih bisa dikendalikan, lalu susun ulang anggaran dari catatan pengeluaran nyata.'
 meta_title: 'Biaya Hidup Naik, Gaji Tetap: Pos Mana yang Dikendalikan?'
 meta_description: 'Biaya hidup naik, gaji tetap? Kenali pos yang paling terdampak, pos yang sulit dikurangi, pos yang bisa dikendalikan, dan cara menyusun ulang anggaran.'
-published_at: '2027-06-01T08:00:00+07:00'
+published_at: '2026-12-11T10:50:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'

@@ -4,7 +4,7 @@ slug: 'menyimpan-tahu-agar-awet'
 excerpt: 'Tahu awet lebih lama bila direndam air matang dingin di wadah tertutup di kulkas, dengan air rendaman diganti setiap hari. Tahu juga bisa dibekukan, tetapi teksturnya berubah.'
 meta_title: 'Menyimpan Tahu agar Tidak Cepat Asam | Sedarikini'
 meta_description: 'Cara menyimpan tahu agar awet dan tidak cepat asam: penyebabnya, menyimpan di kulkas, mengganti air rendaman, membekukan tahu, dan membeli dengan wadah sendiri.'
-published_at: '2027-05-28T08:00:00+07:00'
+published_at: '2026-12-11T10:40:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

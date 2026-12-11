@@ -4,7 +4,7 @@ slug: 'membawa-tumbler-setiap-hari'
 excerpt: 'Membawa tumbler setiap hari bisa menghemat uang minuman kemasan. Hitung pengeluaran minuman sebulan, bandingkan dengan harga tumbler, lalu temukan kapan tumbler balik modal.'
 meta_title: 'Membawa Tumbler Setiap Hari: Cara Menghitung Hematnya'
 meta_description: 'Cara menghitung hemat membawa tumbler setiap hari: pengeluaran minuman, memilih tumbler, kapan balik modal, tempat isi ulang, dan merawat agar tidak bau.'
-published_at: '2027-05-21T08:00:00+07:00'
+published_at: '2026-12-11T10:18:00+07:00'
 products:
   - 'bamboo-straw'
   - 'stainless-straw'

@@ -4,7 +4,7 @@ slug: 'hampers-kantor-untuk-karyawan'
 excerpt: 'Hampers kantor untuk karyawan sebaiknya berisi barang yang bisa dipakai siapa saja, dengan anggaran per orang yang sama. Sediakan varian untuk kebutuhan berbeda dan rencanakan pembagiannya.'
 meta_title: 'Hampers Kantor untuk Karyawan: Cara Memilih Isi'
 meta_description: 'Panduan hampers kantor untuk karyawan: memilih isi yang cocok untuk semua, mengatur anggaran per orang, kebutuhan berbeda, distribusi, dan pesan perusahaan.'
-published_at: '2027-05-19T08:00:00+07:00'
+published_at: '2026-12-11T10:12:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'upcycle-totebag-totebag-tas-kain'

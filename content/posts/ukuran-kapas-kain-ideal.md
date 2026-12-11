@@ -4,7 +4,7 @@ slug: 'ukuran-kapas-kain-ideal'
 excerpt: 'Ukuran kapas kain ideal untuk wajah ada di kisaran 7–8 cm. Ukuran ini pas di tiga jari, cukup untuk seluruh wajah, dan tidak boros toner. Kapas 10 cm lebih nyaman untuk riasan tebal.'
 meta_title: 'Ukuran Kapas Kain Ideal: 7 cm Cukup untuk Wajah?'
 meta_description: 'Ukuran kapas kain ideal untuk wajah: ukuran yang umum, kelebihan kapas kecil dan besar, pilihan untuk menghapus riasan, dan cara mengukur kapas yang kamu punya.'
-published_at: '2027-05-18T08:00:00+07:00'
+published_at: '2026-12-11T10:08:00+07:00'
 products:
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'
 faq:

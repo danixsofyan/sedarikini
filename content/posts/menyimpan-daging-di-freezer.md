@@ -4,7 +4,7 @@ slug: 'menyimpan-daging-di-freezer'
 excerpt: 'Menyimpan daging di freezer paling praktis dengan membaginya per porsi masak, memakai wadah bertutup rapat yang bisa dipakai ulang, memberi label tanggal, dan mencairkannya di kulkas.'
 meta_title: 'Menyimpan Daging di Freezer: Porsi, Wadah, dan Lamanya'
 meta_description: 'Cara menyimpan daging di freezer: membagi per porsi, wadah tanpa plastik sekali pakai, lama simpan yang aman, cara mencairkan, dan mencatat stok freezer.'
-published_at: '2027-05-31T08:00:00+07:00'
+published_at: '2026-12-11T10:48:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

@@ -4,7 +4,7 @@ slug: 'rak-jemuran-di-rumah-sempit'
 excerpt: 'Rak jemuran di rumah sempit sebaiknya yang bisa dilipat, ditempel di dinding, atau digantung di plafon. Letakkan di tempat yang berangin dan terkena cahaya, lalu beri jarak antarcucian.'
 meta_title: 'Rak Jemuran di Rumah Sempit: Pilihan dan Penempatannya'
 meta_description: 'Pilihan rak jemuran di rumah sempit: jenis rak, rak untuk balkon kecil, dinding dan plafon, bahan yang awet, dan menata cucian agar cepat kering.'
-published_at: '2027-05-22T08:00:00+07:00'
+published_at: '2026-12-11T10:21:00+07:00'
 products:
   - 'laundry-bag-kantong-cucian-kotor'
 faq:

@@ -4,7 +4,7 @@ slug: 'clodi-terasa-sempit'
 excerpt: 'Clodi terasa sempit bila meninggalkan bekas merah di paha atau pinggang. Biasanya cukup dilonggarkan lewat kancing ukuran: kancing vertikal untuk tinggi clodi, kancing pinggang untuk lingkar pinggang.'
 meta_title: 'Clodi Terasa Sempit: Cara Menyetel Kancing Ukuran'
 meta_description: 'Clodi terasa sempit? Kenali tandanya, cara membaca kancing ukuran, menyetel pinggang dan paha, serta kapan bayi perlu clodi atau setelan yang lebih besar.'
-published_at: '2027-05-17T08:00:00+07:00'
+published_at: '2026-12-11T10:06:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
 faq:

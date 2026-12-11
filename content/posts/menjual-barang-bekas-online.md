@@ -4,7 +4,7 @@ slug: 'menjual-barang-bekas-online'
 excerpt: 'Menjual barang bekas online paling lancar bila barangnya masih dibutuhkan orang, difoto di cahaya alami, diberi harga dari perbandingan barang serupa, dan dideskripsikan dengan jujur.'
 meta_title: 'Menjual Barang Bekas di Marketplace | Sedarikini'
 meta_description: 'Cara menjual barang bekas online: barang yang cepat laku, cara memotret, menentukan harga, menulis deskripsi jujur, dan mengemas pesanan dengan bahan bekas.'
-published_at: '2027-05-24T08:00:00+07:00'
+published_at: '2026-12-11T10:28:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

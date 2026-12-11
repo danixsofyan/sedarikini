@@ -4,7 +4,7 @@ slug: 'cutlery-pouch'
 excerpt: 'Cutlery pouch cukup diisi sendok, garpu, sumpit atau sedotan, dan lap kecil. Pilih alat makan yang ringan, simpan alat kotor di lap, lalu cuci pouch-nya seminggu sekali.'
 meta_title: 'Cutlery Pouch: Isi Alat Makan untuk Dibawa ke Mana-mana'
 meta_description: 'Isi cutlery pouch yang praktis: alat makan yang ringan dibawa, cara menyimpan alat makan kotor, cara mencuci pouch, dan tempat menyimpannya di tas.'
-published_at: '2027-05-25T08:00:00+07:00'
+published_at: '2026-12-11T10:31:00+07:00'
 products:
   - 'cutlery-pouch'
   - 'bamboo-straw'

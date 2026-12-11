@@ -4,7 +4,7 @@ slug: 'piknik-minim-sampah'
 excerpt: 'Piknik minim sampah cukup dengan bekal buatan rumah dalam wadah bertutup, alat makan sendiri, botol minum isi ulang, tikar yang bisa dicuci, dan satu kantong untuk membawa pulang sampah.'
 meta_title: 'Piknik Minim Sampah: Bekal, Tikar, dan Alat Makan'
 meta_description: 'Panduan piknik minim sampah: bekal yang praktis, wadah dan alat makan, membawa minuman tanpa botol sekali pakai, membawa pulang sampah, dan daftar bawaan.'
-published_at: '2027-05-20T08:00:00+07:00'
+published_at: '2026-12-11T10:15:00+07:00'
 products:
   - 'cutlery-pouch'
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'

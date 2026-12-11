@@ -4,7 +4,7 @@ slug: 'es-krim-mangga-rumahan'
 excerpt: 'Es krim mangga rumahan cukup dibuat dari mangga matang yang dibekukan lalu diblender dengan susu atau yoghurt. Simpan di wadah kaca atau stainless, tanpa cup plastik sekali pakai.'
 meta_title: 'Es Krim Mangga Rumahan: Bahan Sederhana tanpa Cup Plastik'
 meta_description: 'Resep es krim mangga rumahan tanpa mesin: bahan sederhana, cara membuat, wadah freezer tanpa plastik sekali pakai, daya simpan, dan cara menghitung biayanya.'
-published_at: '2027-05-26T08:00:00+07:00'
+published_at: '2026-12-11T10:33:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

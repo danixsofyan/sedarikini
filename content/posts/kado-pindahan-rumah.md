@@ -4,7 +4,7 @@ slug: 'kado-pindahan-rumah'
 excerpt: 'Kado pindahan rumah yang berguna adalah barang kecil yang sering terlupa saat pindah: lap dapur kain, penutup mangkuk, lap serbaguna, perlengkapan kamar mandi, atau bibit tanaman.'
 meta_title: 'Kado Pindahan Rumah yang Berguna | Sedarikini'
 meta_description: 'Ide kado pindahan rumah yang berguna: barang yang sering belum dimiliki, kado untuk dapur, kamar mandi, dan kebun, serta cara menyesuaikan dengan gaya rumah.'
-published_at: '2027-05-30T08:00:00+07:00'
+published_at: '2026-12-11T10:45:00+07:00'
 products:
   - 'reusable-kitchen-towl-tisu-dapur-guna-ulang-kain-dapur'
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'

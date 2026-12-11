@@ -4,7 +4,7 @@ slug: 'gaya-hidup-minimalis'
 excerpt: 'Gaya hidup minimalis berarti memiliki barang secukupnya dan memakai yang ada sampai habis. Lemari dan dapur adalah tempat termudah untuk mulai karena barangnya dipakai setiap hari.'
 meta_title: 'Gaya Hidup Minimalis: Mulai dari Lemari dan Dapur'
 meta_description: 'Panduan gaya hidup minimalis untuk pemula: artinya, alasan mulai dari lemari dan dapur, cara memilah barang, menahan belanja, dan menjaga rumah tetap lega.'
-published_at: '2027-05-16T08:00:00+07:00'
+published_at: '2026-12-11T10:03:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

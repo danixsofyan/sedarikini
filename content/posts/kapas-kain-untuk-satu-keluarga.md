@@ -4,7 +4,7 @@ slug: 'kapas-kain-untuk-satu-keluarga'
 excerpt: 'Kapas kain untuk satu keluarga dihitung per orang: jumlah pemakaian per hari dikali jarak mencuci, ditambah cadangan. Bedakan kapas tiap orang dengan warna dan cuci dua sampai tiga kali seminggu.'
 meta_title: 'Kapas Kain untuk Satu Keluarga | Sedarikini'
 meta_description: 'Hitung kapas kain untuk satu keluarga: siapa yang memakai, jumlah per orang, cara membedakan kapas tiap anggota, biaya awal dan hematnya, serta jadwal mencuci.'
-published_at: '2027-05-30T08:00:00+07:00'
+published_at: '2026-12-11T10:44:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'

@@ -4,7 +4,7 @@ slug: 'pagar-bambu-kebun'
 excerpt: 'Pagar bambu kebun murah, mudah dibuat, dan bisa diganti sebagian. Pilih bambu tua yang sudah diawetkan, tanam tiang di atas lapisan kerikil, dan jaga agar bambu tidak terus basah.'
 meta_title: 'Pagar Bambu untuk Kebun: Cara Membuat dan Merawatnya'
 meta_description: 'Panduan pagar bambu kebun: alasan memilih bambu, jenis bambu yang awet, cara memasang, merawat agar tidak cepat lapuk, dan tanda pagar perlu diperbaiki.'
-published_at: '2027-05-29T08:00:00+07:00'
+published_at: '2026-12-11T10:43:00+07:00'
 faq:
   - question: 'Mengapa memilih bambu untuk pagar kebun?'
     answer: 'Bambu mudah didapat di banyak daerah, ringan, kuat, mudah dipotong, dan bisa diganti sebagian bila ada yang rusak. Pagar bambu juga menyatu dengan suasana kebun.'

@@ -4,7 +4,7 @@ slug: 'komunitas-lingkungan-di-bandung'
 excerpt: 'Komunitas lingkungan di Bandung beragam, dari bank sampah RW, kebun kota, sampai kegiatan bersih sungai. Cari jadwalnya lewat media sosial, kelurahan, atau kampus, lalu ikut satu kegiatan dulu.'
 meta_title: 'Komunitas Lingkungan di Bandung: Cara Ikut Kegiatan'
 meta_description: 'Cara ikut komunitas lingkungan di Bandung: jenis komunitas, kegiatan yang biasa dilakukan, mencari jadwal, ikut tanpa jadi aktivis, dan kebiasaan baru.'
-published_at: '2027-05-18T08:00:00+07:00'
+published_at: '2026-12-11T10:10:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

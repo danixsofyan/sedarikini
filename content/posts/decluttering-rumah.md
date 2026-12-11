@@ -4,7 +4,7 @@ slug: 'decluttering-rumah'
 excerpt: 'Decluttering rumah lebih mudah dengan empat kotak: simpan, jual, sumbang, dan salurkan. Barang bagus yang bernilai dijual, yang layak pakai disumbang, dan yang rusak dipilah untuk didaur ulang.'
 meta_title: 'Decluttering Rumah: Dijual, Disumbang, atau Didaur Ulang?'
 meta_description: 'Panduan decluttering rumah: cara memulai, memutuskan barang yang disimpan, barang yang layak dijual, tempat menyumbang, dan menyalurkan barang rusak.'
-published_at: '2027-05-21T08:00:00+07:00'
+published_at: '2026-12-11T10:19:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

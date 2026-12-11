@@ -4,7 +4,7 @@ slug: 'membeli-minyak-goreng-curah-dengan-wadah-sendiri'
 excerpt: 'Membeli minyak goreng curah dengan wadah sendiri cukup mudah: siapkan botol atau toples bersih yang kering dan bertutup rapat, timbang wadah kosong dulu, lalu bayar sesuai berat minyaknya.'
 meta_title: 'Membeli Minyak Goreng Curah dengan Wadah Sendiri'
 meta_description: 'Cara membeli minyak goreng curah dengan wadah sendiri: tempat membeli, wadah yang cocok, cara menimbang, menyimpan di rumah, dan menghitung selisih harganya.'
-published_at: '2027-05-15T08:00:00+07:00'
+published_at: '2026-12-11T10:01:00+07:00'
 products:
   - 'produce-bag'
 faq:

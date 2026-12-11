@@ -4,7 +4,7 @@ slug: 'pembalut-kain-sudah-tua'
 excerpt: 'Pembalut kain sudah tua perlu diganti bila mulai tembus, lapisan antiair retak, kancing longgar, atau bau menetap. Pembalut yang masih utuh bisa dialihkan menjadi lap atau pantyliner.'
 meta_title: 'Pembalut Kain Sudah Tua: Tanda Diganti dan Alih Fungsinya'
 meta_description: 'Tanda pembalut kain sudah tua dan perlu diganti, bagian yang rusak lebih dulu, alih fungsi menjadi lap atau pantyliner, cara membuang, dan merawat yang baru.'
-published_at: '2027-05-23T08:00:00+07:00'
+published_at: '2026-12-11T10:23:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

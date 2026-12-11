@@ -4,7 +4,7 @@ slug: 'sikat-gigi-bambu'
 excerpt: 'Sikat gigi bambu awet bila disimpan tegak dan kering setelah dipakai. Saat sudah waktunya diganti, cabut bulu sikatnya dulu, buang bulu ke sampah residu, lalu manfaatkan atau kompos gagang bambunya.'
 meta_title: 'Sikat Gigi Bambu: Cara Merawat dan Membuangnya'
 meta_description: 'Panduan sikat gigi bambu: menyimpan agar tidak berjamur, kapan diganti, cara mencabut bulu sikat, membuang gagang bambu, dan memilih kekerasan bulu sikat.'
-published_at: '2027-05-16T08:00:00+07:00'
+published_at: '2026-12-11T10:02:00+07:00'
 products:
   - 'sikat-gigi-bambu'
 faq:

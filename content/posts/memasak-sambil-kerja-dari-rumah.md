@@ -4,7 +4,7 @@ slug: 'memasak-sambil-kerja-dari-rumah'
 excerpt: 'Memasak sambil kerja dari rumah lebih mudah dengan menu yang bisa ditinggal, seperti sup, semur, dan nasi liwet di rice cooker. Siapkan bahan sejak malam dan masak di jeda antarpekerjaan.'
 meta_title: 'Memasak sambil Bekerja dari Rumah: Menu Minim Repot'
 meta_description: 'Cara memasak sambil kerja dari rumah: menu yang bisa ditinggal, mengatur waktu di sela kerja, alat yang membantu, menyiapkan bahan sejak malam, dan dapur rapi.'
-published_at: '2027-05-18T08:00:00+07:00'
+published_at: '2026-12-11T10:09:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:
