@@ -84,8 +84,9 @@ function FieldInput({
     <input
       {...shared}
       type={field.type}
+      disabled={'readOnly' in field}
       onChange={(event) => set(event.target.value)}
-      className={`${INPUT} mt-1`}
+      className={`${INPUT} mt-1 disabled:bg-neutral-100 disabled:text-neutral-500`}
     />
   )
 }

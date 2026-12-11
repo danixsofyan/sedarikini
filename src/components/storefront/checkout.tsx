@@ -99,7 +99,7 @@ export function Checkout({ storeName }: { storeName: string }) {
       setForm((form) => ({
         ...form,
         name: form.name || buyer.name,
-        email: form.email || buyer.email,
+        email: buyer.email,
       })),
     [setForm]
   )

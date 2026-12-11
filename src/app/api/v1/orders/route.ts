@@ -16,7 +16,7 @@ export async function POST(request: NextRequest) {
     if (!customer) throw new AppError('unauthorized', 'Masuk dengan Google dulu untuk memesan.')
     const body = await readJson(request, 'checkout')
     const idempotencyKey = request.headers.get('idempotency-key') ?? body.idempotencyKey
-    const input = checkoutSchema.parse({ ...body, idempotencyKey })
+    const input = checkoutSchema.parse({ ...body, email: customer.email, idempotencyKey })
     const started = Date.now()
     const data = await checkout(input, { visitorId: await visitorId(), customerId: customer.id })
     requestLogger(requestId(request.headers)).info(

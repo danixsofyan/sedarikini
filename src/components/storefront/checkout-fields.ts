@@ -26,7 +26,7 @@ export const FIELDS = [
     required: true,
     placeholder: '81234567890',
   },
-  { name: 'email', label: 'Email (opsional)', type: 'email', autoComplete: 'email' },
+  { name: 'email', label: 'Email', type: 'email', autoComplete: 'email', readOnly: true },
   {
     name: 'note',
     label: 'Catatan untuk penjual (opsional)',
