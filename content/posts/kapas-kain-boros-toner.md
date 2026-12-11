@@ -90,4 +90,6 @@ Untuk mengecek pemakaianmu sendiri:
 
 Sisa _toner_ yang tertinggal di kapas akan terbilas saat kapas dicuci. Setelah dipakai, bilas kapas sebentar dan simpan di wadah terbuka sampai hari mencuci. Bila kapas mulai terasa kaku karena sisa _toner_ dan sabun, lihat [kapas kain jadi kaku](/blog/kapas-kain-jadi-kaku).
 
+Satu kebiasaan kecil juga membantu: simpan botol _toner_ dan kapas kain di tempat yang sama, lalu biasakan membasahi kapas sebelum membuka tutup botol. Dalam beberapa hari, urutan ini akan terasa otomatis. Bila kamu memakai lebih dari satu jenis _toner_, pakai kapas yang berbeda untuk masing-masing supaya cairannya tidak bercampur.
+
 Ingin menambah kapas supaya selalu ada yang kering dan siap pakai? Cek produknya di halaman [kapas wajah pakai ulang satuan](/products/kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini).

@@ -86,6 +86,8 @@ Tidak perlu banyak. Untuk kebanyakan keluarga, susunan seperti ini sudah cukup:
 2. **Satu totebag lipat kecil di setiap tas harian** supaya belanja mendadak tetap tanpa plastik.
 3. **Satu totebag di kendaraan** untuk berjaga-jaga.
 
+Simpan totebag di tempat yang selalu terbawa, seperti tas harian, jok motor, atau laci mobil. Totebag yang tertinggal di rumah tidak menggantikan kantong plastik apa pun, sehingga kebiasaan membawanya sama pentingnya dengan memilih totebag yang kuat.
+
 Bila di rumah sudah ada banyak totebag, berhenti membeli dan berikan sisanya kepada keluarga atau tetangga yang membutuhkan. Tips belanja tanpa kantong plastik ada di [belanja tanpa kantong plastik](/blog/belanja-tanpa-kantong-plastik).
 
 Ingin totebag yang kuat untuk dipakai lama? Cek produknya di halaman [_totebag_ kain](/products/upcycle-totebag-totebag-tas-kain) dan [_supermini totebag_](/products/supermini-totebag-upcycle-totebag-mini-totebag-tas-belanja-mini) yang ringkas dibawa ke mana-mana.

@@ -91,4 +91,6 @@ Memakai pembalut kain tidak harus berarti menolak pembalut sekali pakai sama sek
 - tidak ada kesempatan mencuci selama beberapa hari;
 - pembalut kain sudah habis karena cuaca membuat cucian tidak kering.
 
+Siapkan juga satu kantong kecil berisi sabun batang potongan, kantong plastik bekas atau _wet bag_ cadangan, dan jepitan jemuran kecil. Perlengkapan ini ringan, tetapi sangat membantu saat kamu harus mencuci dan menjemur pembalut di kamar penginapan yang tidak punya jemuran.
+
 Membawa beberapa pembalut sekali pakai memberi rasa tenang. Setelah perjalanan selesai, kembali ke pembalut kain seperti biasa. Bila ingin perlengkapan perjalanan yang lengkap, cek produknya di halaman [paket hemat pembalut kain](/products/paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini) yang sudah termasuk _wet bag_.

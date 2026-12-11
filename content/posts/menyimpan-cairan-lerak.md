@@ -88,4 +88,6 @@ Tidak ada satu angka yang berlaku untuk semua, karena lama simpan bergantung pad
 
 Daripada menghafal angka, biasakan memeriksa cairan sebelum dipakai. Cairan yang masih baik berwarna cokelat, beraroma khas lerak, dan berbusa saat dikocok. Bila muncul lapisan jamur, lendir, atau bau busuk yang menyengat, jangan dipakai.
 
+Catat juga tanggal pembuatan dan hasil pengamatanmu di label atau buku kecil. Setelah dua atau tiga kali membuat, kamu akan tahu berapa lama cairan buatanmu biasanya bertahan di rumahmu sendiri, dan bisa menyesuaikan jumlah yang dibuat setiap kali.
+
 Buat cairan dalam jumlah yang habis dalam waktu wajar sesuai kebiasaan mencucimu. Bila tidak sempat membuat sendiri, cek ketersediaan [lerak cair](/products/sabun-lerak-cair-and-eco-enzyme) di halaman produk.

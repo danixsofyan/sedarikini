@@ -89,4 +89,6 @@ Secara umum, proses daur ulang karton minuman berjalan seperti ini:
 
 Karena prosesnya bergantung pada fasilitas yang tersedia, karton yang bersih dan kering lebih mudah diterima dan diolah. Langkah kecilmu di rumah ikut menentukan apakah karton itu benar-benar didaur ulang atau berakhir di tempat pembuangan.
 
+Bila di rumahmu ada anak yang sudah cukup besar, libatkan mereka membilas dan memipihkan karton. Tugas sederhana ini membuat anak paham bahwa kemasan tidak hilang begitu saja setelah dibuang, dan pekerjaan rumah pun terasa lebih ringan karena dikerjakan bersama.
+
 Mengurangi tetap lebih baik daripada mendaur ulang. Bila memungkinkan, pilih susu dalam kemasan yang lebih besar atau bawa botol sendiri bila ada penjual susu segar di dekatmu.
