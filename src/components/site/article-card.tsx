@@ -25,6 +25,26 @@ export function toArticleSummary(
   }
 }
 
+/** Shown where an article has no cover photo: the brand mark on the brand green. */
+export function CoverPlaceholder() {
+  return (
+    <span className="absolute inset-0 flex items-center justify-center bg-brand">
+      <span className="absolute -top-6 -left-6 size-20 rounded-full bg-lime/15" aria-hidden />
+      <span
+        className="absolute -right-4 -bottom-4 size-14 rounded-full border-8 border-lime/20"
+        aria-hidden
+      />
+      <Image
+        src="/icon.png"
+        alt=""
+        width={48}
+        height={48}
+        className="relative w-1/4 max-w-12 min-w-6"
+      />
+    </span>
+  )
+}
+
 export function ArticleCard({
   post,
   sizes,
@@ -44,7 +64,7 @@ export function ArticleCard({
       )}
     >
       <div className="relative aspect-[1.91/1] overflow-hidden bg-brand/5">
-        {post.coverKey && (
+        {post.coverKey ? (
           <Image
             src={mediaUrl(post.coverKey)}
             alt=""
@@ -52,6 +72,8 @@ export function ArticleCard({
             sizes={sizes}
             className="object-cover transition duration-300 motion-safe:group-hover:scale-105"
           />
+        ) : (
+          <CoverPlaceholder />
         )}
       </div>
       <div className="flex flex-1 flex-col p-4">

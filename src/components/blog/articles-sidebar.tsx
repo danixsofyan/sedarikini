@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { CoverPlaceholder } from '@/components/site/article-card'
 import { SocialLinks } from '@/components/site/social-links'
 import { formatRupiah } from '@/lib/format'
 import { mediaUrl } from '@/lib/media-url'
@@ -22,7 +23,7 @@ function ThumbLink({
     <li>
       <Link href={href} className="group flex items-center gap-3">
         <span className="relative size-14 shrink-0 overflow-hidden rounded-xl bg-brand/5">
-          {imageKey && (
+          {imageKey ? (
             <Image
               src={mediaUrl(imageKey)}
               alt=""
@@ -30,6 +31,8 @@ function ThumbLink({
               sizes="56px"
               className="object-cover transition duration-300 motion-safe:group-hover:scale-105"
             />
+          ) : (
+            <CoverPlaceholder />
           )}
         </span>
         <span className="min-w-0 text-sm transition-colors group-hover:text-lime-700">
