@@ -4,6 +4,18 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.18.0] - 2026-12-11
+
+### Added
+
+- App-style bottom navigation (Beranda, Produk, Artikel, Akun) on the product list, the orders page, the empty cart and the sign-in screen.
+- A redesigned sign-in screen with a brand hero, what signing in gives, and a card for tracking an order by code.
+
+### Fixed
+
+- The checkout email is now the signed-in Google account's email: the field is shown disabled, is no longer marked optional, and the server ignores any other value.
+- The "Masuk dengan Google" button uses the four-colour Google logo, on checkout and on the orders page.
+
 ## [0.17.0] - 2026-12-11
 
 ### Added
