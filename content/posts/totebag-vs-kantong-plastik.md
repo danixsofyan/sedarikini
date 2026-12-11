@@ -4,7 +4,7 @@ slug: 'totebag-vs-kantong-plastik'
 excerpt: 'Totebag vs kantong plastik: totebag butuh lebih banyak bahan dan energi untuk dibuat, jadi baru unggul bila dipakai berkali-kali dalam waktu lama. Kuncinya adalah seberapa sering dipakai.'
 meta_title: 'Totebag vs Kantong Plastik: Berapa Kali Harus Dipakai?'
 meta_description: 'Totebag vs kantong plastik: mengapa totebag harus dipakai berkali-kali, kapan sebanding, kantong plastik yang dipakai ulang, dan berapa totebag cukup.'
-published_at: '2027-02-25T08:00:00+07:00'
+published_at: '2026-12-11T06:02:00+07:00'
 products:
   - 'upcycle-totebag-totebag-tas-kain'
   - 'supermini-totebag-upcycle-totebag-mini-totebag-tas-belanja-mini'

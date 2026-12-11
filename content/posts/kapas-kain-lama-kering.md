@@ -4,7 +4,7 @@ slug: 'kapas-kain-lama-kering'
 excerpt: 'Kapas kain lama kering karena seratnya menahan air dan udara musim hujan lembap. Peras dengan cara ditekan, gulung dalam handuk, jemur terpisah di tempat berangin, dan siapkan stok lebih.'
 meta_title: 'Kapas Kain Lama Kering di Musim Hujan: Cara Menjemurnya'
 meta_description: 'Kapas kain lama kering di musim hujan? Penyebabnya, tempat menjemur saat hujan, cara memeras, soal mesin pengering, dan mencegah bau lembap.'
-published_at: '2027-02-28T08:00:00+07:00'
+published_at: '2026-12-11T06:11:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'loundry-net-kantong-pencuci-kapas'

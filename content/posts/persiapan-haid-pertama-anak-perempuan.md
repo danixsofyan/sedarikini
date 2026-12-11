@@ -4,7 +4,7 @@ slug: 'persiapan-haid-pertama-anak-perempuan'
 excerpt: 'Persiapan haid pertama anak perempuan sebaiknya dimulai sebelum haid datang: obrolan yang tenang, perlengkapan di rumah dan di tas sekolah, serta latihan memakai pembalut.'
 meta_title: 'Persiapan Haid Pertama Anak Perempuan | Sedarikini'
 meta_description: 'Daftar persiapan haid pertama anak perempuan untuk orang tua: kapan mulai, perlengkapan di rumah dan tas sekolah, cara memakai pembalut, dan suasana nyaman.'
-published_at: '2027-03-04T08:00:00+07:00'
+published_at: '2026-12-11T06:24:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

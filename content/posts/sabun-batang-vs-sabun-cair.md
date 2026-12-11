@@ -4,7 +4,7 @@ slug: 'sabun-batang-vs-sabun-cair'
 excerpt: 'Sabun batang vs sabun cair: mana yang lebih hemat bergantung pada harga per pemakaian, bukan harga per kemasan. Ini cara menghitungnya, perbandingan sampahnya, dan cara membuat sabun batang awet.'
 meta_title: 'Beralih ke Sabun Batang: Lebih Hemat daripada Sabun Cair?'
 meta_description: 'Sabun batang vs sabun cair: menghitung lama pakai dan biaya per bulan, mana yang lebih sedikit sampahnya, dan menjaga sabun batang tidak lembek.'
-published_at: '2027-03-08T08:00:00+07:00'
+published_at: '2026-12-11T06:36:00+07:00'
 products:
   - 'natural-soap-bar-sabun-batang-alami-sabun-handmade'
   - 'soap-saver-foaming-net-kantong-sabun'

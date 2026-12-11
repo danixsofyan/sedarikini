@@ -4,7 +4,7 @@ slug: 'cairan-lerak-berjamur'
 excerpt: 'Cairan lerak berjamur sebaiknya tidak dipakai lagi. Bau asam yang menyengat, lendir, gelembung, dan lapisan di permukaan adalah tanda cairan sudah rusak. Buang, cuci botolnya, lalu buat cairan baru.'
 meta_title: 'Cairan Lerak Berjamur atau Berbau Asam: Masih Bisa Dipakai?'
 meta_description: 'Cairan lerak berjamur atau berbau asam? Tanda cairan lerak rusak, arti bau asam, alasan tidak memakainya, cara membuang cairan rusak, dan cara mencegahnya.'
-published_at: '2027-03-01T08:00:00+07:00'
+published_at: '2026-12-11T06:15:00+07:00'
 products:
   - 'sabun-lerak-cair-and-eco-enzyme'
   - 'buah-lerak-tanpa-biji-sabun-cuci-alami-ramah-llingkungan'

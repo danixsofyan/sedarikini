@@ -4,7 +4,7 @@ slug: 'pembalut-kain-malam-hari'
 excerpt: 'Pembalut kain malam hari sebaiknya berukuran night use 35 cm, ditambah insert pada malam yang deras, dipasang di posisi yang sesuai cara tidurmu, dan didukung alas tambahan di atas seprai.'
 meta_title: 'Pembalut Kain Malam Hari: Tidur Nyenyak tanpa Khawatir'
 meta_description: 'Panduan pembalut kain malam hari: ukuran untuk tidur, kapan menambah insert, posisi tidur, melindungi seprai, dan mengganti serta merendam di pagi hari.'
-published_at: '2027-02-27T08:00:00+07:00'
+published_at: '2026-12-11T06:08:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'lapisan-tambahan-pembalut-kain-insert-menspad-kain-penyerap-sedarikini'

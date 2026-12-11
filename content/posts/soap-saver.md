@@ -4,7 +4,7 @@ slug: 'soap-saver'
 excerpt: 'Soap saver adalah kantong jaring untuk sabun batang. Sabun dimasukkan ke kantong, dipakai langsung untuk menggosok, lalu digantung supaya kering, dan sisa sabun kecil bisa digabungkan di dalamnya.'
 meta_title: 'Soap Saver: Cara Pakai Kantong Sabun agar Tidak Ada Sisa'
 meta_description: 'Cara pakai soap saver: apa itu kantong sabun, cara memasukkan sabun, memakainya saat mandi atau mencuci, menggabungkan sisa sabun, dan mengeringkannya.'
-published_at: '2027-03-05T08:00:00+07:00'
+published_at: '2026-12-11T06:28:00+07:00'
 products:
   - 'soap-saver-foaming-net-kantong-sabun'
   - 'natural-soap-bar-sabun-batang-alami-sabun-handmade'

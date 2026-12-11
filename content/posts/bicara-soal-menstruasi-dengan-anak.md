@@ -4,7 +4,7 @@ slug: 'bicara-soal-menstruasi-dengan-anak'
 excerpt: 'Bicara soal menstruasi dengan anak sebaiknya dimulai sebelum haid pertama, dengan kata-kata sederhana dan suasana santai. Ini panduan memilih waktu, kata, dan cara menjawab pertanyaan.'
 meta_title: 'Bicara soal Menstruasi dengan Anak Perempuan | Sedarikini'
 meta_description: 'Panduan bicara soal menstruasi dengan anak: waktu yang tepat, kata-kata yang mudah dipahami, menjawab pertanyaan canggung, melibatkan ayah, dan sumber bacaan.'
-published_at: '2027-03-07T08:00:00+07:00'
+published_at: '2026-12-11T06:33:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

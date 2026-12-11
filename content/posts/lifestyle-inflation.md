@@ -4,7 +4,7 @@ slug: 'lifestyle-inflation'
 excerpt: 'Lifestyle inflation terjadi saat pengeluaran ikut naik setiap kali penghasilan bertambah, sehingga tabungan tidak berubah. Kenali tandanya dan cara membagi kenaikan gaji sebelum habis.'
 meta_title: 'Lifestyle Inflation: Gaji Naik, Tabungan Tetap? | Sedarikini'
 meta_description: 'Apa itu lifestyle inflation, tandanya dalam keseharian, mengapa sulit disadari, cara mengalokasikan kenaikan gaji, dan cara menjaga gaya hidup tetap wajar.'
-published_at: '2027-03-06T08:00:00+07:00'
+published_at: '2026-12-11T06:29:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

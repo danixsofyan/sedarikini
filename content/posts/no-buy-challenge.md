@@ -4,7 +4,7 @@ slug: 'no-buy-challenge'
 excerpt: 'No buy challenge adalah tantangan tidak membeli barang selain kebutuhan pokok selama periode tertentu, misalnya sebulan. Kuncinya adalah aturan tertulis tentang apa yang boleh dan tidak boleh dibeli.'
 meta_title: 'No Buy Challenge: Aturan Sebulan tanpa Belanja Barang'
 meta_description: 'No buy challenge sebulan: pengertiannya, barang yang tetap boleh dibeli, cara menyusun aturan sendiri, menghadapi godaan diskon, dan evaluasi akhir bulan.'
-published_at: '2027-02-27T08:00:00+07:00'
+published_at: '2026-12-11T06:10:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

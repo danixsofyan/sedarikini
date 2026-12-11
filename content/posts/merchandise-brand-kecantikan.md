@@ -4,7 +4,7 @@ slug: 'merchandise-brand-kecantikan'
 excerpt: 'Merchandise brand kecantikan yang benar-benar dipakai adalah barang yang masuk ke rutinitas pelanggan. Kapas wajah kain berlabel merek cocok karena dipakai setiap hari bersama toner dan pembersih.'
 meta_title: 'Merchandise Brand Kecantikan: Kapas Kain Berlabel Merek'
 meta_description: 'Panduan merchandise brand kecantikan berupa kapas wajah kain berlabel merek: alasan memilihnya, proses label, jumlah pesanan, pengemasan, dan cara agar dipakai.'
-published_at: '2027-02-21T08:00:00+07:00'
+published_at: '2026-12-11T05:51:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'reusable-makeup-remover-remover-cotton-pads-eco-pads'

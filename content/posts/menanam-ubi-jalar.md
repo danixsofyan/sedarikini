@@ -4,7 +4,7 @@ slug: 'menanam-ubi-jalar'
 excerpt: 'Menanam ubi jalar cukup dari stek batang sepanjang sejengkal. Daun mudanya bisa dipetik sebagai sayur, sedangkan umbinya dipanen beberapa bulan kemudian. Ini langkah lengkapnya.'
 meta_title: 'Menanam Ubi Jalar: Daun dan Umbinya Bisa Dimakan'
 meta_description: 'Cara menanam ubi jalar dari stek di kebun rumah: kebutuhan lahan, merawat sulur, tanda umbi siap dipanen, dan cara memetik daunnya sebagai sayur.'
-published_at: '2027-03-01T08:00:00+07:00'
+published_at: '2026-12-11T06:16:00+07:00'
 faq:
   - question: 'Berapa panjang stek ubi jalar yang baik?'
     answer: 'Pakai stek dari ujung sulur yang sehat sepanjang sekitar 25–30 cm dengan beberapa ruas. Buang daun di bagian bawah, lalu benamkan dua sampai tiga ruas ke dalam tanah.'

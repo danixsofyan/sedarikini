@@ -4,7 +4,7 @@ slug: 'menanam-kembang-kol'
 excerpt: 'Menanam kembang kol dan brokoli paling mudah di dataran tinggi yang sejuk. Semai benih, pindahkan bibit ke bedeng, beri pupuk dan air cukup, lindungi dari ulat, lalu panen saat bunga masih padat.'
 meta_title: 'Menanam Kembang Kol dan Brokoli di Dataran Tinggi'
 meta_description: 'Cara menanam kembang kol dan brokoli di dataran tinggi: alasannya, waktu tanam, perawatan agar bunga padat, hama yang sering menyerang, dan panen.'
-published_at: '2027-02-26T08:00:00+07:00'
+published_at: '2026-12-11T06:07:00+07:00'
 faq:
   - question: 'Mengapa kembang kol lebih cocok ditanam di dataran tinggi?'
     answer: 'Kembang kol dan brokoli menyukai udara sejuk. Di tempat yang panas, bunganya cenderung kecil, longgar, dan cepat mekar sebelum sempat dipanen.'

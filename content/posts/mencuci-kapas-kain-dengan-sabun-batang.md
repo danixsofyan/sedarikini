@@ -4,7 +4,7 @@ slug: 'mencuci-kapas-kain-dengan-sabun-batang'
 excerpt: 'Mencuci kapas kain dengan sabun batang cukup dengan membasahi kapas, menggosokkan sabun ke bagian yang kotor, mengucek, lalu membilas sampai tidak berbusa. Ini langkah lengkap dan tipsnya.'
 meta_title: 'Mencuci Kapas Kain dengan Sabun Batang, Langkah demi Langkah'
 meta_description: 'Cara mencuci kapas kain dengan sabun batang: sabun yang cocok, cara menggosok, membilas sampai bersih, daya tahan sabun, dan menyimpannya di kamar mandi.'
-published_at: '2027-03-07T08:00:00+07:00'
+published_at: '2026-12-11T06:32:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
   - 'soap-saver-foaming-net-kantong-sabun'

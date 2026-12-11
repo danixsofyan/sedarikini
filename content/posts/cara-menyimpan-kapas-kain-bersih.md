@@ -4,7 +4,7 @@ slug: 'cara-menyimpan-kapas-kain-bersih'
 excerpt: 'Cara menyimpan kapas kain bersih: pastikan benar-benar kering, simpan di wadah tertutup yang berventilasi di tempat kering, dan pisahkan dari kapas kotor sejak awal.'
 meta_title: 'Cara Menyimpan Kapas Kain Bersih agar Tetap Higienis'
 meta_description: 'Cara menyimpan kapas kain bersih agar higienis: wadah yang cocok, tempat penyimpanan, memisahkan kapas bersih dan kotor, lama penyimpanan, dan saat bepergian.'
-published_at: '2027-03-02T08:00:00+07:00'
+published_at: '2026-12-11T06:17:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
 faq:

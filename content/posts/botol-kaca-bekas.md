@@ -4,7 +4,7 @@ slug: 'botol-kaca-bekas'
 excerpt: 'Botol kaca bekas yang utuh dan bertutup rapat bisa dipakai ulang untuk bumbu, minuman, atau stok dapur setelah dicuci dan disterilkan. Kaca yang tidak terpakai disetor ke bank sampah atau pengepul.'
 meta_title: 'Botol Kaca Bekas: Dipakai Ulang atau Disetor? | Sedarikini'
 meta_description: 'Panduan botol kaca bekas: mana yang bisa dipakai ulang, cara membersihkan dan mensterilkan, ide pakai toples, tempat menyetor, dan cara membuang kaca pecah.'
-published_at: '2027-02-28T08:00:00+07:00'
+published_at: '2026-12-11T06:13:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

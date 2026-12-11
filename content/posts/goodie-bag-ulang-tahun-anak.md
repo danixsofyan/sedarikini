@@ -4,7 +4,7 @@ slug: 'goodie-bag-ulang-tahun-anak'
 excerpt: 'Goodie bag ulang tahun anak bisa dibuat tanpa plastik: pakai tas kain mini atau kantong kertas, isi dengan sedikit barang yang benar-benar dipakai, dan tetapkan anggaran per anak sejak awal.'
 meta_title: 'Goodie Bag Ulang Tahun Anak tanpa Plastik | Sedarikini'
 meta_description: 'Ide goodie bag ulang tahun anak tanpa plastik: pilihan tas, isi yang disukai anak dan berguna, cara menghitung anggaran per anak, dan cara mengemasnya.'
-published_at: '2027-03-03T08:00:00+07:00'
+published_at: '2026-12-11T06:21:00+07:00'
 products:
   - 'supermini-totebag-upcycle-totebag-mini-totebag-tas-belanja-mini'
   - 'upcycle-totebag-totebag-tas-kain'

@@ -4,7 +4,7 @@ slug: 'membersihkan-mesin-cuci'
 excerpt: 'Membersihkan mesin cuci secara rutin mencegah cucian berbau apak. Fokus pada tabung, karet pintu, filter, dan wadah deterjen, lalu biasakan membiarkan pintu terbuka setelah mencuci.'
 meta_title: 'Membersihkan Mesin Cuci agar Cucian Tidak Bau | Sedarikini'
 meta_description: 'Cara membersihkan mesin cuci agar cucian tidak bau: seberapa sering, bagian yang menyimpan kotoran, bahan pembersih, membersihkan karet pintu dan filter.'
-published_at: '2027-03-04T08:00:00+07:00'
+published_at: '2026-12-11T06:23:00+07:00'
 products:
   - 'loundry-net-kantong-pencuci-kapas'
 faq:

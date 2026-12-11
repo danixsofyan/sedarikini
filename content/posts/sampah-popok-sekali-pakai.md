@@ -4,7 +4,7 @@ slug: 'sampah-popok-sekali-pakai'
 excerpt: 'Sampah popok sekali pakai sebaiknya dibuang dengan benar: kotoran padat dibuang ke kloset, popok digulung dan direkatkan, dimasukkan ke tempat sampah residu, dan jumlahnya dikurangi bila memungkinkan.'
 meta_title: 'Sampah Popok Sekali Pakai: Cara Membuang yang Benar'
 meta_description: 'Cara membuang sampah popok sekali pakai: mengapa jadi masalah, membuang kotoran ke kloset, cara membungkus, kategori sampahnya, dan cara menguranginya.'
-published_at: '2027-03-09T08:00:00+07:00'
+published_at: '2026-12-11T06:40:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
 faq:

@@ -4,7 +4,7 @@ slug: 'training-pants'
 excerpt: 'Training pants adalah celana latihan toilet yang menampung sedikit pipis saat anak belajar lepas popok. Ini bedanya dengan clodi, cara memilih ukuran, jumlah yang perlu, dan cara mencucinya.'
 meta_title: 'Training Pants: Fungsi dan Cara Memilih Ukuran | Sedarikini'
 meta_description: 'Panduan training pants: fungsi celana latihan toilet, beda dengan clodi dan celana biasa, cara memilih ukuran yang pas, jumlah yang perlu, dan cara mencuci.'
-published_at: '2027-03-04T08:00:00+07:00'
+published_at: '2026-12-11T06:25:00+07:00'
 products:
   - 'training-pants-celana-toilet-training-celana-pipis-potty-training-pants'
 faq:

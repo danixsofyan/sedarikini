@@ -4,7 +4,7 @@ slug: 'sampah-styrofoam'
 excerpt: 'Sampah styrofoam secara teknis bisa didaur ulang, tetapi jarang diterima pengepul karena ringan, makan tempat, dan mudah kotor. Di rumah, perlakukan sebagai residu dan kurangi dari sumbernya.'
 meta_title: 'Sampah Styrofoam: Bisa Didaur Ulang atau Tidak? | Sedarikini'
 meta_description: 'Sampah styrofoam: mengapa sulit didaur ulang, cara membuang styrofoam bekas makanan, cara menghindarinya saat membeli makanan, pakai ulang, dan penggantinya.'
-published_at: '2027-03-06T08:00:00+07:00'
+published_at: '2026-12-11T06:31:00+07:00'
 products:
   - 'cutlery-pouch'
 faq:

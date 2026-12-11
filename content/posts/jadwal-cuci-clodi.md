@@ -4,7 +4,7 @@ slug: 'jadwal-cuci-clodi'
 excerpt: 'Jadwal cuci clodi yang lancar: buang pup dan bilas setiap kali ganti, cuci setiap hari atau paling lambat dua hari sekali, lalu periksa karet, perekat, dan daya serap insert setiap minggu.'
 meta_title: 'Jadwal Cuci Clodi: Rutinitas Harian dan Mingguan'
 meta_description: 'Jadwal cuci clodi: seberapa sering mencuci, rutinitas harian dan mingguan, jumlah stok clodi agar jadwal lancar, dan cara berbagi tugas dengan pasangan.'
-published_at: '2027-02-24T08:00:00+07:00'
+published_at: '2026-12-11T06:00:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
   - 'sabun-batang-lerak-sabun-cuci-alami'

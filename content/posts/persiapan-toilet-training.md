@@ -4,7 +4,7 @@ slug: 'persiapan-toilet-training'
 excerpt: 'Persiapan toilet training meliputi perlengkapan seperti pispot atau dudukan kloset, pijakan, dan celana training, serta kesiapan anak dan orang tua. Mulailah saat anak menunjukkan tanda siap.'
 meta_title: 'Persiapan Toilet Training: Daftar Perlengkapan dan Mental'
 meta_description: 'Persiapan toilet training: daftar perlengkapan, tanda anak siap, persiapan orang tua, jumlah celana training yang perlu disiapkan, dan cara melewati hari sulit.'
-published_at: '2027-02-28T08:00:00+07:00'
+published_at: '2026-12-11T06:12:00+07:00'
 products:
   - 'training-pants-celana-toilet-training-celana-pipis-potty-training-pants'
 faq:

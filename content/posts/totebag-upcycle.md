@@ -4,7 +4,7 @@ slug: 'totebag-upcycle'
 excerpt: 'Totebag upcycle adalah tas belanja yang dibuat dari bahan yang sudah ada, misalnya kain bekas yang masih kuat, sehingga bahan itu mendapat fungsi baru dan tidak menjadi sampah.'
 meta_title: 'Totebag Upcycle: Dari Kain Bekas menjadi Tas Belanja'
 meta_description: 'Apa arti totebag upcycle, kain bekas yang bisa dipakai, cara memastikan tas tetap kuat, kelebihannya dibanding totebag baru, dan cara merawatnya agar awet.'
-published_at: '2027-03-05T08:00:00+07:00'
+published_at: '2026-12-11T06:26:00+07:00'
 products:
   - 'upcycle-totebag-totebag-tas-kain'
   - 'supermini-totebag-upcycle-totebag-mini-totebag-tas-belanja-mini'

@@ -4,7 +4,7 @@ slug: 'tanda-anak-siap-lepas-popok'
 excerpt: 'Tanda anak siap lepas popok bisa dilihat dari fisik dan perilakunya: popok kering lebih lama, pipis lebih teratur, mulai memberi tahu saat basah, dan tertarik pada toilet. Usia saja tidak cukup.'
 meta_title: 'Tanda Anak Siap Lepas Popok: Kapan Mulai? | Sedarikini'
 meta_description: 'Tanda anak siap lepas popok: usia yang umum, tanda fisik dan perilaku, yang dilakukan bila anak belum siap, dan cara memulai latihan toilet secara bertahap.'
-published_at: '2027-03-08T08:00:00+07:00'
+published_at: '2026-12-11T06:35:00+07:00'
 products:
   - 'training-pants-celana-toilet-training-celana-pipis-potty-training-pants'
 faq:

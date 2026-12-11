@@ -4,7 +4,7 @@ slug: 'pengeluaran-kecil-yang-bikin-boros'
 excerpt: 'Pengeluaran kecil yang bikin boros antara lain jajan minuman, ongkos kirim, biaya admin, langganan yang lupa dihentikan, dan barang sekali pakai. Hitung totalnya sebulan, lalu ganti satu per satu.'
 meta_title: 'Pengeluaran Kecil yang Bikin Boros: Daftar dan Penggantinya'
 meta_description: 'Daftar pengeluaran kecil yang bikin boros, cara menghitung totalnya sebulan, pengganti yang lebih hemat, dan cara menahan godaan belanja kecil setiap hari.'
-published_at: '2027-02-24T08:00:00+07:00'
+published_at: '2026-12-11T06:01:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'reusable-tissues-sapu-tangan'

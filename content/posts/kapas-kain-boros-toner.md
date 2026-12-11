@@ -4,7 +4,7 @@ slug: 'kapas-kain-boros-toner'
 excerpt: 'Kapas kain terasa boros toner karena seratnya menyerap cairan. Lembapkan kapas dengan sedikit air lalu peras, teteskan toner di tengah, dan pakai kedua sisinya supaya toner lebih irit.'
 meta_title: 'Kapas Kain Boros Toner? Cara Pakai agar Lebih Irit'
 meta_description: 'Kapas kain boros toner? Penyebabnya, perlukah kapas dibasahi air, cara meneteskan toner, kapan cukup pakai tangan, dan berapa toner yang benar-benar terpakai.'
-published_at: '2027-02-26T08:00:00+07:00'
+published_at: '2026-12-11T06:05:00+07:00'
 products:
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'
 faq:

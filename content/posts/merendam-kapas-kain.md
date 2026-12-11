@@ -4,7 +4,7 @@ slug: 'merendam-kapas-kain'
 excerpt: 'Merendam kapas kain membantu melepas sisa kosmetik sebelum dicuci. Pakai air dingin dengan sedikit sabun selama 20–30 menit, lalu cuci dan bilas. Jangan merendamnya semalaman.'
 meta_title: 'Perlu Merendam Kapas Kain? Cara dan Lamanya | Sedarikini'
 meta_description: 'Kapan perlu merendam kapas kain, air dingin atau hangat, lama merendam yang aman, perlu sabun atau tidak, dan risiko bila kapas direndam terlalu lama.'
-published_at: '2027-03-03T08:00:00+07:00'
+published_at: '2026-12-11T06:20:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'sabun-batang-lerak-sabun-cuci-alami'

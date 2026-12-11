@@ -4,7 +4,7 @@ slug: 'totebag-lipat-kecil'
 excerpt: 'Totebag lipat kecil selalu terbawa bila dilipat ringkas lalu disimpan di tempat yang pasti ikut keluar rumah: tas harian, jok motor, laci mobil, atau dekat kunci, lalu dikembalikan setelah dipakai.'
 meta_title: 'Totebag Lipat Kecil: Cara Menyimpan agar Selalu Terbawa'
 meta_description: 'Tips totebag lipat kecil: alasan totebag sering tertinggal, cara melipatnya, tempat menyimpan agar selalu terbawa, kekuatan totebag mini, dan cara merawatnya.'
-published_at: '2027-03-01T08:00:00+07:00'
+published_at: '2026-12-11T06:14:00+07:00'
 products:
   - 'supermini-totebag-upcycle-totebag-mini-totebag-tas-belanja-mini'
   - 'upcycle-totebag-totebag-tas-kain'

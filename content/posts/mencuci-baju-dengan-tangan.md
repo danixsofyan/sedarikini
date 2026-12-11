@@ -4,7 +4,7 @@ slug: 'mencuci-baju-dengan-tangan'
 excerpt: 'Mencuci baju dengan tangan lebih ringan bila baju direndam dulu, dikucek di bagian yang kotor saja, dibilas dengan sistem dua ember, lalu diperas dengan cara digulung, bukan dipelintir.'
 meta_title: 'Mencuci Baju dengan Tangan: Teknik Kucek yang Hemat Tenaga'
 meta_description: 'Cara mencuci baju dengan tangan yang hemat tenaga: merendam dengan benar, teknik kucek, bagian yang perlu perhatian, membilas hemat air, dan cara memeras.'
-published_at: '2027-02-26T08:00:00+07:00'
+published_at: '2026-12-11T06:06:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
 faq:

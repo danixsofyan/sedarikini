@@ -4,7 +4,7 @@ slug: 'hama-sayur-di-kebun-rumah'
 excerpt: 'Hama sayur di kebun rumah seperti ulat, kutu daun, siput, dan belalang bisa dikendalikan tanpa racun keras: periksa rutin, ambil dengan tangan, semprot air, pasang penghalang, dan tanaman pendamping.'
 meta_title: 'Hama Sayur di Kebun Rumah: Cara Mengendalikan tanpa Racun'
 meta_description: 'Hama sayur di kebun rumah: jenis yang sering menyerang, tanda serangan, cara alami mengendalikannya, peran tanaman pendamping, dan kapan mencabut tanaman.'
-published_at: '2027-03-08T08:00:00+07:00'
+published_at: '2026-12-11T06:37:00+07:00'
 faq:
   - question: 'Hama apa yang paling sering menyerang sayur di kebun rumah?'
     answer: 'Yang sering ditemui adalah ulat daun, kutu daun, kutu kebul, siput atau bekicot, dan belalang. Jenisnya bergantung pada sayur yang ditanam dan musim.'

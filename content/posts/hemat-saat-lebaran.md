@@ -4,7 +4,7 @@ slug: 'hemat-saat-lebaran'
 excerpt: 'Hemat saat Lebaran dimulai dengan membagi THR ke pos yang jelas sebelum uangnya terpakai: zakat dan kebutuhan pokok, kue dan hidangan, mudik, angpau, lalu cadangan untuk bulan setelah Lebaran.'
 meta_title: 'Hemat saat Lebaran: Anggaran THR, Kue, dan Mudik'
 meta_description: 'Cara hemat saat Lebaran: membagi THR ke pos yang jelas, menetapkan anggaran kue dan hidangan, menekan biaya mudik, angpau secukupnya, dan cadangan setelahnya.'
-published_at: '2027-02-22T08:00:00+07:00'
+published_at: '2026-12-11T05:55:00+07:00'
 products:
   - 'eco-hampers-hampers-ramah-lingkungan-gift-lebaran-gift-ulang-tahun'
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'

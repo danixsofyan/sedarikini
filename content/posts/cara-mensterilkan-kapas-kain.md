@@ -4,7 +4,7 @@ slug: 'cara-mensterilkan-kapas-kain'
 excerpt: 'Kapas kain untuk pemakaian harian tidak perlu disterilkan; cukup dicuci bersih dan dijemur kering. Untuk membersihkan lebih dalam sesekali, jemur di bawah matahari atau setrika dengan suhu sedang.'
 meta_title: 'Cara Mensterilkan Kapas Kain: Rebus, Jemur, atau Setrika?'
 meta_description: 'Cara mensterilkan kapas kain: perlu atau tidak, cara merebus dengan aman, manfaat menjemur di bawah matahari, menyetrika kapas, dan seberapa sering dilakukan.'
-published_at: '2027-03-09T08:00:00+07:00'
+published_at: '2026-12-11T06:38:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
 faq:

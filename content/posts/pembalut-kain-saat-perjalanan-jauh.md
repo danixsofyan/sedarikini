@@ -4,7 +4,7 @@ slug: 'pembalut-kain-saat-perjalanan-jauh'
 excerpt: 'Pembalut kain saat perjalanan jauh tetap praktis bila kamu membawa cadangan lebih banyak, dua wet bag, dan rencana mencuci di penginapan. Pembalut sekali pakai bisa menjadi cadangan darurat.'
 meta_title: 'Pembalut Kain saat Mudik atau Perjalanan Jauh | Sedarikini'
 meta_description: 'Panduan pembalut kain saat perjalanan jauh dan mudik: jumlah yang dibawa, mengganti di rest area, menyimpan pembalut bekas, mencuci di penginapan, dan cadangan.'
-published_at: '2027-02-24T08:00:00+07:00'
+published_at: '2026-12-11T05:59:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

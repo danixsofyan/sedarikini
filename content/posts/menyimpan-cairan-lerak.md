@@ -4,7 +4,7 @@ slug: 'menyimpan-cairan-lerak'
 excerpt: 'Menyimpan cairan lerak agar tidak cepat basi: rebus cairannya, tambahkan garam sebagai pengawet, tuang ke botol bersih yang kering, tutup rapat, simpan di tempat sejuk, dan buat secukupnya.'
 meta_title: 'Menyimpan Cairan Lerak agar Tidak Cepat Basi | Sedarikini'
 meta_description: 'Cara menyimpan cairan lerak agar tidak cepat basi: penyebab basi, wadah yang cocok, garam sebagai pengawet, perlukah kulkas, dan berapa lama cairan bertahan.'
-published_at: '2027-02-25T08:00:00+07:00'
+published_at: '2026-12-11T06:04:00+07:00'
 products:
   - 'sabun-lerak-cair-and-eco-enzyme'
   - 'buah-lerak-tanpa-biji-sabun-cuci-alami-ramah-llingkungan'

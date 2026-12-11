@@ -4,7 +4,7 @@ slug: 'wadah-stainless-vs-kaca'
 excerpt: 'Wadah stainless vs kaca: stainless ringan dan tidak pecah sehingga cocok untuk bekal, sedangkan kaca bening, bisa dipanaskan di microwave, dan cocok untuk stok lauk serta makanan asam.'
 meta_title: 'Wadah Stainless vs Kaca untuk Bekal dan Stok Lauk'
 meta_description: 'Perbandingan wadah stainless vs kaca untuk bekal dan stok lauk: kelebihan masing-masing, berat saat dibawa, makanan asam, microwave, dan cara merawatnya.'
-published_at: '2027-02-22T08:00:00+07:00'
+published_at: '2026-12-11T05:53:00+07:00'
 products:
   - 'cutlery-pouch'
 faq:

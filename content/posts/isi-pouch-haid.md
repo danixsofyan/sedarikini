@@ -4,7 +4,7 @@ slug: 'isi-pouch-haid'
 excerpt: 'Isi pouch haid harian cukup ringkas: pembalut cadangan, wet bag kecil untuk pembalut bekas, celana dalam cadangan, tisu, dan sedikit perlengkapan darurat. Ini daftar periksanya.'
 meta_title: 'Isi Pouch Haid di Tas: Daftar Periksa Praktis | Sedarikini'
 meta_description: 'Daftar isi pouch haid di tas: pembalut cadangan, wet bag kecil, celana dalam cadangan, perlengkapan darurat, dan cara merapikan pouch setelah haid selesai.'
-published_at: '2027-03-02T08:00:00+07:00'
+published_at: '2026-12-11T06:18:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

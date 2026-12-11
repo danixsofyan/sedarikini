@@ -4,7 +4,7 @@ slug: 'menanam-kenikir'
 excerpt: 'Menanam kenikir cukup mudah: semai biji di tempat terang, pindahkan bibit ke bedeng atau pot, siram secukupnya, lalu petik pucuknya secara rutin supaya tanaman bercabang dan terus menghasilkan daun.'
 meta_title: 'Menanam Kenikir: Sayur Lalap yang Mudah Tumbuh | Sedarikini'
 meta_description: 'Cara menanam kenikir dari biji untuk pemula: tempat tumbuh yang cocok, cara memanen pucuk, mencegah tanaman terlalu tinggi, dan ide mengolah kenikir di dapur.'
-published_at: '2027-02-23T08:00:00+07:00'
+published_at: '2026-12-11T05:57:00+07:00'
 faq:
   - question: 'Apakah kenikir bisa ditanam dari biji?'
     answer: 'Bisa. Biji kenikir mudah berkecambah bila disemai di media lembap dan tempat yang terang. Biji bisa diambil dari bunga kenikir yang sudah kering di pohon.'

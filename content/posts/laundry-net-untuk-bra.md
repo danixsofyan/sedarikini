@@ -4,7 +4,7 @@ slug: 'laundry-net-untuk-bra'
 excerpt: 'Laundry net untuk bra melindungi kawat, kait, dan busa bra saat dicuci di mesin. Kaitkan bra, masukkan ke kantong yang cukup besar, pakai putaran lembut dan air dingin, lalu jemur mendatar.'
 meta_title: 'Laundry Net untuk Bra: Cara Mencuci di Mesin | Sedarikini'
 meta_description: 'Cara memakai laundry net untuk bra: mengapa bra mudah rusak di mesin, cara memasukkan bra, pengaturan mesin yang aman, jumlah bra per kantong, dan menjemur.'
-published_at: '2027-03-09T08:00:00+07:00'
+published_at: '2026-12-11T06:39:00+07:00'
 faq:
   - question: 'Mengapa bra perlu dimasukkan ke laundry net?'
     answer: 'Di dalam mesin, kait bra bisa tersangkut di pakaian lain, kawat bisa melengkung atau keluar, dan tali bisa tertarik. Laundry net menahan bra di satu tempat sehingga gesekan dan tarikan berkurang.'

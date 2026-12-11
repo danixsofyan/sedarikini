@@ -4,7 +4,7 @@ slug: 'kapas-kain-jadi-kaku'
 excerpt: 'Kapas kain jadi kaku biasanya karena sisa sabun yang tidak terbilas, mineral dari air sadah, atau dijemur terlalu lama di terik matahari. Bilas lebih lama dan rendam dengan sedikit cuka.'
 meta_title: 'Kapas Kain Jadi Kaku setelah Dicuci? Ini Solusinya'
 meta_description: 'Penyebab kapas kain jadi kaku setelah dicuci: sisa sabun, air sadah, dan jemur di terik. Cara membilas, soal pelembut, dan cara melembutkannya lagi.'
-published_at: '2027-02-23T08:00:00+07:00'
+published_at: '2026-12-11T05:56:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'loundry-net-kantong-pencuci-kapas'

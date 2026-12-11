@@ -4,7 +4,7 @@ slug: 'rak-semai-sederhana'
 excerpt: 'Rak semai sederhana bisa dibuat dari rak bertingkat yang ditutup lembaran polikarbonat bening. Semaian terlindung dari hujan deras, angin, dan hewan, tetapi tetap mendapat cahaya.'
 meta_title: 'Rumah Semai Sederhana: Rak Bertutup Polikarbonat'
 meta_description: 'Cara membuat rak semai sederhana bertutup polikarbonat: alasan semaian dilindungi, bahan, langkah membuat, mengatur suhu dan kelembapan, dan biayanya.'
-published_at: '2027-03-06T08:00:00+07:00'
+published_at: '2026-12-11T06:30:00+07:00'
 faq:
   - question: 'Mengapa memakai polikarbonat untuk rak semai?'
     answer: 'Polikarbonat bening meneruskan cahaya, lebih tahan benturan daripada kaca, dan cukup ringan untuk dipasang di rangka sederhana. Lembarannya juga melindungi semaian dari hujan deras dan angin.'

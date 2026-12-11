@@ -4,7 +4,7 @@ slug: 'kemasan-karton-susu'
 excerpt: 'Kemasan karton susu terdiri atas lapisan kertas, plastik, dan sering juga aluminium. Bilas, keringkan, lalu pipihkan sebelum disetor ke bank sampah atau pengepul yang menerima karton minuman.'
 meta_title: 'Kemasan Karton Susu: Cara Membersihkan dan Menyetor'
 meta_description: 'Cara mengelola kemasan karton susu: mengapa perlu perlakuan khusus, cara membilas dan mengeringkan, cara melipat, ke mana menyetor, dan proses daur ulangnya.'
-published_at: '2027-02-23T08:00:00+07:00'
+published_at: '2026-12-11T05:58:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

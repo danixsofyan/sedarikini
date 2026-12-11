@@ -4,7 +4,7 @@ slug: 'bekal-sekolah-tanpa-sampah'
 excerpt: 'Bekal sekolah tanpa sampah cukup dengan kotak bekal yang mudah dibuka anak, botol minum, alat makan dalam kantong kain, serta camilan yang dipindah dari kemasan besar ke wadah kecil.'
 meta_title: 'Bekal Sekolah tanpa Sampah: Kotak, Botol, dan Alat Makan'
 meta_description: 'Cara menyiapkan bekal sekolah tanpa sampah: isi bekal, kotak yang mudah dibuka, pengganti camilan kemasan, memberi nama wadah, dan mencuci wadah setiap hari.'
-published_at: '2027-02-27T08:00:00+07:00'
+published_at: '2026-12-11T06:09:00+07:00'
 products:
   - 'cutlery-pouch'
 faq:

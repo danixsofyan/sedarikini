@@ -4,7 +4,7 @@ slug: 'bekal-kerja-hemat'
 excerpt: 'Bekal kerja hemat disusun dari satu belanja mingguan, dua sampai tiga lauk utama yang diputar, sayur yang mudah dimasak, dan wadah yang praktis dibawa. Persiapannya dicicil sejak akhir pekan.'
 meta_title: 'Bekal Kerja Hemat: Menu Seminggu dan Wadahnya | Sedarikini'
 meta_description: 'Cara menyiapkan bekal kerja hemat: menghitung selisih dengan beli makan, menyusun menu seminggu, wadah yang praktis, menjaga bekal segar, dan persiapan pagi.'
-published_at: '2027-02-25T08:00:00+07:00'
+published_at: '2026-12-11T06:03:00+07:00'
 products:
   - 'cutlery-pouch'
 faq:

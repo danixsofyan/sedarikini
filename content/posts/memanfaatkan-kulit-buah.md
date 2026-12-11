@@ -4,7 +4,7 @@ slug: 'memanfaatkan-kulit-buah'
 excerpt: 'Memanfaatkan kulit buah bisa lewat enam cara: pengharum ruangan, eco enzym, pakan ternak, kompos, bahan masakan, dan pembersih sederhana. Ini kulit yang cocok untuk tiap cara.'
 meta_title: 'Kulit Buah Jangan Dibuang: 6 Cara Memanfaatkannya'
 meta_description: 'Enam cara memanfaatkan kulit buah: pengharum ruangan, eco enzym, pakan ternak, kompos, bahan masakan, dan pembersih, lengkap dengan kulit buah yang cocok.'
-published_at: '2027-03-07T08:00:00+07:00'
+published_at: '2026-12-11T06:34:00+07:00'
 products:
   - 'sabun-lerak-cair-and-eco-enzyme'
 faq:

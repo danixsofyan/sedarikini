@@ -4,7 +4,7 @@ slug: 'frugal-living-ala-indonesia'
 excerpt: 'Frugal living ala Indonesia berarti memakai uang dengan sadar untuk hal yang penting, bukan menolak semua pengeluaran. Begini bedanya dengan pelit dan kebiasaan yang bisa dimulai.'
 meta_title: 'Frugal Living ala Indonesia: Hemat tanpa Pelit | Sedarikini'
 meta_description: 'Arti frugal living ala Indonesia, beda hemat dan pelit, kebiasaan hemat yang cocok, tetap bersosialisasi dengan anggaran terbatas, dan cara memulainya.'
-published_at: '2027-03-03T08:00:00+07:00'
+published_at: '2026-12-11T06:22:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'produce-bag'

@@ -4,7 +4,7 @@ slug: 'pembalut-kain-saat-bekerja-di-kantor'
 excerpt: 'Memakai pembalut kain saat bekerja di kantor cukup dengan dua sampai tiga pembalut cadangan, satu wet bag, dan kebiasaan mengganti sebelum pembalut terlalu penuh.'
 meta_title: 'Memakai Pembalut Kain saat Bekerja di Kantor | Sedarikini'
 meta_description: 'Cara memakai pembalut kain saat bekerja di kantor: jumlah yang dibawa, mengganti cepat di toilet, menyimpan pembalut bekas di tas, rapat panjang, dan isi pouch.'
-published_at: '2027-02-21T08:00:00+07:00'
+published_at: '2026-12-11T05:52:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

@@ -4,7 +4,7 @@ slug: 'saponin-lerak'
 excerpt: 'Saponin lerak adalah senyawa alami di daging buah lerak yang bekerja seperti sabun: menurunkan tegangan permukaan air, membentuk busa, dan membantu mengangkat kotoran dari kain.'
 meta_title: 'Saponin dalam Lerak: Mengapa Buah Ini Bisa Berbusa?'
 meta_description: 'Apa itu saponin lerak, di bagian buah mana letaknya, mengapa busanya lebih sedikit dari deterjen, tanaman lain bersaponin, dan artinya bagi cara pakai.'
-published_at: '2027-02-22T08:00:00+07:00'
+published_at: '2026-12-11T05:54:00+07:00'
 products:
   - 'buah-lerak-tanpa-biji-sabun-cuci-alami-ramah-llingkungan'
   - 'sabun-batang-lerak-sabun-cuci-alami'

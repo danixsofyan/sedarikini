@@ -4,7 +4,7 @@ slug: 'kaldu-dari-sisa-sayur'
 excerpt: 'Kaldu dari sisa sayur dibuat dari potongan bersih seperti pangkal daun bawang, kulit wortel, dan batang seledri, dikumpulkan di freezer lalu direbus dengan api kecil, bisa ditambah tulang.'
 meta_title: 'Kaldu dari Sisa Sayur dan Tulang: Cara Membuatnya'
 meta_description: 'Cara membuat kaldu dari sisa sayur dan tulang: sisa yang cocok, mengumpulkannya di freezer, lama merebus, menyimpan kaldu, dan masakan yang memakainya.'
-published_at: '2027-03-05T08:00:00+07:00'
+published_at: '2026-12-11T06:27:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

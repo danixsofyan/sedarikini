@@ -4,7 +4,7 @@ slug: 'masak-dengan-slow-cooker'
 excerpt: 'Masak dengan slow cooker menghemat waktu menunggu di dapur dan bisa mengurangi pemakaian gas, tetapi menambah tagihan listrik. Ini cara menghitung dan memilih masakan yang cocok.'
 meta_title: 'Masak dengan Slow Cooker: Hemat Gas dan Waktu? | Sedarikini'
 meta_description: 'Panduan masak dengan slow cooker: cara kerjanya, masakan yang cocok, cara menghitung pemakaian listrik, perbandingan dengan kompor gas, dan menyimpan masakan.'
-published_at: '2027-03-02T08:00:00+07:00'
+published_at: '2026-12-11T06:19:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:
