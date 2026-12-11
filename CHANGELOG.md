@@ -4,6 +4,17 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.19.0] - 2026-12-11
+
+### Added
+
+- Articles without a cover photo show the Sedarikini mark on the brand green instead of an empty box.
+
+### Fixed
+
+- The blog index, sitemap and llms.txt list every published article; they stopped at the latest 50.
+- Choosing a destination area at checkout fills in the village, district, city, province and zip code even when the browser had cached an older search result.
+
 ## [0.18.0] - 2026-12-11
 
 ### Added
