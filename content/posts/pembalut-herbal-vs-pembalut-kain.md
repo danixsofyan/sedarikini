@@ -48,7 +48,7 @@ Ada juga produk yang disebut pembalut herbal karena dibuat dari kain lalu diberi
 
 **Pembalut herbal sekali pakai** biasanya tersusun dari lapisan atas yang bersentuhan dengan kulit, inti penyerap dari bubur kertas dan bahan penyerap, lapisan bawah plastik antibocor, perekat, dan bahan tambahan berupa ekstrak atau aroma herbal.
 
-**Pembalut kain** tersusun dari kain yang dijahit berlapis. Sebagai contoh, [pembalut kain Sedarikini](/products/pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini) punya lapisan atas yang bersifat _stay dry_, lapisan penyerap di tengah, dan lapisan luar antiair. Pembalut ini dipasang pada celana dalam dengan kancing, bukan perekat.
+**Pembalut kain** tersusun dari beberapa lapis kain. Sebagai contoh, [pembalut kain Sedarikini](/products/pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini) punya lapisan atas yang bersifat _stay dry_, lapisan penyerap di tengah, dan lapisan luar antiair. Pembalut ini dipasang pada celana dalam dengan kancing, bukan perekat.
 
 Bagi sebagian orang, aroma atau bahan tambahan pada pembalut terasa nyaman. Bagi sebagian lain, justru terasa kurang cocok. Karena kulit setiap orang berbeda, perhatikan reaksi kulitmu sendiri. Bila muncul gatal atau ruam yang tidak hilang, hentikan pemakaian dan konsultasikan dengan dokter atau bidan.
 
