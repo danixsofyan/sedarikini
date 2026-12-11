@@ -4,7 +4,7 @@ slug: 'kapas-kain-untuk-traveling'
 excerpt: 'Kapas kain untuk traveling cukup dibawa satu atau dua per hari ditambah cadangan. Simpan yang bersih di pouch, yang kotor di wet bag, lalu cuci di wastafel penginapan bila perjalanan panjang.'
 meta_title: 'Membawa Kapas Kain saat Traveling: Cara Praktisnya'
 meta_description: 'Cara membawa kapas kain untuk traveling: jumlah yang dibawa, menyimpan kapas kotor, mencuci di hotel, cara cepat kering, dan isi pouch skincare perjalanan.'
-published_at: '2027-03-22T08:00:00+07:00'
+published_at: '2026-12-11T07:17:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

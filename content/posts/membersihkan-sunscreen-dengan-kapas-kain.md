@@ -4,7 +4,7 @@ slug: 'membersihkan-sunscreen-dengan-kapas-kain'
 excerpt: 'Membersihkan sunscreen dengan kapas kain paling efektif bila diawali pembersih berbasis minyak atau micellar water, lalu dilanjutkan sabun cuci muka. Kapas kain membantu mengangkat sisa tanpa limbah.'
 meta_title: 'Membersihkan Sunscreen dengan Kapas Kain di Malam Hari'
 meta_description: 'Cara membersihkan sunscreen dengan kapas kain di malam hari: pembersih yang dipakai, langkah mengusap, tanda wajah sudah bersih, dan cara mencuci kapasnya.'
-published_at: '2027-03-20T08:00:00+07:00'
+published_at: '2026-12-11T07:11:00+07:00'
 products:
   - 'reusable-makeup-remover-remover-cotton-pads-eco-pads'
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'

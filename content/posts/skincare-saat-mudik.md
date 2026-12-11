@@ -4,7 +4,7 @@ slug: 'skincare-saat-mudik'
 excerpt: 'Skincare saat mudik cukup berisi produk dasar dalam botol kecil isi ulang, kapas kain bersih di pouch, wet bag untuk kapas kotor, dan kantong untuk membawa pulang sampah perjalanan.'
 meta_title: 'Skincare saat Mudik tanpa Menumpuk Sampah'
 meta_description: 'Panduan skincare saat mudik: produk yang perlu dibawa, wadah kecil isi ulang, membawa kapas kain bersih dan kotor, mengurus sampah, dan yang bisa ditinggal.'
-published_at: '2027-03-24T08:00:00+07:00'
+published_at: '2026-12-11T07:23:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

@@ -4,7 +4,7 @@ slug: 'ukuran-laundry-net'
 excerpt: 'Ukuran laundry net dipilih dari barang yang akan dicuci: kecil untuk kapas kain dan breast pad, sedang untuk pakaian dalam dan bra, besar untuk kemeja tipis dan rajutan. Jangan diisi terlalu penuh.'
 meta_title: 'Ukuran Laundry Net: Kecil, Sedang, Besar untuk Apa?'
 meta_description: 'Panduan ukuran laundry net: isi yang cocok untuk kantong kecil, sedang, dan besar, alasan kantong tidak boleh terlalu penuh, dan jumlah set untuk satu keluarga.'
-published_at: '2027-03-21T08:00:00+07:00'
+published_at: '2026-12-11T07:14:00+07:00'
 products:
   - 'loundry-net-kantong-pencuci-kapas'
 faq:

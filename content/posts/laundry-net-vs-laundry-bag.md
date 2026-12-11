@@ -4,7 +4,7 @@ slug: 'laundry-net-vs-laundry-bag'
 excerpt: 'Laundry net adalah kantong jaring yang ikut masuk mesin cuci untuk melindungi barang kecil, sedangkan laundry bag adalah kantong besar untuk menampung dan membawa pakaian kotor. Ini bedanya.'
 meta_title: 'Laundry Net vs Laundry Bag: Bedanya Apa? | Sedarikini'
 meta_description: 'Laundry net vs laundry bag: fungsi masing-masing, apakah bisa saling menggantikan, ukuran yang perlu dimiliki, dan cara menyimpan keduanya agar awet.'
-published_at: '2027-03-17T08:00:00+07:00'
+published_at: '2026-12-11T07:03:00+07:00'
 products:
   - 'loundry-net-kantong-pencuci-kapas'
   - 'laundry-bag-kantong-cucian-kotor'

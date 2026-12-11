@@ -4,7 +4,7 @@ slug: 'membungkus-kado-tanpa-kertas'
 excerpt: 'Membungkus kado tanpa kertas bisa dilakukan dengan teknik furoshiki: letakkan kado di tengah kain persegi, lipat dua sudut, lalu ikat dua sudut lainnya. Kainnya ikut menjadi bagian dari hadiah.'
 meta_title: 'Membungkus Kado tanpa Kertas Kado: Teknik Furoshiki'
 meta_description: 'Cara membungkus kado tanpa kertas dengan teknik furoshiki: memilih kain, langkah membungkus kotak dan botol, serta menjadikan kain pembungkus bagian dari kado.'
-published_at: '2027-03-15T08:00:00+07:00'
+published_at: '2026-12-11T06:57:00+07:00'
 products:
   - 'reusable-tissues-sapu-tangan'
   - 'upcycle-totebag-totebag-tas-kain'

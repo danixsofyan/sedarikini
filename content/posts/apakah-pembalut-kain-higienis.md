@@ -4,7 +4,7 @@ slug: 'apakah-pembalut-kain-higienis'
 excerpt: 'Pembalut kain bisa higienis bila dibilas segera, dicuci bersih, dijemur sampai kering sempurna, dan disimpan di tempat kering. Kebersihannya bergantung pada perawatan, bukan pada bahannya saja.'
 meta_title: 'Apakah Pembalut Kain Higienis? Cara Menjaganya Bersih'
 meta_description: 'Apakah pembalut kain higienis? Kenali keraguan yang umum, kunci kebersihan, cara memastikan kering sempurna, cara menyimpan, dan kapan pembalut perlu diganti.'
-published_at: '2027-03-20T08:00:00+07:00'
+published_at: '2026-12-11T07:12:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

@@ -4,7 +4,7 @@ slug: 'daftar-belanja-mingguan'
 excerpt: 'Daftar belanja mingguan yang baik disusun dari stok di rumah dan menu seminggu, bukan dari ingatan. Ini cara mengecek stok, menyusun daftar, menakar jumlah, dan mencatat bahan yang sering terbuang.'
 meta_title: 'Daftar Belanja Mingguan agar Tidak Ada Bahan Terbuang'
 meta_description: 'Cara menyusun daftar belanja mingguan: cek stok, susun dari menu, takar jumlah seminggu, bedakan belanja mingguan dan bulanan, dan catat bahan terbuang.'
-published_at: '2027-03-16T08:00:00+07:00'
+published_at: '2026-12-11T07:00:00+07:00'
 products:
   - 'produce-bag'
   - 'reusable-cotton-mesh-product-tas-jaring-kantong-ramah-lingkungan-pengganti-sekal'

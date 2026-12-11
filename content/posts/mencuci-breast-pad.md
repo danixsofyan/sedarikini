@@ -4,7 +4,7 @@ slug: 'mencuci-breast-pad'
 excerpt: 'Mencuci breast pad kain dimulai dengan membilas sisa ASI memakai air dingin, mencuci dengan sabun lembut tanpa pelembut, lalu menjemurnya sampai kering sempurna. Cuci setiap hari atau dua hari sekali.'
 meta_title: 'Mencuci Breast Pad Kain: Langkah dan Frekuensinya'
 meta_description: 'Cara mencuci breast pad kain: seberapa sering dicuci, membilas sisa ASI, sabun yang cocok, cara mengeringkan dengan cepat, dan menyimpan breast pad bersih.'
-published_at: '2027-03-25T08:00:00+07:00'
+published_at: '2026-12-11T07:26:00+07:00'
 products:
   - 'washable-breast-pad-bantalan-penyerap-asi'
   - 'loundry-net-kantong-pencuci-kapas'

@@ -4,7 +4,7 @@ slug: 'mendirikan-bank-sampah-di-rt'
 excerpt: 'Mendirikan bank sampah di RT dimulai dari pengurus kecil, daftar jenis sampah yang diterima, pengepul langganan, buku tabungan nasabah, dan tempat penyimpanan yang kering.'
 meta_title: 'Mendirikan Bank Sampah di RT: Langkah Awal'
 meta_description: 'Langkah awal mendirikan bank sampah di RT: yang perlu disiapkan, mencari pengepul, mencatat tabungan nasabah, tempat penyimpanan, dan menjaga keberlanjutannya.'
-published_at: '2027-03-23T08:00:00+07:00'
+published_at: '2026-12-11T07:22:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

@@ -4,7 +4,7 @@ slug: 'kapas-kain-vs-handuk-wajah'
 excerpt: 'Kapas kain dipakai untuk mengusap toner, micellar water, dan sisa riasan di bagian kecil wajah, sedangkan handuk wajah dipakai untuk mengeringkan seluruh wajah setelah dibilas.'
 meta_title: 'Kapas Kain vs Handuk Wajah: Mana untuk Apa?'
 meta_description: 'Kapas kain vs handuk wajah: fungsi masing-masing, mana yang lebih cepat kering, cara menjaga kebersihan keduanya, dan apakah kamu perlu memiliki keduanya.'
-published_at: '2027-03-26T08:00:00+07:00'
+published_at: '2026-12-11T07:29:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'reusable-facial-tissue-tisu-wajah-guna-ulang-tisu-kain-sapu-tangan'

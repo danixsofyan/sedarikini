@@ -4,7 +4,7 @@ slug: 'sejarah-pembalut-kain'
 excerpt: 'Sejarah pembalut kain berawal dari potongan kain yang dilipat dan dicuci ulang, tergeser oleh pembalut sekali pakai pada abad ke-20, lalu kembali dengan bahan dan desain yang lebih praktis.'
 meta_title: 'Sejarah Pembalut Kain: Dari Kain hingga Menspad Modern'
 meta_description: 'Sejarah pembalut kain: cara perempuan dulu menghadapi haid, munculnya pembalut sekali pakai, alasan pembalut kain kembali, dan bedanya dulu dengan sekarang.'
-published_at: '2027-03-23T08:00:00+07:00'
+published_at: '2026-12-11T07:20:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

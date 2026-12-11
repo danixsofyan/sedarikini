@@ -4,7 +4,7 @@ slug: 'menyetrika-hemat-listrik'
 excerpt: 'Menyetrika hemat listrik dimulai dari mengurangi jumlah setrikaan, menyetrika sekaligus dalam satu sesi, dan mengurutkan pakaian dari suhu rendah ke tinggi. Ini cara dan hitungan listriknya.'
 meta_title: 'Menyetrika Hemat Listrik dan Waktu | Sedarikini'
 meta_description: 'Cara menyetrika hemat listrik dan waktu: pakaian yang tak perlu disetrika, urutan suhu, menjemur agar tidak kusut, hitungan listrik, dan waktu yang tepat.'
-published_at: '2027-03-18T08:00:00+07:00'
+published_at: '2026-12-11T07:05:00+07:00'
 products:
   - 'laundry-bag-kantong-cucian-kotor'
 faq:

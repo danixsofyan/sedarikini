@@ -4,7 +4,7 @@ slug: 'cuka-untuk-membersihkan'
 excerpt: 'Cuka untuk membersihkan efektif melarutkan kerak air dan noda sabun, asal diencerkan sesuai kadarnya, tidak dipakai di batu alam, dan tidak pernah dicampur dengan pemutih.'
 meta_title: 'Cuka untuk Membersihkan Kerak dan Noda: Aturan Pakai'
 meta_description: 'Aturan pakai cuka untuk membersihkan kerak dan noda: jenis cuka, takaran pengenceran, permukaan yang dihindari, cara menghilangkan bau, dan campuran berbahaya.'
-published_at: '2027-03-19T08:00:00+07:00'
+published_at: '2026-12-11T07:09:00+07:00'
 products:
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'
 faq:

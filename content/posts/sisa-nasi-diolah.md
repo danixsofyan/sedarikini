@@ -4,7 +4,7 @@ slug: 'sisa-nasi-diolah'
 excerpt: 'Sisa nasi bisa diolah menjadi nasi goreng, bubur, nasi tim, atau kerupuk nasi asalkan disimpan dengan benar. Ini cara menyimpan, ide olahan, dan cara menakar nasi agar tidak berlebih.'
 meta_title: 'Sisa Nasi Jangan Dibuang: Ide Olahan dan Cara Menyimpannya'
 meta_description: 'Sisa nasi diolah jadi nasi goreng, bubur, nasi tim, atau kerupuk nasi. Cara menyimpan sisa nasi dengan aman, menakar beras, dan tanda nasi sudah basi.'
-published_at: '2027-03-10T08:00:00+07:00'
+published_at: '2026-12-11T06:42:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

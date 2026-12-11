@@ -4,7 +4,7 @@ slug: 'laundry-net-untuk-kaus-kaki'
 excerpt: 'Laundry net untuk kaus kaki mencegah kaus kaki hilang atau terselip di mesin cuci. Masukkan pasangan kaus kaki dan pakaian kecil ke kantong jaring, pisahkan per anggota keluarga, lalu jemur langsung.'
 meta_title: 'Laundry Net untuk Kaus Kaki dan Pakaian Kecil | Sedarikini'
 meta_description: 'Cara memakai laundry net untuk kaus kaki dan pakaian kecil: mencegah kaus kaki hilang di mesin cuci, memisahkan per orang, menjemur, dan mencuci kantongnya.'
-published_at: '2027-03-13T08:00:00+07:00'
+published_at: '2026-12-11T06:51:00+07:00'
 products:
   - 'loundry-net-kantong-pencuci-kapas'
 faq:

@@ -4,7 +4,7 @@ slug: 'menanam-sayur-sendiri-hemat'
 excerpt: 'Menanam sayur sendiri bisa hemat bila modal awal dibuat sederhana, sayur yang ditanam memang sering dimasak, dan hasil panen dicatat. Tanpa catatan, biaya kebun mudah melebihi harga sayur di pasar.'
 meta_title: 'Menanam Sayur Sendiri: Benar-Benar Hemat atau Tidak?'
 meta_description: 'Apakah menanam sayur sendiri hemat? Cara menghitung modal awal, sayur yang cepat balik modal, biaya rutin bulanan, hasil panen realistis, dan manfaat lainnya.'
-published_at: '2027-03-21T08:00:00+07:00'
+published_at: '2026-12-11T07:16:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

@@ -4,7 +4,7 @@ slug: 'food-waste-di-indonesia'
 excerpt: 'Kajian Bappenas memperkirakan food loss and waste di Indonesia mencapai 23–48 juta ton per tahun pada 2000–2019. Ini beda food loss dan food waste, asalnya di rumah tangga, dan langkah di rumah.'
 meta_title: 'Food Waste di Indonesia: Seberapa Banyak dan dari Mana?'
 meta_description: 'Food waste di Indonesia: beda food loss dan food waste, perkiraan jumlahnya menurut kajian Bappenas, asal sampah makanan rumah tangga, dan langkah di rumah.'
-published_at: '2027-03-13T08:00:00+07:00'
+published_at: '2026-12-11T06:52:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

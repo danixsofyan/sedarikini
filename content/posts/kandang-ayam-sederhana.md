@@ -4,7 +4,7 @@ slug: 'kandang-ayam-sederhana'
 excerpt: 'Kandang ayam sederhana untuk halaman rumah cukup berupa rangka kayu atau bambu, atap, dinding kawat rapat, tempat bertengger, dan sarang bertelur, ditambah area umbaran berpagar.'
 meta_title: 'Membuat Kandang Ayam Sederhana di Halaman Rumah'
 meta_description: 'Cara membuat kandang ayam sederhana di halaman rumah: ukuran untuk lima ekor, bahan yang dipakai, ventilasi, sarang bertelur, dan cara menghitung biayanya.'
-published_at: '2027-03-22T08:00:00+07:00'
+published_at: '2026-12-11T07:19:00+07:00'
 faq:
   - question: 'Berapa ukuran kandang untuk lima ekor ayam?'
     answer: 'Sebagai gambaran kasar, kandang tidur sekitar 1 × 2 meter dengan tinggi yang cukup untuk tempat bertengger sudah lega untuk lima ekor ayam petelur, terutama bila ada area umbaran berpagar di sampingnya. Makin sempit lahan umbaran, makin luas kandang yang dibutuhkan.'

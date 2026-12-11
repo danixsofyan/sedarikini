@@ -4,7 +4,7 @@ slug: 'sisa-sabun-batang'
 excerpt: 'Sisa sabun batang yang kecil bisa ditempelkan ke sabun baru, dimasukkan ke kantong sabun, atau dilarutkan menjadi sabun cair sederhana. Ini cara memakainya sampai habis tanpa terbuang.'
 meta_title: 'Sisa Sabun Batang Kecil: Disatukan atau Dipakai Ulang?'
 meta_description: 'Cara memakai sisa sabun batang sampai habis: menempelkan ke sabun baru, memakai soap saver, melarutkan jadi sabun cair, dan mencegah sabun cepat lembek.'
-published_at: '2027-03-12T08:00:00+07:00'
+published_at: '2026-12-11T06:49:00+07:00'
 products:
   - 'soap-saver-foaming-net-kantong-sabun'
   - 'natural-soap-bar-sabun-batang-alami-sabun-handmade'

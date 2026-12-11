@@ -4,7 +4,7 @@ slug: 'mencuci-sepatu-kanvas-dengan-laundry-net'
 excerpt: 'Mencuci sepatu kanvas dengan laundry net aman bila tali dan sol dalam dilepas, kotoran disikat dulu, sepatu masuk kantong jaring besar, dan mesin diatur ke siklus lembut dengan air dingin.'
 meta_title: 'Mencuci Sepatu Kanvas dengan Laundry Net'
 meta_description: 'Cara mencuci sepatu kanvas dengan laundry net: sepatu yang aman dicuci di mesin, persiapan, memasukkan ke kantong, pengaturan mesin, dan cara menjemurnya.'
-published_at: '2027-03-25T08:00:00+07:00'
+published_at: '2026-12-11T07:27:00+07:00'
 products:
   - 'loundry-net-kantong-pencuci-kapas'
 faq:

@@ -4,7 +4,7 @@ slug: 'soda-kue-untuk-membersihkan'
 excerpt: 'Soda kue untuk membersihkan rumah bisa dipakai sebagai pasta penggosok kerak, penyerap bau di kulkas dan tempat sampah, sampai pembersih bak cuci. Ini delapan kegunaannya dan hal yang perlu dihindari.'
 meta_title: 'Soda Kue untuk Membersihkan Rumah: 8 Kegunaan | Sedarikini'
 meta_description: 'Soda kue untuk membersihkan rumah: beda dengan baking powder, delapan kegunaan, cara membuat pasta, kombinasi yang perlu dihindari, dan cara menyimpannya.'
-published_at: '2027-03-16T08:00:00+07:00'
+published_at: '2026-12-11T07:01:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'

@@ -4,7 +4,7 @@ slug: 'membersihkan-kamar-mandi-alami'
 excerpt: 'Membersihkan kamar mandi secara alami cukup dengan sabun, soda kue, dan cuka encer, ditambah sikat yang tepat dan kebiasaan mengeringkan permukaan setelah mandi.'
 meta_title: 'Membersihkan Kamar Mandi tanpa Pembersih Keras'
 meta_description: 'Cara membersihkan kamar mandi secara alami: bagian yang cepat kotor, bahan untuk lantai dan dinding, membersihkan kloset, alat yang dibutuhkan, dan jadwalnya.'
-published_at: '2027-03-22T08:00:00+07:00'
+published_at: '2026-12-11T07:18:00+07:00'
 products:
   - 'coconut-brush'
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'

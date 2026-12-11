@@ -4,7 +4,7 @@ slug: 'kapas-kain-untuk-kulit-berjerawat'
 excerpt: 'Kapas kain untuk kulit berjerawat boleh dipakai asalkan satu lembar untuk sekali pakai, dicuci bersih, kering sempurna, dan diusap tanpa menggosok jerawat. Ini cara menjaga kebersihannya.'
 meta_title: 'Kapas Kain dan Kulit Berjerawat: Jaga Kebersihannya Begini'
 meta_description: 'Kapas kain untuk kulit berjerawat: aturan satu lembar sekali pakai, cara mencuci dan mengeringkan, memisahkan kapas per area wajah, dan kapan ke dokter kulit.'
-published_at: '2027-03-15T08:00:00+07:00'
+published_at: '2026-12-11T06:56:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'loundry-net-kantong-pencuci-kapas'

@@ -4,7 +4,7 @@ slug: 'biaya-pelihara-ayam-petelur-di-rumah'
 excerpt: 'Biaya pelihara ayam petelur di rumah terdiri atas modal kandang dan ayam serta biaya pakan bulanan. Bagi total biaya dengan jumlah telur untuk tahu harga per butir hasil sendiri.'
 meta_title: 'Biaya Pelihara Ayam Petelur di Rumah: Cara Menghitungnya'
 meta_description: 'Cara menghitung biaya pelihara ayam petelur di rumah: modal kandang dan ayam, biaya pakan sebulan, hasil telur, harga per butir, dan kapan tidak menguntungkan.'
-published_at: '2027-03-25T08:00:00+07:00'
+published_at: '2026-12-11T07:28:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

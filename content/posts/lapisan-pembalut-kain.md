@@ -4,7 +4,7 @@ slug: 'lapisan-pembalut-kain'
 excerpt: 'Lapisan pembalut kain umumnya terdiri atas lapisan atas yang lembut, bagian penyerap, dan lapisan antiair di bawah. Kenali fungsi tiap lapisan supaya pembalut nyaman dan awet.'
 meta_title: 'Lapisan Pembalut Kain: Apa Fungsi Tiap Lapisan?'
 meta_description: 'Kenali lapisan pembalut kain: lapisan atas yang menyentuh kulit, bagian penyerap atau insert, lapisan antiair, dan cara merawat tiap lapisan agar awet.'
-published_at: '2027-03-18T08:00:00+07:00'
+published_at: '2026-12-11T07:06:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'lapisan-tambahan-pembalut-kain-insert-menspad-kain-penyerap-sedarikini'

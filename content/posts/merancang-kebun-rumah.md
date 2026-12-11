@@ -4,7 +4,7 @@ slug: 'merancang-kebun-rumah'
 excerpt: 'Merancang kebun rumah dimulai dari mengukur lahan, mencatat jalur sinar matahari, lalu membagi area bedeng, kandang, dan jalan di atas denah sebelum mulai mencangkul.'
 meta_title: 'Merancang Denah Kebun Rumah sebelum Mencangkul'
 meta_description: 'Cara merancang kebun rumah: mengukur lahan, membaca sinar matahari, membagi bedeng, kandang, dan jalan, aplikasi bantu denah, serta membangun bertahap.'
-published_at: '2027-03-18T08:00:00+07:00'
+published_at: '2026-12-11T07:07:00+07:00'
 faq:
   - question: 'Apa langkah pertama merancang kebun rumah?'
     answer: 'Ukur panjang dan lebar lahan, lalu amati bagian mana yang terkena matahari pagi, siang, dan sore. Dua data ini menentukan letak bedeng sayur, kandang, dan area teduh.'

@@ -4,7 +4,7 @@ slug: 'kompos-di-apartemen'
 excerpt: 'Kompos di apartemen atau kos bisa dibuat dengan keranjang takakura, ember fermentasi bokashi, atau kotak cacing. Kuncinya wadah tertutup, sisa dicacah kecil, dan bahan tidak terlalu basah.'
 meta_title: 'Kompos di Apartemen atau Kos: Pilihan Metodenya'
 meta_description: 'Kompos di apartemen atau kos: metode yang cocok untuk ruang sempit, cara mencegah bau, wadah yang bisa dipakai, menyalurkan kompos jadi, dan alternatifnya.'
-published_at: '2027-03-21T08:00:00+07:00'
+published_at: '2026-12-11T07:15:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

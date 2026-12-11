@@ -4,7 +4,7 @@ slug: 'kompos-bau-busuk'
 excerpt: 'Kompos bau busuk hampir selalu disebabkan bahan terlalu basah, kurang udara, atau terlalu banyak sisa hijau. Tambahkan bahan cokelat kering, aduk, dan buang sisa hewani agar berbau tanah lagi.'
 meta_title: 'Kompos Bau Busuk: Penyebab dan Cara Memperbaikinya'
 meta_description: 'Kompos bau busuk? Kenali penyebabnya, cara mengecek kompos terlalu basah, menyeimbangkan bahan hijau dan cokelat, perlunya diaduk, dan mencegah bau kembali.'
-published_at: '2027-03-23T08:00:00+07:00'
+published_at: '2026-12-11T07:21:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

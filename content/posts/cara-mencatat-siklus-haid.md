@@ -4,7 +4,7 @@ slug: 'cara-mencatat-siklus-haid'
 excerpt: 'Cara mencatat siklus haid: tandai hari pertama haid, catat lama dan derasnya, lalu hitung jarak antarhaid. Catatan ini membantumu menyiapkan pembalut bersih tepat sebelum haid datang.'
 meta_title: 'Cara Mencatat Siklus Haid untuk Menyiapkan Pembalut'
 meta_description: 'Cara mencatat siklus haid dengan aplikasi atau kalender kertas: apa saja yang dicatat, cara menghitung panjang siklus, dan memakainya untuk menyiapkan pembalut.'
-published_at: '2027-03-12T08:00:00+07:00'
+published_at: '2026-12-11T06:47:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

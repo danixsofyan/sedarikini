@@ -4,7 +4,7 @@ slug: 'alat-berkebun-untuk-pemula'
 excerpt: 'Alat berkebun untuk pemula cukup lima: sekop kecil, cangkul atau garpu tanah, gembor, gunting tanaman, dan sarung tangan. Alat lain bisa dibeli nanti setelah kebunmu berjalan.'
 meta_title: 'Alat Berkebun untuk Pemula: Daftar yang Benar-Benar Dipakai'
 meta_description: 'Daftar alat berkebun untuk pemula yang benar-benar dipakai: alat wajib, alat yang bisa ditunda, cara memilih cangkul dan sekop, merawat, dan menyimpan alat.'
-published_at: '2027-03-11T08:00:00+07:00'
+published_at: '2026-12-11T06:46:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

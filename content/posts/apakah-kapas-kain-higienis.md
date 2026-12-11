@@ -4,7 +4,7 @@ slug: 'apakah-kapas-kain-higienis'
 excerpt: 'Kapas kain higienis selama satu lembar dipakai sekali, dicuci bersih dengan sabun, dibilas tuntas, dan dikeringkan sempurna sebelum disimpan. Ini kunci kebersihannya dan kapan harus diganti.'
 meta_title: 'Apakah Kapas Kain Higienis? Fakta dan Cara Merawatnya'
 meta_description: 'Apakah kapas kain higienis? Kapas kain tetap bersih bila dipakai sekali per lembar, dicuci dengan sabun, dikeringkan sempurna, dan disimpan di wadah yang tepat.'
-published_at: '2027-03-11T08:00:00+07:00'
+published_at: '2026-12-11T06:44:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'loundry-net-kantong-pencuci-kapas'

@@ -4,7 +4,7 @@ slug: 'mengajak-tetangga-memilah-sampah'
 excerpt: 'Mengajak tetangga memilah sampah paling mudah dimulai dari obrolan santai, contoh nyata di rumah sendiri, dukungan pengurus RT, dan jadwal pengumpulan yang jelas.'
 meta_title: 'Mengajak Tetangga Memilah Sampah: Mulai dari RT'
 meta_description: 'Cara mengajak tetangga memilah sampah: memulai obrolan, memberi contoh tanpa menggurui, melibatkan pengurus RT, membuat jadwal, dan menjaga semangat warga.'
-published_at: '2027-03-19T08:00:00+07:00'
+published_at: '2026-12-11T07:10:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

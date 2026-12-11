@@ -4,7 +4,7 @@ slug: 'breast-pad-cuci-ulang'
 excerpt: 'Breast pad cuci ulang adalah bantalan kain penyerap ASI yang diselipkan di bra, diganti saat terasa lembap, lalu dicuci dan dipakai lagi. Ini cara memakai, menghitung jumlah, dan mencucinya.'
 meta_title: 'Breast Pad Cuci Ulang: Cara Pakai dan Merawatnya'
 meta_description: 'Panduan breast pad cuci ulang: apa itu, cara memasang di bra, kapan diganti, berapa pasang yang dibutuhkan, dan cara mencuci serta mengeringkannya.'
-published_at: '2027-03-12T08:00:00+07:00'
+published_at: '2026-12-11T06:48:00+07:00'
 products:
   - 'washable-breast-pad-bantalan-penyerap-asi'
 faq:

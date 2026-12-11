@@ -4,7 +4,7 @@ slug: 'kata-kata-kartu-ucapan-hampers'
 excerpt: 'Kata-kata kartu ucapan hampers yang baik itu singkat, menyebut nama penerima, berterima kasih secara spesifik, dan ditutup dengan doa atau harapan. Ini contoh untuk klien, rekan kerja, dan keluarga.'
 meta_title: 'Kata-Kata Kartu Ucapan Hampers untuk Rekan dan Klien'
 meta_description: 'Contoh kata-kata kartu ucapan hampers untuk klien, rekan kerja, dan keluarga, cara menulis ucapan singkat yang hangat, dan mencetak kartu tanpa banyak sampah.'
-published_at: '2027-03-26T08:00:00+07:00'
+published_at: '2026-12-11T07:30:00+07:00'
 faq:
   - question: 'Berapa panjang ucapan yang pas untuk kartu hampers?'
     answer: 'Dua sampai empat kalimat sudah cukup. Sapa penerima dengan namanya, sampaikan terima kasih atau ucapan sesuai momen, lalu tutup dengan doa atau harapan dan nama pengirim.'

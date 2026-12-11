@@ -4,7 +4,7 @@ slug: 'menyiram-tanaman-hemat-air'
 excerpt: 'Menyiram tanaman hemat air dilakukan pagi atau sore, langsung ke pangkal tanaman, hanya saat tanah mulai kering. Tambahkan mulsa dan pakai air bekas cucian sayur supaya air lebih awet di tanah.'
 meta_title: 'Menyiram Tanaman Hemat Air: Waktu dan Caranya | Sedarikini'
 meta_description: 'Cara menyiram tanaman hemat air: waktu terbaik menyiram, cara mengecek kebutuhan air, memakai air bekas cucian sayur, peran mulsa, dan tips saat musim kemarau.'
-published_at: '2027-03-14T08:00:00+07:00'
+published_at: '2026-12-11T06:54:00+07:00'
 faq:
   - question: 'Kapan waktu terbaik menyiram tanaman?'
     answer: 'Pagi hari sebelum matahari terik adalah waktu terbaik karena air sempat meresap sebelum menguap. Sore hari juga bisa, asalkan daun tidak dibiarkan basah sampai malam.'

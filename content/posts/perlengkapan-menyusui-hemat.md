@@ -4,7 +4,7 @@ slug: 'perlengkapan-menyusui-hemat'
 excerpt: 'Perlengkapan menyusui hemat dimulai dari barang yang benar-benar dipakai sejak hari pertama: bra menyusui, breast pad, dan kain bersih. Pompa ASI dan aksesori lain bisa ditunda dulu.'
 meta_title: 'Perlengkapan Menyusui Hemat: Mana yang Perlu Dibeli?'
 meta_description: 'Daftar perlengkapan menyusui hemat: yang perlu sejak awal, yang bisa ditunda, yang bisa dipinjam atau bekas, cara menyusun anggaran, dan pilihan pakai ulang.'
-published_at: '2027-03-20T08:00:00+07:00'
+published_at: '2026-12-11T07:13:00+07:00'
 products:
   - 'washable-breast-pad-bantalan-penyerap-asi'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

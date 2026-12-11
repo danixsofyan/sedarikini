@@ -4,7 +4,7 @@ slug: 'breast-pad-kain-vs-sekali-pakai'
 excerpt: 'Breast pad kain lebih hemat untuk masa menyusui yang panjang dan terasa lembut, sedangkan breast pad sekali pakai lebih praktis di luar rumah. Ini perbandingan biaya, kenyamanan, dan paduannya.'
 meta_title: 'Breast Pad Kain vs Sekali Pakai: Biaya dan Kenyamanan'
 meta_description: 'Breast pad kain vs sekali pakai: cara menghitung biaya per bulan, perbandingan kenyamanan, kepraktisan di luar rumah, rembesan malam, dan cara memadukannya.'
-published_at: '2027-03-16T08:00:00+07:00'
+published_at: '2026-12-11T06:59:00+07:00'
 products:
   - 'washable-breast-pad-bantalan-penyerap-asi'
 faq:

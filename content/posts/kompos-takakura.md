@@ -4,7 +4,7 @@ slug: 'kompos-takakura'
 excerpt: 'Kompos takakura memakai keranjang berlubang, bantal sekam, dan kompos jadi sebagai starter. Sisa dapur dicacah, dimasukkan setiap hari, diaduk, lalu ditutup kain. Cocok untuk rumah sempit.'
 meta_title: 'Kompos Takakura: Cara Membuat di Rumah Sempit'
 meta_description: 'Cara membuat kompos takakura di rumah sempit: bahan yang dibutuhkan, menyiapkan keranjang dan bantal sekam, sisa yang boleh masuk, dan tanda kompos siap.'
-published_at: '2027-03-19T08:00:00+07:00'
+published_at: '2026-12-11T07:08:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

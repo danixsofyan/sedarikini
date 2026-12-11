@@ -4,7 +4,7 @@ slug: 'pakan-ayam-murah'
 excerpt: 'Pakan ayam murah bisa dibuat dengan mencampur pakan jadi dengan sisa sayur, nasi, dedak, dan hijauan kebun. Sisa dapur hanya tambahan, bukan pengganti pakan utama.'
 meta_title: 'Pakan Ayam Murah dari Sisa Dapur dan Kebun'
 meta_description: 'Cara membuat pakan ayam murah dari sisa dapur dan kebun: sisa yang aman, yang dihindari, cara mencampur dengan pakan jadi, takaran harian, dan penyimpanan.'
-published_at: '2027-03-24T08:00:00+07:00'
+published_at: '2026-12-11T07:25:00+07:00'
 faq:
   - question: 'Sisa dapur apa yang aman untuk ayam?'
     answer: 'Sisa sayur segar, kulit buah, nasi sisa yang belum basi, ampas kelapa, dan cangkang telur yang dikeringkan lalu dihaluskan. Potong kecil supaya mudah dimakan.'

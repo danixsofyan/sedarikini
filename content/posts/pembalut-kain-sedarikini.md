@@ -4,7 +4,7 @@ slug: 'pembalut-kain-sedarikini'
 excerpt: 'Pembalut kain Sedarikini tersedia dalam tiga ukuran: pantyliner 24 cm, day use 27 cm, dan night use 35 cm, dengan lapisan dalam microfleece dan lapisan luar antiair. Ini isi paket dan cara merawatnya.'
 meta_title: 'Pembalut Kain Sedarikini: Ukuran, Bahan, dan Isi Paket'
 meta_description: 'Pembalut kain Sedarikini: tiga ukuran dan harganya, bahan lapisan dalam dan luar, isi Paket Trial dan Paket Period, insert tambahan, serta cara merawatnya.'
-published_at: '2027-03-15T08:00:00+07:00'
+published_at: '2026-12-11T06:58:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

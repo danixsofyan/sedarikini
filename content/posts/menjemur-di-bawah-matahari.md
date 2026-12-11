@@ -4,7 +4,7 @@ slug: 'menjemur-di-bawah-matahari'
 excerpt: 'Menjemur di bawah matahari cocok untuk katun putih, handuk, seprai, kapas kain, dan pembalut kain. Kain gelap, sutra, wol, dan pakaian berbahan elastis sebaiknya dibalik atau dijemur di tempat teduh.'
 meta_title: 'Menjemur di Bawah Matahari: Kain Mana yang Boleh dan Tidak?'
 meta_description: 'Panduan menjemur di bawah matahari: kain yang aman dijemur langsung, kain yang cepat pudar, cara membalik pakaian, dan berapa lama waktu menjemur yang cukup.'
-published_at: '2027-03-11T08:00:00+07:00'
+published_at: '2026-12-11T06:45:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

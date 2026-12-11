@@ -4,7 +4,7 @@ slug: 'biaya-produk-sekali-pakai-setahun'
 excerpt: 'Biaya produk sekali pakai setahun bisa mencapai sekitar satu juta rupiah hanya dari kapas wajah, pembalut, dan tisu dapur. Ini cara menghitungnya dan produk mana yang paling mudah diganti.'
 meta_title: 'Biaya Produk Sekali Pakai Setahun: Contoh Hitungan'
 meta_description: 'Hitung biaya produk sekali pakai setahun di rumah: kapas wajah, pembalut, tisu dapur, dan lainnya, contoh total satu keluarga, serta modal untuk menggantinya.'
-published_at: '2027-03-10T08:00:00+07:00'
+published_at: '2026-12-11T06:43:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

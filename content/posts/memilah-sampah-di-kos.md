@@ -4,7 +4,7 @@ slug: 'memilah-sampah-di-kos'
 excerpt: 'Memilah sampah di kos cukup dengan dua atau tiga wadah kecil: sisa makanan, anorganik bersih, dan residu. Ini cara menyimpannya di kamar sempit, menangani sisa makanan, dan menyetornya.'
 meta_title: 'Memilah Sampah di Kos atau Apartemen dengan Ruang Terbatas'
 meta_description: 'Cara memilah sampah di kos atau apartemen: berapa wadah yang muat, menyimpan sampah anorganik, sisa makanan, tempat menyetor, dan mengajak penghuni lain.'
-published_at: '2027-03-14T08:00:00+07:00'
+published_at: '2026-12-11T06:55:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

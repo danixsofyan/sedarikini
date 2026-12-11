@@ -4,7 +4,7 @@ slug: 'melipat-baju-hemat-tempat'
 excerpt: 'Melipat baju hemat tempat paling efektif dengan teknik lipat berdiri atau gulung, disusun menyamping supaya semua terlihat, dan baju musiman disimpan terpisah dari baju harian.'
 meta_title: 'Melipat Baju Hemat Tempat di Lemari Kecil'
 meta_description: 'Cara melipat baju hemat tempat di lemari kecil: teknik lipat berdiri dan gulung, menyusun agar mudah diambil, menyimpan baju musiman, dan wadah bantu.'
-published_at: '2027-03-24T08:00:00+07:00'
+published_at: '2026-12-11T07:24:00+07:00'
 products:
   - 'laundry-bag-kantong-cucian-kotor'
 faq:

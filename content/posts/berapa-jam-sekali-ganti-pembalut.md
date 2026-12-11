@@ -4,7 +4,7 @@ slug: 'berapa-jam-sekali-ganti-pembalut'
 excerpt: 'Pembalut umumnya diganti setiap empat sampai enam jam, atau lebih cepat bila sudah terasa penuh, lembap, atau berbau. Aturan ini berlaku untuk pembalut sekali pakai maupun pembalut kain.'
 meta_title: 'Berapa Jam Sekali Ganti Pembalut? Panduan Umum | Sedarikini'
 meta_description: 'Berapa jam sekali ganti pembalut? Panduan umum siang dan malam, untuk pembalut kain maupun sekali pakai, tanda harus segera ganti, dan jadwal di luar.'
-published_at: '2027-03-10T08:00:00+07:00'
+published_at: '2026-12-11T06:41:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

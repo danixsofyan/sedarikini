@@ -4,7 +4,7 @@ slug: 'kapas-kain-untuk-kulit-sensitif'
 excerpt: 'Kapas kain untuk kulit sensitif perlu bahan yang lembut, bilasan yang tuntas tanpa sisa sabun, dan cara mengusap yang ringan. Ini hal yang perlu diperhatikan sebelum dan selama memakainya.'
 meta_title: 'Kapas Kain untuk Kulit Sensitif: Hal yang Perlu Diperhatikan'
 meta_description: 'Kapas kain untuk kulit sensitif: memilih bahan yang lembut, mencuci tanpa sisa sabun dan pewangi, mengusap tanpa menggosok, dan kapan berhenti memakai.'
-published_at: '2027-03-13T08:00:00+07:00'
+published_at: '2026-12-11T06:50:00+07:00'
 products:
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'
   - 'reusable-cotton-pads-material-cotton'

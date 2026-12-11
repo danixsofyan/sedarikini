@@ -4,7 +4,7 @@ slug: 'stok-bahan-pokok-bulanan'
 excerpt: 'Stok bahan pokok bulanan yang wajar adalah pemakaian satu bulan ditambah sedikit cadangan, dihitung dari catatan pemakaian keluargamu. Ini daftar, cara menyimpan, dan urutan pemakaiannya.'
 meta_title: 'Stok Bahan Pokok Bulanan: Berapa yang Wajar Disimpan?'
 meta_description: 'Stok bahan pokok bulanan: daftar bahan yang perlu distok, cara menghitung jumlahnya, cara menyimpan, sistem masuk-pertama-keluar-pertama, dan batasnya.'
-published_at: '2027-03-17T08:00:00+07:00'
+published_at: '2026-12-11T07:04:00+07:00'
 products:
   - 'produce-bag'
 faq:
