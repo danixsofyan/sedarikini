@@ -1,10 +1,63 @@
 'use client'
 
+import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { Children, useRef, useState } from 'react'
+import { pageItems } from '@/lib/pagination'
 import { cn } from '@/lib/utils'
 
 const LINK =
-  'flex h-10 min-w-10 items-center justify-center rounded-full px-3 text-sm font-semibold'
+  'flex h-10 min-w-10 items-center justify-center gap-1 rounded-full px-3 text-sm font-semibold transition'
+const IDLE =
+  'bg-white ring-1 ring-black/10 hover:ring-brand/40 disabled:opacity-40 disabled:hover:ring-black/10'
+
+function Pager({ page, pages, go }: { page: number; pages: number; go: (n: number) => void }) {
+  return (
+    <nav aria-label="Halaman artikel" className="mt-8 flex items-center justify-between gap-2">
+      <button
+        type="button"
+        onClick={() => go(page - 1)}
+        disabled={page === 1}
+        className={cn(LINK, IDLE)}
+      >
+        <ChevronLeft className="size-4" aria-hidden />
+        <span className="hidden sm:inline">Sebelumnya</span>
+      </button>
+      <span className="text-sm text-ink/70 sm:hidden">
+        Halaman <strong className="text-ink">{page}</strong> dari {pages}
+      </span>
+      <ol className="hidden items-center gap-1.5 sm:flex">
+        {pageItems(page, pages).map((item, i) =>
+          item === 'gap' ? (
+            <li key={`gap-${i}`} aria-hidden className="w-6 text-center text-ink/50">
+              …
+            </li>
+          ) : (
+            <li key={item}>
+              <button
+                type="button"
+                onClick={() => go(item)}
+                aria-current={item === page ? 'page' : undefined}
+                aria-label={`Halaman ${item}`}
+                className={cn(LINK, item === page ? 'bg-brand text-white' : IDLE)}
+              >
+                {item}
+              </button>
+            </li>
+          )
+        )}
+      </ol>
+      <button
+        type="button"
+        onClick={() => go(page + 1)}
+        disabled={page === pages}
+        className={cn(LINK, IDLE)}
+      >
+        <span className="hidden sm:inline">Berikutnya</span>
+        <ChevronRight className="size-4" aria-hidden />
+      </button>
+    </nav>
+  )
+}
 
 /** Shows server-rendered items a page at a time, so the list itself stays static. */
 export function PaginatedList({
@@ -27,31 +80,7 @@ export function PaginatedList({
   return (
     <div ref={top} className="scroll-mt-24">
       <ul className={className}>{items.slice((page - 1) * pageSize, page * pageSize)}</ul>
-      {pages > 1 && (
-        <nav aria-label="Halaman artikel" className="mt-8 flex flex-wrap items-center gap-2">
-          {Array.from({ length: pages }, (_, i) => i + 1).map((n) => (
-            <button
-              key={n}
-              type="button"
-              onClick={() => go(n)}
-              aria-current={n === page ? 'page' : undefined}
-              aria-label={`Halaman ${n}`}
-              className={cn(LINK, n === page ? 'bg-brand text-white' : 'ring-1 ring-black/10')}
-            >
-              {n}
-            </button>
-          ))}
-          {page < pages && (
-            <button
-              type="button"
-              onClick={() => go(page + 1)}
-              className={cn(LINK, 'ring-1 ring-black/10')}
-            >
-              Berikutnya →
-            </button>
-          )}
-        </nav>
-      )}
+      {pages > 1 && <Pager page={page} pages={pages} go={go} />}
     </div>
   )
 }
