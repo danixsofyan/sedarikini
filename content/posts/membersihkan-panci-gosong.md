@@ -4,7 +4,7 @@ slug: 'membersihkan-panci-gosong'
 excerpt: 'Membersihkan panci gosong tanpa sabut kawat bisa dilakukan dengan merendam, merebus air dan soda kue di dalam panci, lalu menggosok kerak yang sudah lunak dengan sikat atau spatula kayu.'
 meta_title: 'Membersihkan Panci Gosong tanpa Sabut Kawat'
 meta_description: 'Cara membersihkan panci gosong tanpa sabut kawat: merendam, bahan pelunak kerak seperti soda kue dan cuka, menggosok tanpa merusak lapisan, dan mencegah gosong.'
-published_at: '2027-04-24T08:00:00+07:00'
+published_at: '2026-12-11T08:57:00+07:00'
 products:
   - 'coconut-brush'
 faq:

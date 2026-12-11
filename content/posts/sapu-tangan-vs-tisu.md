@@ -4,7 +4,7 @@ slug: 'sapu-tangan-vs-tisu'
 excerpt: 'Untuk membandingkan sapu tangan vs tisu, hitung biaya tisu setahun dari pemakaianmu sendiri, lalu bandingkan dengan modal sapu tangan dan biaya mencucinya. Ini rumus dan tabel isiannya.'
 meta_title: 'Sapu Tangan vs Tisu: Hitungan Biaya Setahun'
 meta_description: 'Hitung biaya sapu tangan vs tisu setahun: pemakaian tisu per bulan, biaya setahun, modal sapu tangan, biaya mencuci, dan kapan sapu tangan balik modal.'
-published_at: '2027-04-23T08:00:00+07:00'
+published_at: '2026-12-11T08:54:00+07:00'
 products:
   - 'reusable-tissues-sapu-tangan'
   - 'reusable-tissue-sapu-tangan'

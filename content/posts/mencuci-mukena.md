@@ -4,7 +4,7 @@ slug: 'mencuci-mukena'
 excerpt: 'Mencuci mukena agar tetap putih dan wangi cukup dengan merendam sebentar, mencuci lembut dengan sabun secukupnya, membilas tuntas, dan menjemur di tempat berangin sampai benar-benar kering.'
 meta_title: 'Mencuci Mukena agar Tetap Putih dan Wangi | Sedarikini'
 meta_description: 'Cara mencuci mukena agar tetap putih dan wangi: seberapa sering dicuci, mencuci mukena putih, mengatasi mukena menguning, menjemur, dan menyimpan mukena travel.'
-published_at: '2027-04-19T08:00:00+07:00'
+published_at: '2026-12-11T08:42:00+07:00'
 products:
   - 'hampers-mukena-mini-travel-dan-upcycle-sajadah-lipat-sedarikini-x-shalihara'
   - 'sabun-batang-lerak-sabun-cuci-alami'

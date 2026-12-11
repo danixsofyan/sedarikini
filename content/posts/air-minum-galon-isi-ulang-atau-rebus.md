@@ -4,7 +4,7 @@ slug: 'air-minum-galon-isi-ulang-atau-rebus'
 excerpt: 'Air minum galon bermerek paling praktis, air isi ulang lebih murah per galon, dan merebus air sendiri bisa paling hemat bila sumber airnya baik. Ini cara menghitung biayanya dan menjaga kebersihannya.'
 meta_title: 'Air Minum di Rumah: Galon, Isi Ulang, atau Rebus?'
 meta_description: 'Bandingkan air minum galon, isi ulang, atau rebus: cara menghitung biaya bulanannya, hal yang perlu dicek soal kebersihan, dan memilih sesuai kondisi rumah.'
-published_at: '2027-04-28T08:00:00+07:00'
+published_at: '2026-12-11T09:10:00+07:00'
 products:
   - 'stainless-straw'
 faq:

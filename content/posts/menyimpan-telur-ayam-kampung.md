@@ -4,7 +4,7 @@ slug: 'menyimpan-telur-ayam-kampung'
 excerpt: 'Telur ayam kampung sebaiknya tidak dicuci sebelum disimpan karena pencucian mengikis lapisan pelindung cangkang. Bersihkan kotoran secara kering, simpan di tempat sejuk, lalu cuci saat akan dimasak.'
 meta_title: 'Menyimpan Telur Ayam Kampung: Perlu Dicuci atau Tidak?'
 meta_description: 'Cara menyimpan telur ayam kampung: mengapa telur tidak dicuci sebelum disimpan, membersihkan telur kotor, tempat menyimpan, daya tahan, dan cara cek kesegaran.'
-published_at: '2027-04-13T08:00:00+07:00'
+published_at: '2026-12-11T08:25:00+07:00'
 faq:
   - question: 'Mengapa telur tidak boleh dicuci sebelum disimpan?'
     answer: 'Cangkang telur punya lapisan pelindung alami tipis yang menutup pori-pori. Mencuci telur dengan air bisa mengikis lapisan ini sehingga kuman dan udara lebih mudah masuk ke dalam telur.'

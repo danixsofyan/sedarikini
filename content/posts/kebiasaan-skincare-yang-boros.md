@@ -4,7 +4,7 @@ slug: 'kebiasaan-skincare-yang-boros'
 excerpt: 'Kebiasaan skincare yang boros antara lain memakai produk terlalu banyak, membeli banyak produk sekaligus, menyimpan di tempat panas, dan membuang kapas setiap hari. Ini cara mengubahnya.'
 meta_title: '9 Kebiasaan Skincare yang Diam-Diam Boros'
 meta_description: 'Sembilan kebiasaan skincare yang boros: takaran berlebihan, kapas sekali pakai, belanja impulsif, cara simpan yang salah, dan cara mengubahnya.'
-published_at: '2027-04-24T08:00:00+07:00'
+published_at: '2026-12-11T08:56:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
 faq:

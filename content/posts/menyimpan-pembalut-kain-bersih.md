@@ -4,7 +4,7 @@ slug: 'menyimpan-pembalut-kain-bersih'
 excerpt: 'Menyimpan pembalut kain bersih sebaiknya di wadah atau kantong kain yang berangin, di lemari yang kering, dalam keadaan benar-benar kering dan dikelompokkan per ukuran supaya mudah diambil.'
 meta_title: 'Menyimpan Pembalut Kain Bersih di Lemari | Sedarikini'
 meta_description: 'Cara menyimpan pembalut kain bersih di lemari: tempat yang tepat, cara melipat, mencegah lembap dan bau, memisahkan ukuran, dan kapan perlu dicuci ulang.'
-published_at: '2027-04-17T08:00:00+07:00'
+published_at: '2026-12-11T08:36:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'motif-menstrual-pads-pembalut-kain'

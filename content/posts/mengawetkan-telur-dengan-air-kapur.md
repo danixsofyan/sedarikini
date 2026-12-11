@@ -4,7 +4,7 @@ slug: 'mengawetkan-telur-dengan-air-kapur'
 excerpt: 'Mengawetkan telur dengan air kapur dilakukan dengan merendam telur utuh yang bersih dan tidak dicuci di larutan kapur sirih dalam wadah tertutup. Ini bahan, cara, dan hal yang perlu diperhatikan.'
 meta_title: 'Mengawetkan Telur dengan Larutan Kapur | Sedarikini'
 meta_description: 'Cara mengawetkan telur dengan air kapur: pengertian metode larutan kapur, bahan yang dibutuhkan, telur yang boleh diawetkan, lama simpan, dan cara memakainya.'
-published_at: '2027-04-16T08:00:00+07:00'
+published_at: '2026-12-11T08:33:00+07:00'
 faq:
   - question: 'Kapur apa yang dipakai untuk mengawetkan telur?'
     answer: 'Yang umum dipakai adalah kalsium hidroksida, yang di Indonesia dikenal sebagai kapur sirih atau kapur makan. Jangan memakai kapur tulis, kapur bangunan, atau kapur pertanian yang mungkin bercampur bahan lain.'

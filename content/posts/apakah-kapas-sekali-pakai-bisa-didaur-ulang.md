@@ -4,7 +4,7 @@ slug: 'apakah-kapas-sekali-pakai-bisa-didaur-ulang'
 excerpt: 'Kapas sekali pakai bekas umumnya tidak bisa didaur ulang karena kecil, kotor oleh kosmetik, dan bahannya sering tercampur. Kapas katun murni yang bersih bisa dikompos; sisanya sampah residu.'
 meta_title: 'Apakah Kapas Sekali Pakai Bisa Didaur Ulang atau Dikompos?'
 meta_description: 'Apakah kapas sekali pakai bisa didaur ulang? Kenali bahannya, alasan kapas bekas sulit didaur ulang, kapan boleh dikompos, cara membuangnya, dan penggantinya.'
-published_at: '2027-04-19T08:00:00+07:00'
+published_at: '2026-12-11T08:41:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
 faq:

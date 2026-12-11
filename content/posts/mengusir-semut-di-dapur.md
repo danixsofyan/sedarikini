@@ -4,7 +4,7 @@ slug: 'mengusir-semut-di-dapur'
 excerpt: 'Mengusir semut di dapur dimulai dari menghilangkan sumber makanan dan jejak baunya, lalu memutus jalurnya dengan cuka, kapur tulis, atau kayu manis. Simpan makanan di wadah tertutup rapat.'
 meta_title: 'Mengusir Semut di Dapur dengan Bahan Alami | Sedarikini'
 meta_description: 'Cara mengusir semut di dapur dengan bahan alami: penyebab semut datang, bahan yang tidak disukai semut, mencari jalurnya, dan menyimpan makanan agar aman.'
-published_at: '2027-04-13T08:00:00+07:00'
+published_at: '2026-12-11T08:24:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

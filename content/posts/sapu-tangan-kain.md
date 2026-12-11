@@ -4,7 +4,7 @@ slug: 'sapu-tangan-kain'
 excerpt: 'Sapu tangan kain bisa menggantikan banyak lembar tisu untuk menyeka keringat, mengelap tangan, dan alas makanan. Siapkan beberapa lembar, bawa satu setiap hari, dan cuci setelah dipakai.'
 meta_title: 'Sapu Tangan Kain: Kembali ke Kebiasaan Lama yang Hemat Tisu'
 meta_description: 'Panduan sapu tangan kain: mengapa mulai ditinggalkan, kegunaannya sehari-hari, jumlah yang perlu dimiliki, cara membawa dan menyimpan, serta cara mencucinya.'
-published_at: '2027-04-20T08:00:00+07:00'
+published_at: '2026-12-11T08:45:00+07:00'
 products:
   - 'reusable-tissues-sapu-tangan'
   - 'reusable-tissue-sapu-tangan'

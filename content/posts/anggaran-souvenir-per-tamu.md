@@ -4,7 +4,7 @@ slug: 'anggaran-souvenir-per-tamu'
 excerpt: 'Anggaran souvenir per tamu dihitung dari total dana suvenir dibagi jumlah undangan ditambah cadangan, setelah memasukkan biaya kemasan, kartu, dan pengiriman. Ini rumus dan cara memilih suvenirnya.'
 meta_title: 'Anggaran Souvenir per Tamu: Cara Menghitung dan Memilih'
 meta_description: 'Cara menghitung anggaran souvenir per tamu: menentukan dana, porsinya dari total acara, jumlah cadangan, pilihan di tiap kisaran harga, dan biaya tambahan.'
-published_at: '2027-04-28T08:00:00+07:00'
+published_at: '2026-12-11T09:08:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'upcycle-totebag-totebag-tas-kain'

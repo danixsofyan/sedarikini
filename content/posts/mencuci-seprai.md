@@ -4,7 +4,7 @@ slug: 'mencuci-seprai'
 excerpt: 'Mencuci seprai dan sarung bantal idealnya seminggu sekali, lebih sering bila berkeringat banyak atau sedang sakit. Ini cara mencuci di mesin kecil, mengangkat noda, dan menjemur seprai besar.'
 meta_title: 'Mencuci Seprai dan Sarung Bantal: Seberapa Sering?'
 meta_description: 'Panduan mencuci seprai dan sarung bantal: seberapa sering dicuci, cara mencuci di mesin kecil, menghilangkan noda, menjemur seprai besar, dan jumlah set ideal.'
-published_at: '2027-04-13T08:00:00+07:00'
+published_at: '2026-12-11T08:23:00+07:00'
 products:
   - 'laundry-bag-kantong-cucian-kotor'
   - 'sabun-batang-lerak-sabun-cuci-alami'

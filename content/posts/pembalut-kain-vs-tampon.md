@@ -4,7 +4,7 @@ slug: 'pembalut-kain-vs-tampon'
 excerpt: 'Pembalut kain menampung darah di luar tubuh dan bisa dicuci ulang, sedangkan tampon menyerap darah di dalam vagina dan dibuang setelah dipakai. Ini perbandingan cara kerja, biaya, dan sampahnya.'
 meta_title: 'Pembalut Kain vs Tampon: Mana yang Cocok untukmu?'
 meta_description: 'Pembalut kain vs tampon: cara kerja masing-masing, ketersediaan di Indonesia, perbandingan biaya dan sampah, serta siapa yang cocok dengan tiap pilihan.'
-published_at: '2027-04-25T08:00:00+07:00'
+published_at: '2026-12-11T08:59:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

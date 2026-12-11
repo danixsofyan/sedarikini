@@ -4,7 +4,7 @@ slug: 'sampah-kapas-wajah'
 excerpt: 'Sampah kapas wajah satu orang setahun bisa dihitung dari jumlah lembar per hari dikali 365. Kapas bekas yang terkena kosmetik umumnya berakhir sebagai sampah residu. Ini cara menghitungnya.'
 meta_title: 'Sampah Kapas Wajah: Berapa Banyak yang Kita Buang Setahun?'
 meta_description: 'Hitung sampah kapas wajah milikmu setahun dengan rumus sederhana, ketahui ke mana kapas bekas berakhir, bisa dikompos atau tidak, dan langkah kecil untuk mulai.'
-published_at: '2027-04-16T08:00:00+07:00'
+published_at: '2026-12-11T08:32:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
 faq:

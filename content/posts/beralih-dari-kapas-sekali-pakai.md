@@ -4,7 +4,7 @@ slug: 'beralih-dari-kapas-sekali-pakai'
 excerpt: 'Beralih dari kapas sekali pakai paling mudah dilakukan bertahap selama 30 hari: coba kapas kain untuk satu langkah, habiskan stok lama, bangun kebiasaan mencuci, lalu evaluasi di akhir bulan.'
 meta_title: 'Beralih dari Kapas Sekali Pakai: Rencana 30 Hari'
 meta_description: 'Rencana 30 hari beralih dari kapas sekali pakai ke kapas kain: langkah minggu pertama, menghabiskan stok lama, kebiasaan mencuci, dan evaluasi akhir bulan.'
-published_at: '2027-04-21T08:00:00+07:00'
+published_at: '2026-12-11T08:47:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'loundry-net-kantong-pencuci-kapas'

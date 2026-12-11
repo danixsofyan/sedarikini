@@ -4,7 +4,7 @@ slug: 'mengelola-uang-belanja-bulanan'
 excerpt: 'Mengelola uang belanja bulanan lebih mudah bila dibagi per minggu, pos-posnya jelas, dan dicatat sederhana. Ini cara membagi, mencatat, membicarakan dengan pasangan, dan menyisihkan tabungan kecil.'
 meta_title: 'Mengelola Uang Belanja Bulanan untuk Ibu Rumah Tangga'
 meta_description: 'Cara mengelola uang belanja bulanan: membagi per minggu, menentukan pos belanja, mencatat dengan sederhana, berbicara dengan pasangan, dan menyisihkan tabungan.'
-published_at: '2027-04-15T08:00:00+07:00'
+published_at: '2026-12-11T08:31:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
   - 'produce-bag'

@@ -4,7 +4,7 @@ slug: 'skincare-hemat-untuk-anak-kos'
 excerpt: 'Skincare hemat untuk anak kos cukup dimulai dari pembersih, pelembap, dan tabir surya, dengan anggaran yang dihitung dari uang bulanan, kapas kain yang mudah dicuci, dan cara simpan yang hemat tempat.'
 meta_title: 'Skincare Hemat untuk Mahasiswa dan Anak Kos'
 meta_description: 'Skincare hemat untuk anak kos: produk yang perlu, cara menentukan anggaran, mencuci kapas kain di kos, menyimpan di kamar sempit, dan mencari isi ulang.'
-published_at: '2027-04-26T08:00:00+07:00'
+published_at: '2026-12-11T09:02:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'

@@ -4,7 +4,7 @@ slug: 'telur-ayam-kampung-vs-negeri'
 excerpt: 'Telur ayam kampung umumnya lebih kecil dan lebih mahal, sedangkan telur ayam negeri lebih besar dan mudah didapat. Gizinya mirip; yang paling menentukan adalah kesegaran dan pakan ayamnya.'
 meta_title: 'Telur Ayam Kampung vs Telur Ayam Negeri: Bedanya Apa?'
 meta_description: 'Beda telur ayam kampung vs negeri: ukuran, warna cangkang, gizi, cara membandingkan harga per gram, masakan yang cocok, dan cara memilih telur yang segar.'
-published_at: '2027-04-20T08:00:00+07:00'
+published_at: '2026-12-11T08:46:00+07:00'
 faq:
   - question: 'Apakah telur ayam kampung lebih bergizi daripada telur ayam negeri?'
     answer: 'Kandungan gizi keduanya mirip karena sama-sama telur ayam. Perbedaan kecil bisa muncul dari pakan dan cara ayam dipelihara, bukan dari label kampung atau negeri. Telur yang segar dan dimasak matang sama-sama sumber protein yang baik.'

@@ -4,7 +4,7 @@ slug: 'biaya-bayi-tahun-pertama'
 excerpt: 'Biaya bayi tahun pertama terdiri atas persalinan, kesehatan, popok, makan dan menyusui, pakaian, serta perlengkapan. Ini cara menghitung dan menghematnya.'
 meta_title: 'Biaya Bayi Tahun Pertama: Pos yang Bisa Dihemat'
 meta_description: 'Hitung biaya bayi tahun pertama per pos: persalinan, kesehatan, popok, menyusui, pakaian, dan perlengkapan, lalu kenali pos yang bisa dihemat.'
-published_at: '2027-04-18T08:00:00+07:00'
+published_at: '2026-12-11T08:38:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
   - 'washable-breast-pad-bantalan-penyerap-asi'

@@ -4,7 +4,7 @@ slug: 'barang-bayi-yang-tidak-perlu-dibeli'
 excerpt: 'Banyak barang bayi tidak perlu dibeli sebelum lahir: baju ukuran newborn dalam jumlah banyak, sepatu bayi, alat khusus yang jarang dipakai, dan perlengkapan yang bisa diganti barang rumah.'
 meta_title: 'Barang Bayi yang Tidak Perlu Dibeli: Daftar Hemat'
 meta_description: 'Daftar barang bayi yang tidak perlu dibeli atau bisa ditunda: barang yang sering mubazir, cepat tidak muat, penggantinya, dan cara bicara ke pemberi hadiah.'
-published_at: '2027-04-22T08:00:00+07:00'
+published_at: '2026-12-11T08:51:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
 faq:

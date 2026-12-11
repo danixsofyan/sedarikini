@@ -4,7 +4,7 @@ slug: 'pembalut-kain-katun-vs-bambu'
 excerpt: 'Kain katun kuat, mudah dirawat, dan relatif cepat kering, sedangkan kain dari serat bambu terasa lebih lembut dan menyerap lebih banyak tetapi lebih lama kering. Ini cara memilih sesuai kebutuhanmu.'
 meta_title: 'Pembalut Kain Katun vs Bambu: Bedanya Daya Serap'
 meta_description: 'Pembalut kain katun vs bambu: sifat tiap bahan, daya serap, mana yang lebih cepat kering dan lebih awet, serta cara memilih bahan sesuai aliran haidmu.'
-published_at: '2027-04-22T08:00:00+07:00'
+published_at: '2026-12-11T08:50:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'lapisan-tambahan-pembalut-kain-insert-menspad-kain-penyerap-sedarikini'

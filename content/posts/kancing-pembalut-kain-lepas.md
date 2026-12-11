@@ -4,7 +4,7 @@ slug: 'kancing-pembalut-kain-lepas'
 excerpt: 'Kancing pembalut kain yang lepas atau longgar bisa diganti dengan kancing jepret baru, atau sementara diganti peniti. Cek kancing sebelum dipakai dan jangan menariknya terlalu keras.'
 meta_title: 'Kancing Pembalut Kain Lepas atau Longgar | Sedarikini'
 meta_description: 'Kancing pembalut kain lepas atau longgar? Ketahui penyebabnya, cara mengecek, cara mengganti kancing sendiri, solusi sementara, dan cara mencuci agar awet.'
-published_at: '2027-04-14T08:00:00+07:00'
+published_at: '2026-12-11T08:26:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

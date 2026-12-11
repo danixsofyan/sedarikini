@@ -4,7 +4,7 @@ slug: 'membersihkan-talenan-kayu'
 excerpt: 'Membersihkan talenan kayu cukup dengan sabun, air, dan sikat setelah dipakai, lalu dikeringkan berdiri. Garam, jeruk nipis, dan soda kue membantu menghilangkan bau tanpa merusak kayu.'
 meta_title: 'Membersihkan Talenan Kayu agar Tidak Berjamur'
 meta_description: 'Cara membersihkan talenan kayu agar tidak berjamur: mencuci setelah dipakai, bahan alami penghilang bau, cara mengeringkan, mengolesi minyak, dan kapan diganti.'
-published_at: '2027-04-21T08:00:00+07:00'
+published_at: '2026-12-11T08:48:00+07:00'
 products:
   - 'coconut-brush'
 faq:

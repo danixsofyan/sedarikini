@@ -4,7 +4,7 @@ slug: 'acara-minim-sampah'
 excerpt: 'Acara minim sampah bisa dimulai dari tiga sumber terbesar: kemasan makanan, gelas plastik, dan suvenir. Sajikan prasmanan, sediakan galon dan gelas cuci ulang, serta tempat sampah terpilah.'
 meta_title: 'Acara Minim Sampah: Arisan, Ulang Tahun, dan Pengajian'
 meta_description: 'Panduan acara minim sampah untuk arisan, ulang tahun, dan pengajian: sumber sampahnya, sajian tanpa kemasan, minum tanpa gelas plastik, dan suvenir berguna.'
-published_at: '2027-04-16T08:00:00+07:00'
+published_at: '2026-12-11T08:34:00+07:00'
 products:
   - 'cutlery-pouch'
 faq:

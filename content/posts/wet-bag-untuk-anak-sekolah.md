@@ -4,7 +4,7 @@ slug: 'wet-bag-untuk-anak-sekolah'
 excerpt: 'Wet bag untuk anak sekolah berguna untuk membawa baju ganti dan memisahkan baju basah atau kotor dari buku. Pilih ukuran yang muat di tas, beri nama, dan ajari anak cara menutupnya.'
 meta_title: 'Wet Bag untuk Anak Sekolah: Baju Ganti dan Baju Basah'
 meta_description: 'Panduan wet bag untuk anak sekolah: kapan dibutuhkan, isi yang disiapkan, cara mengajari anak memakainya, ukuran yang muat di tas, dan cara memberi nama.'
-published_at: '2027-04-14T08:00:00+07:00'
+published_at: '2026-12-11T08:28:00+07:00'
 products:
   - 'motif-wet-bag-water-resistant-tas-clodi-tas-menstrual-pads'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

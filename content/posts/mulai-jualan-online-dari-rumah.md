@@ -4,7 +4,7 @@ slug: 'mulai-jualan-online-dari-rumah'
 excerpt: 'Mulai jualan online dari rumah paling aman dengan produk yang kamu pahami, satu atau dua tempat jualan dulu, harga yang menghitung semua biaya, dan alur kemas-kirim yang rapi.'
 meta_title: 'Mulai Jualan Online dari Rumah: Pelajaran dari Toko Kecil'
 meta_description: 'Cara mulai jualan online dari rumah: memilih produk, tempat berjualan, menghitung harga jual, mengatur pengemasan dan pengiriman, serta kesalahan awal.'
-published_at: '2027-04-25T08:00:00+07:00'
+published_at: '2026-12-11T09:01:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

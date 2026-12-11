@@ -4,7 +4,7 @@ slug: 'wadah-sisa-organik-di-dapur'
 excerpt: 'Wadah sisa organik di dapur sebaiknya bertutup rapat, mudah dicuci, dan cukup kecil agar dikosongkan setiap satu sampai dua hari. Letakkan dekat tempat memotong sayur, jauh dari sinar matahari.'
 meta_title: 'Wadah Sisa Organik di Dapur agar Tidak Bau dan Lalat'
 meta_description: 'Panduan wadah sisa organik di dapur: memilih wadah, tempat meletakkannya, seberapa sering dikosongkan, cara mencegah bau dan lalat, serta cara mencucinya.'
-published_at: '2027-04-12T08:00:00+07:00'
+published_at: '2026-12-11T08:22:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

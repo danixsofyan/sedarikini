@@ -4,7 +4,7 @@ slug: 'mengurangi-sampah-plastik-di-dapur'
 excerpt: 'Mengurangi sampah plastik di dapur paling mudah dimulai dari lima barang: plastik pembungkus, kantong kresek, spons, tisu dapur, dan kemasan belanja. Ganti satu per satu setelah stok lama habis.'
 meta_title: 'Mengurangi Sampah Plastik di Dapur: Mulai dari Lima Barang'
 meta_description: 'Cara mengurangi sampah plastik di dapur dari lima barang: pengganti plastik pembungkus, kantong kresek, spons, dan tisu, serta cara menghabiskan stok lama.'
-published_at: '2027-04-15T08:00:00+07:00'
+published_at: '2026-12-11T08:30:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
   - 'reusable-kitchen-towl-tisu-dapur-guna-ulang-kain-dapur'

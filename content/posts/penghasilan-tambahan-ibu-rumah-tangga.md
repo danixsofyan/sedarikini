@@ -4,7 +4,7 @@ slug: 'penghasilan-tambahan-ibu-rumah-tangga'
 excerpt: 'Penghasilan tambahan ibu rumah tangga paling realistis dimulai dari keterampilan yang sudah dimiliki, modal kecil, jam kerja yang jelas, dan catatan keuangan usaha yang terpisah dari uang rumah.'
 meta_title: 'Penghasilan Tambahan dari Rumah untuk Ibu'
 meta_description: 'Ide penghasilan tambahan ibu rumah tangga yang realistis: keterampilan yang bisa dijual, modal, membagi waktu, menghindari penipuan, dan mencatat keuangan.'
-published_at: '2027-04-22T08:00:00+07:00'
+published_at: '2026-12-11T08:52:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

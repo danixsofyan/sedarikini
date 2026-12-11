@@ -4,7 +4,7 @@ slug: 'kapas-kain-bekas-dipakai-untuk-apa'
 excerpt: 'Kapas kain bekas yang tidak layak lagi untuk wajah bisa dipakai sebagai lap kecil, pembersih sela-sela, alas pot, atau lap sepatu. Ini enam ide alih fungsi dan cara membuangnya bila benar-benar rusak.'
 meta_title: 'Kapas Kain Bekas Dipakai untuk Apa? 6 Ide Alih Fungsi'
 meta_description: 'Kapas kain bekas dipakai untuk apa? Kenali tanda kapas tidak layak untuk wajah, enam ide alih fungsi di rumah dan kebun, serta cara membuangnya bila rusak.'
-published_at: '2027-04-15T08:00:00+07:00'
+published_at: '2026-12-11T08:29:00+07:00'
 products:
   - 'reject-reusable-cotton-pads'
 faq:

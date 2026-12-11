@@ -4,7 +4,7 @@ slug: 'skincare-minimalis'
 excerpt: 'Skincare minimalis umumnya cukup tiga langkah: membersihkan, melembapkan, dan memakai tabir surya di pagi hari. Langkah lain ditambah hanya bila kulitmu benar-benar membutuhkannya.'
 meta_title: 'Skincare Minimalis: Cukup Berapa Langkah?'
 meta_description: 'Skincare minimalis: pengertian, langkah dasar yang tetap perlu, memangkas produk yang tumpang tindih, menghabiskan produk tepat waktu, dan peran kapas kain.'
-published_at: '2027-04-27T08:00:00+07:00'
+published_at: '2026-12-11T09:05:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
 faq:

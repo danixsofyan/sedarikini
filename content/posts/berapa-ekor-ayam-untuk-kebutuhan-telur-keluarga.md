@@ -4,7 +4,7 @@ slug: 'berapa-ekor-ayam-untuk-kebutuhan-telur-keluarga'
 excerpt: 'Jumlah ayam untuk kebutuhan telur keluarga dihitung dari telur yang dimakan per minggu dibagi telur yang dihasilkan satu ayam per minggu, lalu ditambah cadangan untuk masa ayam tidak bertelur.'
 meta_title: 'Berapa Ekor Ayam untuk Kebutuhan Telur Keluarga?'
 meta_description: 'Cara menghitung berapa ekor ayam untuk kebutuhan telur keluarga: konsumsi telur per minggu, produksi per ayam, rumus jumlah ayam, cadangan, dan ruang kandang.'
-published_at: '2027-04-23T08:00:00+07:00'
+published_at: '2026-12-11T08:55:00+07:00'
 faq:
   - question: 'Bagaimana rumus menghitung jumlah ayam untuk telur keluarga?'
     answer: 'Bagi jumlah telur yang dimakan keluarga per minggu dengan rata-rata telur per ayam per minggu, lalu tambahkan cadangan untuk ayam yang sedang tidak bertelur. Bulatkan hasilnya ke atas.'

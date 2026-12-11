@@ -4,7 +4,7 @@ slug: 'dropbox-sampah-terpilah-di-mal'
 excerpt: 'Dropbox sampah terpilah di mal menerima sampah kering yang sudah dipisah menurut jenisnya, seperti botol plastik, kertas, dan kaleng. Bersihkan dan keringkan sampah dulu, lalu ikuti label di kotak.'
 meta_title: 'Dropbox Sampah Terpilah di Mal: Apa Saja yang Diterima?'
 meta_description: 'Dropbox sampah terpilah di mal: pengertian, jenis sampah yang biasanya diterima, cara menyiapkan sampah, cara menemukan lokasinya, dan ke mana sampah dibawa.'
-published_at: '2027-04-21T08:00:00+07:00'
+published_at: '2026-12-11T08:49:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

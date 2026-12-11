@@ -4,7 +4,7 @@ slug: 'tisu-wajah-kain'
 excerpt: 'Tisu wajah kain adalah lembaran kain lembut pengganti tisu untuk mengelap wajah, tangan, dan keringat. Pakai, pisahkan yang kotor, cuci bersama pakaian, lalu jemur sampai kering.'
 meta_title: 'Tisu Wajah Kain: Cara Pakai Sehari-hari dan Mencucinya'
 meta_description: 'Panduan tisu wajah kain: pengertian, kapan dipakai sebagai pengganti tisu, memisahkan yang bersih dan kotor, cara mencuci, dan jumlah lembar yang dibutuhkan.'
-published_at: '2027-04-25T08:00:00+07:00'
+published_at: '2026-12-11T09:00:00+07:00'
 products:
   - 'reusable-facial-tissue-tisu-wajah-guna-ulang-tisu-kain-sapu-tangan'
 faq:

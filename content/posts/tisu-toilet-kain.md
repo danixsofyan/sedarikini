@@ -4,7 +4,7 @@ slug: 'tisu-toilet-kain'
 excerpt: 'Tisu toilet kain adalah kain kecil yang bisa dicuci untuk mengeringkan area kewanitaan setelah buang air kecil. Simpan yang bekas di wadah tertutup, cuci terpisah, dan jemur sampai kering.'
 meta_title: 'Tisu Toilet Kain: Cara Pakai dan Merawatnya | Sedarikini'
 meta_description: 'Panduan tisu toilet kain: pengertian, keperluan yang cocok, cara menyimpan yang sudah dipakai, cara mencuci dengan higienis, dan jumlah yang dibutuhkan.'
-published_at: '2027-04-17T08:00:00+07:00'
+published_at: '2026-12-11T08:37:00+07:00'
 products:
   - 'reusable-toilet-paper-tisu-toilet-kain'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

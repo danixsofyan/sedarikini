@@ -4,7 +4,7 @@ slug: 'memelihara-bebek-di-rumah'
 excerpt: 'Memelihara bebek di rumah butuh kandang kering untuk malam hari, air minum yang cukup dalam untuk membasahi kepala, pakan dan hijauan, serta cara mengatur air supaya halaman tidak becek.'
 meta_title: 'Memelihara Bebek di Rumah: Kandang, Air, dan Pakan'
 meta_description: 'Panduan memelihara bebek di rumah: beda kebutuhan bebek dan ayam, kebutuhan air, kandang yang cocok, pakan, dan cara menjaga halaman tetap bersih.'
-published_at: '2027-04-26T08:00:00+07:00'
+published_at: '2026-12-11T09:04:00+07:00'
 faq:
   - question: 'Apakah bebek harus punya kolam?'
     answer: 'Tidak harus. Bebek perlu air minum yang cukup dalam untuk mencelupkan kepala dan membersihkan mata serta lubang hidungnya. Wadah air yang cukup dalam atau bak kecil yang rutin diganti sudah memadai untuk bebek rumahan.'

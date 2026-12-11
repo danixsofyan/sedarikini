@@ -4,7 +4,7 @@ slug: 'mencuci-jilbab'
 excerpt: 'Mencuci jilbab paris dan voal paling aman dengan tangan: rendam sebentar di air sabun lembut, kucek perlahan, jangan diperas keras, lalu jemur di tempat teduh dan setrika dengan suhu rendah.'
 meta_title: 'Mencuci Jilbab Paris dan Voal agar Tidak Rusak'
 meta_description: 'Cara mencuci jilbab paris dan voal agar tidak rusak: mencuci dengan tangan, aturan mesin cuci, cara menjemur, dan cara menyetrika jilbab tipis tanpa mengkilap.'
-published_at: '2027-04-26T08:00:00+07:00'
+published_at: '2026-12-11T09:03:00+07:00'
 faq:
   - question: 'Bolehkah jilbab voal dicuci dengan mesin cuci?'
     answer: 'Boleh, asalkan dimasukkan ke kantong cuci berukuran cukup besar, memakai putaran lembut, dan tidak dicampur dengan pakaian berkancing atau beritsleting. Untuk jilbab yang sangat tipis atau berhias, mencuci dengan tangan tetap lebih aman.'

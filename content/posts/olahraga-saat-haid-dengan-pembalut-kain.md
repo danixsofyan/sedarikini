@@ -4,7 +4,7 @@ slug: 'olahraga-saat-haid-dengan-pembalut-kain'
 excerpt: 'Olahraga saat haid dengan pembalut kain nyaman bila ukurannya sesuai aliran, celana dalamnya pas, dan kamu membawa pembalut cadangan serta wet bag untuk mengganti setelah berkeringat.'
 meta_title: 'Olahraga saat Haid dengan Pembalut Kain: Tipsnya'
 meta_description: 'Tips olahraga saat haid dengan pembalut kain: olahraga yang nyaman, ukuran pembalut, mencegah bergeser, mengganti setelah berkeringat, dan barang bawaan.'
-published_at: '2027-04-28T08:00:00+07:00'
+published_at: '2026-12-11T09:09:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

@@ -4,7 +4,7 @@ slug: 'pembalut-kain-motif-atau-polos'
 excerpt: 'Pembalut kain motif dan polos umumnya berbeda di tampilan kainnya. Motif membuat bekas noda lebih samar, sedangkan polos memudahkan melihat kebersihan. Bahan dan daya serap tergantung produknya.'
 meta_title: 'Pembalut Kain Motif atau Polos: Apa Bedanya? | Sedarikini'
 meta_description: 'Pembalut kain motif atau polos? Kenali bedanya, mana yang nodanya lebih samar, apakah bahan dan daya serapnya sama, pilihan untuk pemula, dan cara memilih.'
-published_at: '2027-04-20T08:00:00+07:00'
+published_at: '2026-12-11T08:44:00+07:00'
 products:
   - 'motif-menstrual-pads-pembalut-kain'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

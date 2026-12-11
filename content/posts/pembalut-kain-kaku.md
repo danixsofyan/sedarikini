@@ -4,7 +4,7 @@ slug: 'pembalut-kain-kaku'
 excerpt: 'Pembalut kain kaku dan kurang menyerap biasanya disebabkan sisa sabun, pelembut pakaian, atau air sadah. Bilas ulang dengan air bersih sampai tidak berbusa, lalu remas saat kering.'
 meta_title: 'Pembalut Kain Kaku dan Kurang Menyerap: Cara Memulihkannya'
 meta_description: 'Pembalut kain kaku dan kurang menyerap? Kenali penyebabnya, cara membilas sisa sabun, cara melembutkan tanpa pelembut, dan tanda pembalut perlu diganti.'
-published_at: '2027-04-12T08:00:00+07:00'
+published_at: '2026-12-11T08:21:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

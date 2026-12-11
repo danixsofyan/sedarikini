@@ -4,7 +4,7 @@ slug: 'membeli-barang-bayi-bekas'
 excerpt: 'Membeli barang bayi bekas aman untuk pakaian, gendongan kain, mainan sederhana, dan buku. Barang yang menyangkut keselamatan atau kebersihan pribadi, seperti kursi mobil dan dot, sebaiknya baru.'
 meta_title: 'Membeli Barang Bayi Bekas: Mana yang Aman?'
 meta_description: 'Panduan membeli barang bayi bekas: barang yang aman dibeli bekas, yang sebaiknya baru, cara memeriksa kondisi, cara membersihkan, dan tempat mencarinya.'
-published_at: '2027-04-27T08:00:00+07:00'
+published_at: '2026-12-11T09:06:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
 faq:

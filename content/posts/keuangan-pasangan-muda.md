@@ -4,7 +4,7 @@ slug: 'keuangan-pasangan-muda'
 excerpt: 'Keuangan pasangan muda bisa diatur dengan rekening gabungan, rekening terpisah, atau sistem campuran. Yang paling penting adalah kesepakatan, keterbukaan, dan tujuan keuangan yang disusun bersama.'
 meta_title: 'Keuangan Pasangan Muda: Gabung atau Pisah Rekening?'
 meta_description: 'Panduan keuangan pasangan muda: kelebihan rekening gabungan dan terpisah, cara kerja sistem campuran, membicarakan uang tanpa bertengkar, dan tujuan bersama.'
-published_at: '2027-04-18T08:00:00+07:00'
+published_at: '2026-12-11T08:40:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

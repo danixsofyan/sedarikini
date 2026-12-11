@@ -4,7 +4,7 @@ slug: 'oleh-oleh-umrah'
 excerpt: 'Oleh-oleh umrah yang berguna tidak harus banyak dan mahal. Padukan sedikit oleh-oleh khas Tanah Suci dengan perlengkapan ibadah yang terpakai, seperti mukena travel dan sajadah lipat.'
 meta_title: 'Oleh-Oleh dan Hampers Umrah: Isi yang Berguna | Sedarikini'
 meta_description: 'Ide oleh-oleh umrah yang berguna: mengapa sering mahal, isi yang terpakai, memadukan oleh-oleh Tanah Suci dan produk lokal, cara mengemas, dan persiapannya.'
-published_at: '2027-04-17T08:00:00+07:00'
+published_at: '2026-12-11T08:35:00+07:00'
 products:
   - 'hampers-mukena-mini-travel-dan-upcycle-sajadah-lipat-sedarikini-x-shalihara'
   - 'upcycle-sejadah-lipat'

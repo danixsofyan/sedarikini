@@ -4,7 +4,7 @@ slug: 'mengusir-lalat-di-dapur'
 excerpt: 'Mengusir lalat di dapur dimulai dari menutup sumber baunya: tempat sampah organik, sisa makanan, dan saluran wastafel. Setelah itu, pakai perangkap sederhana dan jaga kebersihan harian.'
 meta_title: 'Mengusir Lalat di Dapur dan Tempat Sampah | Sedarikini'
 meta_description: 'Cara mengusir lalat di dapur dan tempat sampah: penyebab lalat datang, menutup sampah organik, bahan pengusir alami, perangkap sederhana, dan kebersihan harian.'
-published_at: '2027-04-18T08:00:00+07:00'
+published_at: '2026-12-11T08:39:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'

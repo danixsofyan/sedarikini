@@ -4,7 +4,7 @@ slug: 'tps-tpst-dan-tpa'
 excerpt: 'TPS adalah tempat penampungan sementara, TPST tempat pengolahan sampah terpadu, dan TPA tempat pemrosesan akhir. Ini perjalanan sampah dari rumahmu dan titik ketika pemilahan paling membantu.'
 meta_title: 'TPS, TPST, dan TPA: Perjalanan Sampah dari Rumahmu'
 meta_description: 'Beda TPS, TPST, dan TPA: pengertian masing-masing, alur sampah dari rumah sampai tempat pemrosesan akhir, dan titik ketika pemilahan sampah paling membantu.'
-published_at: '2027-04-24T08:00:00+07:00'
+published_at: '2026-12-11T08:58:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

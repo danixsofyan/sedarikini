@@ -4,7 +4,7 @@ slug: 'wet-bag-merembes'
 excerpt: 'Wet bag merembes biasanya karena isinya terlalu basah, terlalu penuh, lapisan antiairnya rusak, atau air keluar lewat jahitan. Ini cara mengecek, menambal, dan mencegahnya.'
 meta_title: 'Wet Bag Merembes: Penyebab dan Cara Mencegahnya'
 meta_description: 'Wet bag merembes? Kenali penyebabnya: isi terlalu basah, lapisan antiair rusak, atau jahitan bocor. Lengkap dengan cara menambal dan mencegahnya ke depan.'
-published_at: '2027-04-23T08:00:00+07:00'
+published_at: '2026-12-11T08:53:00+07:00'
 products:
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'
 faq:

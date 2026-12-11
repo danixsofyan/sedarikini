@@ -4,7 +4,7 @@ slug: 'kapas-kain-untuk-membersihkan-bayi'
 excerpt: 'Kapas kain untuk membersihkan bayi bisa dipakai bersama air matang hangat untuk area wajah, lipatan leher, dan belakang telinga. Pisahkan kapas untuk tiap area dan ikuti arahan bidan atau dokter.'
 meta_title: 'Kapas Kain untuk Membersihkan Bayi saat Mandi | Sedarikini'
 meta_description: 'Cara memakai kapas kain untuk membersihkan bayi saat mandi: area yang biasa dibersihkan, air yang dipakai, memisahkan kapas tiap area, dan cara mencucinya.'
-published_at: '2027-04-14T08:00:00+07:00'
+published_at: '2026-12-11T08:27:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'
