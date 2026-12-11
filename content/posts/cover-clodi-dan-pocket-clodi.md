@@ -4,7 +4,7 @@ slug: 'cover-clodi-dan-pocket-clodi'
 excerpt: 'Cover clodi adalah lapisan luar antiair yang diisi insert dan bisa dipakai lagi bila tidak kotor, sedangkan pocket clodi punya kantong untuk insert dan dicuci utuh setiap ganti.'
 meta_title: 'Cover Clodi dan Pocket Clodi: Apa Bedanya? | Sedarikini'
 meta_description: 'Perbedaan cover clodi dan pocket clodi: cara kerja, mana yang lebih hemat, mana yang lebih mudah dicuci, dan pilihan yang cocok untuk orang tua pemula.'
-published_at: '2027-06-02T08:00:00+07:00'
+published_at: '2026-12-11T10:55:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
 faq:

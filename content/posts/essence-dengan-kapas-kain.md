@@ -4,7 +4,7 @@ slug: 'essence-dengan-kapas-kain'
 excerpt: 'Essence dengan kapas kain cocok untuk meratakan produk encer dan menyeka sisa kotoran, sedangkan tangan lebih hemat untuk essence kental. Ini cara memilih dan teknik menepuknya.'
 meta_title: 'Menepuk Essence dengan Kapas Kain atau Tangan? | Sedarikini'
 meta_description: 'Memakai essence dengan kapas kain atau tangan: beda essence dan toner, kapan kapas membantu, kapan tangan lebih hemat, teknik menepuk, dan jenis kulit.'
-published_at: '2027-06-06T08:00:00+07:00'
+published_at: '2026-12-11T11:05:00+07:00'
 products:
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'
 faq:

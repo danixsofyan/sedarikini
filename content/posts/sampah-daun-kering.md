@@ -4,7 +4,7 @@ slug: 'sampah-daun-kering'
 excerpt: 'Sampah daun kering sebaiknya tidak dibakar. Daun bisa dikompos bersama sisa dapur, ditebar sebagai mulsa di bedeng, disimpan dalam karung untuk cadangan, atau dipakai sebagai alas kandang.'
 meta_title: 'Sampah Daun Kering di Halaman: Dikompos atau Jadi Mulsa?'
 meta_description: 'Sampah daun kering di halaman bisa diolah tanpa dibakar: alasan daun berharga untuk kebun, cara mengompos, memakai sebagai mulsa, menyimpan, dan alas kandang.'
-published_at: '2027-06-01T08:00:00+07:00'
+published_at: '2026-12-11T10:52:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

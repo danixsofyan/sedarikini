@@ -4,7 +4,7 @@ slug: 'bertahan-di-tanggal-tua'
 excerpt: 'Bertahan di tanggal tua dimulai dengan mengecek stok dapur, memasak menu sederhana dari bahan yang ada, mengolah sisa, menunda pengeluaran yang bisa menunggu, lalu memperbaiki anggaran.'
 meta_title: 'Bertahan di Tanggal Tua: Menu dan Belanja Hemat'
 meta_description: 'Cara bertahan di tanggal tua: cek stok dapur, menu hemat, memanfaatkan sisa bahan, pengeluaran yang bisa ditunda, dan mencegahnya bulan depan.'
-published_at: '2027-06-04T08:00:00+07:00'
+published_at: '2026-12-11T11:01:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

@@ -4,7 +4,7 @@ slug: 'laundry-kiloan-atau-cuci-sendiri'
 excerpt: 'Laundry kiloan atau cuci sendiri? Hitung biaya kiloan sebulan, bandingkan dengan biaya air, listrik, dan sabun di rumah, lalu nilai waktu dan tenagamu. Banyak keluarga memadukan keduanya.'
 meta_title: 'Menghemat Biaya Laundry: Cuci Sendiri atau Kiloan?'
 meta_description: 'Laundry kiloan atau cuci sendiri: cara menghitung biaya kiloan sebulan, biaya mencuci di rumah, nilai waktu dan tenaga, pakaian yang sebaiknya dicuci sendiri.'
-published_at: '2027-06-08T08:00:00+07:00'
+published_at: '2026-12-11T11:12:00+07:00'
 products:
   - 'laundry-bag-kantong-cucian-kotor'
   - 'loundry-net-kantong-pencuci-kapas'

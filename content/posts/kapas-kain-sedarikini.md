@@ -4,7 +4,7 @@ slug: 'kapas-kain-sedarikini'
 excerpt: 'Kapas kain Sedarikini berbahan poly terry (80% katun, 20% poly terry loop) dengan diameter 7 cm. Tersedia satuan Rp5.500, paket isi 6 Rp35.000, dan isi 12 Rp60.000 dengan pouch.'
 meta_title: 'Kapas Kain Sedarikini: Bahan, Ukuran, dan Isi Paket'
 meta_description: 'Kapas kain Sedarikini: bahan poly terry, diameter 7 cm, pilihan satuan dan paket isi 6 atau 12 dengan pouch, cara mencuci, dan cara membeli di situs.'
-published_at: '2027-06-04T08:00:00+07:00'
+published_at: '2026-12-11T10:59:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'

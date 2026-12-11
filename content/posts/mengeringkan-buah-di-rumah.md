@@ -4,7 +4,7 @@ slug: 'mengeringkan-buah-di-rumah'
 excerpt: 'Mengeringkan buah di rumah bisa dilakukan dengan sinar matahari atau oven bersuhu rendah. Potong tipis, jemur di alas bersih, tutup kain kasa agar aman dari lalat, lalu simpan di wadah kedap udara.'
 meta_title: 'Mengeringkan Buah di Rumah tanpa Alat Khusus | Sedarikini'
 meta_description: 'Cara mengeringkan buah di rumah tanpa alat khusus: buah yang cocok, cara memotong, menjemur aman dari lalat, lama prosesnya, dan cara menyimpan buah kering.'
-published_at: '2027-06-05T08:00:00+07:00'
+published_at: '2026-12-11T11:03:00+07:00'
 products:
   - 'reusable-kitchen-towl-tisu-dapur-guna-ulang-kain-dapur'
 faq:

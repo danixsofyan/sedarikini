@@ -4,7 +4,7 @@ slug: 'mpasi-minim-sampah'
 excerpt: 'MPASI minim sampah dimulai dari peralatan yang bisa dipakai ulang, stok beku dalam wadah yang bisa dicuci, porsi kecil agar sisa sedikit, lap kain untuk makan berantakan, dan sisa yang diolah.'
 meta_title: 'MPASI Minim Sampah: Wadah, Lap, dan Sisa Makanan'
 meta_description: 'Panduan MPASI minim sampah: peralatan yang bisa dipakai ulang, menyimpan stok MPASI, mengurangi sisa makanan, lap untuk makan berantakan, dan mengolah sisa.'
-published_at: '2027-06-06T08:00:00+07:00'
+published_at: '2026-12-11T11:06:00+07:00'
 products:
   - 'reusable-kitchen-towl-tisu-dapur-guna-ulang-kain-dapur'
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'

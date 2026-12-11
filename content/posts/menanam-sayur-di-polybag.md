@@ -4,7 +4,7 @@ slug: 'menanam-sayur-di-polybag'
 excerpt: 'Menanam sayur di polybag cocok untuk halaman sempit. Pilih ukuran polybag sesuai jenis sayur, isi dengan campuran tanah, kompos, dan sekam, lalu siram dan pupuk secara rutin.'
 meta_title: 'Menanam Sayur di Polybag: Ukuran dan Media Tanam'
 meta_description: 'Cara menanam sayur di polybag: sayur yang cocok, ukuran polybag untuk tiap jenis, campuran media tanam, cara menyiram dan memupuk, serta memakai ulang polybag.'
-published_at: '2027-06-01T08:00:00+07:00'
+published_at: '2026-12-11T10:51:00+07:00'
 faq:
   - question: 'Sayur apa yang paling mudah ditanam di polybag?'
     answer: 'Sayur daun seperti kangkung, bayam, pakcoy, dan selada paling mudah karena akarnya dangkal dan cepat dipanen. Cabai, tomat, dan terung juga bisa, tetapi butuh polybag yang lebih besar.'

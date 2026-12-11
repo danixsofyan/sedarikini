@@ -4,7 +4,7 @@ slug: 'eco-enzym-untuk-mencuci-piring'
 excerpt: 'Eco enzym untuk mencuci piring sebaiknya dicampur dengan sabun, bukan dipakai sendiri. Eco enzym kurang kuat melawan lemak, jadi sabun tetap dibutuhkan agar piring benar-benar bersih.'
 meta_title: 'Eco Enzym untuk Mencuci Piring: Campuran dan Batasnya'
 meta_description: 'Cara memakai eco enzym untuk mencuci piring: mencampur dengan sabun, takaran awal, melawan lemak, bau asam, dan cara memastikan piring tetap bersih.'
-published_at: '2027-06-07T08:00:00+07:00'
+published_at: '2026-12-11T11:10:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
   - 'coconut-brush'

@@ -4,7 +4,7 @@ slug: 'mengurangi-sampah-sachet'
 excerpt: 'Mengurangi sampah sachet dimulai dari mencatat sachet yang paling sering dibeli, lalu menggantinya satu per satu dengan kemasan besar, isi ulang, curah, atau sabun batang.'
 meta_title: 'Mengurangi Sampah Sachet di Rumah: Ganti dengan Apa?'
 meta_description: 'Cara mengurangi sampah sachet di rumah: sachet yang sering dibeli, alasan sulit didaur ulang, pengganti sabun, sampo, bumbu, kopi, dan hitungan harganya.'
-published_at: '2027-06-03T08:00:00+07:00'
+published_at: '2026-12-11T10:57:00+07:00'
 products:
   - 'soap-saver-foaming-net-kantong-sabun'
   - 'sabun-batang-lerak-sabun-cuci-alami'

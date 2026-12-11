@@ -4,7 +4,7 @@ slug: 'menspad-artinya'
 excerpt: 'Menspad artinya pembalut kain yang bisa dicuci dan dipakai ulang, dari kata menstrual pad. Ini arti istilah day use, night use, pantyliner, insert, PUL, dan wet bag.'
 meta_title: 'Menspad Artinya Apa? Istilah Pembalut Kain'
 meta_description: 'Menspad artinya pembalut kain pakai ulang. Kenali istilah day use, night use, pantyliner, insert, PUL, wet bag, dan istilah lain sebelum membeli pembalut kain.'
-published_at: '2027-06-02T08:00:00+07:00'
+published_at: '2026-12-11T10:54:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'lapisan-tambahan-pembalut-kain-insert-menspad-kain-penyerap-sedarikini'

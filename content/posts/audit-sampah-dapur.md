@@ -4,7 +4,7 @@ slug: 'audit-sampah-dapur'
 excerpt: 'Audit sampah dapur adalah mencatat semua sampah dapur selama seminggu, memisahkannya per jenis, lalu membaca polanya untuk menentukan perubahan pertama yang paling berdampak.'
 meta_title: 'Audit Sampah Dapur Seminggu: Cara Mencatat dan Membacanya'
 meta_description: 'Cara audit sampah dapur seminggu: pengertian, menyiapkan wadah dan tabel, yang dicatat setiap hari, membaca hasil, dan perubahan yang dimulai lebih dulu.'
-published_at: '2027-06-09T08:00:00+07:00'
+published_at: '2026-12-11T11:15:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

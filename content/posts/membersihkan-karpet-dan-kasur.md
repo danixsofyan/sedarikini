@@ -4,7 +4,7 @@ slug: 'membersihkan-karpet-dan-kasur'
 excerpt: 'Membersihkan karpet dan kasur sendiri cukup dengan menyedot debu rutin, membersihkan noda dengan sedikit air dan sabun, menaburkan soda kue untuk bau, lalu menjemur di bawah matahari.'
 meta_title: 'Membersihkan Karpet dan Kasur tanpa Jasa Cuci | Sedarikini'
 meta_description: 'Cara membersihkan karpet dan kasur sendiri: seberapa sering, menyedot debu, membersihkan noda, menghilangkan bau dengan soda kue, dan menjemur kasur.'
-published_at: '2027-06-03T08:00:00+07:00'
+published_at: '2026-12-11T10:58:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
 faq:

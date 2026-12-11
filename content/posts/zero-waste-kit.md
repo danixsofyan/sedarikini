@@ -4,7 +4,7 @@ slug: 'zero-waste-kit'
 excerpt: 'Zero waste kit minimal berisi tumbler, alat makan dalam pouch, tas belanja lipat, dan sapu tangan. Mulai dari barang yang sudah ada di rumah, lalu tambah sedotan atau wadah bila perlu.'
 meta_title: 'Zero Waste Kit untuk Dibawa Sehari-hari: Isi Minimal'
 meta_description: 'Isi minimal zero waste kit untuk dibawa sehari-hari: tumbler, alat makan, tas lipat, sapu tangan, barang tambahan, cara mengemas, modal awal, dan merawatnya.'
-published_at: '2027-06-07T08:00:00+07:00'
+published_at: '2026-12-11T11:09:00+07:00'
 products:
   - 'cutlery-pouch'
   - 'supermini-totebag-upcycle-totebag-mini-totebag-tas-belanja-mini'

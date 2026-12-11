@@ -4,7 +4,7 @@ slug: 'memilah-sampah-di-kantor'
 excerpt: 'Memilah sampah di kantor paling mudah dimulai dari pantry: siapkan tiga wadah berlabel jelas, ajak rekan kerja dengan contoh, cari penyalur sampah terpilah, dan kurangi alat makan sekali pakai.'
 meta_title: 'Memilah Sampah di Kantor: Cara Memulai dari Pantry'
 meta_description: 'Cara memilah sampah di kantor dari pantry: sampah yang paling banyak, menyiapkan wadah terpilah, mengajak rekan kerja, penyaluran, dan alat makan sendiri.'
-published_at: '2027-06-06T08:00:00+07:00'
+published_at: '2026-12-11T11:07:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
   - 'cutlery-pouch'

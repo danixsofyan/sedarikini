@@ -4,7 +4,7 @@ slug: 'kado-untuk-guru'
 excerpt: 'Kado untuk guru di akhir tahun ajaran tidak harus mahal. Barang berguna setiap hari, patungan yang adil, dan ucapan terima kasih yang tulus sering lebih berkesan daripada hadiah mewah.'
 meta_title: 'Kado untuk Guru di Akhir Tahun Ajaran | Sedarikini'
 meta_description: 'Ide kado untuk guru di akhir tahun ajaran: kado yang pantas, barang berguna setiap hari, cara patungan dengan orang tua lain, anggaran, dan menulis ucapan.'
-published_at: '2027-06-07T08:00:00+07:00'
+published_at: '2026-12-11T11:08:00+07:00'
 products:
   - 'reusable-kitchen-towl-tisu-dapur-guna-ulang-kain-dapur'
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
@@ -17,7 +17,6 @@ faq:
     answer: 'Tentukan anggaran bersama, bagi rata atau biarkan sukarela dengan batas atas, catat setiap setoran secara terbuka, dan jangan memaksa orang tua yang sedang tidak bisa ikut.'
   - question: 'Apa yang ditulis di kartu ucapan untuk guru?'
     answer: 'Sebut hal spesifik yang diingat anak, misalnya cara guru menjelaskan atau kesabarannya, lalu tutup dengan terima kasih dan doa baik. Tulisan atau gambar anak sendiri membuat kartu lebih berkesan.'
-cover_source: '01-Produk/Hampers/foto/2022-01-25_1107_IMG_3197.HEIC'
 ---
 
 Kado untuk guru di akhir tahun ajaran tidak harus mahal untuk terasa berkesan. Pilih barang yang berguna setiap hari, seperti perlengkapan dapur dari kain, kapas wajah kain, tumbler, atau tanaman kecil, lalu lengkapi dengan kartu ucapan yang ditulis atau digambar anak sendiri. Bila patungan dengan orang tua lain, sepakati anggaran secara terbuka. Sebelum membeli, tanyakan juga aturan sekolah soal hadiah untuk guru.

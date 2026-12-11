@@ -4,7 +4,7 @@ slug: 'perlengkapan-mencuci-pembalut-kain'
 excerpt: 'Perlengkapan mencuci pembalut kain cukup sederhana: ember kecil bertutup, sabun batang, sikat lembut bila perlu, dan jemuran dengan jepitan di tempat yang terkena matahari.'
 meta_title: 'Perlengkapan Mencuci Pembalut Kain: Ember, Sabun, Jemuran'
 meta_description: 'Daftar perlengkapan mencuci pembalut kain: ember yang cocok, sabun yang disiapkan, perlu tidaknya sikat, jemuran yang praktis, dan tempat menyimpannya.'
-published_at: '2027-06-08T08:00:00+07:00'
+published_at: '2026-12-11T11:11:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
@@ -18,7 +18,6 @@ faq:
     answer: 'Boleh dengan sikat berbulu lembut dan gerakan ringan, terutama untuk noda di lapisan atas. Hindari menyikat sisi antiair terlalu keras karena lapisannya bisa rusak.'
   - question: 'Di mana menjemur pembalut kain bila tidak ingin terlihat?'
     answer: 'Gunakan jemuran gantung kecil berjepit yang bisa diletakkan di area yang tetap terkena matahari, lalu jepit pembalut di bagian dalam dan pakaian lain di bagian luar.'
-cover_source: '01-Produk/Menspad/foto/2025-04-29_0810_IMG_5779.JPG'
 ---
 
 Perlengkapan mencuci pembalut kain cukup sederhana dan sebagian besar mungkin sudah ada di rumah. Siapkan ember kecil bertutup khusus untuk membilas dan merendam, sabun batang atau sabun cuci yang mudah dibilas, sikat berbulu lembut untuk noda membandel, dan jemuran berjepit di tempat yang terkena matahari. Simpan semuanya di satu sudut kamar mandi supaya rutinitas mencuci berjalan cepat setiap kali haid.

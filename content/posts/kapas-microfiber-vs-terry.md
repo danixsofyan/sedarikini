@@ -4,7 +4,7 @@ slug: 'kapas-microfiber-vs-terry'
 excerpt: 'Kapas microfiber cukup dibasahi air untuk mengangkat riasan, sedangkan kapas terry lebih cocok untuk toner dan pembersih cair. Keduanya bisa dicuci; pilih sesuai rutinitas dan kepekaan kulitmu.'
 meta_title: 'Kapas Microfiber vs Terry: Mana yang Nyaman di Wajah?'
 meta_description: 'Perbandingan kapas microfiber vs terry: pengertian, kemampuan mengangkat riasan, kemudahan mencuci, dan pilihan untuk kulit sensitif agar tetap nyaman di wajah.'
-published_at: '2027-06-09T08:00:00+07:00'
+published_at: '2026-12-11T11:14:00+07:00'
 products:
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'
   - 'reusable-makeup-remover-remover-cotton-pads-eco-pads'

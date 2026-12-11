@@ -4,7 +4,7 @@ slug: 'apakah-kapas-kain-ramah-lingkungan'
 excerpt: 'Kapas kain lebih ramah lingkungan bila dipakai lama dan dicuci bersama cucian lain. Air dan energi mencucinya kecil, tetapi manfaatnya bergantung pada kebiasaan pemakainya.'
 meta_title: 'Apakah Kapas Kain Ramah Lingkungan? Air dan Energinya'
 meta_description: 'Apakah kapas kain ramah lingkungan? Air dan energi untuk mencucinya, perbandingan dengan kapas sekali pakai, kebiasaan mencuci yang hemat, dan batas klaimnya.'
-published_at: '2027-06-02T08:00:00+07:00'
+published_at: '2026-12-11T10:53:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'loundry-net-kantong-pencuci-kapas'

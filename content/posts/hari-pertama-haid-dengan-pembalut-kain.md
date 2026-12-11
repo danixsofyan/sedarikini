@@ -4,7 +4,7 @@ slug: 'hari-pertama-haid-dengan-pembalut-kain'
 excerpt: 'Hari pertama haid dengan pembalut kain lebih tenang bila kamu menyiapkan kombinasi ukuran: day use untuk siang, night use untuk hari deras dan malam, ditambah insert dan wet bag.'
 meta_title: 'Hari Pertama Haid dengan Pembalut Kain: Kombinasi Ukuran'
 meta_description: 'Panduan hari pertama haid dengan pembalut kain: ukuran untuk siang, kapan menambah insert, berapa kali ganti sehari, dan persiapan sejak malam sebelumnya.'
-published_at: '2027-06-05T08:00:00+07:00'
+published_at: '2026-12-11T11:02:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'lapisan-tambahan-pembalut-kain-insert-menspad-kain-penyerap-sedarikini'

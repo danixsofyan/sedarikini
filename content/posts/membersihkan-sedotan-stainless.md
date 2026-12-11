@@ -4,7 +4,7 @@ slug: 'membersihkan-sedotan-stainless'
 excerpt: 'Membersihkan sedotan stainless dan bambu cukup dengan bilas segera, sikat bagian dalam dengan sabun, bilas lagi, lalu keringkan tegak. Ini cara mengatasi sisa minuman manis dan mencegah jamur.'
 meta_title: 'Membersihkan Sedotan Stainless dan Bambu agar Tidak Berjamur'
 meta_description: 'Cara membersihkan sedotan stainless dan bambu: alat yang dibutuhkan, mengatasi sisa minuman manis, mengeringkan bagian dalam, mencegah jamur, dan kapan diganti.'
-published_at: '2027-06-03T08:00:00+07:00'
+published_at: '2026-12-11T10:56:00+07:00'
 products:
   - 'stainless-straw'
   - 'bamboo-straw'

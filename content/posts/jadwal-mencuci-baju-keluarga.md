@@ -4,7 +4,7 @@ slug: 'jadwal-mencuci-baju-keluarga'
 excerpt: 'Jadwal mencuci baju keluarga bergantung pada jumlah cucian, ruang jemur, dan waktu luang. Harian cocok untuk keluarga dengan bayi atau ruang jemur sempit, mingguan untuk yang ingin hemat air.'
 meta_title: 'Jadwal Mencuci Baju Keluarga: Harian atau Mingguan?'
 meta_description: 'Jadwal mencuci baju keluarga: menghitung jumlah cucian, kapan mencuci harian lebih praktis, kapan mingguan lebih hemat, contoh jadwal, dan berbagi tugas.'
-published_at: '2027-06-04T08:00:00+07:00'
+published_at: '2026-12-11T11:00:00+07:00'
 products:
   - 'laundry-bag-kantong-cucian-kotor'
   - 'loundry-net-kantong-pencuci-kapas'

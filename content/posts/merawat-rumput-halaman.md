@@ -4,7 +4,7 @@ slug: 'merawat-rumput-halaman'
 excerpt: 'Merawat rumput halaman berarti memotong secara rutin tanpa terlalu pendek, memanfaatkan potongannya sebagai mulsa atau kompos, mencabut rumput liar di bedeng, dan menyiram saat kemarau.'
 meta_title: 'Merawat Rumput Halaman: Potong, Sisa Rumput untuk Mulsa'
 meta_description: 'Cara merawat rumput halaman: seberapa sering dipotong, alat yang dipakai, potongan rumput untuk mulsa dan kompos, rumput liar di bedeng, dan tetap hijau.'
-published_at: '2027-06-08T08:00:00+07:00'
+published_at: '2026-12-11T11:13:00+07:00'
 faq:
   - question: 'Seberapa sering rumput halaman perlu dipotong?'
     answer: 'Saat musim hujan rumput tumbuh cepat sehingga mungkin perlu dipotong setiap satu sampai dua minggu. Saat kemarau, pertumbuhannya melambat dan pemotongan bisa lebih jarang. Patokannya adalah tinggi rumput, bukan kalender.'

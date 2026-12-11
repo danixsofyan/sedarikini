@@ -4,7 +4,7 @@ slug: 'berkemah-di-halaman-rumah'
 excerpt: 'Berkemah di halaman rumah adalah liburan hemat yang tetap seru. Siapkan tenda, alas tidur, lampu, dan makanan dari dapur sendiri, lalu atur cara menghadapi nyamuk dan hujan.'
 meta_title: 'Berkemah di Halaman Rumah: Liburan Hemat ala Keluarga'
 meta_description: 'Panduan berkemah di halaman rumah: perlengkapan, memilih tenda, makanan tanpa banyak sampah, menghadapi nyamuk dan hujan, serta kegiatan seru untuk keluarga.'
-published_at: '2027-06-05T08:00:00+07:00'
+published_at: '2026-12-11T11:04:00+07:00'
 products:
   - 'cutlery-pouch'
 faq:
