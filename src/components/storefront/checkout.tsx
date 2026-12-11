@@ -11,6 +11,7 @@ import { CheckoutSummary } from './checkout-summary'
 import { SignInGate, SignedIn, useBuyer, type Buyer } from './google-sign-in'
 import { Steps } from './checkout-ui'
 import { BOTTOM_BAR, CTA } from './ui'
+import { useConfirm } from '@/components/ui/use-confirm'
 import { StoreHeader } from './store-header'
 import { TabBar } from './tab-bar'
 import { useCheckout } from './use-checkout'
@@ -20,8 +21,22 @@ const BACK =
 
 type CheckoutState = ReturnType<typeof useCheckout>
 
-const confirmLeave = (state: CheckoutState) =>
-  isFormEmpty(state.form) || window.confirm('Alamat yang sudah diisi akan hilang. Keluar?')
+const LEAVE = {
+  title: 'Keluar dari pembayaran?',
+  description: 'Alamat yang sudah diisi akan hilang.',
+  confirmLabel: 'Keluar',
+  cancelLabel: 'Tetap di sini',
+}
+
+/** Back to the product list, asking first when the address form has been filled in. */
+function useLeaveCheckout(state: CheckoutState) {
+  const router = useRouter()
+  const { confirm, dialog } = useConfirm()
+  const leave = async () => {
+    if (isFormEmpty(state.form) || (await confirm(LEAVE))) router.push('/products')
+  }
+  return { leave, dialog }
+}
 
 function EmptyCart() {
   return (
@@ -47,7 +62,7 @@ function EmptyCart() {
 }
 
 function BackButton({ state }: { state: CheckoutState }) {
-  const router = useRouter()
+  const { leave, dialog } = useLeaveCheckout(state)
   if (state.step === 'summary') {
     return (
       <button
@@ -60,13 +75,13 @@ function BackButton({ state }: { state: CheckoutState }) {
       </button>
     )
   }
-  function leave() {
-    if (confirmLeave(state)) router.push('/products')
-  }
   return (
-    <button type="button" onClick={leave} aria-label="Kembali ke produk" className={BACK}>
-      <ArrowLeft className="size-5" aria-hidden />
-    </button>
+    <>
+      <button type="button" onClick={leave} aria-label="Kembali ke produk" className={BACK}>
+        <ArrowLeft className="size-5" aria-hidden />
+      </button>
+      {dialog}
+    </>
   )
 }
 
@@ -103,6 +118,7 @@ function CheckoutBar({ state, total }: { state: CheckoutState; total: number }) 
 
 export function Checkout({ storeName }: { storeName: string }) {
   const state = useCheckout()
+  const { leave, dialog } = useLeaveCheckout(state)
   const { setForm } = state
   const fillProfile = useCallback(
     (buyer: Buyer) =>
@@ -122,9 +138,12 @@ export function Checkout({ storeName }: { storeName: string }) {
         storeName={storeName}
         title="Pembayaran"
         onLeave={(event) => {
-          if (!confirmLeave(state)) event.preventDefault()
+          if (isFormEmpty(state.form)) return
+          event.preventDefault()
+          void leave()
         }}
       />
+      {dialog}
       {state.lines.length === 0 && !state.submitting ? (
         <EmptyCart />
       ) : me?.customer ? (

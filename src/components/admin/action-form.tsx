@@ -33,24 +33,16 @@ export function ActionForm({
   children,
   submitLabel,
   className = 'space-y-4',
-  confirm,
 }: {
   action: (state: ActionState, formData: FormData) => Promise<ActionState>
   children: ReactNode
   submitLabel?: string
   className?: string
-  confirm?: string
 }) {
   const t = useTranslations('common')
   const [state, formAction, pending] = useActionState(action, {})
   return (
-    <form
-      action={formAction}
-      className={className}
-      onSubmit={(event) => {
-        if (confirm && !window.confirm(confirm)) event.preventDefault()
-      }}
-    >
+    <form action={formAction} className={className}>
       {children}
       <ActionErrors state={state} />
       {state.message && (
