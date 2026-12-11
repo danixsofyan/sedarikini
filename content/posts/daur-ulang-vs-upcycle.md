@@ -4,7 +4,7 @@ slug: 'daur-ulang-vs-upcycle'
 excerpt: 'Reuse berarti memakai lagi barang tanpa mengubahnya, daur ulang berarti mengolah bahan menjadi bahan baru, dan upcycle berarti mengubah barang bekas menjadi barang lain yang lebih berguna.'
 meta_title: 'Daur Ulang vs Upcycle vs Reuse: Bedanya Apa? | Sedarikini'
 meta_description: 'Beda daur ulang vs upcycle vs reuse: pengertian masing-masing, mana yang lebih sedikit memakai energi, dan contoh yang bisa kamu lakukan di rumah.'
-published_at: '2027-03-28T08:00:00+07:00'
+published_at: '2026-12-11T07:37:00+07:00'
 products:
   - 'upcycle-totebag-totebag-tas-kain'
   - 'upcycle-sejadah-lipat'

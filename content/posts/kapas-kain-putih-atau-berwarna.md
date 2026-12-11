@@ -4,7 +4,7 @@ slug: 'kapas-kain-putih-atau-berwarna'
 excerpt: 'Kapas kain putih memudahkanmu melihat sisa kotoran dan tampak bersih, sedangkan kapas kain berwarna menyamarkan noda riasan. Warna tidak menentukan daya serap; bahan dan ketebalan yang menentukan.'
 meta_title: 'Kapas Kain Putih atau Berwarna: Mana yang Lebih Praktis?'
 meta_description: 'Kapas kain putih atau berwarna? Kelebihan masing-masing, mana yang noda riasannya lebih samar, pengaruh warna pada daya serap, dan cara memilihnya.'
-published_at: '2027-04-02T08:00:00+07:00'
+published_at: '2026-12-11T07:50:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'

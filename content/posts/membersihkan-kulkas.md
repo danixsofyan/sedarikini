@@ -4,7 +4,7 @@ slug: 'membersihkan-kulkas'
 excerpt: 'Membersihkan kulkas dimulai dengan mengosongkan isinya, mencuci rak dengan air sabun hangat, dan mengelap bagian dalam dengan larutan soda kue. Wadah berisi soda kue membantu menyerap bau.'
 meta_title: 'Membersihkan Kulkas dan Menghilangkan Baunya | Sedarikini'
 meta_description: 'Cara membersihkan kulkas dan menghilangkan baunya: seberapa sering, mengosongkan isi dengan cepat, bahan yang aman untuk bagian dalam, dan menata ulang isinya.'
-published_at: '2027-04-03T08:00:00+07:00'
+published_at: '2026-12-11T07:54:00+07:00'
 products:
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'

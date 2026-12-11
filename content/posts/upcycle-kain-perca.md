@@ -4,7 +4,7 @@ slug: 'upcycle-kain-perca'
 excerpt: 'Upcycle kain perca bisa menghasilkan lap, sarung bantal, pembungkus kado, tas kecil, sampai isian bantal. Pilah perca menurut ukuran dulu supaya mudah dipakai sesuai idenya.'
 meta_title: 'Upcycle Kain Perca: Ide Barang Berguna dari Kain Sisa'
 meta_description: 'Ide upcycle kain perca di rumah: barang yang bisa dibuat, cara memilah perca menurut ukuran, alat yang dibutuhkan, ide tanpa mesin jahit, dan menyalurkannya.'
-published_at: '2027-04-01T08:00:00+07:00'
+published_at: '2026-12-11T07:49:00+07:00'
 products:
   - 'upcycle-totebag-totebag-tas-kain'
   - 'upcycle-sejadah-lipat'

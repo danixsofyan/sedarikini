@@ -4,7 +4,7 @@ slug: 'wastafel-mampet'
 excerpt: 'Wastafel mampet ringan bisa diatasi dengan membersihkan saringan, menuang soda kue lalu air panas atau cuka, dan memakai plunger atau kawat pembersih. Panggil tukang bila air tetap tidak turun.'
 meta_title: 'Wastafel Mampet: Cara Membersihkan tanpa Cairan Kimia Keras'
 meta_description: 'Cara mengatasi wastafel mampet tanpa cairan kimia keras: penyebab, soda kue dan air panas, alat bantu, pencegahan, dan kapan perlu memanggil tukang.'
-published_at: '2027-04-07T08:00:00+07:00'
+published_at: '2026-12-11T08:06:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

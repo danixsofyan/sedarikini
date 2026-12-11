@@ -4,7 +4,7 @@ slug: 'kapas-kain-reject'
 excerpt: 'Kapas kain reject adalah kapas yang tidak lolos pemeriksaan kerapian, misalnya jahitan tepi kurang rapi, tetapi masih bisa dipakai. Cocok untuk kuteks, membersihkan, atau stok cadangan.'
 meta_title: 'Kapas Kain Reject: Apa Bedanya dan Layak Dibeli?'
 meta_description: 'Kapas kain reject itu apa? Kenali cacat yang biasanya ada, apakah fungsinya berbeda, pemakaian yang paling cocok, dan cara mempertimbangkan harganya.'
-published_at: '2027-04-08T08:00:00+07:00'
+published_at: '2026-12-11T08:08:00+07:00'
 products:
   - 'reject-reusable-cotton-pads'
 faq:

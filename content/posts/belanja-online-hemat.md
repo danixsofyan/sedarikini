@@ -4,7 +4,7 @@ slug: 'belanja-online-hemat'
 excerpt: 'Belanja online hemat dimulai dari jeda sebelum membayar: tunggu 48 jam, rapikan keranjang, hitung total termasuk ongkos kirim dan biaya layanan, lalu pilih promo yang memang sesuai kebutuhan.'
 meta_title: 'Belanja Online Hemat: Menahan Checkout Impulsif'
 meta_description: 'Tips belanja online hemat: aturan menunggu 48 jam, cara mengelola keranjang, menghitung ongkos kirim dan biaya layanan, serta memilih promo yang untung.'
-published_at: '2027-04-04T08:00:00+07:00'
+published_at: '2026-12-11T07:58:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

@@ -4,7 +4,7 @@ slug: 'merawat-anak-ayam'
 excerpt: 'Merawat anak ayam dimulai dari kotak hangat dengan lampu, alas kering, pakan khusus anak ayam, dan tempat minum dangkal. Perhatikan perilakunya untuk tahu apakah suhunya sudah pas.'
 meta_title: 'Merawat Anak Ayam: Lampu Penghangat dan Pakan Awal'
 meta_description: 'Cara merawat anak ayam di rumah: alasan butuh penghangat, menyiapkan kotak lampu, pakan minggu pertama, tempat minum aman, dan kapan pindah ke kandang besar.'
-published_at: '2027-03-31T08:00:00+07:00'
+published_at: '2026-12-11T07:46:00+07:00'
 faq:
   - question: 'Berapa lama anak ayam butuh lampu penghangat?'
     answer: 'Umumnya sampai bulunya tumbuh lengkap, sekitar empat sampai enam minggu, bergantung pada cuaca. Kurangi panasnya bertahap dan perhatikan perilaku anak ayam.'

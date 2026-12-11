@@ -4,7 +4,7 @@ slug: 'tisu-basah-kain-untuk-bayi'
 excerpt: 'Tisu basah kain untuk bayi adalah kain lembut yang dibasahi air bersih saat dipakai, lalu dicuci ulang. Cara ini menggantikan tisu basah sekali pakai untuk membersihkan bokong dan wajah.'
 meta_title: 'Tisu Basah Kain untuk Bayi: Pengganti Sekali Pakai'
 meta_description: 'Cara memakai tisu basah kain untuk bayi: pengertian, cara menyiapkan, cairan untuk membasahi, cara menyimpan tisu kotor, dan cara mencucinya dengan aman.'
-published_at: '2027-04-10T08:00:00+07:00'
+published_at: '2026-12-11T08:14:00+07:00'
 products:
   - 'reusable-facial-tissue-tisu-wajah-guna-ulang-tisu-kain-sapu-tangan'
   - 'reusable-tissue-sapu-tangan'

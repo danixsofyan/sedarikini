@@ -4,7 +4,7 @@ slug: 'sampah-pembalut-sekali-pakai'
 excerpt: 'Sampah pembalut sekali pakai hampir selalu berakhir di TPA sebagai residu karena terbuat dari plastik, bubur kertas, dan gel penyerap yang terkena darah. Ini perjalanannya dan cara menguranginya.'
 meta_title: 'Sampah Pembalut Sekali Pakai: Ke Mana Perginya?'
 meta_description: 'Ke mana sampah pembalut sekali pakai berakhir: bahan penyusunnya, cara menghitung jumlahmu sendiri, mengapa sulit didaur ulang, dan langkah mengurangi.'
-published_at: '2027-03-26T08:00:00+07:00'
+published_at: '2026-12-11T07:31:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

@@ -4,7 +4,7 @@ slug: 'paket-kapas-kain-untuk-pemula'
 excerpt: 'Paket kapas kain isi 6 cocok untuk pemula yang memakai kapas sekali atau dua kali sehari, sedangkan isi 12 cocok untuk pemakaian tiga kali sehari atau dipakai berdua.'
 meta_title: 'Paket Kapas Kain untuk Pemula: Isi 6 atau 12?'
 meta_description: 'Paket kapas kain untuk pemula: siapa yang cocok dengan isi 6 atau isi 12, isi paketnya, hitungan biaya per lembar, dan kapan membeli satuan lebih masuk akal.'
-published_at: '2027-04-05T08:00:00+07:00'
+published_at: '2026-12-11T07:59:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'

@@ -4,7 +4,7 @@ slug: 'mencuci-pembalut-kain-di-kos'
 excerpt: 'Mencuci pembalut kain di kos bisa ringkas: bilas di kamar mandi, rendam di wadah bertutup milikmu sendiri, cuci dengan sabun batang, lalu jemur di kamar dekat jendela atau di jemuran bersama.'
 meta_title: 'Mencuci Pembalut Kain di Kos tanpa Repot'
 meta_description: 'Cara mencuci pembalut kain di kos tanpa repot: langkah di kamar mandi bersama, perlengkapan, tempat menjemur, menyimpan pembalut kotor, dan jumlah yang cukup.'
-published_at: '2027-04-06T08:00:00+07:00'
+published_at: '2026-12-11T08:02:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

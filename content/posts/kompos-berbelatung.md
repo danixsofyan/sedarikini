@@ -4,7 +4,7 @@ slug: 'kompos-berbelatung'
 excerpt: 'Kompos berbelatung umumnya tidak berbahaya bagi komposnya. Belatung adalah larva lalat yang ikut mengurai sisa dapur, tetapi jumlah yang banyak menandakan kompos terlalu basah atau terbuka.'
 meta_title: 'Kompos Berbelatung: Berbahaya atau Tidak? | Sedarikini'
 meta_description: 'Kompos berbelatung tidak selalu berbahaya. Kenali penyebabnya, cara mengurangi belatung, mencegah lalat bertelur, dan kapan kompos tetap bisa dipakai.'
-published_at: '2027-03-27T08:00:00+07:00'
+published_at: '2026-12-11T07:32:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

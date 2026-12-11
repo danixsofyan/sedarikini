@@ -4,7 +4,7 @@ slug: 'menghilangkan-kerak-keran'
 excerpt: 'Kerak kapur di keran dan shower bisa dilarutkan dengan cuka atau air jeruk nipis, lalu disikat lembut dan dibilas. Kepala shower cukup direndam. Lap kering setelah dipakai agar kerak tidak kembali.'
 meta_title: 'Menghilangkan Kerak Kapur di Keran dan Shower | Sedarikini'
 meta_description: 'Cara menghilangkan kerak keran dan shower dengan cuka atau jeruk nipis: penyebab kerak, cara merendam kepala shower, mencegah kerak, dan kapan keran diganti.'
-published_at: '2027-03-27T08:00:00+07:00'
+published_at: '2026-12-11T07:33:00+07:00'
 products:
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'
 faq:

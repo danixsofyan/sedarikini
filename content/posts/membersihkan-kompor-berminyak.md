@@ -4,7 +4,7 @@ slug: 'membersihkan-kompor-berminyak'
 excerpt: 'Kompor berminyak bisa dibersihkan dengan air sabun hangat, pasta soda kue, dan cuka. Rendam sarangan, gosok tungku dengan sikat lembut, lalu lap kering setiap selesai memasak.'
 meta_title: 'Membersihkan Kompor Berminyak dengan Bahan Dapur'
 meta_description: 'Cara membersihkan kompor berminyak dengan bahan dapur: bagian yang paling kotor, bahan yang efektif, membersihkan tungku dan sarangan, serta mencegah goresan.'
-published_at: '2027-03-30T08:00:00+07:00'
+published_at: '2026-12-11T07:43:00+07:00'
 products:
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'
   - 'coconut-brush'

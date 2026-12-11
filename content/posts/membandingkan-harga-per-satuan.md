@@ -4,7 +4,7 @@ slug: 'membandingkan-harga-per-satuan'
 excerpt: 'Membandingkan harga per satuan berarti membagi harga dengan isi, misalnya per 100 gram atau per liter, supaya produk berbeda ukuran bisa dibandingkan dan kamu tahu mana yang lebih murah.'
 meta_title: 'Membandingkan Harga per Satuan saat Belanja'
 meta_description: 'Cara membandingkan harga per satuan saat belanja: rumusnya, cara menghitung cepat, kapan kemasan besar lebih mahal, beda ukuran, dan praktik di pasar.'
-published_at: '2027-04-08T08:00:00+07:00'
+published_at: '2026-12-11T08:09:00+07:00'
 products:
   - 'produce-bag'
 faq:

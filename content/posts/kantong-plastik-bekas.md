@@ -4,7 +4,7 @@ slug: 'kantong-plastik-bekas'
 excerpt: 'Kantong plastik bekas bisa dipakai ulang untuk melapisi tempat sampah, membawa barang basah, atau belanja lagi. Simpan dengan rapi, dan setor ke bank sampah bila sudah tidak layak pakai.'
 meta_title: 'Kantong Plastik Bekas di Rumah: Dipakai Ulang sampai Disetor'
 meta_description: 'Cara mengelola kantong plastik bekas di rumah: ide pakai ulang, cara menyimpan, tanda tidak layak pakai, tempat menyetor, dan cara menguranginya.'
-published_at: '2027-04-11T08:00:00+07:00'
+published_at: '2026-12-11T08:19:00+07:00'
 products:
   - 'upcycle-totebag-totebag-tas-kain'
   - 'produce-bag'

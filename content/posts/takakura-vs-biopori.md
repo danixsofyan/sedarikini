@@ -4,7 +4,7 @@ slug: 'takakura-vs-biopori'
 excerpt: 'Takakura cocok untuk rumah tanpa halaman karena berupa keranjang di teras atau dapur, sedangkan biopori cocok untuk rumah dengan tanah terbuka. Keduanya mengolah sisa dapur menjadi kompos.'
 meta_title: 'Takakura vs Biopori: Mana yang Cocok untuk Rumahmu?'
 meta_description: 'Perbandingan takakura vs biopori: cara kerja, mana yang cocok untuk rumah tanpa halaman, mana yang lebih sedikit perawatan, dan cara memakai keduanya bersamaan.'
-published_at: '2027-04-01T08:00:00+07:00'
+published_at: '2026-12-11T07:48:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

@@ -4,7 +4,7 @@ slug: 'pengharum-ruangan-alami'
 excerpt: 'Pengharum ruangan alami bisa dibuat dari kulit jeruk dan serai, baik sebagai semprotan maupun rebusan yang menguarkan aroma. Hilangkan dulu sumber bau supaya wanginya terasa lebih lama.'
 meta_title: 'Pengharum Ruangan Alami dari Kulit Jeruk dan Serai'
 meta_description: 'Cara membuat pengharum ruangan alami dari kulit jeruk dan serai: bahan, semprotan, rebusan serai, daya tahan wangi, dan cara menghilangkan sumber bau.'
-published_at: '2027-04-10T08:00:00+07:00'
+published_at: '2026-12-11T08:16:00+07:00'
 faq:
   - question: 'Berapa lama semprotan kulit jeruk buatan sendiri bisa disimpan?'
     answer: 'Karena tidak memakai pengawet, sebaiknya disimpan di kulkas dan dipakai dalam beberapa hari. Buang bila baunya berubah asam, keruh, atau muncul jamur.'

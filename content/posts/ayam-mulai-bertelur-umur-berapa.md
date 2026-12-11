@@ -4,7 +4,7 @@ slug: 'ayam-mulai-bertelur-umur-berapa'
 excerpt: 'Ayam umumnya mulai bertelur sekitar umur lima sampai enam bulan. Ayam ras petelur biasanya lebih cepat, ayam kampung bisa lebih lambat. Kenali tandanya dan siapkan sarang sebelum telur pertama.'
 meta_title: 'Ayam Mulai Bertelur Umur Berapa? Tanda-Tandanya'
 meta_description: 'Ayam mulai bertelur umur berapa? Perbedaan ayam kampung dan ras petelur, tanda ayam siap bertelur, jumlah telur yang wajar, dan cara menyiapkan sarang.'
-published_at: '2027-04-03T08:00:00+07:00'
+published_at: '2026-12-11T07:55:00+07:00'
 faq:
   - question: 'Ayam kampung mulai bertelur umur berapa?'
     answer: 'Umumnya sekitar umur lima sampai enam bulan, kadang lebih lambat, bergantung pada pakan, kesehatan, dan musim. Ayam kampung juga bertelur lebih jarang daripada ayam ras petelur.'

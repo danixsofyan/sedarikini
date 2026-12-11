@@ -4,7 +4,7 @@ slug: 'em4-untuk-kompos'
 excerpt: 'EM4 adalah cairan berisi mikroorganisme yang dipakai untuk membantu mempercepat pengomposan. Larutkan sedikit EM4 dan gula di air sesuai petunjuk label, lalu percikkan ke tumpukan bahan kompos.'
 meta_title: 'EM4 untuk Kompos: Fungsi dan Takarannya'
 meta_description: 'Penjelasan EM4 untuk kompos: apa itu EM4, fungsinya dalam pengomposan, takaran umum, apakah kompos bisa jadi tanpa EM4, dan cara menyimpan botolnya.'
-published_at: '2027-04-07T08:00:00+07:00'
+published_at: '2026-12-11T08:05:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

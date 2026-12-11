@@ -4,7 +4,7 @@ slug: 'wet-bag-untuk-traveling'
 excerpt: 'Wet bag untuk traveling menampung baju kotor, baju renang basah, dan perlengkapan mandi agar isi koper tetap kering. Pakai satu sekat untuk barang bersih dan satu untuk barang kotor atau basah.'
 meta_title: 'Wet Bag untuk Traveling: Tempat Baju Kotor dan Basah'
 meta_description: 'Cara memakai wet bag untuk traveling: manfaatnya di koper, barang yang dimasukkan, mengatur dua sekat, jumlah wet bag yang dibawa, dan mencegah koper berbau.'
-published_at: '2027-04-10T08:00:00+07:00'
+published_at: '2026-12-11T08:15:00+07:00'
 products:
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'
   - 'wet-bag'

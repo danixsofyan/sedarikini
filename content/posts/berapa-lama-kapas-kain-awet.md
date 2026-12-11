@@ -4,7 +4,7 @@ slug: 'berapa-lama-kapas-kain-awet'
 excerpt: 'Dengan perawatan yang baik, kapas kain umumnya bisa dipakai sekitar dua tahun. Ganti bila sudah menipis, jahitan tepi terurai, permukaannya kasar, atau bau tidak hilang setelah dicuci.'
 meta_title: 'Berapa Lama Kapas Kain Awet? Tanda Harus Diganti'
 meta_description: 'Berapa lama kapas kain awet? Umur pakai yang umum, penyebab kapas cepat rusak, tanda mulai menipis, cara memperpanjang umurnya, dan pemanfaatan kapas lama.'
-published_at: '2027-04-12T08:00:00+07:00'
+published_at: '2026-12-11T08:20:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'loundry-net-kantong-pencuci-kapas'

@@ -4,7 +4,7 @@ slug: 'kapas-kain-bulat-atau-kotak'
 excerpt: 'Kapas kain bulat dan kotak sama-sama bisa dipakai untuk toner dan membersihkan riasan. Bentuk hanya memengaruhi cara melipat, sudut untuk area kecil, dan kerapian jahitan tepinya.'
 meta_title: 'Kapas Kain Bulat atau Kotak: Apakah Bentuk Berpengaruh?'
 meta_description: 'Kapas kain bulat atau kotak? Bandingkan kelebihan tiap bentuk, kemudahan dilipat, keawetan jahitan tepi, dan cara memilih bentuk sesuai kegunaanmu.'
-published_at: '2027-04-04T08:00:00+07:00'
+published_at: '2026-12-11T07:56:00+07:00'
 products:
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'
   - 'reusable-cotton-pads-material-cotton'

@@ -4,7 +4,7 @@ slug: 'masak-sendiri-vs-beli-makan'
 excerpt: 'Masak sendiri biasanya lebih murah per porsi daripada beli makan, tetapi selisihnya baru jelas setelah bahan, gas, waktu, dan sisa makanan dihitung. Ini cara menghitungnya dengan angka keluargamu.'
 meta_title: 'Masak Sendiri vs Beli Makan: Hitungan Keluarga Kecil'
 meta_description: 'Hitung sendiri masak sendiri vs beli makan: biaya per porsi, gas dan waktu, kapan beli makan lebih masuk akal, dan cara memadukan keduanya untuk keluarga kecil.'
-published_at: '2027-03-28T08:00:00+07:00'
+published_at: '2026-12-11T07:36:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
   - 'cutlery-pouch'

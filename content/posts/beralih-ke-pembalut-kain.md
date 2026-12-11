@@ -4,7 +4,7 @@ slug: 'beralih-ke-pembalut-kain'
 excerpt: 'Beralih ke pembalut kain paling mudah dilakukan bertahap: mulai dari pantyliner, lalu pakai di rumah pada hari ringan, baru di luar rumah, dan tambah jumlahnya setelah tiga siklus.'
 meta_title: 'Beralih ke Pembalut Kain Bertahap: Mulai dari Pantyliner'
 meta_description: 'Cara beralih ke pembalut kain bertahap: mulai dari pantyliner, mencoba di rumah, memakai di luar rumah, menambah jumlah, dan evaluasi setelah tiga siklus.'
-published_at: '2027-04-01T08:00:00+07:00'
+published_at: '2026-12-11T07:47:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

@@ -4,7 +4,7 @@ slug: 'isi-tas-melahirkan-minim-sampah'
 excerpt: 'Isi tas melahirkan minim sampah mengikuti daftar rumah sakit, lalu mengganti barang sekali pakai yang aman diganti, seperti botol minum, tisu, dan kantong pakaian kotor, dengan versi pakai ulang.'
 meta_title: 'Isi Tas Melahirkan Minim Sampah: Untuk Ibu dan Bayi'
 meta_description: 'Daftar isi tas melahirkan minim sampah untuk ibu dan bayi: kebutuhan di rumah sakit, barang sekali pakai yang bisa diganti, dan membawa pakaian kotor pulang.'
-published_at: '2027-03-29T08:00:00+07:00'
+published_at: '2026-12-11T07:39:00+07:00'
 products:
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

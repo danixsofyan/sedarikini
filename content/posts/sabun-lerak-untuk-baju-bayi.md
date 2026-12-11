@@ -4,7 +4,7 @@ slug: 'sabun-lerak-untuk-baju-bayi'
 excerpt: 'Sabun lerak untuk baju bayi dipakai dengan menggosokkan sabun batang ke bagian kotor atau melarutkan cairan lerak di air, lalu membilas sampai benar-benar tidak berbusa. Coba dulu pada sedikit cucian.'
 meta_title: 'Sabun Lerak untuk Baju Bayi: Cara Pakainya'
 meta_description: 'Cara memakai sabun lerak untuk baju bayi: alasan orang tua memilihnya, cara pakai sabun batang dan lerak cair, cara membilas, dan hal yang perlu dicoba dulu.'
-published_at: '2027-04-06T08:00:00+07:00'
+published_at: '2026-12-11T08:03:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
 faq:

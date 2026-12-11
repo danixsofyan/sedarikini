@@ -4,7 +4,7 @@ slug: 'cara-membuang-pembalut-sekali-pakai'
 excerpt: 'Pembalut sekali pakai dibuang dengan dilipat, dibungkus rapat, lalu dimasukkan ke tempat sampah residu bertutup. Jangan pernah membuangnya ke kloset karena bisa menyumbat saluran.'
 meta_title: 'Cara Membuang Pembalut Sekali Pakai dengan Benar'
 meta_description: 'Cara membuang pembalut sekali pakai dengan benar: alasan tidak ke kloset, perlu dibilas atau tidak, membungkus tanpa banyak plastik, dan saat di toilet umum.'
-published_at: '2027-03-29T08:00:00+07:00'
+published_at: '2026-12-11T07:38:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

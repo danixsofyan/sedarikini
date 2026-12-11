@@ -4,7 +4,7 @@ slug: 'sampah-organik-yang-bisa-dikompos'
 excerpt: 'Sampah organik yang bisa dikompos antara lain sisa sayur, kulit buah, ampas kopi, daun kering, dan kertas tanpa lapisan. Daging, tulang, minyak, susu, dan tisu berminyak sebaiknya tidak dikompos.'
 meta_title: 'Sampah Organik yang Bisa dan Tidak Bisa Dikompos'
 meta_description: 'Daftar sampah organik yang bisa dikompos dan yang sebaiknya tidak, aturan untuk tulang, minyak, kertas, dan tisu, serta cara memotong bahan agar cepat terurai.'
-published_at: '2027-04-09T08:00:00+07:00'
+published_at: '2026-12-11T08:12:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

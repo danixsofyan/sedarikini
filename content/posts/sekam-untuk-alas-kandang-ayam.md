@@ -4,7 +4,7 @@ slug: 'sekam-untuk-alas-kandang-ayam'
 excerpt: 'Sekam padi adalah alas kandang ayam yang murah, menyerap kelembapan, dan mudah dikompos. Tabur cukup tebal, ganti bagian yang basah, dan olah sekam bekas menjadi pupuk untuk kebun.'
 meta_title: 'Sekam untuk Alas Kandang Ayam: Cara Ganti dan Manfaatnya'
 meta_description: 'Panduan sekam untuk alas kandang ayam: alasan memakai sekam, ketebalan yang pas, kapan diganti, cara mengomposkan sekam bekas, dan alternatif selain sekam.'
-published_at: '2027-03-27T08:00:00+07:00'
+published_at: '2026-12-11T07:34:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

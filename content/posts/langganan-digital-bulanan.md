@@ -4,7 +4,7 @@ slug: 'langganan-digital-bulanan'
 excerpt: 'Langganan digital bulanan mudah menumpuk tanpa terasa. Data semua langganan, tandai yang jarang dipakai, putus atau gilir yang tidak penting, dan matikan perpanjangan otomatis yang tidak disadari.'
 meta_title: 'Langganan Digital Bulanan: Mana yang Bisa Diputus?'
 meta_description: 'Cara merapikan langganan digital bulanan: jenis langganan, cara mendata, memilih yang diputus, berbagi dengan aman, dan mencegah perpanjangan otomatis.'
-published_at: '2027-04-11T08:00:00+07:00'
+published_at: '2026-12-11T08:18:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

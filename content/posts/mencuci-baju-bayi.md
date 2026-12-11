@@ -4,7 +4,7 @@ slug: 'mencuci-baju-bayi'
 excerpt: 'Mencuci baju bayi cukup dengan sabun lembut tanpa pewangi kuat, bilasan bersih, dan jemuran di tempat terang. Pisahkan dari cucian sangat kotor, dan tangani noda susu serta pup dengan air dingin.'
 meta_title: 'Mencuci Baju Bayi: Sabun, Pemisahan, dan Menjemur'
 meta_description: 'Cara mencuci baju bayi: perlu dipisah atau tidak, memilih sabun yang lembut, menangani noda susu dan pup, cara menjemur, dan perlu tidaknya disetrika.'
-published_at: '2027-04-02T08:00:00+07:00'
+published_at: '2026-12-11T07:51:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
   - 'laundry-bag-kantong-cucian-kotor'

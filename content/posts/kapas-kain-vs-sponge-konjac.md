@@ -4,7 +4,7 @@ slug: 'kapas-kain-vs-sponge-konjac'
 excerpt: 'Kapas kain cocok untuk toner, micellar water, dan menghapus riasan, sedangkan sponge konjac dipakai dengan air untuk mencuci wajah. Kapas kain lebih awet; konjac perlu diganti lebih sering.'
 meta_title: 'Kapas Kain vs Sponge Konjac untuk Membersihkan Wajah'
 meta_description: 'Perbandingan kapas kain vs sponge konjac: cara kerja, keawetan, perawatan, dan siapa yang cocok memakai masing-masing untuk rutinitas membersihkan wajah.'
-published_at: '2027-03-28T08:00:00+07:00'
+published_at: '2026-12-11T07:35:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'reusable-exfoliating-pads-reusable-cotton-pads-2-side-kapas-kain-guna-ulang'

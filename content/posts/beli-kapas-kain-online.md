@@ -4,7 +4,7 @@ slug: 'beli-kapas-kain-online'
 excerpt: 'Sebelum beli kapas kain online, cek bahan, diameter, jumlah lapisan, dan jahitan tepi di spesifikasi, baca ulasan yang menyebut pemakaian setelah dicuci, lalu periksa paket begitu diterima.'
 meta_title: 'Beli Kapas Kain Online: Cara Membaca Ulasan dan Spesifikasi'
 meta_description: 'Panduan beli kapas kain online: spesifikasi yang perlu dicek, cara membaca ulasan dengan kritis, tanda foto menyesatkan, bertanya ke penjual, dan cek paket.'
-published_at: '2027-04-11T08:00:00+07:00'
+published_at: '2026-12-11T08:17:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-sedarikini'

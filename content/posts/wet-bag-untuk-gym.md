@@ -4,7 +4,7 @@ slug: 'wet-bag-untuk-gym'
 excerpt: 'Wet bag untuk gym menampung baju keringat, handuk, dan baju renang agar isi tas olahraga tetap kering. Pakai satu sekat untuk barang bersih dan satu untuk barang kotor.'
 meta_title: 'Wet Bag untuk Gym: Baju Keringat dan Handuk'
 meta_description: 'Cara memakai wet bag untuk gym: barang yang dimasukkan, memisahkan baju bersih dan kotor, mencegah bau di tas olahraga, ukuran, dan cara mencuci wet bag.'
-published_at: '2027-04-06T08:00:00+07:00'
+published_at: '2026-12-11T08:04:00+07:00'
 products:
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'
   - 'motif-wet-bag-water-resistant-tas-clodi-tas-menstrual-pads'

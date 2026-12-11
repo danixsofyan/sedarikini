@@ -4,7 +4,7 @@ slug: 'lubang-resapan-biopori'
 excerpt: 'Lubang resapan biopori dibuat dengan bor tanah, diberi tabung berlubang di dalamnya, lalu diisi sampah organik. Lubang ini membantu air hujan meresap dan mengubah sisa dapur menjadi kompos.'
 meta_title: 'Lubang Resapan Biopori: Cara Membuat dan Mengisinya'
 meta_description: 'Cara membuat lubang resapan biopori: alat yang dibutuhkan, lokasi yang tepat, sampah yang boleh dimasukkan, dan kapan kompos di dalamnya bisa dipanen.'
-published_at: '2027-03-30T08:00:00+07:00'
+published_at: '2026-12-11T07:42:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

@@ -4,7 +4,7 @@ slug: 'kantong-cucian-kotor'
 excerpt: 'Kantong cucian kotor membuat memilah baju lebih mudah: siapkan dua sampai tiga kantong untuk putih, berwarna, dan kain berat, lalu letakkan di tempat yang kering dan berventilasi.'
 meta_title: 'Kantong Cucian Kotor: Cara Memilah Baju sebelum Dicuci'
 meta_description: 'Cara memakai kantong cucian kotor untuk memilah baju sejak awal: jumlah kantong, memisahkan warna dan bahan, tempat meletakkan, dan cara mencuci kantongnya.'
-published_at: '2027-03-29T08:00:00+07:00'
+published_at: '2026-12-11T07:40:00+07:00'
 products:
   - 'laundry-bag-kantong-cucian-kotor'
 faq:

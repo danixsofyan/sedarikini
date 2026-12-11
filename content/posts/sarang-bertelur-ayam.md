@@ -4,7 +4,7 @@ slug: 'sarang-bertelur-ayam'
 excerpt: 'Sarang bertelur ayam yang disukai berupa kotak sekitar 30 × 30 cm, agak gelap, kering, dan beralas jerami atau sekam. Satu sarang cukup untuk tiga sampai empat ayam karena mereka bergantian bertelur.'
 meta_title: 'Sarang Bertelur Ayam: Ukuran dan Alas yang Disukai'
 meta_description: 'Panduan sarang bertelur ayam: ukuran yang nyaman, jumlah sarang per ayam, alas yang disukai, posisi terbaik di kandang, dan cara menjaga sarang tetap bersih.'
-published_at: '2027-04-09T08:00:00+07:00'
+published_at: '2026-12-11T08:13:00+07:00'
 faq:
   - question: 'Berapa ukuran sarang bertelur ayam kampung?'
     answer: 'Patokan yang umum dipakai sekitar 30 × 30 cm dengan tinggi kira-kira 30–35 cm. Untuk ayam bertubuh kecil, sarang sedikit lebih kecil sudah cukup, asalkan ayam bisa masuk dan berbalik dengan leluasa.'

@@ -4,7 +4,7 @@ slug: 'mencuci-pembalut-kain-dengan-mesin-cuci'
 excerpt: 'Pembalut kain boleh dicuci dengan mesin setelah dibilas air dingin sampai airnya hampir jernih. Pakai putaran normal atau lembut, deterjen biasa tanpa pelembut, lalu jemur sampai kering.'
 meta_title: 'Mencuci Pembalut Kain dengan Mesin Cuci: Aturannya'
 meta_description: 'Aturan mencuci pembalut kain dengan mesin cuci: bilas dulu, pengaturan mesin yang aman, boleh dicampur baju lain atau tidak, deterjen, dan cara menjemur.'
-published_at: '2027-04-03T08:00:00+07:00'
+published_at: '2026-12-11T07:53:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'loundry-net-kantong-pencuci-kapas'

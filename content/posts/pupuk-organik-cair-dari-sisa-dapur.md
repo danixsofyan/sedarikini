@@ -4,7 +4,7 @@ slug: 'pupuk-organik-cair-dari-sisa-dapur'
 excerpt: 'Pupuk organik cair dari sisa dapur dibuat dengan memfermentasi sisa sayur dan buah bersama air dan sedikit gula dalam wadah tertutup, lalu disaring dan diencerkan sebelum disiramkan.'
 meta_title: 'Pupuk Organik Cair dari Sisa Dapur: Cara Membuat'
 meta_description: 'Cara membuat pupuk organik cair dari sisa dapur: bahan, wadah, lama fermentasi, takaran pengenceran, dan cara menyiram tanaman dengan POC tanpa merusak akar.'
-published_at: '2027-04-04T08:00:00+07:00'
+published_at: '2026-12-11T07:57:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

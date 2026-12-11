@@ -4,7 +4,7 @@ slug: 'merawat-kain-katun'
 excerpt: 'Merawat kain katun agar tidak menyusut: cuci dengan air dingin atau suam-suam kuku, jangan diperas kuat, jemur di tempat teduh berangin, setrika saat masih sedikit lembap, dan simpan di tempat kering.'
 meta_title: 'Merawat Kain Katun agar Tidak Cepat Menyusut'
 meta_description: 'Cara merawat kain katun agar tidak cepat menyusut: penyebab susut, suhu air yang aman, cara mengeringkan, cara menyetrika, dan cara menyimpan pakaian katun.'
-published_at: '2027-04-05T08:00:00+07:00'
+published_at: '2026-12-11T08:01:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'reusable-kitchen-towl-tisu-dapur-guna-ulang-kain-dapur'

@@ -4,7 +4,7 @@ slug: 'ayam-berhenti-bertelur'
 excerpt: 'Ayam berhenti bertelur biasanya karena sedang mengeram, rontok bulu, kurang pakan bergizi, kandang terlalu panas atau gelap, stres, atau faktor usia. Periksa satu per satu sebelum mengganti pakan.'
 meta_title: 'Ayam Berhenti Bertelur: Penyebab dan Cara Mengatasinya'
 meta_description: 'Penyebab ayam berhenti bertelur: mengeram, rontok bulu, pakan kurang, kandang panas atau gelap, stres, dan tanda kapan perlu bertanya ke dokter hewan.'
-published_at: '2027-04-07T08:00:00+07:00'
+published_at: '2026-12-11T08:07:00+07:00'
 faq:
   - question: 'Berapa lama ayam berhenti bertelur saat rontok bulu?'
     answer: 'Masa rontok bulu bisa berlangsung beberapa minggu sampai beberapa bulan, bergantung pada ayamnya. Selama itu, tubuh ayam memakai protein untuk menumbuhkan bulu baru, sehingga produksi telur berhenti atau sangat berkurang.'

@@ -4,7 +4,7 @@ slug: 'sabun-untuk-mencuci-pembalut-kain'
 excerpt: 'Sabun untuk mencuci pembalut kain sebaiknya lembut, mudah dibilas, dan tanpa pelembut. Sabun batang praktis untuk noda, lerak cocok untuk yang ingin bahan nabati, dan sabun cair mudah ditakar.'
 meta_title: 'Sabun untuk Mencuci Pembalut Kain: Lerak, Batang, atau Cair?'
 meta_description: 'Panduan sabun untuk mencuci pembalut kain: ciri sabun yang cocok, cara memakai lerak dan sabun batang, kandungan yang sebaiknya dihindari, dan takarannya.'
-published_at: '2027-04-09T08:00:00+07:00'
+published_at: '2026-12-11T08:11:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

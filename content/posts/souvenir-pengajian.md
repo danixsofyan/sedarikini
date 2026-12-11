@@ -4,7 +4,7 @@ slug: 'souvenir-pengajian'
 excerpt: 'Souvenir pengajian yang berguna adalah barang yang dipakai lagi setelah acara, seperti mukena travel, sajadah lipat, atau totebag. Tentukan anggaran per tamu, kemasan, dan waktu pesan sejak awal.'
 meta_title: 'Souvenir Pengajian dan Syukuran | Sedarikini'
 meta_description: 'Ide souvenir pengajian dan syukuran yang berguna: mukena travel, sajadah lipat, cara menghitung anggaran per tamu, cara mengemas, dan kapan sebaiknya memesan.'
-published_at: '2027-04-05T08:00:00+07:00'
+published_at: '2026-12-11T08:00:00+07:00'
 products:
   - 'hampers-mukena-mini-travel-dan-upcycle-sajadah-lipat-sedarikini-x-shalihara'
   - 'upcycle-sejadah-lipat'

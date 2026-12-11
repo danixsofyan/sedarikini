@@ -4,7 +4,7 @@ slug: 'baju-bekas-mau-dikemanakan'
 excerpt: 'Baju bekas sebaiknya dipilah dulu: yang masih bagus didonasikan atau dijual, yang rusak ringan diperbaiki, dan yang sudah usang dijadikan lap atau disalurkan ke tempat yang menerima tekstil.'
 meta_title: 'Baju Bekas Mau Dikemanakan? Donasi, Jual, atau Daur Ulang'
 meta_description: 'Baju bekas mau dikemanakan? Cara memilah, syarat baju layak donasi, tempat menjual, ke mana menyalurkan baju rusak, dan cara mengurangi pembelian baju baru.'
-published_at: '2027-04-08T08:00:00+07:00'
+published_at: '2026-12-11T08:10:00+07:00'
 products:
   - 'upcycle-totebag-totebag-tas-kain'
 faq:

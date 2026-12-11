@@ -4,7 +4,7 @@ slug: 'menambal-baju-sobek'
 excerpt: 'Menambal baju sobek cukup dengan jarum, benang sewarna, gunting, dan kain tambalan. Sobekan kecil dijahit ulang, kancing dipasang dengan benang rangkap, dan lutut celana ditambal dari dalam.'
 meta_title: 'Menambal Baju Sobek dan Memasang Kancing Lepas Sendiri'
 meta_description: 'Cara menambal baju sobek dan memasang kancing sendiri: alat jahit dasar, menjahit sobekan kecil, menambal lutut celana, dan kapan sebaiknya ke penjahit.'
-published_at: '2027-03-31T08:00:00+07:00'
+published_at: '2026-12-11T07:44:00+07:00'
 products:
   - 'upcycle-totebag-totebag-tas-kain'
 faq:

@@ -4,7 +4,7 @@ slug: 'uang-jajan-anak'
 excerpt: 'Besar uang jajan anak sebaiknya dihitung dari kebutuhan nyata, bukan angka orang lain. Mulailah dengan jumlah kecil, tentukan apa saja yang ditanggung, lalu ajari anak mencatat dan menyisihkan.'
 meta_title: 'Uang Jajan Anak: Berapa dan Cara Mengajarkannya'
 meta_description: 'Panduan uang jajan anak: kapan mulai, cara menghitung jumlah yang wajar, pilihan harian atau mingguan, mengajarkan mencatat, dan bila uang habis lebih cepat.'
-published_at: '2027-03-31T08:00:00+07:00'
+published_at: '2026-12-11T07:45:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:
