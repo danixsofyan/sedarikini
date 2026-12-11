@@ -37,7 +37,7 @@ Stek adalah cara paling mudah dan paling umum. Kamu bisa meminta sulur dari teta
 4. **Benamkan dua sampai tiga ruas** secara miring, lalu padatkan tanah di sekitarnya.
 5. **Siram secukupnya** dan beri sedikit naungan selama beberapa hari pertama bila cuaca sangat terik.
 
-Bila memakai ubi dari pasar, letakkan ubi setengah terendam di gelas air sampai keluar tunas. Tunas yang sudah panjang bisa dipotong dan ditanam seperti stek biasa. Cara serupa juga dipakai untuk [menanam daun bawang dari sisa dapur](/blog/menanam-daun-bawang-dari-sisa-dapur).
+Bila memakai ubi dari pasar, letakkan ubi setengah terendam di gelas air sampai keluar tunas. Tunas yang sudah panjang bisa dipotong dan ditanam seperti stek biasa.
 
 ## Berapa luas lahan untuk menanam ubi jalar?
 

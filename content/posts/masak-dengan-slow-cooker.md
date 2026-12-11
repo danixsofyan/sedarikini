@@ -87,6 +87,6 @@ _Slow cooker_ cocok untuk memasak sekali dalam porsi besar. Supaya aman dan tida
 4. **Beri tanggal** pada wadah yang masuk _freezer_.
 5. **Panaskan secukupnya** sesuai porsi yang akan dimakan, jangan memanaskan ulang seluruh masakan berkali-kali.
 
-Cara membekukan lauk dengan rapi ada di [membekukan makanan](/blog/membekukan-makanan), dan perencanaan menu mingguan ada di [_meal prep_ mingguan](/blog/meal-prep-mingguan).
+Cara membekukan lauk dengan rapi ada di [membekukan makanan](/blog/membekukan-makanan).
 
 [Penutup mangkuk kain Sedarikini](/products/reusable-wrapping-reusable-bowl-cover-tutup-mangkok) tersedia dalam diameter 13, 18, dan 22 cm, dengan bahan katun (Rp29.000) atau antiair (Rp35.000). Cek produknya di halaman produk bila kamu ingin menyimpan sisa masakan tanpa plastik.

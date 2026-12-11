@@ -54,7 +54,7 @@ Bila haid datang sangat dini, belum datang padahal tanda pubertas lain sudah lam
 | Wadah tertutup atau _wet bag_ | Menyimpan pembalut kain bekas sebelum dicuci |
 | Kalender atau buku catatan    | Mencatat tanggal haid                        |
 
-Tunjukkan di mana semua barang ini disimpan supaya anak bisa mengambilnya sendiri tanpa harus bertanya. Ajarkan juga bahwa noda darah lebih mudah hilang bila segera dibilas dengan air dingin. Caranya ada di [noda darah di pembalut kain](/blog/noda-darah-di-pembalut-kain).
+Tunjukkan di mana semua barang ini disimpan supaya anak bisa mengambilnya sendiri tanpa harus bertanya. Ajarkan juga bahwa noda darah lebih mudah hilang bila segera dibilas dengan air dingin.
 
 ## Apa yang disiapkan di tas sekolah untuk haid pertama?
 
