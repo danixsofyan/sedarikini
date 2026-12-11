@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.12.0] - 2026-12-11
+
+### Added
+
+- 50 blog articles from the 500-article plan (numbers 276–325, 333 in total): switching to and machine-washing cloth pads, washing them in a boarding house and choosing a soap, disposable pad waste, cotton pads (round or square, white or coloured, reject grade, starter packs, buying online, lifespan, vs. konjac sponges and makeup remover cloths), wet bags for the gym, swimwear and travel, baby laundry and cloth wipes, natural cleaning (tap scale, greasy stoves, fridges, blocked sinks, air fresheners), composting (maggots, EM4, liquid fertiliser, biopori, Takakura vs. biopori), keeping chickens (husk bedding, chicks, nests, when hens start and stop laying), upcycling and mending clothes, and household money (cooking vs. buying, unit prices, online shopping, subscriptions, children's pocket money). Covers follow once the photos are uploaded.
+
 ## [0.11.0] - 2026-12-11
 
 ### Added
@@ -316,7 +322,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.11.0...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.12.0...HEAD
+[0.12.0]: https://github.com/danixsofyan/sedarikini/compare/v0.11.0...v0.12.0
 [0.11.0]: https://github.com/danixsofyan/sedarikini/compare/v0.10.0...v0.11.0
 [0.10.0]: https://github.com/danixsofyan/sedarikini/compare/v0.9.0...v0.10.0
 [0.9.0]: https://github.com/danixsofyan/sedarikini/compare/v0.8.1...v0.9.0
