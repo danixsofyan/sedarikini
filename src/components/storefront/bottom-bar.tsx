@@ -8,7 +8,7 @@ import { BOTTOM_BAR, CheckoutLink } from './ui'
 export function BottomBar({ lines, onOpenCart }: { lines: CartLine[]; onOpenCart: () => void }) {
   const count = cartCount(lines)
   return (
-    <div className={BOTTOM_BAR}>
+    <div className={`${BOTTOM_BAR} bottom-16`}>
       <div className="flex items-center gap-3">
         <button
           type="button"

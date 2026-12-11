@@ -5,6 +5,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { SocialLinks } from '@/components/site/social-links'
 import { Storefront } from '@/components/storefront/storefront'
+import { TabBar } from '@/components/storefront/tab-bar'
 import { mediaUrl } from '@/lib/media-url'
 import { listStorefront } from '@/server/services/catalog.service'
 import { getPublicHome, getPublicSettings } from '@/server/services/settings.service'
@@ -92,9 +93,10 @@ export default async function ProductsPage() {
       />
       <FreeShippingBanner rules={settings} />
       <Storefront rows={rows.map((row) => ({ ...row, createdAt: row.createdAt.toISOString() }))} />
-      <footer className="border-t border-neutral-200 px-4 pt-6 pb-28 text-neutral-700">
+      <footer className="border-t border-neutral-200 px-4 pt-6 pb-44 text-neutral-700">
         <SocialLinks className="justify-center" />
       </footer>
+      <TabBar />
     </>
   )
 }

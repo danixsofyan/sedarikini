@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowLeft, Loader2 } from 'lucide-react'
+import { ArrowLeft, Loader2, ShoppingBag } from 'lucide-react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useCallback } from 'react'
@@ -12,6 +12,7 @@ import { SignInGate, SignedIn, useBuyer, type Buyer } from './google-sign-in'
 import { Steps } from './checkout-ui'
 import { BOTTOM_BAR, CTA } from './ui'
 import { StoreHeader } from './store-header'
+import { TabBar } from './tab-bar'
 import { useCheckout } from './use-checkout'
 
 const BACK =
@@ -24,14 +25,23 @@ const confirmLeave = (state: CheckoutState) =>
 
 function EmptyCart() {
   return (
-    <div className="p-6 text-center">
-      <p className="text-sm text-neutral-600">Keranjang masih kosong.</p>
+    <div className="flex flex-col items-center px-6 pt-16 pb-24 text-center">
+      <span className="relative flex size-24 items-center justify-center rounded-full bg-[var(--sf-fg)]/30">
+        <span
+          className="absolute -top-1 -right-2 size-6 rounded-full border-4 border-[var(--sf-fg)]/60"
+          aria-hidden
+        />
+        <ShoppingBag className="size-10 text-[var(--sf-primary)]" aria-hidden />
+      </span>
+      <p className="mt-5 text-base font-semibold text-neutral-800">Keranjang masih kosong</p>
+      <p className="mt-1 text-sm text-neutral-600">Yuk, pilih produk reusable untuk rumahmu.</p>
       <Link
         href="/products"
         className="mt-4 inline-flex h-11 items-center rounded-xl bg-[var(--sf-primary)] px-5 text-sm font-semibold text-[var(--sf-fg)]"
       >
         Pilih produk
       </Link>
+      <TabBar />
     </div>
   )
 }
@@ -62,7 +72,7 @@ function BackButton({ state }: { state: CheckoutState }) {
 
 function CheckoutBar({ state, total }: { state: CheckoutState; total: number }) {
   return (
-    <div className={BOTTOM_BAR}>
+    <div className={`${BOTTOM_BAR} bottom-0`}>
       <div className="flex items-center gap-3">
         <BackButton state={state} />
         <div className="min-w-0">
