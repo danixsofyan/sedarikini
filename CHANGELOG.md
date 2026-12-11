@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.13.0] - 2026-12-11
+
+### Added
+
+- `POST /api/v1/posts/import` imports the articles in `content/posts` into the database from inside the deployment, guarded by `CRON_SECRET`, and refreshes the blog cache. Articles can go live without GitHub Actions; `?dry_run=1` checks and rolls back. The cron and cache routes share one bearer check.
+- 50 blog articles from the 500-article plan (numbers 326–375, 383 in total): cloth pads (stiff pads, loose snaps, storing, patterned or plain, cotton vs. bamboo, vs. tampons, exercise during periods), cotton pads for babies and what to do with old ones, cloth toilet tissue, face towels and handkerchiefs, wet bags (school, leaks, smells, vs. zip bags), washing sheets, mukena and hijabs, kitchen pests and burnt pans, eggs (storing, lime water, kampung vs. negeri), keeping ducks and flock size, waste (kitchen plastic, organic bins, TPS/TPST/TPA, mall drop boxes, cotton pad waste), low-waste events and souvenirs, umrah gifts, baby costs and second-hand baby goods, minimalist skincare, and household money (monthly shopping, young couples, side income, selling online, drinking water). Covers follow once the photos are uploaded.
+
 ## [0.12.0] - 2026-12-11
 
 ### Added
@@ -322,7 +329,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Docker image published to GHCR on `v*` tags, and `SECURITY.md`.
 - Unit tests for encryption, masking, Markdown sanitizing, Midtrans signatures, Shopee signing, and validators.
 
-[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.12.0...HEAD
+[Unreleased]: https://github.com/danixsofyan/sedarikini/compare/v0.13.0...HEAD
+[0.13.0]: https://github.com/danixsofyan/sedarikini/compare/v0.12.0...v0.13.0
 [0.12.0]: https://github.com/danixsofyan/sedarikini/compare/v0.11.0...v0.12.0
 [0.11.0]: https://github.com/danixsofyan/sedarikini/compare/v0.10.0...v0.11.0
 [0.10.0]: https://github.com/danixsofyan/sedarikini/compare/v0.9.0...v0.10.0
