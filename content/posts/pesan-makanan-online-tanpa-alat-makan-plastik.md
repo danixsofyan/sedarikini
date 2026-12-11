@@ -84,6 +84,8 @@ Pesan antar sangat membantu saat lelah, sakit, atau sibuk. Namun, bila menu yang
 - kamu bisa memasak dalam jumlah besar lalu menyimpannya untuk beberapa hari;
 - ongkos kirim dan biaya layanan mulai terasa besar dalam catatan pengeluaran.
 
+Jalan tengahnya juga ada: masak lauk dalam jumlah besar di akhir pekan, lalu pesan antar hanya untuk menu yang sulit dibuat sendiri. Dengan begitu, pesan antar tetap menjadi hiburan sesekali, bukan kebiasaan harian yang menghasilkan sampah kemasan setiap hari.
+
 Perbandingan biaya dan waktunya dibahas di [masak sendiri vs beli makan](/blog/masak-sendiri-vs-beli-makan).
 
 Supaya alat makan sendiri selalu siap saat makan di kantor atau di jalan, simpan dalam [_pouch_ alat makan](/products/cutlery-pouch) dari Sedarikini. Cek produknya di halaman produk.
