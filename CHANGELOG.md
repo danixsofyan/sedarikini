@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.21.0] - 2026-12-11
+
+### Changed
+
+- The "Pesanan saya" page opens with the green brand header and shows orders, the sign-in prompt, the empty state and order tracking as cards with icons and coloured status badges.
+- The checkout sign-in screen and the orders page share one brand header component.
+
 ## [0.20.0] - 2026-12-11
 
 ### Added
