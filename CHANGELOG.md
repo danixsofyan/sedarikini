@@ -4,6 +4,16 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.21.1] - 2026-12-11
+
+### Fixed
+
+- Admin pages no longer keep loading until the 300-second function timeout: idle database connections close before the function is suspended, so no query waits on a dropped connection.
+
+### Changed
+
+- Functions run in Singapore (sin1), next to the database, instead of Seoul.
+
 ## [0.21.0] - 2026-12-11
 
 ### Changed
