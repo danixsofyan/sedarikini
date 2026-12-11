@@ -4,7 +4,7 @@ slug: 'kantong-jaring-untuk-buah'
 excerpt: 'Kantong jaring untuk buah cocok untuk bawang, jeruk, mangga mentah, dan umbi yang butuh udara. Gantung di tempat sejuk, kering, dan tidak terkena matahari langsung supaya lebih awet.'
 meta_title: 'Kantong Jaring untuk Buah: Simpan Bawang, Mangga, dan Jeruk'
 meta_description: 'Cara memakai kantong jaring untuk buah dan umbi: yang cocok disimpan, pentingnya sirkulasi udara, tempat menggantung, lama bawang awet, dan cara mencucinya.'
-published_at: '2027-05-05T08:00:00+07:00'
+published_at: '2026-12-11T09:30:00+07:00'
 products:
   - 'reusable-cotton-mesh-product-tas-jaring-kantong-ramah-lingkungan-pengganti-sekal'
   - 'reuseable-cotton-mesh-produce-bag-tas-jaring-pengganti-plastik-sekali-pakai'

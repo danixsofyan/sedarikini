@@ -4,7 +4,7 @@ slug: 'jadwal-setor-sampah-terpilah'
 excerpt: 'Jadwal setor sampah terpilah yang mudah dijalankan membagi sampah menjadi setoran mingguan dan bulanan, menunjuk satu penanggung jawab per jenis, dan mencatat hasilnya di satu lembar sederhana.'
 meta_title: 'Jadwal Setor Sampah Terpilah: Rutinitas Mingguan Keluarga'
 meta_description: 'Cara menyusun jadwal setor sampah terpilah: setoran mingguan dan bulanan, pembagian tugas keluarga, mencatat setoran, dan rencana saat bank sampah tutup.'
-published_at: '2027-04-30T08:00:00+07:00'
+published_at: '2026-12-11T09:16:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

@@ -4,7 +4,7 @@ slug: 'wadah-skincare-kosong'
 excerpt: 'Wadah skincare kosong sebaiknya dikenali jenisnya dulu: botol kaca dan plastik tebal bisa dipakai ulang atau disetor, sedangkan tube, sachet, dan pump campuran bahan biasanya berakhir sebagai residu.'
 meta_title: 'Wadah Skincare Kosong: Dibuang, Diisi Ulang, atau Disetor?'
 meta_description: 'Panduan wadah skincare kosong: jenis wadah, mana yang bisa dipakai ulang, cara membersihkannya, mana yang bisa disetor ke bank sampah, dan program pengembalian.'
-published_at: '2027-05-02T08:00:00+07:00'
+published_at: '2026-12-11T09:20:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
 faq:

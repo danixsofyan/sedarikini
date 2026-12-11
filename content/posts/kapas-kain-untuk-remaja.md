@@ -4,7 +4,7 @@ slug: 'kapas-kain-untuk-remaja'
 excerpt: 'Kapas kain untuk remaja cocok dikenalkan bersama langkah skincare sederhana. Tunjukkan cara memakainya, ajarkan cara mencucinya, dan beri wadah serta kantong cucinya sendiri.'
 meta_title: 'Kapas Kain untuk Remaja yang Baru Pakai Skincare'
 meta_description: 'Cara mengenalkan kapas kain untuk remaja: langkah skincare yang cocok, cara pakai, cara mencuci, jumlah yang perlu dibelikan, dan membangun kebiasaannya.'
-published_at: '2027-05-15T08:00:00+07:00'
+published_at: '2026-12-11T09:59:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
 faq:

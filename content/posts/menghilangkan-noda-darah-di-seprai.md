@@ -4,7 +4,7 @@ slug: 'menghilangkan-noda-darah-di-seprai'
 excerpt: 'Menghilangkan noda darah di seprai dan celana harus dengan air dingin, bukan air panas. Bilas dari balik kain, kucek dengan sabun, dan rendam lebih lama untuk noda yang sudah kering.'
 meta_title: 'Menghilangkan Noda Darah di Seprai dan Celana'
 meta_description: 'Cara menghilangkan noda darah di seprai dan celana: mengapa air panas dihindari, noda basah dan kering, bahan rumah yang membantu, dan mencegah noda saat haid.'
-published_at: '2027-05-15T08:00:00+07:00'
+published_at: '2026-12-11T10:00:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'sabun-batang-lerak-sabun-cuci-alami'

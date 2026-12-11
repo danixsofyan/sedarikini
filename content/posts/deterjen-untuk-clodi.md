@@ -4,7 +4,7 @@ slug: 'deterjen-untuk-clodi'
 excerpt: 'Deterjen untuk clodi sebaiknya tanpa pelembut dan pemutih, beraroma ringan, dan dipakai sesuai takaran. Pelembut melapisi serat sehingga clodi kurang menyerap dan mudah bocor.'
 meta_title: 'Deterjen untuk Clodi: Kandungan yang Perlu Dihindari'
 meta_description: 'Memilih deterjen untuk clodi: kandungan yang dihindari seperti pelembut dan pemutih, takaran yang tepat, mencuci dengan air sadah, dan memakai sabun lerak.'
-published_at: '2027-05-13T08:00:00+07:00'
+published_at: '2026-12-11T09:53:00+07:00'
 products:
   - 'clodi-popok-kain-reusable-premium-ramah-lingkungan-ekonomis'
   - 'sabun-batang-lerak-sabun-cuci-alami'

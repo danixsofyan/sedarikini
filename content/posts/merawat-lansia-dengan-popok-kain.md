@@ -4,7 +4,7 @@ slug: 'merawat-lansia-dengan-popok-kain'
 excerpt: 'Merawat lansia dengan popok kain lebih ringan bila ada rutinitas: jadwal ganti yang tetap, kulit dibersihkan dan dikeringkan, popok kotor disimpan tertutup, dan cucian dikerjakan sekali sehari.'
 meta_title: 'Merawat Lansia dengan Popok Kain: Rutinitas Harian'
 meta_description: 'Rutinitas merawat lansia dengan popok kain: jadwal mengganti, menjaga kulit, menyimpan popok kotor, mencuci efisien, dan berbagi tugas dalam keluarga.'
-published_at: '2027-05-05T08:00:00+07:00'
+published_at: '2026-12-11T09:29:00+07:00'
 products:
   - 'popok-dewasa-lansia-cuci-ulang-clodi-dewasa-reusable-sedarikini'
   - 'laundry-bag-kantong-cucian-kotor'

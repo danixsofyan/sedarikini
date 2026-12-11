@@ -4,7 +4,7 @@ slug: 'membeli-gorengan-dengan-wadah-sendiri'
 excerpt: 'Membeli gorengan dengan wadah sendiri cukup dengan kotak bertutup yang dialasi kain, diserahkan ke penjual sebelum memesan, lalu dibiarkan sedikit terbuka agar gorengan tetap renyah.'
 meta_title: 'Membeli Gorengan dengan Wadah Sendiri: Cara Praktisnya'
 meta_description: 'Cara membeli gorengan dengan wadah sendiri: wadah yang cocok, meminta penjual memakainya, menjaga gorengan tetap renyah, jajanan berkuah, dan membawa wadah.'
-published_at: '2027-05-13T08:00:00+07:00'
+published_at: '2026-12-11T09:54:00+07:00'
 products:
   - 'reusable-tissue-sapu-tangan'
   - 'cutlery-pouch'

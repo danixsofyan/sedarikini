@@ -4,7 +4,7 @@ slug: 'minyak-jelantah'
 excerpt: 'Minyak jelantah sebaiknya tidak dibuang ke saluran air. Dinginkan, saring, simpan di botol atau jeriken bertutup, lalu setor ke bank sampah atau pengepul yang menerima jelantah.'
 meta_title: 'Minyak Jelantah: Cara Menyimpan dan Menyetorkannya'
 meta_description: 'Minyak jelantah jangan dibuang ke saluran air. Cara menyaring dan menyimpannya, ke mana bisa disetor, soal harga setor, dan cara mengurangi jelantah di dapur.'
-published_at: '2027-05-12T08:00:00+07:00'
+published_at: '2026-12-11T09:50:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

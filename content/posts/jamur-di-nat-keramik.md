@@ -4,7 +4,7 @@ slug: 'jamur-di-nat-keramik'
 excerpt: 'Jamur di nat keramik bisa dibersihkan dengan pasta soda kue dan sikat kecil, cuka encer, atau pemutih encer. Kuncinya, keringkan kamar mandi setelah dipakai supaya jamur tidak kembali.'
 meta_title: 'Jamur di Nat Keramik Kamar Mandi: Cara Membersihkannya'
 meta_description: 'Cara membersihkan jamur di nat keramik kamar mandi: penyebab, bahan pembersih yang aman, alat, mencegah jamur kembali, dan kapan nat perlu diganti.'
-published_at: '2027-05-02T08:00:00+07:00'
+published_at: '2026-12-11T09:22:00+07:00'
 products:
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'
 faq:

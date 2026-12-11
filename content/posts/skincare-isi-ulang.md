@@ -4,7 +4,7 @@ slug: 'skincare-isi-ulang'
 excerpt: 'Skincare isi ulang berarti membeli produk perawatan dalam kemasan isi ulang atau di toko curah, lalu memakai wadah lama. Kemasan berkurang, tetapi wadah harus bersih dan asal produk jelas.'
 meta_title: 'Skincare Isi Ulang: Cara Kerja dan Untung Ruginya'
 meta_description: 'Apa itu skincare isi ulang: cara membeli isi ulang, kelebihan dibanding kemasan baru, risiko kebersihan dan keaslian produk, dan cara memulainya.'
-published_at: '2027-05-04T08:00:00+07:00'
+published_at: '2026-12-11T09:26:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
 faq:

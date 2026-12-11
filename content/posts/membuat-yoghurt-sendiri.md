@@ -4,7 +4,7 @@ slug: 'membuat-yoghurt-sendiri'
 excerpt: 'Membuat yoghurt sendiri hanya butuh susu dan sedikit yoghurt tawar sebagai biang. Panaskan susu, dinginkan sampai hangat, campur biang, lalu diamkan di tempat hangat beberapa jam.'
 meta_title: 'Membuat Yoghurt Sendiri di Rumah tanpa Cup Plastik'
 meta_description: 'Cara membuat yoghurt sendiri di rumah dari susu dan biang yoghurt tawar: bahan, langkah, lama fermentasi, cara menyimpan, dan cara menghitung hematnya.'
-published_at: '2027-05-07T08:00:00+07:00'
+published_at: '2026-12-11T09:37:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

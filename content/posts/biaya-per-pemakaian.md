@@ -4,7 +4,7 @@ slug: 'biaya-per-pemakaian'
 excerpt: 'Biaya per pemakaian adalah harga barang dibagi berapa kali barang itu benar-benar dipakai. Hitungan ini membantu melihat barang murah yang ternyata mahal dan barang mahal yang justru hemat.'
 meta_title: 'Biaya per Pemakaian: Barang Murah yang Ujungnya Mahal'
 meta_description: 'Cara menghitung biaya per pemakaian: rumus, contoh barang murah yang mahal, cara memakai hitungan ini sebelum membeli, dan kapan barang murah tetap tepat.'
-published_at: '2027-04-29T08:00:00+07:00'
+published_at: '2026-12-11T09:12:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'

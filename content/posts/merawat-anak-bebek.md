@@ -4,7 +4,7 @@ slug: 'merawat-anak-bebek'
 excerpt: 'Merawat anak bebek minggu pertama berarti menjaganya tetap hangat dan kering, memberi pakan anak unggas yang dibasahi, dan menyediakan air minum dangkal. Kolam belum perlu di minggu pertama.'
 meta_title: 'Merawat Anak Bebek Minggu Pertama | Sedarikini'
 meta_description: 'Cara merawat anak bebek minggu pertama: penghangat, pakan awal, air minum yang aman, kapan boleh berenang, dan cara mengeringkan anak bebek yang basah.'
-published_at: '2027-04-29T08:00:00+07:00'
+published_at: '2026-12-11T09:13:00+07:00'
 faq:
   - question: 'Berapa lama anak bebek butuh lampu penghangat?'
     answer: 'Umumnya beberapa minggu sampai bulunya mulai berganti dari bulu kapas ke bulu dewasa. Kurangi panasnya bertahap dan perhatikan perilakunya: anak bebek yang menyebar dan aktif berarti suhunya sudah pas.'

@@ -4,7 +4,7 @@ slug: 'jajan-bawa-wadah-sendiri'
 excerpt: 'Jajan bawa wadah sendiri paling lancar bila wadah sudah terbuka di tangan sebelum memesan, permintaan disampaikan singkat dan ramah, dan kamu mulai dari penjual langganan.'
 meta_title: 'Jajan Bawa Wadah Sendiri: Cara Meminta Penjual Mau'
 meta_description: 'Cara jajan bawa wadah sendiri: wadah yang praktis dibawa, kalimat meminta ke penjual, menghadapi penjual ragu, jajanan untuk memulai, dan menjaga wadah siap.'
-published_at: '2027-05-01T08:00:00+07:00'
+published_at: '2026-12-11T09:19:00+07:00'
 products:
   - 'cutlery-pouch'
   - 'reusable-tissue-sapu-tangan'

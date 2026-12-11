@@ -4,7 +4,7 @@ slug: 'menghemat-biaya-transportasi'
 excerpt: 'Menghemat biaya transportasi dimulai dari mencatat semua ongkos perjalanan sebulan, lalu menggabungkan perjalanan, memakai transportasi umum bila lebih murah, dan merawat kendaraan.'
 meta_title: 'Menghemat Biaya Transportasi Harian Keluarga | Sedarikini'
 meta_description: 'Cara menghemat biaya transportasi keluarga: menghitung ongkos sebulan, kapan naik transportasi umum, menggabungkan perjalanan, dan merawat kendaraan.'
-published_at: '2027-05-06T08:00:00+07:00'
+published_at: '2026-12-11T09:33:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

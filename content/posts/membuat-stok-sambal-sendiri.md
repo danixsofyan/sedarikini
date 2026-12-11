@@ -4,7 +4,7 @@ slug: 'membuat-stok-sambal-sendiri'
 excerpt: 'Membuat stok sambal sendiri paling awet dengan sambal yang dimasak matang, disimpan di toples kaca steril, diambil dengan sendok kering, dan disimpan di kulkas.'
 meta_title: 'Membuat Stok Sambal Sendiri dan Menyimpannya di Toples'
 meta_description: 'Cara membuat stok sambal sendiri: sambal yang tahan disimpan, cara mensterilkan toples kaca, lama simpan di kulkas, mencegah jamur, dan menghitung hematnya.'
-published_at: '2027-05-09T08:00:00+07:00'
+published_at: '2026-12-11T09:43:00+07:00'
 products:
   - 'reusable-wrapping-reusable-bowl-cover-tutup-mangkok'
 faq:

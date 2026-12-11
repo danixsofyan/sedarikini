@@ -4,7 +4,7 @@ slug: 'kapas-kain-dicuci-bersama-baju'
 excerpt: 'Kapas kain boleh dicuci bersama baju lain asalkan dimasukkan ke kantong cuci, tidak dicampur dengan baju yang luntur atau berbulu, dan dicuci tanpa pemutih serta pelembut.'
 meta_title: 'Boleh Mencuci Kapas Kain Bersama Baju Lain?'
 meta_description: 'Kapas kain boleh dicuci bersama baju lain, dengan syarat. Kenali risikonya, cara mencegah kapas tersangkut, baju yang tak boleh dicampur, dan deterjennya.'
-published_at: '2027-05-11T08:00:00+07:00'
+published_at: '2026-12-11T09:47:00+07:00'
 products:
   - 'loundry-net-kantong-pencuci-kapas'
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'

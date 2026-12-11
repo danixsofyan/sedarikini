@@ -4,7 +4,7 @@ slug: 'menghabiskan-stok-skincare'
 excerpt: 'Menghabiskan stok skincare dimulai dari mendata semua produk, mendahulukan yang sudah dibuka dan paling dekat kedaluwarsa, lalu menunda belanja sampai satu jenis produk benar-benar habis.'
 meta_title: 'Menghabiskan Stok Skincare sebelum Beli Baru | Sedarikini'
 meta_description: 'Cara menghabiskan stok skincare: mendata produk di rumah, urutan pemakaian, cek tanggal kedaluwarsa dan PAO, memakai produk kurang cocok, dan menahan belanja.'
-published_at: '2027-04-30T08:00:00+07:00'
+published_at: '2026-12-11T09:14:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
 faq:

@@ -4,7 +4,7 @@ slug: 'kotoran-ayam-untuk-pupuk'
 excerpt: 'Kotoran ayam untuk pupuk harus dikomposkan dulu bersama bahan cokelat seperti sekam atau daun kering sampai gelap, remah, dan berbau tanah. Kotoran segar bisa membakar akar dan membawa kuman.'
 meta_title: 'Kotoran Ayam untuk Pupuk: Cara Mengolah sebelum Dipakai'
 meta_description: 'Cara mengolah kotoran ayam untuk pupuk: alasan tidak dipakai segar, cara mengomposkan, tanda kompos matang, takaran untuk bedeng, dan cara menyimpannya.'
-published_at: '2027-05-06T08:00:00+07:00'
+published_at: '2026-12-11T09:34:00+07:00'
 products:
   - 'tabung-resapan-biopori-komposter-biopori-pipa-biopori'
 faq:

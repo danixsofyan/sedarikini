@@ -4,7 +4,7 @@ slug: 'membersihkan-kandang-ayam'
 excerpt: 'Membersihkan kandang ayam paling mudah dengan jadwal bertingkat: tempat minum setiap hari, kotoran di bawah tenggeran beberapa kali seminggu, dan pembersihan total secara berkala.'
 meta_title: 'Membersihkan Kandang Ayam: Jadwal dan Alatnya'
 meta_description: 'Cara membersihkan kandang ayam di rumah: jadwal harian sampai berkala, alatnya, membersihkan tempat pakan dan minum, mengganti alas, dan kebersihan diri.'
-published_at: '2027-05-10T08:00:00+07:00'
+published_at: '2026-12-11T09:45:00+07:00'
 faq:
   - question: 'Seberapa sering kandang ayam harus dibersihkan?'
     answer: 'Tempat minum dibersihkan dan diisi air baru setiap hari. Kotoran di bawah tenggeran diangkat beberapa kali seminggu, alas kandang diganti saat mulai basah atau berbau, dan kandang dibersihkan total secara berkala.'

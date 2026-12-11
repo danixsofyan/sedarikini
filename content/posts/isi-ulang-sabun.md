@@ -4,7 +4,7 @@ slug: 'isi-ulang-sabun'
 excerpt: 'Isi ulang sabun bisa lewat kemasan refill di toko biasa atau toko curah dengan botol sendiri. Hematnya dihitung dari selisih harga per mililiter dibanding botol baru.'
 meta_title: 'Isi Ulang Sabun Cuci dan Sabun Mandi: Hemat Berapa?'
 meta_description: 'Isi ulang sabun cuci dan sabun mandi: tempat membeli, wadah yang dibawa, cara menghitung selisih harga per mililiter, merawat wadah, dan produk yang cocok.'
-published_at: '2027-05-12T08:00:00+07:00'
+published_at: '2026-12-11T09:51:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
 faq:

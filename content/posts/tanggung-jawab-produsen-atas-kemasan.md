@@ -4,7 +4,7 @@ slug: 'tanggung-jawab-produsen-atas-kemasan'
 excerpt: 'Tanggung jawab produsen atas kemasan (EPR) berarti produsen ikut mengurus kemasan produknya setelah dipakai, misalnya lewat program pengembalian, isi ulang, atau kemasan yang mudah didaur ulang.'
 meta_title: 'Tanggung Jawab Produsen atas Kemasan (EPR) | Sedarikini'
 meta_description: 'Apa itu tanggung jawab produsen atas kemasan (EPR), aturannya di Indonesia, contoh program pengembalian kemasan, peran pembeli, dan cara menilai komitmen merek.'
-published_at: '2027-05-14T08:00:00+07:00'
+published_at: '2026-12-11T09:58:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

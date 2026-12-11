@@ -4,7 +4,7 @@ slug: 'pembalut-herbal-vs-pembalut-kain'
 excerpt: 'Pembalut herbal umumnya tetap pembalut sekali pakai yang diberi bahan atau aroma herbal, sedangkan pembalut kain dicuci dan dipakai ulang. Bedanya ada di bahan, biaya, dan sampah.'
 meta_title: 'Pembalut Herbal vs Pembalut Kain: Bedanya Apa?'
 meta_description: 'Pembalut herbal vs pembalut kain: apa itu pembalut herbal, apakah sekali pakai, beda bahannya, hitungan biaya, dan klaim kemasan yang perlu diwaspadai.'
-published_at: '2027-05-08T08:00:00+07:00'
+published_at: '2026-12-11T09:40:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

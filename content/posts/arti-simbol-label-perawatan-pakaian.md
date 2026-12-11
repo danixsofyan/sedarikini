@@ -4,7 +4,7 @@ slug: 'arti-simbol-label-perawatan-pakaian'
 excerpt: 'Arti simbol label perawatan pakaian terbagi dalam lima bentuk: baskom untuk mencuci, segitiga untuk pemutih, persegi untuk pengeringan, setrika untuk menyetrika, dan lingkaran untuk cuci kering.'
 meta_title: 'Arti Simbol Label Perawatan Pakaian'
 meta_description: 'Arti simbol label perawatan pakaian: baskom untuk mencuci, segitiga untuk pemutih, titik pada setrika, persegi untuk pengeringan, dan baju tanpa label.'
-published_at: '2027-05-08T08:00:00+07:00'
+published_at: '2026-12-11T09:39:00+07:00'
 products:
   - 'loundry-net-kantong-pencuci-kapas'
 faq:

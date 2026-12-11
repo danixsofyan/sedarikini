@@ -4,7 +4,7 @@ slug: 'popok-dewasa-cuci-ulang'
 excerpt: 'Memilih popok dewasa cuci ulang untuk lansia dimulai dari mengukur lingkar pinggang dan paha, memperkirakan berapa kali ganti sehari, memilih daya serap, dan menyiapkan perlengkapan cuci.'
 meta_title: 'Popok Dewasa Cuci Ulang untuk Lansia: Cara Memilih'
 meta_description: 'Cara memilih popok dewasa cuci ulang untuk lansia: siapa yang cocok, ukuran yang perlu diukur, jumlah per hari, daya serap, dan perlengkapan cucinya.'
-published_at: '2027-05-01T08:00:00+07:00'
+published_at: '2026-12-11T09:17:00+07:00'
 products:
   - 'popok-dewasa-lansia-cuci-ulang-clodi-dewasa-reusable-sedarikini'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

@@ -4,7 +4,7 @@ slug: 'mengurangi-sampah-kemasan-belanja-online'
 excerpt: 'Mengurangi sampah kemasan belanja online dimulai dari menggabungkan pesanan, menulis catatan agar penjual mengurangi bubble wrap, memakai ulang kardus, dan memilah sisa kemasan.'
 meta_title: 'Mengurangi Sampah Kemasan Belanja Online | Sedarikini'
 meta_description: 'Cara mengurangi sampah kemasan belanja online: kemasan yang sering datang, meminta penjual mengurangi bubble wrap, memakai ulang kardus, dan menyetor sisanya.'
-published_at: '2027-05-10T08:00:00+07:00'
+published_at: '2026-12-11T09:46:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:

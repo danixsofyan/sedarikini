@@ -4,7 +4,7 @@ slug: 'jadwal-bersih-bersih-rumah'
 excerpt: 'Jadwal bersih-bersih rumah untuk ibu bekerja membagi pekerjaan menjadi tugas harian 15–20 menit, satu area per hari kerja, dan tugas bulanan, lalu membaginya dengan seluruh anggota keluarga.'
 meta_title: 'Jadwal Bersih-Bersih Rumah Mingguan untuk Ibu Bekerja'
 meta_description: 'Contoh jadwal bersih-bersih rumah untuk ibu bekerja: tugas harian, mingguan, dan bulanan, membagi tugas dengan keluarga, dan tips agar jadwal tetap realistis.'
-published_at: '2027-05-05T08:00:00+07:00'
+published_at: '2026-12-11T09:31:00+07:00'
 products:
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'
 faq:

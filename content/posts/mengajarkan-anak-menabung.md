@@ -4,7 +4,7 @@ slug: 'mengajarkan-anak-menabung'
 excerpt: 'Mengajarkan anak menabung paling mudah dengan celengan bening, target barang yang ia inginkan, dan contoh nyata dari orang tua. Rekening tabungan bisa dikenalkan saat anak sudah paham angka.'
 meta_title: 'Mengajarkan Anak Menabung dengan Celengan dan Target'
 meta_description: 'Cara mengajarkan anak menabung: usia untuk mulai, memilih celengan, membuat target yang menarik, memberi contoh, dan kapan mengenalkan rekening tabungan.'
-published_at: '2027-05-13T08:00:00+07:00'
+published_at: '2026-12-11T09:55:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

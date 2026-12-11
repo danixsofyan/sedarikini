@@ -4,7 +4,7 @@ slug: 'biaya-sabun-dan-pembersih-rumah'
 excerpt: 'Biaya sabun dan pembersih rumah sebulan dihitung dengan mendaftar semua produk, mencatat berapa lama tiap botol habis, lalu memangkas yang dobel, beralih ke isi ulang, dan memakai bahan dapur.'
 meta_title: 'Biaya Sabun dan Pembersih Rumah Sebulan: Cara Memangkas'
 meta_description: 'Cara menghitung biaya sabun dan pembersih rumah sebulan: daftar produk, rumus per bulan, mana yang bisa isi ulang atau dibuat sendiri, dan hemat yang realistis.'
-published_at: '2027-05-10T08:00:00+07:00'
+published_at: '2026-12-11T09:44:00+07:00'
 products:
   - 'sabun-batang-lerak-sabun-cuci-alami'
   - 'natural-soap-bar-sabun-batang-alami-sabun-handmade'

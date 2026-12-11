@@ -4,7 +4,7 @@ slug: 'hemat-saat-haid'
 excerpt: 'Hemat saat haid dimulai dari mencatat pengeluaran setiap siklus, lalu mengganti barang sekali pakai seperti pembalut dan pantyliner dengan versi kain. Obat dan makanan bergizi jangan dipangkas.'
 meta_title: 'Hemat saat Haid: Pengeluaran yang Bisa Dikurangi'
 meta_description: 'Cara hemat saat haid: daftar pengeluaran setiap siklus, yang bisa diganti versi pakai ulang, rumus hemat per tahun, yang tidak boleh dipangkas, dan modal kecil.'
-published_at: '2027-05-06T08:00:00+07:00'
+published_at: '2026-12-11T09:32:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

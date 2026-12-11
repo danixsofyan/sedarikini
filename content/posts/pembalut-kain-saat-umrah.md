@@ -4,7 +4,7 @@ slug: 'pembalut-kain-saat-umrah'
 excerpt: 'Pembalut kain saat umrah atau haji tetap praktis bila jumlahnya cukup, membawa wet bag, sabun batang, dan tali jemuran kecil, serta menyiapkan cadangan pembalut sekali pakai untuk hari padat.'
 meta_title: 'Pembalut Kain saat Umrah atau Haji: Persiapan Praktis'
 meta_description: 'Persiapan pembalut kain saat umrah atau haji: jumlah yang dibawa, mencuci dan menjemur di kamar hotel, cadangan yang perlu disiapkan, dan isi koper.'
-published_at: '2027-05-14T08:00:00+07:00'
+published_at: '2026-12-11T09:57:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

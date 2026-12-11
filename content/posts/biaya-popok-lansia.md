@@ -4,7 +4,7 @@ slug: 'biaya-popok-lansia'
 excerpt: 'Biaya popok lansia per bulan dihitung dari jumlah popok per hari dikali harga per lembar dikali 30. Popok cuci ulang bisa memangkas pengeluaran untuk sebagian waktu pemakaian.'
 meta_title: 'Biaya Popok Lansia per Bulan: Hitungan dan Cara Hemat'
 meta_description: 'Cara menghitung biaya popok lansia per bulan: jumlah popok per hari, biaya popok sekali pakai, modal popok cuci ulang, biaya mencuci, dan cara memadukannya.'
-published_at: '2027-05-09T08:00:00+07:00'
+published_at: '2026-12-11T09:41:00+07:00'
 products:
   - 'popok-dewasa-lansia-cuci-ulang-clodi-dewasa-reusable-sedarikini'
 faq:

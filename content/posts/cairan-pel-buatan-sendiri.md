@@ -4,7 +4,7 @@ slug: 'cairan-pel-buatan-sendiri'
 excerpt: 'Cairan pel buatan sendiri cukup dari air hangat dan sedikit sabun, plus cuka encer atau eco enzym untuk keramik. Ini takaran awal, cara memberi wangi, dan lantai yang perlu dirawat khusus.'
 meta_title: 'Mengepel Lantai Hemat: Cairan Pel Buatan Sendiri'
 meta_description: 'Cara membuat cairan pel buatan sendiri: bahan sederhana, takaran awal per ember, memberi wangi alami, lantai yang butuh perlakuan khusus, dan hitungan hematnya.'
-published_at: '2027-04-29T08:00:00+07:00'
+published_at: '2026-12-11T09:11:00+07:00'
 products:
   - 'microfiber-cleaner-cloth-lap-microfiber-serbaguna'
 faq:

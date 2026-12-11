@@ -4,7 +4,7 @@ slug: 'pembalut-kain-untuk-masa-nifas'
 excerpt: 'Pembalut kain untuk masa nifas paling nyaman dipakai setelah perdarahan awal berkurang dan bidan atau dokter tidak melarang. Siapkan ukuran panjang, cadangan, dan cara cuci yang ringkas.'
 meta_title: 'Pembalut Kain untuk Masa Nifas | Sedarikini'
 meta_description: 'Panduan pembalut kain untuk masa nifas: beda dengan haid, ukuran yang disiapkan, jumlah yang realistis, cara mencuci saat sibuk merawat bayi, dan saran bidan.'
-published_at: '2027-04-30T08:00:00+07:00'
+published_at: '2026-12-11T09:15:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'lapisan-tambahan-pembalut-kain-insert-menspad-kain-penyerap-sedarikini'

@@ -4,7 +4,7 @@ slug: 'baju-luntur-ke-pakaian-lain'
 excerpt: 'Baju luntur ke pakaian lain paling mudah diperbaiki selagi masih basah: jangan dijemur, cuci ulang segera, lalu rendam dengan pemutih berbahan oksigen sesuai label. Ini langkah dan cara mencegahnya.'
 meta_title: 'Baju Luntur ke Pakaian Lain: Cara Memperbaikinya'
 meta_description: 'Cara mengatasi baju luntur ke pakaian lain: penyebab, langkah segera, bahan yang membantu mengangkat warna, menguji baju baru, dan mencegah kejadian berulang.'
-published_at: '2027-05-02T08:00:00+07:00'
+published_at: '2026-12-11T09:21:00+07:00'
 products:
   - 'laundry-bag-kantong-cucian-kotor'
   - 'loundry-net-kantong-pencuci-kapas'

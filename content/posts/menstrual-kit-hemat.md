@@ -4,7 +4,7 @@ slug: 'menstrual-kit-hemat'
 excerpt: 'Menstrual kit hemat untuk satu siklus berisi pembalut kain dalam beberapa ukuran, wet bag, wadah rendam, dan sabun. Ini daftar isi, jumlah pembalut, total biaya, dan cara menyimpannya.'
 meta_title: 'Menstrual Kit Hemat: Isi Lengkap untuk Satu Siklus'
 meta_description: 'Daftar isi menstrual kit hemat untuk satu siklus: pembalut kain per ukuran, perlengkapan cuci, total biaya dengan harga Sedarikini, dan cara menyimpannya.'
-published_at: '2027-05-03T08:00:00+07:00'
+published_at: '2026-12-11T09:23:00+07:00'
 products:
   - 'paket-hemat-pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
   - 'tas-anti-air-wet-bag-untuk-clodi-pembalut-kain-reusable-menspad-sedarikini'

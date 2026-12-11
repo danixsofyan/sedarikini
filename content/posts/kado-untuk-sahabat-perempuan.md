@@ -4,7 +4,7 @@ slug: 'kado-untuk-sahabat-perempuan'
 excerpt: 'Kado untuk sahabat perempuan tidak harus mahal. Pilih barang yang memang dipakai setiap hari, sesuaikan dengan kebiasaannya, tambahkan kartu tulisan tangan, dan kemas dengan kain.'
 meta_title: 'Kado untuk Sahabat Perempuan di Bawah Rp100.000'
 meta_description: 'Ide kado untuk sahabat perempuan di bawah Rp100.000: cara memilih yang personal, ide perawatan diri dan dapur, sentuhan pribadi, dan kemasan tanpa kertas.'
-published_at: '2027-05-08T08:00:00+07:00'
+published_at: '2026-12-11T09:38:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'reusable-makeup-remover-remover-cotton-pads-eco-pads'

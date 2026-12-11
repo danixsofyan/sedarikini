@@ -4,7 +4,7 @@ slug: 'menata-kapas-kain-di-kamar-mandi'
 excerpt: 'Menata kapas kain di kamar mandi cukup dengan dua tempat: wadah bertutup untuk kapas bersih di rak yang jauh dari cipratan air, dan laundry net yang digantung untuk kapas kotor sampai hari mencuci.'
 meta_title: 'Menata Kapas Kain di Kamar Mandi supaya Rapi | Sedarikini'
 meta_description: 'Cara menata kapas kain di kamar mandi: letak kapas bersih, tempat kapas kotor, menjaga kapas tetap kering, wadah yang cocok, dan untuk dua orang.'
-published_at: '2027-05-07T08:00:00+07:00'
+published_at: '2026-12-11T09:35:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'loundry-net-kantong-pencuci-kapas'

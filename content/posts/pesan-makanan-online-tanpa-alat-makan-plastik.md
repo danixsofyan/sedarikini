@@ -4,7 +4,7 @@ slug: 'pesan-makanan-online-tanpa-alat-makan-plastik'
 excerpt: 'Pesan makanan online tanpa alat makan plastik bisa dimulai dari pilihan tanpa alat makan di aplikasi, catatan singkat ke penjual, dan menu yang kemasannya sedikit. Di rumah, pakai alat makan sendiri.'
 meta_title: 'Pesan Makanan Online tanpa Sampah Alat Makan | Sedarikini'
 meta_description: 'Cara pesan makanan online tanpa alat makan plastik: pengaturan aplikasi, catatan untuk penjual, mengurangi kemasan, mengelola kemasan yang datang, dan memasak.'
-published_at: '2027-05-04T08:00:00+07:00'
+published_at: '2026-12-11T09:27:00+07:00'
 products:
   - 'cutlery-pouch'
 faq:

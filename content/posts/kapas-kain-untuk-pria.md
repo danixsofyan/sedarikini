@@ -4,7 +4,7 @@ slug: 'kapas-kain-untuk-pria'
 excerpt: 'Kapas kain untuk pria dipakai untuk mengusap toner, membersihkan sisa sabun setelah bercukur, dan menyeka keringat serta debu di wajah. Cara pakainya sama dengan kapas biasa, hanya dicuci ulang.'
 meta_title: 'Kapas Kain untuk Pria: Dari Toner sampai setelah Bercukur'
 meta_description: 'Kapas kain untuk pria: perlukah kapas wajah, cara memakainya setelah bercukur, memakai toner dengan kapas kain, jumlah yang perlu dimiliki, dan mengenalkannya.'
-published_at: '2027-05-14T08:00:00+07:00'
+published_at: '2026-12-11T09:56:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
 faq:

@@ -4,7 +4,7 @@ slug: 'mini-produce-bag'
 excerpt: 'Mini produce bag adalah kantong kain kecil untuk belanjaan sedikit, seperti bawang, cabai, jahe, dan rempah. Ukurannya pas untuk warung bumbu dan mudah diselipkan di tas.'
 meta_title: 'Mini Produce Bag: Untuk Bumbu, Cabai, dan Belanja Kecil'
 meta_description: 'Mini produce bag untuk belanja bumbu, cabai, dan rempah: apa itu, belanjaan yang pas, cara memakainya di warung, cara menyimpan bumbu, dan cara merawatnya.'
-published_at: '2027-05-09T08:00:00+07:00'
+published_at: '2026-12-11T09:42:00+07:00'
 products:
   - 'mini-produce-bag'
   - 'produce-bag'

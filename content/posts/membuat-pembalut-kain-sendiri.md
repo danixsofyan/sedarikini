@@ -4,7 +4,7 @@ slug: 'membuat-pembalut-kain-sendiri'
 excerpt: 'Membuat pembalut kain sendiri butuh kain katun atau flanel, lapisan penyerap, lapisan antiair, kancing tekan, dan pola. Lapisan antiair dan kancing biasanya bagian yang paling sulit.'
 meta_title: 'Membuat Pembalut Kain Sendiri: Bahan dan Batasannya'
 meta_description: 'Cara membuat pembalut kain sendiri: bahan, pola sederhana, lapisan yang sulit dibuat di rumah, perkiraan biaya dan waktu, serta kapan lebih baik membeli jadi.'
-published_at: '2027-05-11T08:00:00+07:00'
+published_at: '2026-12-11T09:48:00+07:00'
 products:
   - 'pembalut-kain-menspad-bisa-dicuci-anti-iritasi-sedarikini'
 faq:

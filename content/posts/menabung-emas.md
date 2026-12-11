@@ -4,7 +4,7 @@ slug: 'menabung-emas'
 excerpt: 'Menabung emas untuk keluarga bisa dimulai dengan nominal kecil lewat tabungan emas atau emas batangan ukuran kecil. Pahami dulu selisih harga beli dan jual serta biaya lainnya.'
 meta_title: 'Menabung Emas untuk Keluarga: Cara Mulai dari Nominal Kecil'
 meta_description: 'Cara menabung emas untuk keluarga dengan nominal kecil: alasan memilih emas, pilihan tabungan emas, cara mulai, biaya yang perlu dicek, dan menyimpan emas.'
-published_at: '2027-05-11T08:00:00+07:00'
+published_at: '2026-12-11T09:49:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

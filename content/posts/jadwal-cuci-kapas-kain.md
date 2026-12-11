@@ -4,7 +4,7 @@ slug: 'jadwal-cuci-kapas-kain'
 excerpt: 'Jadwal cuci kapas kain yang mudah dijalankan: bilas setiap selesai dipakai, cuci dengan sabun setiap dua sampai tiga hari, lalu ikutkan ke jadwal mencuci baju supaya tidak terasa sebagai tugas baru.'
 meta_title: 'Jadwal Cuci Kapas Kain untuk Pemakaian Harian'
 meta_description: 'Jadwal cuci kapas kain untuk pemakaian harian: kapan membilas, kapan mencuci dengan sabun, cara menggabungkannya dengan cucian baju, dan jumlah kapas ideal.'
-published_at: '2027-05-07T08:00:00+07:00'
+published_at: '2026-12-11T09:36:00+07:00'
 products:
   - 'paket-kapas-wajah-pakai-ulang-reusable-cotton-pads-rcp-ramah-lingkungan-sedariki'
   - 'loundry-net-kantong-pencuci-kapas'

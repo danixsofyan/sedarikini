@@ -4,7 +4,7 @@ slug: 'kandang-ayam-bau'
 excerpt: 'Kandang ayam bau biasanya berasal dari kotoran yang basah. Jaga alas tetap kering, angkat kotoran rutin, perbaiki sirkulasi udara, dan bicarakan dengan tetangga sejak awal.'
 meta_title: 'Kandang Ayam Bau: Cara Mengurangi Bau agar Tetangga Nyaman'
 meta_description: 'Kandang ayam bau? Kenali sumber baunya, pengaruh alas kandang, cara mengatur kelembapan, bahan penyerap bau, dan cara berkomunikasi dengan tetangga.'
-published_at: '2027-05-12T08:00:00+07:00'
+published_at: '2026-12-11T09:52:00+07:00'
 faq:
   - question: 'Apa penyebab utama kandang ayam bau?'
     answer: 'Penyebab utamanya adalah kotoran ayam yang basah dan menumpuk. Kotoran basah melepaskan bau amonia yang menyengat. Tempat minum yang tumpah, sisa pakan basah, kandang terlalu padat, dan sirkulasi udara yang buruk memperparahnya.'

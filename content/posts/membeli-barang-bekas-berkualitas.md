@@ -4,7 +4,7 @@ slug: 'membeli-barang-bekas-berkualitas'
 excerpt: 'Membeli barang bekas berkualitas berarti memilih barang yang awet, mengeceknya langsung sebelum membayar, dan menawar dengan sopan. Barang keselamatan dan kebersihan pribadi tetap dibeli baru.'
 meta_title: 'Membeli Barang Bekas Berkualitas: Di Mana dan Cara Mengecek'
 meta_description: 'Panduan membeli barang bekas berkualitas: barang yang layak dibeli bekas, tempat mencari, cara mengecek, menawar dengan sopan, dan yang sebaiknya baru.'
-published_at: '2027-05-03T08:00:00+07:00'
+published_at: '2026-12-11T09:24:00+07:00'
 products:
   - 'template-managemen-keuangan-pengelolaan-keuangan-pribadi-dan-keluarga-budget-tra'
 faq:

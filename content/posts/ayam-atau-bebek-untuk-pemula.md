@@ -4,7 +4,7 @@ slug: 'ayam-atau-bebek-untuk-pemula'
 excerpt: 'Untuk pemula dengan halaman sempit, ayam umumnya lebih mudah karena kandangnya kering dan kebutuhan airnya sedikit. Bebek cocok bila ada halaman yang boleh basah dan saluran pembuangan yang baik.'
 meta_title: 'Ayam atau Bebek untuk Pemula: Mana Lebih Mudah?'
 meta_description: 'Perbandingan ayam atau bebek untuk pemula: kemudahan merawat, kebutuhan lahan, jumlah telur, suara dan bau bagi tetangga, serta memelihara keduanya bersama.'
-published_at: '2027-05-03T08:00:00+07:00'
+published_at: '2026-12-11T09:25:00+07:00'
 faq:
   - question: 'Mana yang lebih mudah dipelihara pemula, ayam atau bebek?'
     answer: 'Untuk kebanyakan rumah dengan halaman terbatas, ayam lebih mudah karena kandangnya kering dan air minumnya sedikit. Bebek juga tidak sulit, tetapi butuh lebih banyak air dan membuat area sekitarnya basah, sehingga perlu saluran pembuangan yang baik.'

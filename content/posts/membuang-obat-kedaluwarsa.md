@@ -4,7 +4,7 @@ slug: 'membuang-obat-kedaluwarsa'
 excerpt: 'Membuang obat kedaluwarsa dengan benar berarti tidak membuangnya utuh ke tempat sampah atau saluran air. Keluarkan dari kemasan, rusak, campur dengan tanah, lalu buang tertutup.'
 meta_title: 'Membuang Obat Kedaluwarsa dengan Benar | Sedarikini'
 meta_description: 'Cara membuang obat kedaluwarsa dengan benar: alasan tidak dibuang sembarangan, mengecek tanggal, merusak obat, membuang kemasan, dan bertanya ke apotek.'
-published_at: '2027-05-04T08:00:00+07:00'
+published_at: '2026-12-11T09:28:00+07:00'
 products:
   - 'tempat-sampah-terpilah-portable-kantong-pemilah-sampah'
 faq:
