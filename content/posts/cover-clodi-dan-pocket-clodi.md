@@ -43,7 +43,7 @@ Karena cover tidak menempel ke kulit secara langsung di bagian penyerap, pilih _
 
 ## Apa itu pocket clodi?
 
-_Pocket_ clodi terdiri atas lapisan luar antiair dan lapisan dalam berbahan lembut, biasanya _fleece_ atau _suede_. Keduanya dijahit membentuk kantong dengan bukaan di bagian belakang atau depan.
+_Pocket_ clodi terdiri atas lapisan luar antiair dan lapisan dalam berbahan lembut, biasanya _fleece_ atau _suede_. Keduanya disatukan membentuk kantong dengan bukaan di bagian belakang atau depan.
 
 Cara memakainya:
 
