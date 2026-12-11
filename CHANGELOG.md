@@ -4,6 +4,20 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.20.0] - 2026-12-11
+
+### Added
+
+- A shadcn alert dialog asks before leaving checkout with a filled-in address, replacing the browser's own confirm box.
+
+### Changed
+
+- The article pager shows the first, last and neighbouring pages with gaps and previous/next buttons, and "Halaman x dari y" on small screens, instead of every page number.
+
+### Removed
+
+- The unused confirm option of the admin action form.
+
 ## [0.19.0] - 2026-12-11
 
 ### Added
