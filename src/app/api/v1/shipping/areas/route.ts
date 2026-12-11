@@ -10,7 +10,10 @@ export async function GET(request: NextRequest) {
     await enforce(`areas:${clientIp(request.headers)}`, LIMITS.publicRead)
     const { q } = areaSearchSchema.parse({ q: request.nextUrl.searchParams.get('q') ?? '' })
     const data = await searchAreas(q)
-    return NextResponse.json({ data }, { headers: { 'Cache-Control': 'public, max-age=86400' } })
+    return NextResponse.json(
+      { data },
+      { headers: { 'Cache-Control': 'public, max-age=0, s-maxage=86400' } }
+    )
   } catch (error) {
     return handleRouteError(error, 'shipping-areas', request)
   }

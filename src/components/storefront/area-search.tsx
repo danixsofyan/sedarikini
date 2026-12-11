@@ -19,6 +19,7 @@ function useAreaSearch(query: string) {
       try {
         const response = await fetch(`/api/v1/shipping/areas?q=${encodeURIComponent(q)}`, {
           signal: controller.signal,
+          cache: 'no-cache',
         })
         const json = (await response.json()) as { data?: Area[] }
         setFound({ q, items: json.data ?? [] })

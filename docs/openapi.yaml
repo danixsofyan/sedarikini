@@ -93,7 +93,8 @@ paths:
         '200':
           description: Up to 20 matching villages
           headers:
-            Cache-Control: { schema: { type: string, example: 'public, max-age=86400' } }
+            Cache-Control:
+              { schema: { type: string, example: 'public, max-age=0, s-maxage=86400' } }
           content:
             application/json:
               schema:
