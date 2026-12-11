@@ -30,6 +30,8 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   ...(process.env.BUILD_STANDALONE === '1' ? { output: 'standalone' as const } : {}),
   cacheComponents: true,
+  // The article import endpoint reads the Markdown files at run time.
+  outputFileTracingIncludes: { '/api/v1/posts/import': ['./content/posts/*.md'] },
   partialPrefetching: true,
   experimental: { serverActions: { bodySizeLimit: '6mb' } },
   turbopack: {

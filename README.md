@@ -61,15 +61,16 @@ Both are sequential and idempotent. The homepage hero image and partner logos co
 
 One Next.js app on Vercel and one Postgres database on Supabase with three schemas: `core`, `blog`, `store` ([ADR 0001](docs/adr/0001-one-database-three-schemas.md)). Code follows route, service, repository layers: `src/app` (pages, route handlers, server actions), `src/server/services`, `src/server/repositories`, `src/server/integrations` (Midtrans, Shopee, Meta, TikTok).
 
-| Path                                                          | Purpose                                                        |
-| ------------------------------------------------------------- | -------------------------------------------------------------- |
-| `/`, `/products`, `/blog`                                     | Storefront and GEO blog                                        |
-| `/cart`, `/checkout`, `/orders/{code}`                        | Cart, Midtrans checkout, order status                          |
-| `/llms.txt`, `/llms-full.txt`, `/blog/{slug}.md`              | Content for AI search engines                                  |
-| `/admin`                                                      | Admin panel                                                    |
-| `POST /api/v1/orders`, `GET /api/health`                      | Checkout (Midtrans Snap) and the running commit                |
-| `POST /api/v1/webhooks/midtrans`, `POST /api/webhooks/shopee` | Payment and marketplace notifications                          |
-| `GET /api/cron/daily`                                         | Shopee reconciliation and event retries (Bearer `CRON_SECRET`) |
+| Path                                                          | Purpose                                                                                                         |
+| ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| `/`, `/products`, `/blog`                                     | Storefront and GEO blog                                                                                         |
+| `/cart`, `/checkout`, `/orders/{code}`                        | Cart, Midtrans checkout, order status                                                                           |
+| `/llms.txt`, `/llms-full.txt`, `/blog/{slug}.md`              | Content for AI search engines                                                                                   |
+| `/admin`                                                      | Admin panel                                                                                                     |
+| `POST /api/v1/orders`, `GET /api/health`                      | Checkout (Midtrans Snap) and the running commit                                                                 |
+| `POST /api/v1/webhooks/midtrans`, `POST /api/webhooks/shopee` | Payment and marketplace notifications                                                                           |
+| `GET /api/cron/daily`                                         | Shopee reconciliation and event retries (Bearer `CRON_SECRET`)                                                  |
+| `POST /api/v1/posts/import`                                   | Import `content/posts` into the database without GitHub Actions (Bearer `CRON_SECRET`, `?dry_run=1` rolls back) |
 
 The API contract (bodies, status codes, error codes) is in [docs/openapi.yaml](docs/openapi.yaml).
 

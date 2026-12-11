@@ -178,6 +178,38 @@ paths:
               example: { data: { revalidated: [posts, products, settings] } }
         '401': { $ref: '#/components/responses/Unauthorized' }
 
+  /api/v1/posts/import:
+    post:
+      summary: Import the articles in content/posts into the database
+      operationId: importPosts
+      description: >-
+        Same work as the Content sync workflow, run inside the deployment so it needs no GitHub
+        Actions. Requires `Authorization Bearer <CRON_SECRET>`. Upserts every article in one
+        transaction, then marks the blog cache stale. `dry_run=1` reports and rolls back.
+      security: [{ cronSecret: [] }]
+      parameters:
+        - name: dry_run
+          in: query
+          required: false
+          schema: { type: string, enum: ['1'] }
+      responses:
+        '200':
+          description: Articles imported (or checked, on a dry run)
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: object
+                    properties:
+                      imported: { type: integer }
+                      dryRun: { type: boolean }
+              example: { data: { imported: 383, dryRun: false } }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '500': { $ref: '#/components/responses/Internal' }
+
   /api/v1/auth/google/start:
     get:
       summary: Start Google sign-in for a buyer
