@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.16.1] - 2026-12-11
+
+### Fixed
+
+- Two articles that quote the 6- and 12-piece cloth tissue prices now link the matching product instead of the single-variant listing.
+- The motif wet bag article for school children now quotes the large size at Rp49.500, the current price.
+- Nine articles no longer use cover photos that show identifiable people or other brands' labels.
+
 ## [0.16.0] - 2026-12-11
 
 ### Added
