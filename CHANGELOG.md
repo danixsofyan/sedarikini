@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.22.1] - 2026-12-12
+
+### Fixed
+
+- Functions run in Seoul (icn1) again, next to the Supabase pooler in ap-northeast-2. The move to Singapore in 0.21.1 caused database connection timeouts and slow admin pages.
+- Images, including the collapsed-sidebar avatar, show again: the Vercel image optimisation quota is used up, so stored files are served as they are.
+
 ## [0.22.0] - 2026-12-12
 
 ### Added
