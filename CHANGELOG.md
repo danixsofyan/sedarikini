@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.23.0] - 2026-12-12
+
+### Changed
+
+- Product, article, and home images load much faster: `/media/<key>?w=<width>` returns the stored image resized to WebP at the width the page renders, and the CDN caches each width. A 1 MB product photo becomes about 40 KB. The stored originals are unchanged, and Vercel's paid image optimisation is no longer needed.
+
 ## [0.22.3] - 2026-12-12
 
 ### Fixed
