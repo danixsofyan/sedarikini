@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.22.2] - 2026-12-12
+
+### Fixed
+
+- The admin dashboard no longer keeps loading after a hard reload: the revenue cards render without a nested async component, whose streamed HTML sometimes never finished.
+
 ## [0.22.1] - 2026-12-12
 
 ### Fixed
