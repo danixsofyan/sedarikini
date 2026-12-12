@@ -7,6 +7,7 @@ export function requireDatabaseUrl(usage, argsPresent = true) {
   process.exit(1)
 }
 
-export const connect = (url = process.env.DATABASE_URL) => postgres(url, { prepare: false, max: 1 })
+export const connect = (url = process.env.DATABASE_URL) =>
+  postgres(url, { prepare: false, max: 1, max_pipeline: 1 })
 
 export const connectFromFile = (file) => connect(readFileSync(file, 'utf8').trim())
