@@ -14,7 +14,6 @@
     "draft": "Draft"
   },
   "nav": {
-    "heading": "Store menu",
     "overview": "Overview",
     "inbox": "Inbox",
     "orders": "Orders",
@@ -22,7 +21,12 @@
     "posts": "Articles",
     "channels": "Marketplace channels",
     "settings": "Settings",
-    "users": "Users"
+    "users": "Users",
+    "groups": {
+      "sales": "Sales",
+      "catalog": "Catalog & content",
+      "settings": "Settings"
+    }
   },
   "header": {
     "viewStore": "View store",
@@ -31,7 +35,8 @@
     "dark": "Dark",
     "system": "System",
     "myAccount": "My account",
-    "logout": "Log out"
+    "logout": "Log out",
+    "notifications": "Chat notifications"
   },
   "roles": {
     "owner": "Owner",

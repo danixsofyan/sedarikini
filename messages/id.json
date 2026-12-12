@@ -14,7 +14,6 @@
     "draft": "Draf"
   },
   "nav": {
-    "heading": "Menu toko",
     "overview": "Ringkasan",
     "inbox": "Kotak masuk obrolan",
     "orders": "Pesanan",
@@ -22,7 +21,12 @@
     "posts": "Artikel",
     "channels": "Kanal marketplace",
     "settings": "Pengaturan",
-    "users": "Pengguna"
+    "users": "Pengguna",
+    "groups": {
+      "sales": "Penjualan",
+      "catalog": "Katalog & konten",
+      "settings": "Pengaturan"
+    }
   },
   "header": {
     "viewStore": "Lihat toko",
@@ -31,7 +35,8 @@
     "dark": "Gelap",
     "system": "Sistem",
     "myAccount": "Akun saya",
-    "logout": "Keluar"
+    "logout": "Keluar",
+    "notifications": "Notifikasi obrolan"
   },
   "roles": {
     "owner": "Pemilik",

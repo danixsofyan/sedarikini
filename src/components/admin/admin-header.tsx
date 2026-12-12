@@ -1,7 +1,9 @@
 'use client'
 
+import Image from 'next/image'
 import Link from 'next/link'
 import {
+  Bell,
   ChevronDown,
   ExternalLink,
   LogOut,
@@ -69,9 +71,13 @@ function UserMenu({ user }: { user: HeaderUser }) {
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
         <button className="flex items-center gap-2 rounded-lg p-0.5 transition-all hover:bg-slate-100 dark:hover:bg-slate-800">
-          <div className="flex size-8 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-primary/10">
-            <div className="text-xs font-bold text-primary uppercase">{user.name[0] ?? 'A'}</div>
-          </div>
+          <Image
+            src="/avatar.png"
+            alt=""
+            width={32}
+            height={32}
+            className="size-8 shrink-0 rounded-lg object-cover"
+          />
           <div className="hidden flex-col items-start px-1 md:flex">
             <span className="text-xs leading-none font-bold">{user.name}</span>
             <span className="mt-1 text-[10px] leading-none text-slate-500 dark:text-slate-400">
@@ -129,10 +135,8 @@ export function AdminHeader({ user }: { user: HeaderUser }) {
           <Separator orientation="vertical" className="h-4" />
         </div>
         <div className="flex items-center gap-2 md:hidden">
+          <Image src="/avatar.png" alt="" width={32} height={32} className="size-8 rounded-lg" />
           <span className="text-sm font-bold tracking-tight">Sedarikini</span>
-          <span className="rounded-md bg-primary/10 px-1.5 py-0.5 text-[10px] font-bold text-primary uppercase">
-            Admin
-          </span>
         </div>
       </div>
 
@@ -144,6 +148,13 @@ export function AdminHeader({ user }: { user: HeaderUser }) {
         >
           <ExternalLink className="size-3.5" />
           {t('viewStore')}
+        </Link>
+        <Link
+          href="/admin/inbox"
+          className="rounded-lg p-2 text-slate-500 transition-colors hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800"
+        >
+          <Bell className="size-5" />
+          <span className="sr-only">{t('notifications')}</span>
         </Link>
         <LocaleSwitcher className="hidden sm:inline-flex" />
         {mounted ? <ThemeMenu /> : <div className="size-9" />}
