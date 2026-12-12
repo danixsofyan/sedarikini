@@ -1,7 +1,10 @@
+import { Images, Megaphone, Palette, Store, Truck } from 'lucide-react'
 import Image from 'next/image'
 import { getTranslations } from 'next-intl/server'
 import { ActionForm } from '@/components/admin/action-form'
 import { ImageUploadForm } from '@/components/admin/panel/image-upload-form'
+import { SettingsCard } from '@/components/admin/panel/settings-card'
+import { SettingsTabs } from '@/components/admin/panel/settings-tabs'
 import { HOME_IMAGE_SLOTS } from '@/core/validators/settings'
 import { requireUser } from '@/server/auth/session'
 import { getHomeSettings, getSettings } from '@/server/services/settings.service'
@@ -41,76 +44,81 @@ async function OriginField({ settings }: { settings: Settings }) {
   )
 }
 
-async function ShippingFields({ settings }: { settings: Settings }) {
+async function ShippingSection({ settings }: { settings: Settings }) {
   const t = await getTranslations('settings')
   return (
-    <>
-      <OriginField settings={settings} />
-      <p className="text-sm text-muted-foreground">{t('flatRateHint')}</p>
-      <div className="grid gap-4 sm:grid-cols-3">
-        {SHIPPING_FIELDS.map((name) => (
-          <label key={name} className="label">
-            {t(SHIPPING_LABELS[name])}
-            <input
-              name={name}
-              type="number"
-              min={0}
-              defaultValue={settings[name]}
-              className="input"
-            />
-          </label>
-        ))}
-      </div>
-    </>
+    <SettingsCard icon={Truck} title={t('shipping')} description={t('flatRateHint')}>
+      <ActionForm action={saveSettingsAction}>
+        <OriginField settings={settings} />
+        <div className="grid gap-4 sm:grid-cols-3">
+          {SHIPPING_FIELDS.map((name) => (
+            <label key={name} className="label">
+              {t(SHIPPING_LABELS[name])}
+              <input
+                name={name}
+                type="number"
+                min={0}
+                defaultValue={settings[name]}
+                className="input"
+              />
+            </label>
+          ))}
+        </div>
+      </ActionForm>
+    </SettingsCard>
   )
 }
 
 async function StoreSection({ settings }: { settings: Settings }) {
   const t = await getTranslations('settings')
   return (
-    <section className="space-y-4 rounded-xl border border-border bg-card p-5 shadow-sm">
-      <h2 className="font-semibold">{t('store')}</h2>
-      <label className="label">
-        {t('storeName')}
-        <input name="storeName" defaultValue={settings.storeName} required className="input" />
-      </label>
-      <label className="label">
-        {t('tagline')}
-        <input name="tagline" defaultValue={settings.tagline} maxLength={160} className="input" />
-      </label>
-      <label className="label">
-        {t('whatsapp')}
-        <input
-          name="whatsappNumber"
-          defaultValue={settings.whatsappNumber ?? ''}
-          className="input"
-        />
-      </label>
-      <ShippingFields settings={settings} />
-    </section>
+    <SettingsCard icon={Store} title={t('store')} description={t('storeHint')}>
+      <ActionForm action={saveSettingsAction}>
+        <label className="label">
+          {t('storeName')}
+          <input name="storeName" defaultValue={settings.storeName} required className="input" />
+        </label>
+        <label className="label">
+          {t('tagline')}
+          <input name="tagline" defaultValue={settings.tagline} maxLength={160} className="input" />
+        </label>
+        <label className="label">
+          {t('whatsapp')}
+          <input
+            name="whatsappNumber"
+            defaultValue={settings.whatsappNumber ?? ''}
+            className="input"
+          />
+        </label>
+      </ActionForm>
+    </SettingsCard>
   )
 }
 
 async function AdsSection({ settings }: { settings: Settings }) {
   const t = await getTranslations('settings')
   return (
-    <section className="space-y-4 rounded-xl border border-border bg-card p-5 shadow-sm">
-      <h2 className="font-semibold">{t('ads')}</h2>
-      <p className="text-sm text-muted-foreground">{t('adsHint')}</p>
-      <label className="label">
-        {t('metaPixelId')}
-        <input
-          name="metaPixelId"
-          defaultValue={settings.metaPixelId ?? ''}
-          inputMode="numeric"
-          className="input"
-        />
-      </label>
-      <label className="label">
-        {t('tiktokPixelId')}
-        <input name="tiktokPixelId" defaultValue={settings.tiktokPixelId ?? ''} className="input" />
-      </label>
-    </section>
+    <SettingsCard icon={Megaphone} title={t('ads')} description={t('adsHint')}>
+      <ActionForm action={saveSettingsAction}>
+        <label className="label">
+          {t('metaPixelId')}
+          <input
+            name="metaPixelId"
+            defaultValue={settings.metaPixelId ?? ''}
+            inputMode="numeric"
+            className="input"
+          />
+        </label>
+        <label className="label">
+          {t('tiktokPixelId')}
+          <input
+            name="tiktokPixelId"
+            defaultValue={settings.tiktokPixelId ?? ''}
+            className="input"
+          />
+        </label>
+      </ActionForm>
+    </SettingsCard>
   )
 }
 
@@ -121,11 +129,7 @@ async function HomeImagesSection() {
   const home = await getHomeSettings()
   const current = { hero: home.heroMediaKey, share: home.shareMediaKey }
   return (
-    <section className="space-y-6 rounded-xl border border-border bg-card p-5 shadow-sm">
-      <div>
-        <h2 className="font-semibold">{t('homeImages')}</h2>
-        <p className="mt-1 text-sm text-muted-foreground">{t('homeImagesHint')}</p>
-      </div>
+    <SettingsCard icon={Images} title={t('homeImages')} description={t('homeImagesHint')}>
       {HOME_IMAGE_SLOTS.map((slot) => {
         const key = current[slot]
         return (
@@ -142,7 +146,35 @@ async function HomeImagesSection() {
           </div>
         )
       })}
-    </section>
+    </SettingsCard>
+  )
+}
+
+const COLOR_FIELDS = ['adminPrimary', 'adminAccent'] as const
+
+async function AppearanceSection({ settings }: { settings: Settings }) {
+  const t = await getTranslations('settings')
+  return (
+    <SettingsCard icon={Palette} title={t('appearance')} description={t('appearanceHint')}>
+      <ActionForm action={saveSettingsAction}>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {COLOR_FIELDS.map((name) => (
+            <label key={name} className="label">
+              {t(name)}
+              <span className="flex items-center gap-3">
+                <input
+                  name={name}
+                  type="color"
+                  defaultValue={settings[name]}
+                  className="h-10 w-16 cursor-pointer rounded-md border border-input bg-transparent p-1"
+                />
+                <span className="font-mono text-sm text-muted-foreground">{settings[name]}</span>
+              </span>
+            </label>
+          ))}
+        </div>
+      </ActionForm>
+    </SettingsCard>
   )
 }
 
@@ -150,16 +182,24 @@ export default async function SettingsPage() {
   await requireUser('settings:manage')
   const t = await getTranslations('settings')
   const settings = await getSettings()
+  const tabs = [
+    { id: 'store', label: t('tabs.store'), content: <StoreSection settings={settings} /> },
+    { id: 'shipping', label: t('tabs.shipping'), content: <ShippingSection settings={settings} /> },
+    { id: 'ads', label: t('tabs.ads'), content: <AdsSection settings={settings} /> },
+    { id: 'images', label: t('tabs.images'), content: <HomeImagesSection /> },
+    {
+      id: 'appearance',
+      label: t('tabs.appearance'),
+      content: <AppearanceSection settings={settings} />,
+    },
+  ]
   return (
-    <div className="max-w-3xl">
-      <h1 className="text-2xl font-bold tracking-tight">{t('title')}</h1>
-      <ActionForm action={saveSettingsAction} className="mt-6 space-y-6">
-        <StoreSection settings={settings} />
-        <AdsSection settings={settings} />
-      </ActionForm>
-      <div className="mt-6">
-        <HomeImagesSection />
+    <div className="space-y-6">
+      <div>
+        <h1 className="text-2xl font-bold tracking-tight">{t('title')}</h1>
+        <p className="mt-1 text-sm text-muted-foreground">{t('subtitle')}</p>
       </div>
+      <SettingsTabs tabs={tabs} />
     </div>
   )
 }

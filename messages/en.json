@@ -293,7 +293,21 @@
     "shareImage": "Share image (link preview)",
     "noImage": "No image yet.",
     "imageRequired": "Choose an image file.",
-    "imageSaved": "Image saved."
+    "imageSaved": "Image saved.",
+    "subtitle": "Manage the store, shipping, ads, images and the admin panel look.",
+    "storeHint": "Name, tagline and WhatsApp number shown in the store.",
+    "shipping": "Shipping",
+    "appearance": "Admin panel colours",
+    "appearanceHint": "The primary colour is used for buttons, the active menu and links in light mode. The highlight colour becomes the primary colour in dark mode.",
+    "adminPrimary": "Primary colour",
+    "adminAccent": "Highlight colour",
+    "tabs": {
+      "store": "Store",
+      "shipping": "Shipping",
+      "ads": "Ads",
+      "images": "Images",
+      "appearance": "Appearance"
+    }
   },
   "users": {
     "title": "Users",

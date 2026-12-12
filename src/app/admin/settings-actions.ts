@@ -18,9 +18,11 @@ import {
   SHOPEE_STATE_COOKIE_PATH,
   shopeeConnectUrl,
 } from '@/server/services/channel-sync.service'
-import { saveHomeImage, saveSettings } from '@/server/services/settings.service'
+import { getSettings, saveHomeImage, saveSettings } from '@/server/services/settings.service'
 import { createUser, updateUser } from '@/server/services/user.service'
 import { checked, text, toActionState, type ActionState } from './action-state'
+
+const SETTINGS_FIELDS = Object.keys(settingsSchema.shape)
 
 export async function saveSettingsAction(
   _state: ActionState,
@@ -28,17 +30,14 @@ export async function saveSettingsAction(
 ): Promise<ActionState> {
   const user = await requireUser('settings:manage')
   try {
-    const value = settingsSchema.parse({
-      storeName: text(formData, 'storeName'),
-      tagline: text(formData, 'tagline'),
-      whatsappNumber: text(formData, 'whatsappNumber'),
-      shippingFlatRate: text(formData, 'shippingFlatRate'),
-      freeShippingMinimum: text(formData, 'freeShippingMinimum'),
-      freeShippingMaximum: text(formData, 'freeShippingMaximum'),
-      shippingOriginCode: text(formData, 'shippingOriginCode'),
-      metaPixelId: text(formData, 'metaPixelId'),
-      tiktokPixelId: text(formData, 'tiktokPixelId'),
-    })
+    // Each settings tab posts only its own fields; the rest keep their saved values.
+    const input = Object.fromEntries(
+      SETTINGS_FIELDS.filter((field) => formData.has(field)).map((field) => [
+        field,
+        text(formData, field),
+      ])
+    )
+    const value = settingsSchema.parse({ ...(await getSettings()), ...input })
     await saveSettings(user.id, value)
     return { message: (await getTranslations('settings'))('saved') }
   } catch (error) {

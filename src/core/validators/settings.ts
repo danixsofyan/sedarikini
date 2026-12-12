@@ -8,6 +8,12 @@ const optionalText = (max: number) =>
     .transform((value) => value || null)
     .nullable()
 
+const hexColor = z
+  .string()
+  .trim()
+  .toLowerCase()
+  .regex(/^#[0-9a-f]{6}$/, 'Warna harus berformat hex, contoh #012b26.')
+
 export const settingsSchema = z.object({
   storeName: z.string().trim().min(1).max(80),
   tagline: z.string().trim().max(160),
@@ -27,6 +33,10 @@ export const settingsSchema = z.object({
   tiktokPixelId: optionalText(32).refine((value) => !value || /^[A-Z0-9]{10,32}$/.test(value), {
     message: 'ID TikTok Pixel berisi huruf kapital dan angka.',
   }),
+  /** Admin panel brand colour: buttons, active menu and links in light mode. */
+  adminPrimary: hexColor,
+  /** Admin panel highlight colour: the primary colour in dark mode. */
+  adminAccent: hexColor,
 })
 
 export type StoreSettings = z.infer<typeof settingsSchema>
@@ -43,6 +53,8 @@ export const DEFAULT_SETTINGS: StoreSettings = {
   shippingOriginCode: 'BDO10000',
   metaPixelId: null,
   tiktokPixelId: null,
+  adminPrimary: '#012b26',
+  adminAccent: '#bde513',
 }
 
 export const homeSettingsSchema = z.object({

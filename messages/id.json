@@ -293,7 +293,21 @@
     "shareImage": "Gambar bagikan (pratinjau tautan)",
     "noImage": "Belum ada gambar.",
     "imageRequired": "Pilih berkas gambar.",
-    "imageSaved": "Gambar tersimpan."
+    "imageSaved": "Gambar tersimpan.",
+    "subtitle": "Atur toko, pengiriman, iklan, gambar, dan tampilan panel admin.",
+    "storeHint": "Nama, tagline, dan nomor WhatsApp yang tampil di toko.",
+    "shipping": "Pengiriman",
+    "appearance": "Warna panel admin",
+    "appearanceHint": "Warna utama dipakai tombol, menu aktif, dan tautan di mode terang. Warna sorot menjadi warna utama di mode gelap.",
+    "adminPrimary": "Warna utama",
+    "adminAccent": "Warna sorot",
+    "tabs": {
+      "store": "Toko",
+      "shipping": "Pengiriman",
+      "ads": "Iklan",
+      "images": "Gambar",
+      "appearance": "Tampilan"
+    }
   },
   "users": {
     "title": "Pengguna",
