@@ -77,6 +77,9 @@ importers:
       server-only:
         specifier: ^0.0.1
         version: 0.0.1
+      sharp:
+        specifier: 0.35.6
+        version: 0.35.6(@types/node@24.19.4)
       tailwind-merge:
         specifier: ^3.7.3
         version: 3.7.3
@@ -120,9 +123,6 @@ importers:
       prettier-plugin-tailwindcss:
         specifier: ^0.8.1
         version: 0.8.1(prettier@3.10.2)
-      sharp:
-        specifier: 0.35.6
-        version: 0.35.6(@types/node@24.19.4)
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5

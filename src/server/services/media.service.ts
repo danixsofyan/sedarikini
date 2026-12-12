@@ -1,5 +1,6 @@
 import 'server-only'
 import { fileTypeFromBuffer } from 'file-type'
+import sharp from 'sharp'
 import { AppError } from '@/lib/errors'
 import { imageSize } from '@/lib/image-size'
 import { deleteObject, getObject, putObject } from '../integrations/storage'
@@ -44,6 +45,21 @@ export async function readImage(storageKey: string) {
   if (object) return { body: object.body, mimeType: media.mimeType, sizeBytes: media.sizeBytes }
   if (!media.data) return null
   return { body: new Uint8Array(media.data), mimeType: media.mimeType, sizeBytes: media.sizeBytes }
+}
+
+export const IMAGE_WIDTHS = new Set([
+  32, 48, 64, 96, 128, 256, 384, 640, 750, 828, 1080, 1200, 1920,
+])
+
+export async function readResizedImage(storageKey: string, width: number) {
+  const image = await readImage(storageKey)
+  if (!image) return null
+  const source = Buffer.from(await new Response(image.body).arrayBuffer())
+  return sharp(source)
+    .rotate()
+    .resize({ width, withoutEnlargement: true })
+    .webp({ quality: 75 })
+    .toBuffer()
 }
 
 export async function removeMedia(id: string) {
