@@ -4,6 +4,19 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.22.0] - 2026-12-12
+
+### Added
+
+- Admin colours are stored in the settings (Settings, Appearance tab) and applied to the whole admin panel; dark mode surfaces are tinted with the brand colour.
+- A chat notification link in the admin header.
+
+### Changed
+
+- The admin sidebar follows the Pebisnice dashboard: an overview link, collapsible Sales and Catalog sections that stay as the user left them, and a Settings section.
+- The collapsed sidebar, the mobile header and the account menu show the Sedarikini avatar.
+- The admin settings page is split into tabs (store, shipping, ads, images, appearance), each saving only its own fields.
+
 ## [0.21.1] - 2026-12-11
 
 ### Fixed
