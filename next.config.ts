@@ -33,6 +33,9 @@ const nextConfig: NextConfig = {
   // The article import endpoint reads the Markdown files at run time.
   outputFileTracingIncludes: { '/api/v1/posts/import': ['./content/posts/*.md'] },
   partialPrefetching: true,
+  // The Vercel Hobby image optimisation quota is used up (402 on /_next/image), which left new
+  // images blank. Serve the stored files as they are until uploads are resized at upload time.
+  images: { unoptimized: true },
   experimental: { serverActions: { bodySizeLimit: '6mb' } },
   turbopack: {
     rules: {
