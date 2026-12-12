@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.22.3] - 2026-12-12
+
+### Fixed
+
+- Pages no longer hang while loading data: postgres.js sends one query per pooled connection at a time, because Supabase's transaction pooler stalls when several queries are pipelined on one connection. This was the cause of the slow admin dashboard and of the article and home pages that timed out.
+
 ## [0.22.2] - 2026-12-12
 
 ### Fixed
