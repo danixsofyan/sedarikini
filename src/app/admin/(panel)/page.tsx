@@ -50,8 +50,13 @@ function Stat({
 
 type DashboardStats = NonNullable<Awaited<ReturnType<typeof dashboardStats>>>
 
-async function RevenueStats({ stats }: { stats: DashboardStats }) {
-  const t = await getTranslations('dashboard')
+function RevenueStats({
+  stats,
+  t,
+}: {
+  stats: DashboardStats
+  t: Awaited<ReturnType<typeof getTranslations<'dashboard'>>>
+}) {
   return (
     <>
       <Stat
@@ -99,7 +104,7 @@ export default async function DashboardPage({ searchParams }: PageProps<'/admin'
         </p>
       )}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {showRevenue && stats && <RevenueStats stats={stats} />}
+        {showRevenue && stats && <RevenueStats stats={stats} t={t} />}
         {showOrders && (
           <Stat
             label={t('toPack')}
